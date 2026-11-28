@@ -1750,7 +1750,7 @@
       }
     },
     "ドラゴンビレッジ3": {
-      "at": "2026-11-25T15:00:47.133Z",
+      "at": "2026-11-28T15:30:39.895Z",
       "entry": {
         "trackId": "6499562253",
         "title": "ドラゴンビレッジ3 X RESCENE",
@@ -1763,7 +1763,7 @@
         "isPreorder": false,
         "storeUrl": "https://apps.apple.com/jp/app/id6499562253",
         "sellerUrl": "https://www.highbrow.com/",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/ab/9b/78ab9b12-ae51-aadb-addf-486e7c1258ff/en-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/17/c1/a117c12c-31fb-9af2-a8dc-5cbe31df46ea/en-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "isGame": true
       }
     },
@@ -2503,7 +2503,7 @@
       "entry": null
     },
     "リラックマ ごゆるりパズル": {
-      "at": "2026-11-25T15:00:45.648Z",
+      "at": "2026-11-28T15:30:38.273Z",
       "entry": {
         "trackId": "6807266067",
         "title": "リラックマ ごゆるりパズル",
@@ -2539,7 +2539,7 @@
       }
     },
     "ビックリマン ワンダーコレクション": {
-      "at": "2026-11-25T15:00:44.125Z",
+      "at": "2026-11-28T15:30:36.458Z",
       "entry": {
         "trackId": "6450285947",
         "title": "ビックリマン・ワンダーコレクション",
@@ -2953,7 +2953,7 @@
       "entry": null
     },
     "PLUS ULTRA": {
-      "at": "2026-11-25T15:00:42.638Z",
+      "at": "2026-11-28T15:30:34.955Z",
       "entry": {
         "trackId": "6765827607",
         "title": "PLUS ULTRA",
@@ -3767,7 +3767,7 @@
       "entry": null
     },
     "追憶の屋敷からの脱出": {
-      "at": "2026-11-25T15:00:41.105Z",
+      "at": "2026-11-28T15:30:32.888Z",
       "entry": {
         "trackId": "6823547743",
         "title": "追憶の屋敷からの脱出",
@@ -7606,7 +7606,7 @@
     },
     "シノビnexus-閃乱カグラ-": {
       "title": "シノビNEXUS -閃乱カグラ-",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-09-14T07:37:27.850Z"
     },
     "ディズニースパークリンク・スターズ": {
@@ -88552,19 +88552,6 @@
   },
   "changeLog": [
     {
-      "at": "2026-11-01T00:00:29.893Z",
-      "type": "date_changed",
-      "label": "発売日変更",
-      "title": "肝試しオンライン",
-      "url": "https://kimodameshi-online.com/",
-      "image": "https://kimodameshi-online.com/og-image-ja.jpg",
-      "platforms": [
-        "pc"
-      ],
-      "from": "2026年10月",
-      "to": "2027年10月"
-    },
-    {
       "at": "2026-11-01T06:30:34.649Z",
       "type": "new",
       "label": "新規",
@@ -93365,6 +93352,18 @@
     },
     {
       "at": "2026-11-28T13:30:33.611Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "シノビNEXUS - 閃乱カグラ -",
+      "url": "https://hpgames.jp/shinovi-nexus/",
+      "image": "https://hpgames.jp/shinovi-nexus/assets/img/ogp.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-11-28T15:30:32.457Z",
       "type": "prereg_start",
       "label": "事前登録開始",
       "title": "シノビNEXUS - 閃乱カグラ -",
