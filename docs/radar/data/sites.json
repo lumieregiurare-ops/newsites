@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T15:30:16.352Z",
+  "updatedAt": "2026-11-28T16:00:14.309Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1335,
+  "total": 1336,
   "regions": {
-    "jp": 1033,
+    "jp": 1034,
     "global": 302
   },
   "categories": [
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 269
+      "count": 270
     },
     {
       "id": "release",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 389
+      "count": 390
     },
     {
       "id": "official",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ba65199a9dee",
+      "url": "https://mecchachameleon.game/ja/",
+      "host": "mecchachameleon.game",
+      "region": "jp",
+      "title": "めっちゃカメレオン",
+      "headline": "『めっちゃカメレオン』ハイパーゲーム大会用のステージが後日一般公開へ。「すごい素敵なステージだった」と称賛の声",
+      "description": "『めっちゃカメレオン』の公式ポータル。ゲームの遊び方やマップ、最新パッチを調べたり、リアルイベントの会場・日程や公式グッズの購入先を探したりできます。",
+      "publishedAt": "2026-11-28T15:36:45.000Z",
+      "addedAt": "2026-11-28T16:00:14.309Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261128n"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://mecchachameleon.game/wp-content/uploads/2026/10/real-meccha-chameleon-one-fukuoka-hero.png"
+    },
     {
       "id": "3f719d21f386",
       "url": "https://another-eden.jp/",
@@ -7580,7 +7608,7 @@
         "arcade"
       ],
       "points": null,
-      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261128"
+      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261129"
     },
     {
       "id": "fd5fc58dcc35",
