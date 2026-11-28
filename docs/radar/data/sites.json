@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-28T20:00:14.340Z",
+  "updatedAt": "2026-11-28T20:30:16.131Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1336,
+  "total": 1352,
   "regions": {
-    "jp": 1034,
-    "global": 302
+    "jp": 1041,
+    "global": 311
   },
   "categories": [
     {
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 140
+      "count": 142
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 390
+      "count": 406
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 549
+      "count": 565
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "App Store",
     "電ファミニコゲーマー",
     "4Gamer",
-    "App Store",
     "AppBank",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,72 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "53a9df7108ad",
+      "url": "https://happicon.app/",
+      "host": "happicon.app",
+      "region": "global",
+      "title": "Happicon: Emoji Quiz Game",
+      "headline": "Robert Klinger / 単語・トリビア · App Store 新着",
+      "description": "Errate Titel aus Emojis und schick deinen Freunden eigene Emoji-Rätsel.",
+      "publishedAt": "2026-11-28T20:30:21.782Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6827867813"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "単語",
+        "トリビア"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://happicon.app/api/og"
+    },
+    {
+      "id": "9490c00fff95",
+      "url": "https://tttu732.github.io/kusage/",
+      "host": "tttu732.github.io",
+      "region": "jp",
+      "title": "草ゲー",
+      "headline": "TAKURO UEHARA / エンターテインメント・パズル · App Store 新着",
+      "description": "借金500万円。地下闘技場で葉物野菜をつないで一発逆転する、草パズルバトル。",
+      "publishedAt": "2026-11-28T20:30:21.782Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838381842"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://tttu732.github.io/kusage/ogp.jpg"
+    },
     {
       "id": "ba65199a9dee",
       "url": "https://mecchachameleon.game/ja/",
@@ -247,6 +313,468 @@
       ],
       "points": null,
       "image": "https://hpgames.jp/share/img/ogp_v2.png"
+    },
+    {
+      "id": "fc1f14235ee1",
+      "url": "https://hisyazilim.com/",
+      "host": "hisyazilim.com",
+      "region": "global",
+      "title": "Ada Batak - İnternetsiz Batak",
+      "headline": "Halil Ibrahim SUN / カード・ボード · App Store 新着",
+      "description": "Halil Ibrahim SUN / カード・ボード · App Store 新着",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837974962"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カード",
+        "ボード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://hisyazilim.com/images/hisyazilim-logo.jpg"
+    },
+    {
+      "id": "0d5348f84ab7",
+      "url": "https://tricosmos.cn/products/arroglide/",
+      "host": "tricosmos.cn",
+      "region": "jp",
+      "title": "Arroglide: 矢印の脱出パズル",
+      "headline": "Guilin Sanyu Technology Co., Ltd / パズル・カジュアル · App Store 新着",
+      "description": "沿着箭头的方向寻找通路，在舒缓音乐中探索不断变化的益智关卡。",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6829272852"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://tricosmos.cn/images/arroglide-icon.png"
+    },
+    {
+      "id": "715f7b5bfaf9",
+      "url": "https://apps.apple.com/jp/app/id6836495579",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "BalPat",
+      "headline": "KASIM OKAN EFE / アクション・カジュアル · App Store 新着",
+      "description": "KASIM OKAN EFEの「BalPat」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「BalPat」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836495579"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/75/61/cf756177-f1b8-5e43-8adb-8711446c3fb1/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "dd8c890e1813",
+      "url": "https://apps.apple.com/jp/app/id6832079517",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Biliver: Kelime Oyunu",
+      "headline": "CEMRE BELDE KILIC / トリビア・単語 · App Store 新着",
+      "description": "CEMRE BELDE KILICの「Biliver: Kelime Oyunu」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Biliver: Kelime Oyunu」に似たゲー…",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6832079517"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "トリビア",
+        "単語"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/af/fb/8eaffb6c-1bf8-ce6f-b542-cecdf5d6af20/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "aa1e465ff639",
+      "url": "https://www.brownaro.com/",
+      "host": "brownaro.com",
+      "region": "global",
+      "title": "Boostbound: Jetpack Shooter",
+      "headline": "Brownaro Studios LLC / アドベンチャー・アクション · App Store 新着",
+      "description": "Twenty-two mobile games out now.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6790187175"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://brownaro.com/brand/og_brownaro.jpg"
+    },
+    {
+      "id": "4b2d5f5f1aab",
+      "url": "https://mariago.kr/apps/castling.html",
+      "host": "mariago.kr",
+      "region": "global",
+      "title": "Castling",
+      "headline": "jung ho jang / ボード · App Store 新着",
+      "description": "Play at your own pace, review every move, and continue exactly where you left off.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6839809012"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "01beb0772157",
+      "url": "https://apps.apple.com/jp/app/id6838550860",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Dede's Village",
+      "headline": "Devlet Kaan Zobar / レーシング・シミュレーション · App Store 新着",
+      "description": "Devlet Kaan Zobarの「Dede",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838550860"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "レーシング",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/71/8f/d0718f02-f641-238e-1ab8-d632c03217a3/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d8c357889206",
+      "url": "https://apps.apple.com/jp/app/id6814111410",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "DeepDive: Question Cards",
+      "headline": "Ahyun Suh / エンターテインメント・トリビア · App Store 新着",
+      "description": "Ahyun Suhの「DeepDive: Question Cards」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「DeepDive: Question Cards」に似たゲームを…",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6814111410"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "トリビア"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/5d/b7/175db74d-d3e7-bebb-4136-201947f8f3f7/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "027d87c416be",
+      "url": "https://dungeonmage.boombeat.games/",
+      "host": "dungeonmage.boombeat.games",
+      "region": "global",
+      "title": "Dungeon Mage",
+      "headline": "Yasin Baser / アクション・ロールプレイング · App Store 新着",
+      "description": "Stop to cast, move to dodge. A roguelite for iPhone with seven worlds, 35 chapters and a boss at the end of each.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6834898586"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://dungeonmage.boombeat.games/dungeon-mage-icon.png"
+    },
+    {
+      "id": "cc38e616ebc2",
+      "url": "https://1eldaha.com/",
+      "host": "1eldaha.com",
+      "region": "global",
+      "title": "1 El Daha Batak",
+      "headline": "gokhan turak / ボード・カード · App Store 新着",
+      "description": "Klasik, İhaleli ve 3-5-8 Batak tek uygulamada. İnternet gerekmez, reklam yok, akıllı rakipler.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835410694"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード",
+        "カード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://1eldaha.com/img/og.jpg"
+    },
+    {
+      "id": "8b25eae7038c",
+      "url": "https://gamefirst.pro/",
+      "host": "gamefirst.pro",
+      "region": "global",
+      "title": "Enchant Master: 刀剣鍛造",
+      "headline": "GameFirst LLC / シミュレーション・カジュアル · App Store 新着",
+      "description": "GameFirst — we create, publish and support games worldwide.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6810006304"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://gamefirst.pro/favicon-512x512.png"
+    },
+    {
+      "id": "2e5f87b87c1f",
+      "url": "https://apps.apple.com/jp/app/id6832619878",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Fanus: 生きているビン",
+      "headline": "Mesut Beysulen / ストラテジー・シミュレーション · App Store 新着",
+      "description": "Mesut Beysulenの「Fanus: 生きているビン」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Fanus: 生きているビン」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6832619878"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/b5/23/abb52355-172d-5b64-9396-3d4a2d9d2f18/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "c23257324efc",
+      "url": "https://filouninja.com/",
+      "host": "filouninja.com",
+      "region": "global",
+      "title": "Filou Ninja",
+      "headline": "Spartacus Lab Sarl / ファミリー · App Store 新着",
+      "description": "Un jeu d’éveil dès 4 ans pour apprendre à reconnaître et à tracer les lettres, à compter, à relever des défis de logiqu…",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838914354"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://filouninja.com/assets/filou-partage.jpg"
+    },
+    {
+      "id": "8238081946cb",
+      "url": "https://zhao-dong-games.vercel.app/",
+      "host": "zhao-dong-games.vercel.app",
+      "region": "global",
+      "title": "Football World Tour",
+      "headline": "栋 赵 / カジュアル・シミュレーション · App Store 新着",
+      "description": "Independent games by Zhao Dong.",
+      "publishedAt": "2026-11-28T08:00:00.000Z",
+      "addedAt": "2026-11-28T20:30:16.131Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6819201298"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "8f9ba9dc1e97",
@@ -27454,7 +27982,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://koumane-game.com/og.jpg"
+      "image": "https://koumane-game.com/og2.jpg"
     },
     {
       "id": "0794a58fb6a2",
