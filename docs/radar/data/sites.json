@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T14:00:16.531Z",
+  "updatedAt": "2026-11-29T14:30:22.117Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1327,
+  "total": 1328,
   "regions": {
     "jp": 1019,
-    "global": 308
+    "global": 309
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 164
+      "count": 165
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 451
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "電ファミニコゲーマー",
+    "AppBank",
     "Inside",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b7b9f16f3802",
+      "url": "https://sake-hikami.co.jp/",
+      "host": "sake-hikami.co.jp",
+      "region": "jp",
+      "title": "ウマ娘",
+      "headline": "『ウマ娘』シンボリルドルフの純米大吟醸が発売決定。ラベルはイラスト付きで、手ぬぐい・木枡付きセットも販売予定。11月30日から12月20日まで予約受付が行われる予定",
+      "description": "『ウマ娘』シンボリルドルフの純米大吟醸が発売決定。ラベルはイラスト付きで、手ぬぐい・木枡付きセットも販売予定。11月30日から12月20日まで予約受付が行われる予定",
+      "publishedAt": "2026-11-29T14:00:35.000Z",
+      "addedAt": "2026-11-29T14:30:22.117Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261129h"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "8eaa1656d8e2",
       "url": "https://play.google.com/store/apps/details?id=jp.co.bandainamcoent.BNEI0242",
@@ -14897,7 +14925,7 @@
       "id": "7d00115d726f",
       "url": "https://www.playsignsoflife.com/",
       "host": "playsignsoflife.com",
-      "region": "jp",
+      "region": "global",
       "title": "Signs of Life",
       "headline": "約12年の早期アクセスを経てSFサバイバルサンドボックス『Signs of Life』が正式リリース！",
       "description": "A 2D sci-fi survival game about getting stranded on an alien planet, then figuring out what happened.",

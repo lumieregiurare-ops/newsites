@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:00:35.011Z",
+  "updatedAt": "2026-11-29T14:30:45.325Z",
   "platforms": [
     {
       "id": "switch",
@@ -68,6 +68,21 @@
       "headline": "ユニクロ「UT」から「サンリオキャラクターズ」新作UTコレクション第1弾が11月30日発売！デコレーションシール風デザインのキッズ向けシャツ全3種",
       "source": "Inside",
       "sourceUrl": "https://www.inside-games.jp/article/2026/11/20/191305.html"
+    },
+    {
+      "id": "1e7a31d7e8bf",
+      "title": "ウマ娘",
+      "date": "2026-11-30",
+      "dateText": "2026年11月30日",
+      "sortKey": "2026-11-30",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://sake-hikami.co.jp/",
+      "image": "",
+      "maker": "",
+      "headline": "『ウマ娘』シンボリルドルフの純米大吟醸が発売決定。ラベルはイラスト付きで、手ぬぐい・木枡付きセットも販売予定。11月30日から12月20日まで予約受付が行われる予定",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261129h"
     },
     {
       "id": "fcea36ee6eb0",
@@ -260,21 +275,6 @@
       "headline": "『ホロウナイト: シルクソング』無料拡張DLC「Sea of Sorrow」が12月11日に配信決定！！プレイ映像が公開",
       "source": "電ファミニコゲーマー",
       "sourceUrl": "https://news.denfaminicogamer.jp/news/2611273a"
-    },
-    {
-      "id": "a92ba8fa56b4",
-      "title": "EA SPORTS UFC 6",
-      "date": "2026-12-12",
-      "dateText": "2026年12月12日",
-      "sortKey": "2026-12-12",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://www.ea.com/games/ufc/ufc-6",
-      "image": "https://drop-assets.ea.com/images/4Xl9kq3FdIE6AlqWCJGBP8/f04e6bcd00bd3db2f692286e5a57c3b9/EAS_UFC6-PrideExpansion_ULT_KeyArt_RGB_16-9_3840x2160.jpg?im=AspectCrop=(16,9),xPosition=0.6856770833333333,yPosition=0.4546296296296296",
-      "maker": "",
-      "headline": "「EA SPORTS UFC 6」，拡張パック「PRIDE FC」を12月12日に配信。桜庭，ミルコ，ヒョードルらが登場するトレイラーも公開に",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/023/G102323/20261117007/"
     }
   ],
   "prereg": [
@@ -461,6 +461,16 @@
   ],
   "changes": [
     {
+      "at": "2026-11-29T14:30:45.325Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "ウマ娘",
+      "url": "https://sake-hikami.co.jp/",
+      "image": "",
+      "platforms": [],
+      "to": "2026年11月30日"
+    },
+    {
       "at": "2026-11-29T14:00:35.011Z",
       "type": "moved_up",
       "label": "発売日前倒し",
@@ -516,18 +526,6 @@
       "image": "https://static1.squarespace.com/static/606d4bb793879d12d807d4c8/t/606d4bc193879d12d807d8a9/1617766368558/Team_Cherry_Logo_Big.png?format=1500w",
       "platforms": [],
       "to": "2026年12月11日"
-    },
-    {
-      "at": "2026-11-27T13:30:43.666Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "なめこ",
-      "url": "https://namepara.com/namekotei/",
-      "image": "https://namepara.com/namekotei/tei_ogp_jp.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
     }
   ]
 }
