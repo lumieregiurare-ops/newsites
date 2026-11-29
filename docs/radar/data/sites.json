@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T22:30:21.717Z",
+  "updatedAt": "2026-11-29T23:00:21.756Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1350,
+  "total": 1352,
   "regions": {
-    "jp": 1025,
+    "jp": 1027,
     "global": 325
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 203
+      "count": 204
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 451
+      "count": 452
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 427
+      "count": 428
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 585
+      "count": 586
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "App Store",
     "電ファミニコゲーマー",
+    "App Store",
     "AppBank",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "940cee5310f8",
+      "url": "https://www.snk-corp.co.jp/official/fatalfury-cotw/",
+      "host": "snk-corp.co.jp",
+      "region": "jp",
+      "title": "餓狼伝説 CotW",
+      "headline": "『餓狼伝説 CotW』に『鉄拳8』コラボキャラ「麗奈」が12月17日配信決定。セカンドトレーラーで戦闘や必殺技のモーションを初披露",
+      "description": "シリーズ最新作 「餓狼伝説 City of the Wolves」のオフィシャルサイトです。",
+      "publishedAt": "2026-11-29T22:40:29.000Z",
+      "addedAt": "2026-11-29T23:00:21.756Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261130b"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.snk-corp.co.jp/official/fatalfury-cotw/img/common/ogp.jpg"
+    },
     {
       "id": "0d08c70059ac",
       "url": "https://apps.apple.com/jp/app/id6792426348",
@@ -2589,6 +2617,39 @@
       ],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "0f77ffe4d427",
+      "url": "https://mtddzd5vw2-gif.github.io/shinen/",
+      "host": "mtddzd5vw2-gif.github.io",
+      "region": "jp",
+      "title": "深淵の晩餐",
+      "headline": "MASAKI MIENO / アドベンチャー・ロールプレイング · App Store 新着",
+      "description": "狩り、捌き、喰らい、生き延びよ。魔物を料理して食べ、強くなるダークファンタジーのローグライト。",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "addedAt": "2026-11-29T23:00:21.756Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6823877640"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アドベンチャー",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://mtddzd5vw2-gif.github.io/shinen/img/key.jpg"
     },
     {
       "id": "3d3b246e50ef",
@@ -24799,7 +24860,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261128221711"
+      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261129225000"
     },
     {
       "id": "2f282a7a4a54",
@@ -25002,7 +25063,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/608896088d59e418cfbbcd0dd4551ceb29832a05/capsule_616x353_alt_assets_10_japanese.jpg?t=1795864392"
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124120/608896088d59e418cfbbcd0dd4551ceb29832a05/capsule_616x353_alt_assets_10_japanese.jpg?t=1795864392"
     },
     {
       "id": "cb5b9e49d7eb",
