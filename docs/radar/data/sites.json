@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T12:30:18.059Z",
+  "updatedAt": "2026-11-29T13:00:21.379Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1327,
+  "total": 1328,
   "regions": {
     "jp": 1020,
-    "global": 307
+    "global": 308
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 107
+      "count": 108
     },
     {
       "id": "campaign",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 267
+      "count": 268
     },
     {
       "id": "release",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
     "App Store",
-    "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "843538eb04fb",
+      "url": "https://www.aikatsu.net/portal/",
+      "host": "aikatsu.net",
+      "region": "jp",
+      "title": "アイカツスターズ！",
+      "headline": "『アイカツスターズ！』10周年を記念したライブツアーが開催決定！“アイドル14人の名前”を冠した全14公演を実施",
+      "description": "ALL AIKATSU！ OFFICIAL PORTAL SITE",
+      "publishedAt": "2026-11-29T12:42:43.000Z",
+      "addedAt": "2026-11-29T13:00:21.379Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261129i"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.aikatsu.net/portal/img/og.jpg?v=20231115"
+    },
     {
       "id": "72280dfca8cd",
       "url": "https://space.bilibili.com/3546977576945848",
@@ -6728,7 +6757,7 @@
       "id": "c552b8e45ec1",
       "url": "https://hello.vrchat.com/jp/welcome",
       "host": "hello.vrchat.com",
-      "region": "jp",
+      "region": "global",
       "title": "VRChat",
       "headline": "『VRChat』の楽しさは、アバターから始まる。ピクシブが開発し、VRChatと共同で公開する初心者向けワールド「アバター×着せ替えチュートリアル」を先行プレイ。順番どおりに歩く…",
       "description": "『VRChat』の楽しさは、アバターから始まる。ピクシブが開発し、VRChatと共同で公開する初心者向けワールド「アバター×着せ替えチュートリアル」を先行プレイ。順番どおりに歩くだけで“アバターの入手から着せ替えまで”を学べる",
