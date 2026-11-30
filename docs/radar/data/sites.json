@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T02:30:23.078Z",
+  "updatedAt": "2026-11-30T03:00:19.675Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1365,
+  "total": 1367,
   "regions": {
-    "jp": 1032,
+    "jp": 1034,
     "global": 333
   },
   "categories": [
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 271
+      "count": 272
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 451
     },
     {
       "id": "indie",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Inside",
     "App Store",
-    "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
     "Game*Spark",
@@ -131,6 +131,60 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "8a238f472cf0",
+      "url": "https://shirokuro-stage.com/",
+      "host": "shirokuro-stage.com",
+      "region": "jp",
+      "title": "爆剣-本能寺消滅記-",
+      "headline": "ヨコオタロウ氏が原作脚本を務める新作舞台『爆剣-本能寺消滅記-』がニコ生で独占生配信決定！シリーズ過去5作品もニコニコプレミアムにて見放題配信中",
+      "description": "2026年12月3日（木）〜12月7日（月）CBGKシブゲキ‼",
+      "publishedAt": "2026-11-30T03:00:09.000Z",
+      "addedAt": "2026-11-30T03:00:19.675Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261130l"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://shirokuro-stage.com/img2026/ogp.jpg"
+    },
+    {
+      "id": "eed68f8302f4",
+      "url": "https://tgs.jp.net/event/miniature-bistro/",
+      "host": "tgs.jp.net",
+      "region": "jp",
+      "title": "勇者の宴",
+      "headline": "ゲーム世界のような「勇者の宴」や魔女のレストランも！全館撮影OKの合同作品展「ミニチュアビストロの世界展 2026」が12月18日より開催",
+      "description": "小さくて美味しそうな“食の世界” 「ミニチュアビストロの世界展」12/18～東京で開催 世界の酒場や空想のレストランがテーマの 特別エリアも登場",
+      "publishedAt": "2026-11-30T02:45:03.000Z",
+      "addedAt": "2026-11-30T03:00:19.675Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/11/30/191783.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://tgs.jp.net/wp-content/uploads/2026/11/aa60d4dae95cd02cabb0b67350b78cd3.jpg"
+    },
     {
       "id": "d2012754c46c",
       "url": "https://jp.marugame.com/campaign/kimetsu/",
