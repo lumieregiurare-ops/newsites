@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T14:30:20.299Z",
+  "updatedAt": "2026-11-30T15:00:19.914Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1356,
+  "total": 1357,
   "regions": {
-    "jp": 1024,
+    "jp": 1025,
     "global": 332
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 162
+      "count": 161
     },
     {
       "id": "anniversary",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 266
+      "count": 267
     },
     {
       "id": "release",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 442
+      "count": 443
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 597
+      "count": 598
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "AppBank",
+    "電ファミニコゲーマー",
     "4Gamer",
     "Inside",
     "App Store",
@@ -131,6 +131,39 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "e1c602d8d276",
+      "url": "https://apps.apple.com/jp/app/id561632513",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "アリスギア",
+      "headline": "『アリスギア』×BOAT RACE江戸川、第3回イベントに長妻樹里・吉北梨乃が登壇！ 12月5日開催",
+      "description": "Peatix Incの「Peatix(ピーティックス)」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Peatix(ピーティックス)」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-11-30T14:40:00.000Z",
+      "addedAt": "2026-11-30T15:00:19.914Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/11/30/game/3184545.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/ab/20/4aab204a-cf55-2c1f-eb0a-ca5517be3a6e/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "c855f5e791d4",
       "url": "https://www.pokemon.co.jp/",
@@ -20692,7 +20725,7 @@
       "region": "jp",
       "title": "三國志 戦棋版",
       "headline": "「三國志 戦棋版」には，部隊を1マスずつ動かすSRPGの楽しさが詰まっている。FFTコラボも発表された，オフライン先行試遊会【PR】",
-      "description": "『三國志14』公式ライセンス！盤上で天下を争うSRPG×SLGモバイルゲームーー事前登録好評受付中！",
+      "description": "『三國志 戦棋版』は、コーエーテクモゲームスの『三國志14』公式ライセンスを受け、Qookka Gamesが開発したSRPG×SLGの革新作です。 『三國志 戦棋版』は、SRPGならではの奥深い戦術性と、SLGならではの大規模な同盟戦を融…",
       "publishedAt": "2026-11-04T03:30:00.000Z",
       "addedAt": "2026-11-04T04:00:15.366Z",
       "source": "4Gamer",
@@ -20709,7 +20742,6 @@
         "スマホ"
       ],
       "categories": [
-        "prereg",
         "campaign"
       ],
       "platforms": [
