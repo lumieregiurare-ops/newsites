@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T06:30:25.442Z",
+  "updatedAt": "2026-11-30T07:00:19.048Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1364,
+  "total": 1365,
   "regions": {
-    "jp": 1030,
+    "jp": 1031,
     "global": 334
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 206
+      "count": 207
     },
     {
       "id": "event",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "Inside",
+    "AppBank",
     "電ファミニコゲーマー",
     "4Gamer",
     "App Store",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "eafe524725b6",
+      "url": "https://campaign.gindaco.com/gindaco_2026_12/",
+      "host": "campaign.gindaco.com",
+      "region": "jp",
+      "title": "銀だこ",
+      "headline": "「銀だこ」とアニメ「鬼滅の刃」コラボが12月8日開始！「ぜったいうまい!!たこ焼」が再来",
+      "description": "築地銀だこ×「鬼滅の刃」コラボレーションを実施！",
+      "publishedAt": "2026-11-30T07:00:03.000Z",
+      "addedAt": "2026-11-30T07:00:19.048Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/11/30/191803.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://campaign.gindaco.com/gindaco_2026_12/images/ogp.jpg"
+    },
     {
       "id": "fe2524149186",
       "url": "https://apps.apple.com/jp/app/id6803867545",
@@ -20692,7 +20719,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/90/9a/b2909ae8-8c1f-fa77-49b0-4714f402dc2f/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/92/ed/6a92ed0f-e75d-b424-db99-5c858fdef014/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9de44778d939",
