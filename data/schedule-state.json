@@ -26718,7 +26718,7 @@
     },
     "三國志戦棋版": {
       "title": "三國志 戦棋版",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-10-03T08:00:34.706Z"
     },
     "marco,polo,shotgun!demo": {
@@ -80016,7 +80016,7 @@
     },
     "クイズアクションrpgウィズジェネレーション": {
       "title": "クイズアクションRPG ウィズジェネレーション",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-18T04:30:35.230Z"
     },
     "bookkeeper": {
@@ -88596,7 +88596,7 @@
     },
     "僕のヒーローアカデミアultrarumbleモバイル": {
       "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-28T11:30:37.721Z"
     },
     "perfumer'slifesimulator": {
@@ -90097,48 +90097,6 @@
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-02T07:00:30.307Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "白銀の城",
-      "url": "https://apps.apple.com/us/app/id6758292278",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/de/f2/6bdef282-05cb-e75e-d5a3-ea43883e04f2/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "ps",
-        "pc",
-        "mobile"
-      ],
-      "from": "2026年12月14日",
-      "to": "2027年1月31日"
-    },
-    {
-      "at": "2026-11-02T08:00:37.014Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "白銀の城",
-      "url": "https://apps.apple.com/us/app/id6758292278",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/de/f2/6bdef282-05cb-e75e-d5a3-ea43883e04f2/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "ps",
-        "pc",
-        "mobile"
-      ],
-      "from": "2027年1月31日",
-      "to": "2026年12月14日"
-    },
-    {
-      "at": "2026-11-02T09:00:39.985Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Hidden Cats in Beijing",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000134960",
-      "image": "https://img-eshop.cdn.nintendo.net/i/8237860ccaff04cc8b386172b39ca32c37ba6dec177ffa00f38116e3c3e81b36.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月5日"
-    },
     {
       "at": "2026-11-03T12:30:29.643Z",
       "type": "new",
@@ -94895,6 +94853,42 @@
         "mobile"
       ],
       "to": "2026年12月"
+    },
+    {
+      "at": "2026-11-30T09:30:32.632Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "クイズアクションRPG ウィズジェネレーション",
+      "url": "https://wiz-generation.com/",
+      "image": "https://wiz-generation.com/assets/og-image.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月14日"
+    },
+    {
+      "at": "2026-11-30T09:30:32.632Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
+      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月6日"
+    },
+    {
+      "at": "2026-11-30T09:30:32.632Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "三國志 戦棋版",
+      "url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.jp",
+      "image": "https://play-lh.googleusercontent.com/_B7GlgcDxkuBuNbZoFEfmJcbwq8y7bn-xAojS9VJhu0hU3ma9kMMWNLN_CLqr6VTAjQk7A4ilgoOAZOutN55=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月1日"
     }
   ],
   "initialized": true,
