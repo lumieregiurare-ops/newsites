@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T08:00:18.111Z",
+  "updatedAt": "2026-11-30T08:30:17.327Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1361,
+  "total": 1362,
   "regions": {
-    "jp": 1028,
+    "jp": 1029,
     "global": 333
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 449
+      "count": 450
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 594
+      "count": 595
     },
     {
       "id": "browser",
@@ -121,16 +121,48 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "Inside",
     "AppBank",
     "電ファミニコゲーマー",
-    "4Gamer",
     "App Store",
     "Game*Spark",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "63fd67c5e757",
+      "url": "https://kataris.ai/",
+      "host": "kataris.ai",
+      "region": "jp",
+      "title": "カタリス",
+      "headline": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始。お気に入りのキャラクターと別の物語を冒険することも",
+      "description": "Katarisは、あなたが物語の主人公になれる無料のAI ノベルゲーム。好きな役になりきり、AIキャラとの会話や選択で自分だけの物語を紡ごう。AI 乙女ゲームの恋愛、夢小説アプリのような没入感、AI TRPGの自由な冒険まで、ノベルゲーム…",
+      "publishedAt": "2026-11-30T08:12:51.000Z",
+      "addedAt": "2026-11-30T08:30:17.327Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/044/G104423/20261130018/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "eafe524725b6",
       "url": "https://campaign.gindaco.com/gindaco_2026_12/",
