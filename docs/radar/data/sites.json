@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T03:00:19.675Z",
+  "updatedAt": "2026-11-30T03:30:19.657Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1367,
+  "total": 1369,
   "regions": {
-    "jp": 1034,
-    "global": 333
+    "jp": 1035,
+    "global": 334
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 108
+      "count": 109
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 451
+      "count": 452
     },
     {
       "id": "indie",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 57
+      "count": 58
     },
     {
       "id": "goods",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 138
+      "count": 139
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 144
+      "count": 145
     },
     {
       "id": "mobile",
@@ -121,16 +121,75 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
     "App Store",
-    "4Gamer",
     "AppBank",
     "Game*Spark",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "da73876b51f1",
+      "url": "https://garry.net/",
+      "host": "garry.net",
+      "region": "global",
+      "title": "Garry's Mod",
+      "headline": "「Garry's Mod」がSteam版発売20周年。プレイヤーが生み出す遊びが，サンドボックスを支えてきた長い歴史",
+      "description": "「Garry's Mod」がSteam版発売20周年。プレイヤーが生み出す遊びが，サンドボックスを支えてきた長い歴史",
+      "publishedAt": "2026-11-30T03:13:03.000Z",
+      "addedAt": "2026-11-30T03:30:19.657Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/062/G106237/20261130008/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release",
+        "media"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "efd6972458a6",
+      "url": "https://video.unext.jp/",
+      "host": "video.unext.jp",
+      "region": "jp",
+      "title": "バックルームズ",
+      "headline": "大ヒット映画『バックルームズ』U-NEXTで12月25日より独占先行配信が決定！世界48国で初登場1位を記録したホラー作品",
+      "description": "<31日間無料トライアル実施中>映画/ドラマ/アニメ/電子書籍を観るならU-NEXT（ユーネクスト）。名作はもちろん最新作も！豊富な作品の中からお好きな動画を見つけて、是非お楽しみください。",
+      "publishedAt": "2026-11-30T03:00:37.000Z",
+      "addedAt": "2026-11-30T03:30:19.657Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261130h"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://video.unext.jp/resources/_next/static/media/ogp.75e95f86.png"
+    },
     {
       "id": "8a238f472cf0",
       "url": "https://shirokuro-stage.com/",
