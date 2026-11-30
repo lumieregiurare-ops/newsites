@@ -4590,6 +4590,10 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/37/6a/4c376aa4-9be0-6a87-70f2-3881fdb57df0/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
         "isGame": true
       }
+    },
+    "カタリス": {
+      "at": "2026-11-30T06:00:37.616Z",
+      "entry": null
     }
   },
   "titles": {
@@ -26714,7 +26718,7 @@
     },
     "三國志戦棋版": {
       "title": "三國志 戦棋版",
-      "prereg": true,
+      "prereg": false,
       "firstSeen": "2026-10-03T08:00:34.706Z"
     },
     "marco,polo,shotgun!demo": {
@@ -88687,19 +88691,17 @@
       "sortKey": "2026-11-32",
       "prereg": false,
       "firstSeen": "2026-11-30T03:30:37.917Z"
+    },
+    "カタリス": {
+      "title": "カタリス",
+      "dateText": "2026年11月30日",
+      "date": "2026-11-30",
+      "sortKey": "2026-11-30",
+      "prereg": false,
+      "firstSeen": "2026-11-30T06:00:37.201Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-02T05:30:27.290Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ツイステ",
-      "url": "https://www.disneyplus.com/ja-jp/explore/twisted-wonderland-the-animation",
-      "image": "https://static-assets.bamgrid.com/product/disneyplus/images/share-default.8bf3102623e935e7bc126df36b956b98.jpg",
-      "platforms": [],
-      "to": "2026年12月23日"
-    },
     {
       "at": "2026-11-02T05:30:27.290Z",
       "type": "prereg_start",
@@ -93487,6 +93489,18 @@
         "mobile"
       ],
       "to": "2026年12月1日"
+    },
+    {
+      "at": "2026-11-30T06:00:37.201Z",
+      "type": "new",
+      "label": "新規",
+      "title": "カタリス",
+      "url": "https://apps.apple.com/jp/app/id6803867545",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/16/58/3716582f-42cc-9bd9-51fa-ecce2ad3e605/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年11月30日"
     }
   ],
   "initialized": true,

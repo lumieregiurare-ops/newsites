@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T05:30:17.018Z",
+  "updatedAt": "2026-11-30T06:00:19.181Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1367,
+  "total": 1368,
   "regions": {
-    "jp": 1033,
+    "jp": 1034,
     "global": 334
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 449
+      "count": 450
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 443
+      "count": 444
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 596
+      "count": 597
     },
     {
       "id": "browser",
@@ -121,16 +121,49 @@
     }
   ],
   "sources": [
+    "AppBank",
     "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
     "App Store",
-    "AppBank",
     "Game*Spark",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "fe2524149186",
+      "url": "https://apps.apple.com/jp/app/id6803867545",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "カタリス",
+      "headline": "AI対話型ノベルゲーム『カタリス』配信開始！ 自分の言葉で物語が動く、基本無料で11月30日から",
+      "description": "Katariteの「カタリス」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「カタリス」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-11-30T05:40:00.000Z",
+      "addedAt": "2026-11-30T06:00:19.181Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/11/30/game/3183933.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/16/58/3716582f-42cc-9bd9-51fa-ecce2ad3e605/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "3e6619cf2e47",
       "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/peanuts-beach",
@@ -12674,7 +12707,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/8c/bf/ba8cbfcf-dc41-c59a-9a54-4de4c5ecaab5/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/83/0d/8c830dbf-8d12-f59a-9cae-d5cb9c36613e/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "f6fa4c9c11ea",
