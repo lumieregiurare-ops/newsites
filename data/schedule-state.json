@@ -80061,7 +80061,7 @@
     },
     "クイズアクションrpgウィズジェネレーション": {
       "title": "クイズアクションRPG ウィズジェネレーション",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-18T04:30:35.230Z"
     },
     "bookkeeper": {
@@ -88641,7 +88641,7 @@
     },
     "僕のヒーローアカデミアultrarumbleモバイル": {
       "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-28T11:30:37.721Z"
     },
     "perfumer'slifesimulator": {
@@ -90787,34 +90787,41 @@
       "sortKey": "2026-12-01",
       "prereg": false,
       "firstSeen": "2026-11-30T17:00:40.604Z"
+    },
+    "cangato：ブラジルの荒野を駆ける猫demo": {
+      "title": "CANGATO：ブラジルの荒野を駆ける猫 Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T17:30:35.235Z"
+    },
+    "ijustwantedamarshmallow.": {
+      "title": "I just wanted a marshmallow.",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T17:30:35.235Z"
+    },
+    "sparrowwarfaresoundtrack": {
+      "title": "Sparrow Warfare Soundtrack",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T17:30:35.235Z"
+    },
+    "theperfectcrime": {
+      "title": "The Perfect Crime",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T17:30:35.235Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-03T15:00:30.569Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ETERNAL ANIMA（エターナルアニマ）",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000113325",
-      "image": "https://img-eshop.cdn.nintendo.net/i/14c0da99323fb6c5a1cdcfb8b36a10c87a185024dc011b50f69a2e1dfa70929c.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年3月4日"
-    },
-    {
-      "at": "2026-11-03T15:00:30.569Z",
-      "type": "new",
-      "label": "新規",
-      "title": "オラ夏",
-      "url": "https://game.neoscorp.jp/shinchan",
-      "image": "https://game.neoscorp.jp/shinchan/img/ogp_jp.jpg",
-      "platforms": [
-        "switch",
-        "switch2"
-      ],
-      "to": "2027年3月4日"
-    },
     {
       "at": "2026-11-03T15:00:30.569Z",
       "type": "new",
@@ -95581,6 +95588,30 @@
         "switch2"
       ],
       "to": "2026年12月3日"
+    },
+    {
+      "at": "2026-11-30T17:30:35.235Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "クイズアクションRPG ウィズジェネレーション",
+      "url": "https://wiz-generation.com/",
+      "image": "https://wiz-generation.com/assets/og-image.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月14日"
+    },
+    {
+      "at": "2026-11-30T17:30:35.235Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
+      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月6日"
     }
   ],
   "initialized": true,
