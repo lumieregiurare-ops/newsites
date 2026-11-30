@@ -76689,9 +76689,9 @@
     },
     "maydayairways": {
       "title": "Mayday Airways",
-      "dateText": "2026年11月17日",
-      "date": "2026-11-17",
-      "sortKey": "2026-11-17",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
       "prereg": false,
       "firstSeen": "2026-11-14T21:30:29.250Z"
     },
@@ -80061,7 +80061,7 @@
     },
     "クイズアクションrpgウィズジェネレーション": {
       "title": "クイズアクションRPG ウィズジェネレーション",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-18T04:30:35.230Z"
     },
     "bookkeeper": {
@@ -88641,7 +88641,7 @@
     },
     "僕のヒーローアカデミアultrarumbleモバイル": {
       "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-28T11:30:37.721Z"
     },
     "perfumer'slifesimulator": {
@@ -90987,31 +90987,41 @@
       "sortKey": "2026-12-01",
       "prereg": false,
       "firstSeen": "2026-11-30T18:30:37.778Z"
+    },
+    "aita:thedarkdomain": {
+      "title": "Aita: The Dark Domain",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T19:00:30.020Z"
+    },
+    "foamgravedemo": {
+      "title": "FOAMGRAVE Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T19:00:30.020Z"
+    },
+    "neon&bones": {
+      "title": "Neon & Bones",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T19:00:30.020Z"
+    },
+    "planetpilot": {
+      "title": "Planet Pilot",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T19:00:30.020Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-03T15:00:30.569Z",
-      "type": "new",
-      "label": "新規",
-      "title": "続ポートピア連続殺人事件:忘却の埋葬",
-      "url": "https://gmodecorp.com/cs/portpia",
-      "image": "https://storage.googleapis.com/production-os-assets/assets/68634da7-c2b9-4b01-827b-a94db558c61b",
-      "platforms": [],
-      "to": "2027年3月4日"
-    },
-    {
-      "at": "2026-11-03T20:00:42.821Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "超かぐや姫！",
-      "url": "https://www.cho-kaguyahime.com/tsukuyomi-kansha-sai/",
-      "image": "https://www.cho-kaguyahime.com/tsukuyomi-kansha-sai/assets/og/ogp.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-03T20:00:42.821Z",
       "type": "prereg_start",
@@ -95771,6 +95781,30 @@
     },
     {
       "at": "2026-11-30T17:30:35.235Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
+      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月6日"
+    },
+    {
+      "at": "2026-11-30T19:00:30.020Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "クイズアクションRPG ウィズジェネレーション",
+      "url": "https://wiz-generation.com/",
+      "image": "https://wiz-generation.com/assets/og-image.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月14日"
+    },
+    {
+      "at": "2026-11-30T19:00:30.020Z",
       "type": "prereg_start",
       "label": "事前登録開始",
       "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
