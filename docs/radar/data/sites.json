@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-30T16:00:19.135Z",
+  "updatedAt": "2026-11-30T16:30:20.584Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1357,
+  "total": 1360,
   "regions": {
-    "jp": 1025,
-    "global": 332
+    "jp": 1027,
+    "global": 333
   },
   "categories": [
     {
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 443
+      "count": 445
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 136
+      "count": 137
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 598
+      "count": 601
     },
     {
       "id": "browser",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "AppBank",
     "電ファミニコゲーマー",
     "4Gamer",
-    "Inside",
     "App Store",
-    "Game*Spark",
+    "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "a7910a60bbdd",
+      "url": "https://portals.fortnite.com/ja/",
+      "host": "portals.fortnite.com",
+      "region": "jp",
+      "title": "フォートナイト",
+      "headline": "『フォートナイト』チャプター7の次は「Infinite」！巨大な壁がそびえる新マップとブライトボンバーの新ビジュアル公開",
+      "description": "THE FUTURE HAS A BEGINNING",
+      "publishedAt": "2026-11-30T16:28:15.000Z",
+      "addedAt": "2026-11-30T16:30:20.584Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175491.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://portals.fortnite.com/en-US/images/metadata/en-US/metadata.jpg?x=1"
+    },
     {
       "id": "e1c602d8d276",
       "url": "https://apps.apple.com/jp/app/id561632513",
@@ -407,6 +434,38 @@
       ],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "a21d2626b9ba",
+      "url": "https://jp.grandode.com/preorder/warp",
+      "host": "jp.grandode.com",
+      "region": "jp",
+      "title": "ボロ剣勇者",
+      "headline": "Medusa Media Limited / ロールプレイング · App Store 新着",
+      "description": "ボロ剣から始める放置冒険RPG",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "addedAt": "2026-11-30T16:30:20.584Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6807299850"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://jp.grandode.com/jp.grandode.com/themes/share/share-img.jpg"
     },
     {
       "id": "eafe524725b6",
@@ -10219,7 +10278,7 @@
         "arcade"
       ],
       "points": null,
-      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261130"
+      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261201"
     },
     {
       "id": "fd5fc58dcc35",
@@ -11333,17 +11392,27 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/11/18/191164.html"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6761871323"
         }
       ],
       "tags": [
         "ゲーム",
-        "事前登録"
+        "事前登録",
+        "スマホ",
+        "iOS",
+        "ロールプレイング",
+        "教育"
       ],
       "categories": [
         "prereg",
         "browser"
       ],
-      "platforms": [],
+      "platforms": [
+        "mobile"
+      ],
       "points": null,
       "image": "https://wiz-generation.com/assets/og-image.png"
     },
@@ -12749,6 +12818,39 @@
         "iOS",
         "アクション",
         "ストラテジー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "fa4a61d52087",
+      "url": "https://play-fold.net/",
+      "host": "play-fold.net",
+      "region": "global",
+      "title": "家賃脱出記",
+      "headline": "Hyunsoo Kim / シミュレーション・カジュアル · App Store 新着",
+      "description": "Hyunsoo Kim / シミュレーション・カジュアル · App Store 新着",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "addedAt": "2026-11-30T16:30:20.584Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6832831433"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
       ],
       "categories": [
         "goods"
@@ -25697,7 +25799,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/ee/1a/f4ee1a3d-0eb2-964b-3d37-810cf3d40f83/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/59/fc/a359fc7f-288a-b1b4-1eb2-a6dd7ca2411c/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "adc0f0b5d710",

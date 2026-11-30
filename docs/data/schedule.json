@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T16:00:37.274Z",
+  "updatedAt": "2026-11-30T16:30:37.933Z",
   "daysAhead": 120,
   "stats": {
     "sec": {
       "feeds": 0,
-      "appstoreSearch": 7.3,
-      "appstoreLookup": 0.1
+      "appstoreSearch": 0.5,
+      "appstoreLookup": 0.2
     },
     "nintendo": 263,
     "steam": 300,
@@ -18,7 +18,7 @@
       "unverified": 4,
       "lookedUp": 35
     },
-    "prereg": 35,
+    "prereg": 33,
     "preregDropped": [
       {
         "title": "シノビNEXUS - 閃乱カグラ -",
@@ -38,6 +38,10 @@
       },
       {
         "title": "モンギル",
+        "reason": "released on App Store"
+      },
+      {
+        "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
         "reason": "released on App Store"
       },
       {
@@ -119,6 +123,10 @@
       {
         "title": "BanG Dream! Our Notes",
         "reason": "released on App Store"
+      },
+      {
+        "title": "クイズアクションRPG ウィズジェネレーション",
+        "reason": "released on App Store"
       }
     ]
   },
@@ -149,7 +157,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.118,
+      "priority": 3.117,
       "platforms": [
         "pc"
       ],
@@ -165,7 +173,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.212,
+      "priority": 3.206,
       "platforms": [
         "pc"
       ],
@@ -181,7 +189,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.295,
+      "priority": 3.287,
       "platforms": [
         "pc"
       ],
@@ -197,7 +205,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.21,
+      "priority": 3.205,
       "platforms": [
         "pc"
       ],
@@ -213,7 +221,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.175,
+      "priority": 3.169,
       "platforms": [
         "pc"
       ],
@@ -229,12 +237,44 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.109,
+      "priority": 3.108,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5188230/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188230/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "b951c62c8c80",
+      "title": "BallerZ",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.295,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5529340/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5529340/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "13feab45b1fe",
+      "title": "Boba Escape",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.294,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5185030/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185030/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -261,7 +301,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.289,
+      "priority": 3.282,
       "platforms": [
         "pc"
       ],
@@ -277,7 +317,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.299,
+      "priority": 3.293,
       "platforms": [
         "pc"
       ],
@@ -288,28 +328,12 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "7b42dd49d193",
-      "title": "Bundoro",
-      "date": "2026-12-01",
-      "dateText": "2026年12月1日",
-      "sortKey": "2026-12-01",
-      "priority": 3.228,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5099900/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099900/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
       "id": "458adae9c086",
       "title": "But in briefs",
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.257,
+      "priority": 3.249,
       "platforms": [
         "pc"
       ],
@@ -325,7 +349,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.253,
+      "priority": 3.247,
       "platforms": [
         "pc"
       ],
@@ -341,7 +365,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.297,
+      "priority": 3.291,
       "platforms": [
         "pc"
       ],
@@ -357,7 +381,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.238,
+      "priority": 3.232,
       "platforms": [
         "pc"
       ],
@@ -373,7 +397,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.266,
+      "priority": 3.26,
       "platforms": [
         "pc"
       ],
@@ -389,7 +413,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.261,
+      "priority": 3.255,
       "platforms": [
         "pc"
       ],
@@ -405,7 +429,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.259,
+      "priority": 3.253,
       "platforms": [
         "pc"
       ],
@@ -421,7 +445,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.263,
+      "priority": 3.257,
       "platforms": [
         "pc"
       ],
@@ -437,7 +461,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.232,
+      "priority": 3.226,
       "platforms": [
         "pc"
       ],
@@ -453,7 +477,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.243,
+      "priority": 3.237,
       "platforms": [
         "pc"
       ],
@@ -469,7 +493,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.227,
+      "priority": 3.222,
       "platforms": [
         "pc"
       ],
@@ -485,7 +509,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.292,
+      "priority": 3.286,
       "platforms": [
         "pc"
       ],
@@ -533,7 +557,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.182,
+      "priority": 3.177,
       "platforms": [
         "pc"
       ],
@@ -549,7 +573,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.246,
+      "priority": 3.24,
       "platforms": [
         "pc"
       ],
@@ -565,7 +589,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.2800000000000002,
+      "priority": 3.274,
       "platforms": [
         "pc"
       ],
@@ -617,7 +641,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.222,
+      "priority": 3.216,
       "platforms": [
         "pc"
       ],
@@ -649,7 +673,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.089,
+      "priority": 3.088,
       "platforms": [
         "pc"
       ],
@@ -665,7 +689,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.284,
+      "priority": 3.278,
       "platforms": [
         "pc"
       ],
@@ -697,7 +721,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.22,
+      "priority": 3.215,
       "platforms": [
         "pc"
       ],
@@ -713,7 +737,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.148,
+      "priority": 3.143,
       "platforms": [
         "pc"
       ],
@@ -729,7 +753,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.104,
+      "priority": 3.103,
       "platforms": [
         "pc"
       ],
@@ -740,12 +764,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "383c7606ddfa",
+      "title": "Gateshock",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.297,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4878650/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4878650/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "b94f78e98ca0",
       "title": "GEOMETRY NEXUS",
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.254,
+      "priority": 3.248,
       "platforms": [
         "pc"
       ],
@@ -777,7 +817,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.281,
+      "priority": 3.275,
       "platforms": [
         "pc"
       ],
@@ -793,7 +833,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.202,
+      "priority": 3.197,
       "platforms": [
         "pc"
       ],
@@ -809,7 +849,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.229,
+      "priority": 3.223,
       "platforms": [
         "pc"
       ],
@@ -825,7 +865,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.296,
+      "priority": 3.292,
       "platforms": [
         "pc"
       ],
@@ -841,7 +881,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.198,
+      "priority": 3.193,
       "platforms": [
         "pc"
       ],
@@ -880,7 +920,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.268,
+      "priority": 3.262,
       "platforms": [
         "pc"
       ],
@@ -896,7 +936,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.271,
+      "priority": 3.267,
       "platforms": [
         "pc"
       ],
@@ -912,7 +952,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.241,
+      "priority": 3.235,
       "platforms": [
         "pc"
       ],
@@ -928,7 +968,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.278,
+      "priority": 3.2720000000000002,
       "platforms": [
         "pc"
       ],
@@ -960,7 +1000,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.167,
+      "priority": 3.162,
       "platforms": [
         "pc"
       ],
@@ -992,7 +1032,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.116,
+      "priority": 3.113,
       "platforms": [
         "pc"
       ],
@@ -1024,7 +1064,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.149,
+      "priority": 3.145,
       "platforms": [
         "pc"
       ],
@@ -1040,7 +1080,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.29,
+      "priority": 3.284,
       "platforms": [
         "pc"
       ],
@@ -1056,7 +1096,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.249,
+      "priority": 3.243,
       "platforms": [
         "pc"
       ],
@@ -1072,7 +1112,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.09,
+      "priority": 3.089,
       "platforms": [
         "pc"
       ],
@@ -1088,7 +1128,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.161,
+      "priority": 3.156,
       "platforms": [
         "pc"
       ],
@@ -1099,12 +1139,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "b83a42cdd62a",
+      "title": "Moorlet",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.299,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5440830/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440830/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "f5d8c063bca7",
       "title": "My Shitty Life",
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.2640000000000002,
+      "priority": 3.258,
       "platforms": [
         "pc"
       ],
@@ -1120,7 +1176,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.293,
+      "priority": 3.288,
       "platforms": [
         "pc"
       ],
@@ -1136,7 +1192,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.205,
+      "priority": 3.2,
       "platforms": [
         "pc"
       ],
@@ -1152,7 +1208,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.282,
+      "priority": 3.276,
       "platforms": [
         "pc"
       ],
@@ -1168,7 +1224,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.111,
+      "priority": 3.109,
       "platforms": [
         "pc"
       ],
@@ -1184,7 +1240,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.277,
+      "priority": 3.271,
       "platforms": [
         "pc"
       ],
@@ -1200,7 +1256,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.159,
+      "priority": 3.154,
       "platforms": [
         "pc"
       ],
@@ -1216,7 +1272,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.215,
+      "priority": 3.21,
       "platforms": [
         "pc"
       ],
@@ -1232,7 +1288,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.047,
+      "priority": 3.046,
       "platforms": [
         "pc"
       ],
@@ -1248,7 +1304,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.275,
+      "priority": 3.269,
       "platforms": [
         "pc"
       ],
@@ -1264,7 +1320,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.214,
+      "priority": 3.209,
       "platforms": [
         "pc"
       ],
@@ -1280,7 +1336,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.245,
+      "priority": 3.238,
       "platforms": [
         "pc"
       ],
@@ -1291,12 +1347,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "4e718c2a6a3a",
+      "title": "Pistol Cat",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.296,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4701810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4701810/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "f3a8bd1acb12",
       "title": "Playfolk Hockey 27",
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.233,
+      "priority": 3.227,
       "platforms": [
         "pc"
       ],
@@ -1312,7 +1384,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.169,
+      "priority": 3.164,
       "platforms": [
         "pc"
       ],
@@ -1328,7 +1400,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.251,
+      "priority": 3.245,
       "platforms": [
         "pc"
       ],
@@ -1344,7 +1416,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.23,
+      "priority": 3.224,
       "platforms": [
         "pc"
       ],
@@ -1360,7 +1432,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.279,
+      "priority": 3.273,
       "platforms": [
         "pc"
       ],
@@ -1392,7 +1464,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.114,
+      "priority": 3.112,
       "platforms": [
         "pc"
       ],
@@ -1408,7 +1480,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.294,
+      "priority": 3.289,
       "platforms": [
         "pc"
       ],
@@ -1440,7 +1512,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.291,
+      "priority": 3.285,
       "platforms": [
         "pc"
       ],
@@ -1472,7 +1544,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.287,
+      "priority": 3.283,
       "platforms": [
         "pc"
       ],
@@ -1488,7 +1560,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.078,
+      "priority": 3.077,
       "platforms": [
         "pc"
       ],
@@ -1504,7 +1576,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.269,
+      "priority": 3.263,
       "platforms": [
         "pc"
       ],
@@ -1515,12 +1587,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "2aaf5355eb14",
+      "title": "Society of Braindeads Demo",
+      "date": "2026-12-01",
+      "dateText": "2026年12月1日",
+      "sortKey": "2026-12-01",
+      "priority": 3.298,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5558240/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558240/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "24ad344125c7",
       "title": "Solid Boat Adventure",
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.2,
+      "priority": 3.195,
       "platforms": [
         "pc"
       ],
@@ -1536,7 +1624,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.172,
+      "priority": 3.166,
       "platforms": [
         "pc"
       ],
@@ -1552,7 +1640,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.193,
+      "priority": 3.188,
       "platforms": [
         "pc"
       ],
@@ -1584,7 +1672,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.24,
+      "priority": 3.233,
       "platforms": [
         "pc"
       ],
@@ -1600,7 +1688,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.286,
+      "priority": 3.2800000000000002,
       "platforms": [
         "pc"
       ],
@@ -1616,7 +1704,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.283,
+      "priority": 3.277,
       "platforms": [
         "pc"
       ],
@@ -1632,7 +1720,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.171,
+      "priority": 3.167,
       "platforms": [
         "pc"
       ],
@@ -1648,7 +1736,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.038,
+      "priority": 3.037,
       "platforms": [
         "pc"
       ],
@@ -1664,7 +1752,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.063,
+      "priority": 3.064,
       "platforms": [
         "pc"
       ],
@@ -1680,7 +1768,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.2560000000000002,
+      "priority": 3.251,
       "platforms": [
         "pc"
       ],
@@ -1696,7 +1784,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.075,
+      "priority": 3.074,
       "platforms": [
         "pc"
       ],
@@ -1712,7 +1800,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.262,
+      "priority": 3.2560000000000002,
       "platforms": [
         "pc"
       ],
@@ -1728,7 +1816,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.298,
+      "priority": 3.29,
       "platforms": [
         "pc"
       ],
@@ -1744,7 +1832,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.255,
+      "priority": 3.25,
       "platforms": [
         "pc"
       ],
@@ -1760,7 +1848,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.26,
+      "priority": 3.254,
       "platforms": [
         "pc"
       ],
@@ -1776,7 +1864,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.276,
+      "priority": 3.27,
       "platforms": [
         "pc"
       ],
@@ -1792,7 +1880,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.184,
+      "priority": 3.179,
       "platforms": [
         "pc"
       ],
@@ -1808,7 +1896,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.19,
+      "priority": 3.184,
       "platforms": [
         "pc"
       ],
@@ -1824,7 +1912,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.248,
+      "priority": 3.242,
       "platforms": [
         "pc"
       ],
@@ -1840,7 +1928,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.177,
+      "priority": 3.172,
       "platforms": [
         "pc"
       ],
@@ -1872,7 +1960,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.092,
+      "priority": 3.091,
       "platforms": [
         "pc"
       ],
@@ -1888,7 +1976,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.2359999999999998,
+      "priority": 3.23,
       "platforms": [
         "pc"
       ],
@@ -1904,7 +1992,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.285,
+      "priority": 3.279,
       "platforms": [
         "pc"
       ],
@@ -1920,7 +2008,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.288,
+      "priority": 3.281,
       "platforms": [
         "pc"
       ],
@@ -1936,7 +2024,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.083,
+      "priority": 3.082,
       "platforms": [
         "pc"
       ],
@@ -1991,7 +2079,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.076,
+      "priority": 3.075,
       "platforms": [
         "pc"
       ],
@@ -2083,7 +2171,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.225,
+      "priority": 3.22,
       "platforms": [
         "pc"
       ],
@@ -2119,7 +2207,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.267,
+      "priority": 3.261,
       "platforms": [
         "pc"
       ],
@@ -2135,7 +2223,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.273,
+      "priority": 3.265,
       "platforms": [
         "pc"
       ],
@@ -2151,7 +2239,7 @@
       "date": "2026-12-01",
       "dateText": "2026年12月1日",
       "sortKey": "2026-12-01",
-      "priority": 3.105,
+      "priority": 3.104,
       "platforms": [
         "pc"
       ],
@@ -2231,7 +2319,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.095,
+      "priority": 3.094,
       "platforms": [
         "pc"
       ],
@@ -2247,7 +2335,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.201,
+      "priority": 3.196,
       "platforms": [
         "pc"
       ],
@@ -2263,7 +2351,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.086,
+      "priority": 3.085,
       "platforms": [
         "pc"
       ],
@@ -2279,7 +2367,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.174,
+      "priority": 3.17,
       "platforms": [
         "pc"
       ],
@@ -2311,7 +2399,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.088,
+      "priority": 3.087,
       "platforms": [
         "pc"
       ],
@@ -2343,7 +2431,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.192,
+      "priority": 3.186,
       "platforms": [
         "pc"
       ],
@@ -2359,7 +2447,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.234,
+      "priority": 3.228,
       "platforms": [
         "pc"
       ],
@@ -2375,7 +2463,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.218,
+      "priority": 3.213,
       "platforms": [
         "pc"
       ],
@@ -2391,7 +2479,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.166,
+      "priority": 3.161,
       "platforms": [
         "pc"
       ],
@@ -2423,7 +2511,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.077,
+      "priority": 3.076,
       "platforms": [
         "pc"
       ],
@@ -2439,7 +2527,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.265,
+      "priority": 3.259,
       "platforms": [
         "pc"
       ],
@@ -2471,7 +2559,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.1310000000000002,
+      "priority": 3.127,
       "platforms": [
         "pc"
       ],
@@ -2503,7 +2591,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.054,
+      "priority": 3.053,
       "platforms": [
         "pc"
       ],
@@ -2534,7 +2622,7 @@
       "date": "2026-12-02",
       "dateText": "2026年12月2日",
       "sortKey": "2026-12-02",
-      "priority": 3.065,
+      "priority": 3.063,
       "platforms": [
         "pc"
       ],
@@ -2573,7 +2661,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.046,
+      "priority": 3.047,
       "platforms": [
         "pc"
       ],
@@ -2658,7 +2746,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.226,
+      "priority": 3.221,
       "platforms": [
         "pc"
       ],
@@ -2735,7 +2823,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.085,
+      "priority": 3.084,
       "platforms": [
         "pc"
       ],
@@ -2836,7 +2924,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.195,
+      "priority": 3.191,
       "platforms": [
         "pc"
       ],
@@ -3080,7 +3168,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.039,
+      "priority": 3.04,
       "platforms": [
         "pc"
       ],
@@ -3240,7 +3328,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.211,
+      "priority": 3.208,
       "platforms": [
         "pc"
       ],
@@ -3864,7 +3952,7 @@
       "date": "2026-12-03",
       "dateText": "2026年12月3日",
       "sortKey": "2026-12-03",
-      "priority": 3.094,
+      "priority": 3.093,
       "platforms": [
         "pc"
       ],
@@ -4397,7 +4485,7 @@
       "date": "2026-12-04",
       "dateText": "2026年12月4日",
       "sortKey": "2026-12-04",
-      "priority": 3.101,
+      "priority": 3.1,
       "platforms": [
         "pc"
       ],
@@ -4413,7 +4501,7 @@
       "date": "2026-12-04",
       "dateText": "2026年12月4日",
       "sortKey": "2026-12-04",
-      "priority": 3.079,
+      "priority": 3.078,
       "platforms": [
         "pc"
       ],
@@ -4429,7 +4517,7 @@
       "date": "2026-12-04",
       "dateText": "2026年12月4日",
       "sortKey": "2026-12-04",
-      "priority": 3.147,
+      "priority": 3.144,
       "platforms": [
         "pc"
       ],
@@ -4461,7 +4549,7 @@
       "date": "2026-12-04",
       "dateText": "2026年12月4日",
       "sortKey": "2026-12-04",
-      "priority": 3.091,
+      "priority": 3.09,
       "platforms": [
         "pc"
       ],
@@ -4477,7 +4565,7 @@
       "date": "2026-12-04",
       "dateText": "2026年12月4日",
       "sortKey": "2026-12-04",
-      "priority": 3.082,
+      "priority": 3.081,
       "platforms": [
         "pc"
       ],
@@ -4623,7 +4711,7 @@
       "date": "2026-12-07",
       "dateText": "2026年12月7日",
       "sortKey": "2026-12-07",
-      "priority": 3.037,
+      "priority": 3.038,
       "platforms": [
         "pc"
       ],
@@ -4742,7 +4830,7 @@
       "date": "2026-12-08",
       "dateText": "2026年12月8日",
       "sortKey": "2026-12-08",
-      "priority": 3.235,
+      "priority": 3.229,
       "platforms": [
         "pc"
       ],
@@ -4781,7 +4869,7 @@
       "date": "2026-12-08",
       "dateText": "2026年12月8日",
       "sortKey": "2026-12-08",
-      "priority": 3.247,
+      "priority": 3.241,
       "platforms": [
         "pc"
       ],
@@ -4828,7 +4916,7 @@
       "date": "2026-12-08",
       "dateText": "2026年12月8日",
       "sortKey": "2026-12-08",
-      "priority": 3.179,
+      "priority": 3.174,
       "platforms": [
         "pc"
       ],
@@ -4860,7 +4948,7 @@
       "date": "2026-12-08",
       "dateText": "2026年12月8日",
       "sortKey": "2026-12-08",
-      "priority": 3.08,
+      "priority": 3.079,
       "platforms": [
         "pc"
       ],
@@ -4949,7 +5037,7 @@
       "date": "2026-12-09",
       "dateText": "2026年12月9日",
       "sortKey": "2026-12-09",
-      "priority": 3.151,
+      "priority": 3.138,
       "platforms": [
         "pc"
       ],
@@ -4965,7 +5053,7 @@
       "date": "2026-12-09",
       "dateText": "2026年12月9日",
       "sortKey": "2026-12-09",
-      "priority": 3.274,
+      "priority": 3.2640000000000002,
       "platforms": [
         "pc"
       ],
@@ -5213,7 +5301,7 @@
       "date": "2026-12-10",
       "dateText": "2026年12月10日",
       "sortKey": "2026-12-10",
-      "priority": 3.053,
+      "priority": 3.054,
       "platforms": [
         "pc"
       ],
@@ -6012,7 +6100,7 @@
       "date": "2026-12-14",
       "dateText": "2026年12月14日",
       "sortKey": "2026-12-14",
-      "priority": 3.124,
+      "priority": 3.114,
       "platforms": [
         "pc"
       ],
@@ -9184,30 +9272,6 @@
       "trackId": ""
     },
     {
-      "id": "2fb65f26bde8",
-      "title": "クイズアクションRPG ウィズジェネレーション",
-      "url": "https://wiz-generation.com/",
-      "image": "https://wiz-generation.com/assets/og-image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-18T04:15:02.000Z",
-      "releaseText": "2027年2月14日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "コロプラ新作『クイズアクションRPG ウィズジェネレーション』ゲーム紹介トレイラー公開！事前登録5万人突破、「ガチャチケット15連分」配布へ",
-      "description": "あなたの知識がド派手な一撃に変わる！クイズアクションRPG ウィズジェネレーションの公式サイトです。",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/11/18/191164.html",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6761871323",
-        "preorder": true,
-        "releaseDate": "2027-02-14T08:00:00Z"
-      },
-      "trackId": "6761871323"
-    },
-    {
       "id": "c64b85445d7b",
       "title": "聖痕のアルテミスト",
       "url": "https://apps.apple.com/jp/app/id6743342428",
@@ -9345,31 +9409,6 @@
       "sourceUrl": "https://www.4gamer.net/games/001/G000189/20261111045/",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "46f70e43f860",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-09T02:00:00.000Z",
-      "releaseText": "2027年2月6日",
-      "releaseSource": "appstore",
-      "count": "事前登録者数が30万人",
-      "reward": "",
-      "headline": "『僕のヒーローアカデミア ULTRA RUMBLE モバイル』配信決定！ App Store／Google Playで事前登録開始",
-      "description": "\"個性\"を駆使して戦う3人チームアップバトルロイヤル！",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/11/09/game/3159207.php",
-      "appleId": "6761741781",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6761741781",
-        "preorder": true,
-        "releaseDate": "2027-02-06T08:00:00Z"
-      },
-      "trackId": "6761741781"
     },
     {
       "id": "ebc00b104bb9",
@@ -9833,30 +9872,6 @@
       "to": "2026年12月1日"
     },
     {
-      "at": "2026-11-30T15:30:41.200Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月6日"
-    },
-    {
-      "at": "2026-11-30T15:30:41.200Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "クイズアクションRPG ウィズジェネレーション",
-      "url": "https://wiz-generation.com/",
-      "image": "https://wiz-generation.com/assets/og-image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月14日"
-    },
-    {
       "at": "2026-11-30T15:00:40.208Z",
       "type": "new",
       "label": "新規",
@@ -9867,78 +9882,6 @@
         "switch2"
       ],
       "to": "2027年3月31日"
-    },
-    {
-      "at": "2026-11-30T14:00:38.714Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月6日"
-    },
-    {
-      "at": "2026-11-30T14:00:38.714Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "クイズアクションRPG ウィズジェネレーション",
-      "url": "https://wiz-generation.com/",
-      "image": "https://wiz-generation.com/assets/og-image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月14日"
-    },
-    {
-      "at": "2026-11-30T11:30:30.700Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月6日"
-    },
-    {
-      "at": "2026-11-30T11:30:30.700Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "クイズアクションRPG ウィズジェネレーション",
-      "url": "https://wiz-generation.com/",
-      "image": "https://wiz-generation.com/assets/og-image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月14日"
-    },
-    {
-      "at": "2026-11-30T09:30:32.632Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月6日"
-    },
-    {
-      "at": "2026-11-30T09:30:32.632Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "クイズアクションRPG ウィズジェネレーション",
-      "url": "https://wiz-generation.com/",
-      "image": "https://wiz-generation.com/assets/og-image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月14日"
     },
     {
       "at": "2026-11-30T08:00:34.544Z",
@@ -9964,18 +9907,6 @@
       ],
       "from": "2027年1月16日",
       "to": "2026年12月1日"
-    },
-    {
-      "at": "2026-11-28T11:30:37.721Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
-      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年2月6日"
     },
     {
       "at": "2026-11-27T15:30:41.753Z",
@@ -10527,6 +10458,113 @@
         "switch"
       ],
       "to": "2026年12月3日"
+    },
+    {
+      "at": "2026-11-25T16:00:33.495Z",
+      "type": "new",
+      "label": "新規",
+      "title": "A Night Duty",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000140929",
+      "image": "https://img-eshop.cdn.nintendo.net/i/f0e83d385ac10dd59078d318a5a1a80217e48b197e781cca482dbd509ca52f9a.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月3日"
+    },
+    {
+      "at": "2026-11-25T15:00:40.779Z",
+      "type": "new",
+      "label": "新規",
+      "title": "にゃんこ大戦争",
+      "url": "https://www.nyanko-tcg.com/",
+      "image": "https://www.nyanko-tcg.com/assets/images/ogp.jpg",
+      "platforms": [],
+      "to": "2027年3月26日"
+    },
+    {
+      "at": "2026-11-24T15:00:43.008Z",
+      "type": "new",
+      "label": "新規",
+      "title": "恋愛、はじめまして",
+      "url": "https://www.int-creative.com/air/koihaji/",
+      "image": "https://www.int-creative.com/air/koihaji/ogp.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年3月25日"
+    },
+    {
+      "at": "2026-11-24T15:00:43.008Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Barbie™ Rewind - Superstar Pack",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000082311",
+      "image": "https://img-eshop.cdn.nintendo.net/i/e1cb294b86972ca11c80d2a6f2b2fc317f99cc8c32472d763d2eb5b108d11e91.jpg",
+      "platforms": [
+        "switch2",
+        "switch"
+      ],
+      "to": "2027年3月25日"
+    },
+    {
+      "at": "2026-11-24T10:00:37.610Z",
+      "type": "new",
+      "label": "新規",
+      "title": "インターネット4",
+      "url": "https://internet4.dev/",
+      "image": "https://internet4.dev/assets/og.png",
+      "platforms": [
+        "browser"
+      ],
+      "to": "2026年12月4日"
+    },
+    {
+      "at": "2026-11-24T09:30:34.094Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "三国志:九州覇業",
+      "url": "https://ninekingdomsjp.rastargames.com/pre",
+      "image": "https://gw-apk.resources.rastargames.com/gw-front/gw-files/uploads/2026-11-10/nlUBtPGSVy7fxYTq2pAVSCV7zzHnHbE0dCrOPMqD.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-11-24T05:00:31.007Z",
+      "type": "new",
+      "label": "新規",
+      "title": "仁王3",
+      "url": "https://teamninja-studio.com/nioh3/",
+      "image": "",
+      "platforms": [
+        "xbox"
+      ],
+      "to": "2027年1月28日"
+    },
+    {
+      "at": "2026-11-24T03:30:32.020Z",
+      "type": "new",
+      "label": "新規",
+      "title": "負けるな！魔剣道1&2",
+      "url": "https://www.edia-game.com/makendo",
+      "image": "https://static.wixstatic.com/media/2c04d5_36ef26bf992c4ac38c31a0af3c2b57c9~mv2.jpg/v1/fill/w_1200,h_630,al_c/2c04d5_36ef26bf992c4ac38c31a0af3c2b57c9~mv2.jpg",
+      "platforms": [
+        "switch",
+        "ps",
+        "pc"
+      ],
+      "to": "2027年3月18日"
+    },
+    {
+      "at": "2026-11-24T03:01:07.957Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ODIN Q: VALKYRIE’S CALL",
+      "url": "https://odinq.kakaogames.com/",
+      "image": "https://odinq.kakaogames.com/og-image.jpg",
+      "platforms": [],
+      "to": "2027年1月26日"
     }
   ],
   "platforms": [
