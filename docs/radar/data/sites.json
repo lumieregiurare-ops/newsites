@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-11-30T12:00:20.103Z",
+  "updatedAt": "2026-11-30T12:30:18.104Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1356,
+  "total": 1358,
   "regions": {
-    "jp": 1025,
+    "jp": 1027,
     "global": 331
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 53
+      "count": 54
     },
     {
       "id": "prereg",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 268
+      "count": 269
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 449
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 440
+      "count": 441
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 595
+      "count": 596
     },
     {
       "id": "browser",
@@ -121,16 +121,79 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
-    "Inside",
     "AppBank",
+    "電ファミニコゲーマー",
+    "Inside",
     "App Store",
     "Game*Spark",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "235805eeb0c6",
+      "url": "https://www.cs.furyu.jp/anomalith/",
+      "host": "cs.furyu.jp",
+      "region": "jp",
+      "title": "INDIE Live Expo",
+      "headline": "フリュー，謎の新作ゲームのティザームービーを公開。12月1日19：00から配信される「INDIE Live Expo」にて発表",
+      "description": "昭和██年。日本。突如発生する異常空間を探索し、異形と戦い生き延びろ。少女が運命に立ち向かう、異常現象×サバイバルTPS（アノマリス ／ ANOMALITH）。好評発売中",
+      "publishedAt": "2026-11-30T12:20:52.000Z",
+      "addedAt": "2026-11-30T12:30:18.104Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/008/G100858/20261130038/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "event",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.cs.furyu.jp/anomalith/wp/wp-content/themes/anomalith_v1/assets/images/common/ogp_release.png"
+    },
+    {
+      "id": "a8a0bba14b2c",
+      "url": "https://apps.apple.com/jp/app/id6836570522",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "SETO CASINO RESORT",
+      "headline": "歩いて入るカジノの街『SETO CASINO RESORT』配信開始！ 麻雀・将棋など19の遊びが1つのコインでつながる",
+      "description": "MDT, K.K.の「SETO CASINO RESORT カジノの街」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「SETO CASINO RESORT カジノの街」に似たゲームを…",
+      "publishedAt": "2026-11-30T12:05:00.000Z",
+      "addedAt": "2026-11-30T12:30:18.104Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/11/30/game/3183877.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/e8/22/8de82276-b0b4-a2ab-e078-b426b47c8634/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "62735f339fb5",
       "url": "https://crazyraccoon.jp/",
