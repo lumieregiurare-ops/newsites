@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T14:00:20.216Z",
+  "updatedAt": "2026-11-30T14:30:20.299Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1355,
+  "total": 1356,
   "regions": {
-    "jp": 1023,
+    "jp": 1024,
     "global": 332
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 107
+      "count": 108
     },
     {
       "id": "campaign",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 441
+      "count": 442
     },
     {
       "id": "official",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "AppBank",
     "4Gamer",
-    "電ファミニコゲーマー",
     "Inside",
     "App Store",
     "Game*Spark",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c855f5e791d4",
+      "url": "https://www.pokemon.co.jp/",
+      "host": "pokemon.co.jp",
+      "region": "jp",
+      "title": "ポケモン",
+      "headline": "『ポケモン』30周年スペシャルMV「エバーグリーン」が公開！楽曲はOfficial髭男dism、アニメーション制作はMADHOUSE、監督は山田尚子氏が担当",
+      "description": "ゲーム、アニメ、グッズなど、ポケットモンスターに関する最新情報をいち早く知ることができる、ポケモンの総合公式サイトだよ！",
+      "publishedAt": "2026-11-30T14:02:00.000Z",
+      "addedAt": "2026-11-30T14:30:20.299Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2611302f"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.pokemon.co.jp/common/images/ogp/tpc_logo.png"
+    },
     {
       "id": "2597a28d66ac",
       "url": "https://apps.apple.com/us/app/id6784551416",
