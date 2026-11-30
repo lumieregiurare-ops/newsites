@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:30:18.438Z",
+  "updatedAt": "2026-11-30T14:00:20.216Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1355,
   "regions": {
-    "jp": 1024,
-    "global": 331
+    "jp": 1023,
+    "global": 332
   },
   "categories": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 205
+      "count": 204
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 449
+      "count": 450
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 596
+      "count": 597
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "AppBank",
+    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
     "App Store",
@@ -131,6 +131,39 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "2597a28d66ac",
+      "url": "https://apps.apple.com/us/app/id6784551416",
+      "host": "apps.apple.com",
+      "region": "global",
+      "title": "SOULSHIFT RE:BORN",
+      "headline": "男子学生が女子大学生に！？ 『SOULSHIFT RE:BORN』がiOS／Androidで配信開始",
+      "description": "Download SOULSHIFT RE:BORN by PLAYLINKS Corp. on the App Store. See screenshots, ratings and reviews, user tips, and mo…",
+      "publishedAt": "2026-11-30T13:40:00.000Z",
+      "addedAt": "2026-11-30T14:00:20.216Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/11/30/game/3184400.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/6b/12/7d6b1240-5e5d-84b4-58bd-31bb2b74ae5f/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "235805eeb0c6",
       "url": "https://www.cs.furyu.jp/anomalith/",
@@ -41506,35 +41539,6 @@
       ],
       "points": null,
       "image": "https://www.deepsilver.com/media/ovhokrxn/metro2039-keyart.jpg"
-    },
-    {
-      "id": "bb8491be9894",
-      "url": "https://bandainamco-nui.co.jp/nuicolle/chibideco/",
-      "host": "bandainamco-nui.co.jp",
-      "region": "jp",
-      "title": "ChibiDeco",
-      "headline": "ぬいぐるみに着せる“ぬい服”の新ブランド「ChibiDeco」の特設サイトが公開。チェーン付ききぐるみやポンチョ、自立する「きぐるみたっち」など、フワフワの全13種をラインナップ",
-      "description": "あなたのぬいぐるみをかわいくデコレーションする『ぬい服』Chibi Deco",
-      "publishedAt": "2026-10-01T13:55:37.000Z",
-      "addedAt": "2026-10-01T14:00:17.892Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610013b"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "特設サイト"
-      ],
-      "categories": [
-        "campaign",
-        "goods"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://bandainamco-nui.co.jp/nuicolle/chibideco/ogp.jpg"
     },
     {
       "id": "9784b434ba77",
