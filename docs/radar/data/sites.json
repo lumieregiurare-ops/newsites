@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T22:00:21.335Z",
+  "updatedAt": "2026-11-30T22:30:21.090Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1361,
+  "total": 1362,
   "regions": {
-    "jp": 1027,
+    "jp": 1028,
     "global": 334
   },
   "categories": [
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 445
+      "count": 446
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 602
+      "count": 603
     },
     {
       "id": "browser",
@@ -121,16 +121,49 @@
     }
   ],
   "sources": [
+    "App Store",
     "Game*Spark",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "App Store",
     "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "f09bad4c0674",
+      "url": "https://rollcall-jp.com/",
+      "host": "rollcall-jp.com",
+      "region": "jp",
+      "title": "ロールコール",
+      "headline": "FANTAG / シミュレーション・ロールプレイング · App Store 新着",
+      "description": "ロールコールは、5つの学園の生徒たちが、それぞれの学園を背負って戦場に立つ学園戦略シミュレーションRPGです。生徒をスカウトして仲間にしよう。",
+      "publishedAt": "2026-11-30T22:30:25.540Z",
+      "addedAt": "2026-11-30T22:30:21.090Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6792681102"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://rollcall-jp.com/img/ogp.jpg"
+    },
     {
       "id": "5ce3c516c79f",
       "url": "https://thegameawards.com/brackets/players-voice",
@@ -30262,7 +30295,8 @@
         "スマホ",
         "iOS",
         "エンターテインメント",
-        "シミュレーション"
+        "シミュレーション",
+        "スポーツ"
       ],
       "categories": [
         "goods"
