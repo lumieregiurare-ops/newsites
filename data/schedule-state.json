@@ -80061,7 +80061,7 @@
     },
     "クイズアクションrpgウィズジェネレーション": {
       "title": "クイズアクションRPG ウィズジェネレーション",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-18T04:30:35.230Z"
     },
     "bookkeeper": {
@@ -88641,7 +88641,7 @@
     },
     "僕のヒーローアカデミアultrarumbleモバイル": {
       "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-28T11:30:37.721Z"
     },
     "perfumer'slifesimulator": {
@@ -90539,33 +90539,57 @@
       "sortKey": "2027-03-31",
       "prereg": false,
       "firstSeen": "2026-11-30T15:00:40.208Z"
+    },
+    "feedthebloom": {
+      "title": "Feed the Bloom",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
+    },
+    "maidendormirevedemo": {
+      "title": "Maiden Dormireve Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
+    },
+    "signarchydemo": {
+      "title": "Signarchy Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
+    },
+    "superonslaught": {
+      "title": "Super Onslaught",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
+    },
+    "xxgame:theevolutionmergepuzzle": {
+      "title": "XX GAME: The Evolution Merge Puzzle",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
+    },
+    "zomkingdemo": {
+      "title": "Zomking Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-11-30T15:30:41.200Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-03T13:00:47.372Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "アイカツスターズ！",
-      "url": "https://www.aikatsu.net/aikatsustars_movie_progress/",
-      "image": "https://www.aikatsu.net/aikatsustars_movie_progress/img/og.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
-    {
-      "at": "2026-11-03T13:00:47.372Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "ガルクラ",
-      "url": "https://gbc-firstriff.com/",
-      "image": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_teaser/assets/images/ogp-v5.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-03T13:30:33.895Z",
       "type": "prereg_start",
@@ -95334,6 +95358,30 @@
         "switch2"
       ],
       "to": "2027年3月31日"
+    },
+    {
+      "at": "2026-11-30T15:30:41.200Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "クイズアクションRPG ウィズジェネレーション",
+      "url": "https://wiz-generation.com/",
+      "image": "https://wiz-generation.com/assets/og-image.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月14日"
+    },
+    {
+      "at": "2026-11-30T15:30:41.200Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
+      "url": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp",
+      "image": "https://play-lh.googleusercontent.com/cq5HDes7FiGAud_5g5kvPEXyx6FSHW9jqwjXp8s8LaMzomIDskZ3RBo9aPM3Skl4Vkr84CJ98zwyLRrIMmEqBA=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年2月6日"
     }
   ],
   "initialized": true,
