@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T07:00:20.722Z",
+  "updatedAt": "2026-12-01T07:30:24.003Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1372,
+  "total": 1373,
   "regions": {
     "jp": 1035,
-    "global": 337
+    "global": 338
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 449
     },
     {
       "id": "indie",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 58
+      "count": 59
     },
     {
       "id": "goods",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "280e07aeb9f3",
+      "url": "https://skyblivion.com/",
+      "host": "skyblivion.com",
+      "region": "global",
+      "title": "スカイリム",
+      "headline": "『スカイリム』で『オブリビオン』をリメイクするMod「Skyblivion」2027年Q1にリリース決定！",
+      "description": "Skyblivion is a volunteer-based project by the TESRenewal modding group aims to remake Oblivion in the Skyrim engine",
+      "publishedAt": "2026-12-01T07:15:03.000Z",
+      "addedAt": "2026-12-01T07:30:24.003Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175514.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://skyblivion.com/wp-content/uploads/2019/08/video_thumbnail-1.png"
+    },
     {
       "id": "7f57dbdd21c8",
       "url": "https://jjkrsurvivaton.shueisha-games.com/",
@@ -10265,7 +10293,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/e6/e7/b7e6e765-0a9e-e396-516d-139b353a104f/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/1a/08/0c1a0827-4feb-ef40-9a89-0c1862cb66fc/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3cf67ec85a96",
@@ -21796,7 +21824,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/92/ed/6a92ed0f-e75d-b424-db99-5c858fdef014/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/18/e5/bb18e52e-74bb-468b-6d46-8a20a97f3054/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9de44778d939",
@@ -42339,6 +42367,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261201q"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6776621908"
         }
       ],
       "tags": [
@@ -42346,7 +42378,9 @@
         "事前登録",
         "iOS",
         "Android",
-        "スマホ"
+        "スマホ",
+        "シミュレーション",
+        "カジュアル"
       ],
       "categories": [
         "prereg"
