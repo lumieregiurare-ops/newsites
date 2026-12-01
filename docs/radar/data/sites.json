@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T04:00:18.084Z",
+  "updatedAt": "2026-12-01T04:30:19.447Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1369,
+  "total": 1372,
   "regions": {
-    "jp": 1032,
+    "jp": 1035,
     "global": 337
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 203
+      "count": 204
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 450
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 144
+      "count": 145
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 447
+      "count": 449
     },
     {
       "id": "official",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 144
+      "count": 143
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 604
+      "count": 607
     },
     {
       "id": "browser",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 9
+      "count": 10
     },
     {
       "id": "vr",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "4Gamer",
+    "Game*Spark",
     "AppBank",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,36 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "2b402d8381cf",
+      "url": "http://www.hamster.co.jp/arcadearchives/",
+      "host": "hamster.co.jp",
+      "region": "jp",
+      "title": "アーケードアーカイブス",
+      "headline": "「アーケードアーカイブス」冬のセール開催中。「サムライスピリッツ零SPECIAL」や「ソニックウィングス」など20作品が最大50％オフ",
+      "description": "1980年～90年代のアーケードゲームを忠実に再現することをコンセプトに開発をしているダウンロード配信タイトル「アーケードアーカイブス」シリーズの最新トピックスやタイトルラインナップをご紹介する公式サイトです。一時代を築いた名作を「アケア…",
+      "publishedAt": "2026-12-01T04:27:49.000Z",
+      "addedAt": "2026-12-01T04:30:19.447Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/801/G080129/20261201017/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://www.arcadearchives.com/wp/wp-content/themes/hamster-arcadearchives/common/img/ogp/arcade-archives-ogp-jp.png"
+    },
     {
       "id": "3ca8cf139f79",
       "url": "https://www.falcom.co.jp/sora/",
@@ -163,6 +193,41 @@
       ],
       "points": null,
       "image": "https://www.falcom.co.jp/sora/assets/og_v3.jpg"
+    },
+    {
+      "id": "3ea9b996c4cf",
+      "url": "https://apps.apple.com/jp/app/id6698853161",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "東京リベンジャーズUNLIMITED",
+      "headline": "『東京リベンジャーズUNLIMITED』全世界版が配信開始！ 「渋谷インフェルノ編」4章追加＆AP50％減キャンペーンも",
+      "description": "GOOD SMILE COMPANY, INC.の「東京リベンジャーズ UNLIMITED」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「東京リベンジャーズ UNLIMITED」に似…",
+      "publishedAt": "2026-12-01T04:00:00.000Z",
+      "addedAt": "2026-12-01T04:30:19.447Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/01/game/3185087.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "特設サイト",
+        "Android"
+      ],
+      "categories": [
+        "campaign",
+        "release",
+        "company"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/6e/78/bb6e78ed-5837-6dfc-bb23-3d24197517df/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9525461a875f",
@@ -482,6 +547,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/013/G101377/20261201002/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175507.html"
         }
       ],
       "tags": [
@@ -924,6 +993,72 @@
       ],
       "points": null,
       "image": "https://jp.grandode.com/jp.grandode.com/themes/share/share-img.jpg"
+    },
+    {
+      "id": "513a6214b386",
+      "url": "https://eginquest.com/",
+      "host": "eginquest.com",
+      "region": "jp",
+      "title": "EGINQUEST エギンクエスト",
+      "headline": "SOVIE, K.K. / シミュレーション・スポーツ · App Store 新着",
+      "description": "ありそうでなかった！本格ショアエギングゲーム。釣り場は実在。潮は本物。イカは見切る。iPhone・Android のスマホアプリで 2026年12月1日配信開始。",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "addedAt": "2026-12-01T04:30:19.447Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838561498"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://eginquest.com/assets/img/ogp.jpg?v=2"
+    },
+    {
+      "id": "3fd74e940f07",
+      "url": "https://apps.apple.com/jp/app/id6840283785",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ダンジョンの入口でキャンプでもしようよ。２",
+      "headline": "Makio Abe / ロールプレイング · App Store 新着",
+      "description": "Makio Abeの「ダンジョンの入口でキャンプでもしようよ。２」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ダンジョンの入口でキャンプでもしようよ。２」に似たゲームを見ることなど…",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "addedAt": "2026-12-01T04:30:19.447Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840283785"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/bd/3c/6abd3caa-a786-285d-c653-971e06e977f6/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "eafe524725b6",
@@ -41947,40 +42082,6 @@
       "platforms": [],
       "points": null,
       "image": "https://www.nijisanji.jp/ogp.png"
-    },
-    {
-      "id": "7c124c5de88a",
-      "url": "https://p3re.jp/",
-      "host": "p3re.jp",
-      "region": "jp",
-      "title": "ペルソナ3 リロード",
-      "headline": "【70%オフ】『ペルソナ3 リロード』がSteamにて「70%オフ」となるセール開催中！人気作が「7678円→2303円」とお得に購入できる",
-      "description": "オリジナルの王道JRPG感はそのままに、より美しく、より遊びやすく。最新機種でより鮮明に、”あの感動”が蘇る！",
-      "publishedAt": "2026-10-02T03:47:48.000Z",
-      "addedAt": "2026-10-02T04:00:53.647Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261002l"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/716/G071645/20261007045/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://p3re.jp/resources/img/ogp.png"
     },
     {
       "id": "9784b434ba77",
