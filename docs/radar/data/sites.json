@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T06:30:18.788Z",
+  "updatedAt": "2026-12-01T07:00:20.722Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1371,
+  "total": 1372,
   "regions": {
-    "jp": 1034,
+    "jp": 1035,
     "global": 337
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 111
+      "count": 112
     },
     {
       "id": "campaign",
@@ -45,7 +45,7 @@
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 19
+      "count": 20
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Inside",
     "Game*Spark",
+    "Inside",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "7f57dbdd21c8",
+      "url": "https://jjkrsurvivaton.shueisha-games.com/",
+      "host": "jjkrsurvivaton.shueisha-games.com",
+      "region": "jp",
+      "title": "都市伝説解体センター",
+      "headline": "『都市伝説解体センター』が転機に。集英社ゲームズが語る、ゲームの「原石」を世界に届ける挑戦【Game*Spark20周年】",
+      "description": "インディーゲームとして異例のメガヒットを記録した『Vampire Survivors』のスタッフが開発を手掛ける『呪術廻戦』新作バトルロワイアルが登場！",
+      "publishedAt": "2026-12-01T07:00:03.000Z",
+      "addedAt": "2026-12-01T07:00:20.722Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175513.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "indie"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://jjkrsurvivaton.shueisha-games.com/assets/images/common/ogp_v1.png"
+    },
     {
       "id": "cf110cb0c8d1",
       "url": "https://segaplaza.jp/lp/streetfighter/",
@@ -42306,6 +42335,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/948/G094822/20260920015/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261201q"
         }
       ],
       "tags": [
