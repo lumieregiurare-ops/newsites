@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T06:00:20.654Z",
+  "updatedAt": "2026-12-01T06:30:18.788Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1370,
+  "total": 1371,
   "regions": {
-    "jp": 1033,
+    "jp": 1034,
     "global": 337
   },
   "categories": [
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 449
+      "count": 450
     },
     {
       "id": "official",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Inside",
     "Game*Spark",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "cf110cb0c8d1",
+      "url": "https://segaplaza.jp/lp/streetfighter/",
+      "host": "segaplaza.jp",
+      "region": "jp",
+      "title": "スト6",
+      "headline": "『スト6』リュウとルークの隆々とした筋肉がカッコいい！新作プライズフィギュアに加え、キャラボイスが流れるUFOキャッチャーも",
+      "description": "プライズ･くじ･グッズの総合情報サイト【セガプラザ】に登録されている「ストリートファイター6」のプライズ、グッズ商品を特集しています。人気キャラクターの最新情報をいち早くお届け！",
+      "publishedAt": "2026-12-01T06:10:03.000Z",
+      "addedAt": "2026-12-01T06:30:18.788Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/01/191893.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://segaplaza.jp/ogp/ogp.png"
+    },
     {
       "id": "b24a996c078a",
       "url": "https://www.pocketpair.jp/games/palworld",
@@ -765,6 +792,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2611302f"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/986/G098683/20261201023/"
         }
       ],
       "tags": [
