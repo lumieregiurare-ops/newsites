@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T22:00:18.303Z",
+  "updatedAt": "2026-12-01T22:30:18.533Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1386,
+  "total": 1384,
   "regions": {
-    "jp": 1035,
-    "global": 351
+    "jp": 1032,
+    "global": 352
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 161
+      "count": 160
     },
     {
       "id": "anniversary",
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 200
+      "count": 199
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 264
+      "count": 262
     },
     {
       "id": "release",
@@ -60,12 +60,12 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 59
+      "count": 60
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 474
+      "count": 473
     },
     {
       "id": "official",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 138
+      "count": 139
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "App Store",
     "Game*Spark",
+    "App Store",
     "4Gamer",
     "Inside",
     "AppBank",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ea99a87aec81",
+      "url": "https://gaming.tobii.com/product/tobii-tracker-6/",
+      "host": "gaming.tobii.com",
+      "region": "global",
+      "title": "Tobii Tracker 6",
+      "headline": "シミュレーションゲームの没入感を高める次世代ヘッド＆アイトラッカー「Tobii Tracker 6」発表！",
+      "description": "Head and eye tracking for PC gaming. Turn your head and your view follows. Built for flight, racing, trucking and space…",
+      "publishedAt": "2026-12-01T22:30:03.000Z",
+      "addedAt": "2026-12-01T22:30:18.533Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175556.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://gaming.tobii.com/wp-content/uploads/2026/11/Product-page-1200x630-1.jpg"
+    },
     {
       "id": "850821a433fb",
       "url": "https://dungeonboxgame.com/",
@@ -42503,98 +42532,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/26/7d/1d267d8d-b960-6783-7344-56dd2e9e5c30/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "ed1717d0f268",
-      "url": "https://hololive.hololivepro.com/events/popup-2610/",
-      "host": "hololive.hololivepro.com",
-      "region": "jp",
-      "title": "ホロライブ・ときのそら、宝鐘マリンら11名がバスガイドに",
-      "headline": "ホロライブ・ときのそら、宝鐘マリンら11名がバスガイドに！全国5都市でポップアップ開催、地域限定商品の販売やスペシャルコンテンツも",
-      "description": "東京・名古屋・福岡・大阪・札幌を巡る「hololive production official pop up shop」が、初回として池袋にてオープンします！ 当ショップでは、描き下ろしのバスガイドイメージビジュアルを使用したオリジナル新…",
-      "publishedAt": "2026-10-02T22:25:02.000Z",
-      "addedAt": "2026-10-02T22:30:16.742Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/03/188696.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "goods"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/09/popup-2610_main.webp"
-    },
-    {
-      "id": "2b29df343b06",
-      "url": "https://www.inter-bee.com/",
-      "host": "inter-bee.com",
-      "region": "jp",
-      "title": "Inter BEE 2026、来場事前登録を開始",
-      "headline": "Inter BEE 2026、来場事前登録を開始。AI・IP化・サステナビリティを軸に11月18日から幕張メッセで開催",
-      "description": "メディア総合イベントInter BEEの公式ウェブサイト。メディア＆エンターテインメント産業に関わる全ての最新技術、ソリューション、トレンドを発信する情報プラットフォームです。",
-      "publishedAt": "2026-10-02T22:00:03.000Z",
-      "addedAt": "2026-10-02T22:30:16.742Z",
-      "source": "GameBusiness.jp",
-      "sources": [
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/03/28208.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.inter-bee.com/assets/img/common/2026_visitors_ogp.png?261110"
-    },
-    {
-      "id": "9accb982a4da",
-      "url": "https://deadbydaylight.com/ja/",
-      "host": "deadbydaylight.com",
-      "region": "jp",
-      "title": "デッドバイデイライト",
-      "headline": "『デッドバイデイライト』謎の新映像公開。“天使文字”らしき表記があるとして、SNSでは「ニーアコラボか」と期待の声相次ぐ",
-      "description": "不気味な悪が支配する領域に、永遠に閉じ込められた生存者たち…その死にさえ救済のない世界で、粘り強い生存者4人と血に飢えた殺人鬼1人が知恵と度胸の試される残酷なゲームに挑む。最高の非対称マルチプレイホラーゲームで生存者または殺人鬼となり、ス…",
-      "publishedAt": "2026-10-02T21:43:10.000Z",
-      "addedAt": "2026-10-02T22:00:26.266Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261003a"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/333/G033338/20261007009/"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/29/174204.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://assets.deadbydaylight.com/DBD_Website_Keyart_d3b7a9628d.jpg"
     },
     {
       "id": "02d9eb216845",
