@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-01T02:30:16.284Z",
+  "updatedAt": "2026-12-01T03:00:19.718Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1365,
+  "total": 1367,
   "regions": {
-    "jp": 1030,
-    "global": 335
+    "jp": 1031,
+    "global": 336
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
@@ -35,17 +35,17 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 267
+      "count": 268
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 450
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 18
+      "count": 19
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
-    "Game*Spark",
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
+    "Game*Spark",
     "Inside",
     "App Store",
     "AppBank",
@@ -131,6 +131,64 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "53286b31b05c",
+      "url": "https://kusuriyanohitorigoto.jp/",
+      "host": "kusuriyanohitorigoto.jp",
+      "region": "jp",
+      "title": "薬屋のひとりごと",
+      "headline": "『薬屋のひとりごと』初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』2027年春に配信決定。キービジュアルとティザー映像を公開",
+      "description": "『薬屋のひとりごと』初の公式アプリゲーム『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』2027年春に配信決定。キービジュアルとティザー映像を公開",
+      "publishedAt": "2026-12-01T03:00:09.000Z",
+      "addedAt": "2026-12-01T03:00:19.718Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261201o"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "9c15bacfcf74",
+      "url": "https://itch.io/",
+      "host": "itch.io",
+      "region": "global",
+      "title": "itch.io，新作ゲ",
+      "headline": "itch.io，新作ゲームや体験版を対象としたフェスを企画中。公式Xでユーザーやデベロッパからの要望を募集",
+      "description": "itch.io is a simple way to find, download and distribute indie games online. Whether you're a developer looking to uplo…",
+      "publishedAt": "2026-12-01T02:55:33.000Z",
+      "addedAt": "2026-12-01T03:00:19.718Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999901/20261201009/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "indie",
+        "event",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://img.itch.zone/aW1nLzMyOTgzODMxLnBuZw==/original/Fx4y2e.png"
+    },
     {
       "id": "8135515a7d34",
       "url": "https://mononokenokuni.happinet-games.com/",
@@ -3159,7 +3217,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=56"
+      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=57"
     },
     {
       "id": "aa478d933a27",
@@ -10437,7 +10495,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?6wC5t2qhtJZtllO-YhLcO"
+      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR"
     },
     {
       "id": "8ef4b29a5827",
