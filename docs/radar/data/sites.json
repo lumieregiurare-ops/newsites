@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T03:30:19.444Z",
+  "updatedAt": "2026-12-01T04:00:18.084Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1366,
+  "total": 1369,
   "regions": {
-    "jp": 1029,
+    "jp": 1032,
     "global": 337
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 108
+      "count": 110
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -55,17 +55,17 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 143
+      "count": 144
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 57
+      "count": 58
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 446
+      "count": 447
     },
     {
       "id": "official",
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 32
+      "count": 33
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "xbox",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 143
+      "count": 144
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 602
+      "count": 604
     },
     {
       "id": "browser",
@@ -121,16 +121,111 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
-    "4Gamer",
     "Game*Spark",
+    "4Gamer",
+    "AppBank",
+    "電ファミニコゲーマー",
     "Inside",
     "App Store",
-    "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "3ca8cf139f79",
+      "url": "https://www.falcom.co.jp/sora/",
+      "host": "falcom.co.jp",
+      "region": "jp",
+      "title": "イース",
+      "headline": "日本ファルコム、「10年後、20年後を担う未発表タイトル」開発中！『イース』『軌跡』の歩みと転換点、そして未来【Game*Spark20周年企画】",
+      "description": "『空の軌跡 the 1st』公式サイト「忘れられない旅になる。」ふたりの旅をとおして描かれる王道ストーリー。好評発売中！序章がまるごと遊べる体験版も配信中！【Switch2・Switch・PS5・Steam】",
+      "publishedAt": "2026-12-01T04:00:03.000Z",
+      "addedAt": "2026-12-01T04:00:18.084Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175506.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [
+        "switch2",
+        "ps",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.falcom.co.jp/sora/assets/og_v3.jpg"
+    },
+    {
+      "id": "9525461a875f",
+      "url": "http://www.elderscrolls.com/",
+      "host": "elderscrolls.com",
+      "region": "jp",
+      "title": "Oblivion",
+      "headline": "「Oblivion」を「Skyrim」で作り直す大型MOD「Skyblivion」，2027年第1四半期に配信予定。正式な配信日は今後発表へ",
+      "description": "「Oblivion」を「Skyrim」で作り直す大型MOD「Skyblivion」，2027年第1四半期に配信予定。正式な配信日は今後発表へ",
+      "publishedAt": "2026-12-01T03:42:35.000Z",
+      "addedAt": "2026-12-01T04:00:18.084Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/017/G001779/20261201012/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "4d5b4840b6e4",
+      "url": "https://apps.apple.com/jp/app/id1124822470",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "グランドサマナーズ",
+      "headline": "KOTOKOが『グランドサマナーズ』10周年曲「光芒のEutopia」に込めた想いを語る！ 作詞秘話の対談記事が公開",
+      "description": "NextNinja Co.,Ltd.の「王道RPG グランドサマナーズ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「王道RPG グランドサマナーズ」に似たゲームを見ることなどができ…",
+      "publishedAt": "2026-12-01T03:30:00.000Z",
+      "addedAt": "2026-12-01T04:00:18.084Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/01/game/3184965.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "周年",
+        "Android"
+      ],
+      "categories": [
+        "anniversary",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/d2/02/e6d2025f-ebbe-1688-c04a-17b0891b4db7/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "ada3d8d1aa42",
       "url": "https://fuyuyasumianime.studio.site/",
@@ -36828,13 +36923,18 @@
       ],
       "tags": [
         "ゲーム",
-        "周年"
+        "周年",
+        "iOS",
+        "Android",
+        "スマホ"
       ],
       "categories": [
         "anniversary",
         "event"
       ],
-      "platforms": [],
+      "platforms": [
+        "mobile"
+      ],
       "points": null,
       "image": "https://www.gamecity.ne.jp/nobunaga_hadou/assets/img/ogp_main.png?t=2026"
     },

@@ -4643,6 +4643,23 @@
     "キノコ伝説 勇者と魔法のランプ": {
       "at": "2026-11-30T21:30:36.938Z",
       "entry": null
+    },
+    "グランドサマナーズ": {
+      "at": "2026-12-01T04:00:35.962Z",
+      "entry": {
+        "trackId": "1124822470",
+        "title": "王道RPG グランドサマナーズ",
+        "artist": "NextNinja Co.,Ltd.",
+        "genres": [
+          "ロールプレイング"
+        ],
+        "releaseDate": "2016-12-01T06:11:55Z",
+        "isPreorder": false,
+        "storeUrl": "https://apps.apple.com/jp/app/id1124822470",
+        "sellerUrl": "https://grandsummoners.com/",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/58/f1/d558f12b-f786-2c03-f465-8c34f4f49c41/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "isGame": true
+      }
     }
   },
   "titles": {
@@ -91463,21 +91480,25 @@
       "sortKey": "2026-12-01",
       "prereg": false,
       "firstSeen": "2026-12-01T03:30:36.911Z"
+    },
+    "signalwake": {
+      "title": "Signal Wake",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-12-01T04:00:35.697Z"
+    },
+    "oblivion": {
+      "title": "Oblivion",
+      "dateText": "2027年第1四半期",
+      "date": null,
+      "sortKey": "2027-03-31",
+      "prereg": false,
+      "firstSeen": "2026-12-01T04:00:35.697Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-04T10:00:36.075Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ファイナルファンタジーXIV: 白銀のワンダラー 事前購入特典",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000082509",
-      "image": "https://img-eshop.cdn.nintendo.net/i/c831df05ae9fde2963d0be4bea83ffac40bdda017610ddcacb3663eb8b91f671.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年11月4日"
-    },
     {
       "at": "2026-11-04T10:00:36.075Z",
       "type": "new",
@@ -96259,6 +96280,16 @@
       "image": "",
       "platforms": [],
       "to": "2027年春"
+    },
+    {
+      "at": "2026-12-01T04:00:35.697Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Oblivion",
+      "url": "http://www.elderscrolls.com/",
+      "image": "",
+      "platforms": [],
+      "to": "2027年第1四半期"
     }
   ],
   "initialized": true,
