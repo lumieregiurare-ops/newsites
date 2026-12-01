@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T03:00:19.718Z",
+  "updatedAt": "2026-12-01T03:30:19.444Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1367,
+  "total": 1366,
   "regions": {
-    "jp": 1031,
-    "global": 336
+    "jp": 1029,
+    "global": 337
   },
   "categories": [
     {
@@ -25,22 +25,22 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 107
+      "count": 108
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 204
+      "count": 203
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 268
+      "count": 269
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 447
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 140
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 144
+      "count": 143
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 603
+      "count": 602
     },
     {
       "id": "browser",
@@ -117,7 +117,7 @@
     {
       "id": "vr",
       "label": "VR",
-      "count": 5
+      "count": 4
     }
   ],
   "sources": [
@@ -131,6 +131,62 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ada3d8d1aa42",
+      "url": "https://fuyuyasumianime.studio.site/",
+      "host": "fuyuyasumianime.studio.site",
+      "region": "jp",
+      "title": "映画クレヨンしんちゃん ヘンダーランドの大冒険",
+      "headline": "『映画クレヨンしんちゃん ヘンダーランドの大冒険』を“学校の講堂”で見る上映会が神戸で開催へ。2026年で公開30周年を迎えた“スゲーナスゴイデス”な名作を35mmフィルムで",
+      "description": "2026年12月27日（日）、神戸・長田のふたば学舎で『映画クレヨンしんちゃん ヘンダーランドの大冒険』を35mmフィルム上映。冬休みに、懐かしい校舎で映画を楽しみませんか。",
+      "publishedAt": "2026-12-01T03:14:25.000Z",
+      "addedAt": "2026-12-01T03:30:19.444Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261201u"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://storage.googleapis.com/production-os-assets/assets/0df135cb-9c68-4f2e-9d17-0934d538683b"
+    },
+    {
+      "id": "eba8bd9e758e",
+      "url": "https://www.helagame.com/",
+      "host": "helagame.com",
+      "region": "global",
+      "title": "Hela：ちいさなねずみと魔法の森",
+      "headline": "ネズミになれるオープンワールド『Hela：ちいさなねずみと魔法の森』。主人公が儚い小動物と思ったら種を超えた能力に常識が壊れた。人間並みの仕事をこなすため分身や瞬間移動まで駆使し…",
+      "description": "See the world through the eyes of a brave mouse in Hela, an enchanting 1–4 player co-op adventure game coming to Ninten…",
+      "publishedAt": "2026-12-01T03:00:40.000Z",
+      "addedAt": "2026-12-01T03:30:19.444Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/kikakuthetower/261201n"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://pgdhl-static.prod-my.games/web/sharing/en.jpg"
+    },
     {
       "id": "53286b31b05c",
       "url": "https://kusuriyanohitorigoto.jp/",
@@ -33509,7 +33565,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/d3/6a/afd36aed-97cd-633d-9745-72f1491b1e27/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/7f/88/3a7f8836-d3cf-c685-a64b-d82609398ebd/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "f1535f2b1856",
@@ -41825,100 +41881,6 @@
       ],
       "points": null,
       "image": "https://p3re.jp/resources/img/ogp.png"
-    },
-    {
-      "id": "2af6372d8232",
-      "url": "https://agvhelmets.jp/feature/sf6",
-      "host": "agvhelmets.jp",
-      "region": "jp",
-      "title": "AGV",
-      "headline": "ジュリやキャミィをイメージしたグラフィックがカッコイイ！「AGV」×「ストリートファイター6」日本限定コラボヘルメット4種が発売",
-      "description": "4人のファイターを、4つのグラフィックへ。AGV K1 S × STREET FIGHTER 6 日本限定コレクション。",
-      "publishedAt": "2026-10-02T03:25:03.000Z",
-      "addedAt": "2026-10-02T03:30:16.130Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/02/188638.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/02/173087.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://agvhelmets.jp/feature/sf6/sf6-hero-pc.jpg"
-    },
-    {
-      "id": "8a3d9ef42803",
-      "url": "https://illumination.co.jp/compliancecamera/",
-      "host": "illumination.co.jp",
-      "region": "jp",
-      "title": "スーパーリアル麻雀VR",
-      "headline": "『スーパーリアル麻雀VR』“謎の光”をスマホのカメラアプリで再現！胸などを光や麻雀牌で隠す「コンプラカメラ」配信開始―昭和・平成・令和・安心の4段階",
-      "description": "人物を自動検出して、気になる部分を「謎の光」や麻雀牌で隠すカメラアプリ。写真・動画にもそのまま反映。",
-      "publishedAt": "2026-10-02T03:15:03.000Z",
-      "addedAt": "2026-10-02T03:30:16.130Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/02/173060.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile",
-        "vr"
-      ],
-      "points": null,
-      "image": "https://illumination.co.jp/compliancecamera/common/og.jpg"
-    },
-    {
-      "id": "5984bae916d7",
-      "url": "https://novelgame.jp/games/show/13767",
-      "host": "novelgame.jp",
-      "region": "jp",
-      "title": "オピポピ",
-      "headline": "眠る前の部屋で，眠くなるまで過ごす短編ADV「オピポピ」のSteam版，配信開始。入眠を補助するコンテンツも収録",
-      "description": "眠る前の部屋で、眠くなるまで、過ごすゲーム部屋の中にはいろいろあります好きな順番で触ってください眠気が進むと夜が終わりますそれまでに『あるもの』に、一定数気がついているかどうかでエンディングが変化します",
-      "publishedAt": "2026-10-02T03:09:50.000Z",
-      "addedAt": "2026-10-02T03:30:16.130Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/000/G100036/20261002006/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://novelgame.jp/files/picture/42442/m_0_1783675692_bcbde64fb4c6c747e2af4abb1dcfddfd_fes.png"
     },
     {
       "id": "9784b434ba77",
