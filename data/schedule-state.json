@@ -4679,6 +4679,10 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c6/10/9b/c6109bac-601f-f248-b34f-b0cc47cac41d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "isGame": true
       }
+    },
+    "ODIN Q VALKYRIE’S CALL": {
+      "at": "2026-12-01T06:00:44.399Z",
+      "entry": null
     }
   },
   "titles": {
@@ -84497,7 +84501,7 @@
       "dateText": "2027年1月26日",
       "date": "2027-01-26",
       "sortKey": "2027-01-26",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-24T03:01:07.957Z"
     },
     "becomeblackholesoundtrack": {
@@ -91587,21 +91591,25 @@
       "sortKey": "2026-12-01",
       "prereg": false,
       "firstSeen": "2026-12-01T05:30:44.408Z"
+    },
+    "finistrydemo": {
+      "title": "Finistry Demo",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-12-01T06:00:44.188Z"
+    },
+    "inkvasion": {
+      "title": "Inkvasion",
+      "dateText": "2026年12月1日",
+      "date": "2026-12-01",
+      "sortKey": "2026-12-01",
+      "prereg": false,
+      "firstSeen": "2026-12-01T06:00:44.188Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-04T10:00:36.075Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ファイナルファンタジーXIV: 白銀のワンダラー",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000082506",
-      "image": "https://img-eshop.cdn.nintendo.net/i/0991e2c626f463d56aed7409e3ed74a5370cdb1e6f9a5e29654f189827b180e8.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年2月19日"
-    },
     {
       "at": "2026-11-04T10:00:36.075Z",
       "type": "new",
@@ -96381,6 +96389,18 @@
       "image": "",
       "platforms": [],
       "to": "2027年第1四半期"
+    },
+    {
+      "at": "2026-12-01T06:00:44.188Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ODIN Q: VALKYRIE’S CALL",
+      "url": "https://odinq.kakaogames.com/",
+      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,
