@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:00:24.937Z",
+  "updatedAt": "2026-12-01T13:30:21.693Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1363,
   "regions": {
-    "jp": 1026,
-    "global": 337
+    "jp": 1027,
+    "global": 336
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 113
+      "count": 112
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 265
+      "count": 264
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "Game*Spark",
+    "4Gamer",
     "Inside",
     "AppBank",
     "電ファミニコゲーマー",
@@ -131,6 +131,37 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "d0ee1a9a4b7a",
+      "url": "https://killuminate-official.com/",
+      "host": "killuminate-official.com",
+      "region": "jp",
+      "title": "ファタモルガーナの館",
+      "headline": "メタスコア96点『ファタモルガーナの館』開発元の新作、正式名称『キルミネイト』に決定！死体清掃屋が事件に迫るミステリーADVが2027年秋発売",
+      "description": "『ファタモルガーナの館』を制作したNOVECTが贈る、現代東京を舞台とした「タクラム／アカス ミステリーアドベンチャー」。清掃屋と罪人、ふたつの道筋が交差したとき、浮かび上がる真相とは──。『キルミネイト（KILLUMINATE）』202…",
+      "publishedAt": "2026-12-01T13:05:02.000Z",
+      "addedAt": "2026-12-01T13:30:21.693Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175539.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612013k"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://killuminate-official.com/assets/og/ogp_jp.jpg"
+    },
     {
       "id": "a1b6b6996738",
       "url": "http://moncolle-tcg.com/",
@@ -3025,10 +3056,16 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261128m"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/318/G031841/20261127026/"
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "Android",
+        "スマホ"
       ],
       "categories": [
         "campaign"
@@ -9592,7 +9629,7 @@
       "id": "c552b8e45ec1",
       "url": "https://hello.vrchat.com/jp/welcome",
       "host": "hello.vrchat.com",
-      "region": "global",
+      "region": "jp",
       "title": "VRChat",
       "headline": "『VRChat』の楽しさは、アバターから始まる。ピクシブが開発し、VRChatと共同で公開する初心者向けワールド「アバター×着せ替えチュートリアル」を先行プレイ。順番どおりに歩く…",
       "description": "『VRChat』の楽しさは、アバターから始まる。ピクシブが開発し、VRChatと共同で公開する初心者向けワールド「アバター×着せ替えチュートリアル」を先行プレイ。順番どおりに歩くだけで“アバターの入手から着せ替えまで”を学べる",
@@ -41759,47 +41796,6 @@
       ],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "0b8e7caae39d",
-      "url": "https://gundam-official.com/feature/gundam-con/",
-      "host": "gundam-official.com",
-      "region": "jp",
-      "title": "GUNDAM ROGUE ORBIT",
-      "headline": "「GUNDAM-Con2027 SIDE MAKUHARI」で、新作アクションゲーム『GUNDAM ROGUE ORBIT』最新情報が公開へ―アニメ「機動戦士ガンダムRG XAR…",
-      "description": "“ファンの皆さまと共に創る”をコンセプトに、ガンダムシリーズを手掛けるクリエイターの参加や、作品をより深く楽しめる展示などの体験コーナー、プラモデル・カード・ゲームなどの分野で個別で実施していた世界大会も開催予定。ガンダムファン必見のイベ…",
-      "publishedAt": "2026-10-02T13:10:03.000Z",
-      "addedAt": "2026-10-02T13:30:19.532Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/02/188687.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/03/173114.html"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999111/20261120050/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611202y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://gundam-official.com/feature/gundam-con/images/common/ogp.jpg?v3"
     },
     {
       "id": "c9132c41dc6d",
