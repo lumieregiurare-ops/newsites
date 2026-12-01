@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T20:00:20.900Z",
+  "updatedAt": "2026-12-01T20:30:25.529Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1361,
+  "total": 1386,
   "regions": {
-    "jp": 1026,
-    "global": 335
+    "jp": 1035,
+    "global": 351
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 143
+      "count": 146
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 449
+      "count": 474
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 603
+      "count": 628
     },
     {
       "id": "browser",
@@ -121,16 +121,147 @@
     }
   ],
   "sources": [
+    "App Store",
     "Game*Spark",
     "4Gamer",
     "Inside",
     "AppBank",
     "電ファミニコゲーマー",
-    "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "850821a433fb",
+      "url": "https://dungeonboxgame.com/",
+      "host": "dungeonboxgame.com",
+      "region": "global",
+      "title": "DungeonBox",
+      "headline": "Foxtail Games LLC / ロールプレイング・カジュアル · App Store 新着",
+      "description": "DungeonBox is like Jackbox meets Dungeons & Dragons (without being endorsed by either!)",
+      "publishedAt": "2026-12-01T20:30:34.166Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6746660517"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ロールプレイング",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://static1.squarespace.com/static/68418891841038526274237e/t/6847e03ace61901e002c7a12/1749540922714/WebsiteLogo.png?format=1500w"
+    },
+    {
+      "id": "7aed12ba2407",
+      "url": "https://andromedakinship.com/alien-roll/",
+      "host": "andromedakinship.com",
+      "region": "global",
+      "title": "Alien Roll: 宇宙人の玉転がしレース",
+      "headline": "Michael Dube / レーシング・アドベンチャー · App Store 新着",
+      "description": "A 3D rolling-ball race home, from San Diego to Alaska. Coming to the App Store on December 2, 2026. No ads, no tracking…",
+      "publishedAt": "2026-12-01T20:30:34.166Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6820793172"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "レーシング",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://andromedakinship.com/alien-roll/img/og-alien-roll.jpg"
+    },
+    {
+      "id": "975c216c317d",
+      "url": "https://apps.apple.com/jp/app/id6779550603",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "My Code Quest: Logic Puzzles",
+      "headline": "NUR FATHEENA SYAHIRA JOHAR / ゲーム · App Store 新着",
+      "description": "NUR FATHEENA SYAHIRA JOHARの「My Code Quest: Logic Puzzles」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「My Code Que…",
+      "publishedAt": "2026-12-01T20:30:34.166Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6779550603"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/75/1e/26751ee8-1a38-d50c-d57b-9bfb01e9dbb3/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "a47d587720c7",
+      "url": "https://www.skiingred.com/",
+      "host": "skiingred.com",
+      "region": "global",
+      "title": "Skiing Red - 地獄のゲレンデ",
+      "headline": "Journey Bound Games Inc. / スポーツ・アクション · App Store 新着",
+      "description": "A physics-based skiing rage game. Ski, crash, and try again.",
+      "publishedAt": "2026-12-01T20:30:34.166Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6822072948"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "スポーツ",
+        "アクション"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "d0ee1a9a4b7a",
       "url": "https://killuminate-official.com/",
@@ -191,6 +322,39 @@
       "image": ""
     },
     {
+      "id": "312ebb66d1ac",
+      "url": "https://mini.team-aries.com/colorcubesquare/",
+      "host": "mini.team-aries.com",
+      "region": "jp",
+      "title": "ユニゾン - 色合わせパズル",
+      "headline": "Go Yoshida / カジュアル・パズル · App Store 新着",
+      "description": "キューブを十字に回転させて色をそろえる、単純だけど難しいパズルゲーム。",
+      "publishedAt": "2026-12-01T08:18:01.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835480546"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "c8a0dc0d1575",
       "url": "https://city-connection.co.jp/league-man/",
       "host": "city-connection.co.jp",
@@ -219,6 +383,663 @@
       "platforms": [],
       "points": null,
       "image": "https://city-connection.co.jp/leagueman/dist/img/ogp.jpg?20260820"
+    },
+    {
+      "id": "27bb64b0bc20",
+      "url": "https://ableague.jp/",
+      "host": "ableague.jp",
+      "region": "jp",
+      "title": "AB LEAGUE",
+      "headline": "LINKAKU inc. / スポーツ · App Store 新着",
+      "description": "AB LEAGUEは、日本を舞台に架空の東西26クラブが戦う3Dバスケットゲームです。",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6839805498"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "スポーツ"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "538984764f37",
+      "url": "https://achooexpress.com/",
+      "host": "achooexpress.com",
+      "region": "global",
+      "title": "Achoo Express: Party Game",
+      "headline": "SHPATIK STUDIO, SRL / ファミリー・カジュアル · App Store 新着",
+      "description": "A party game for phones laid side by side. Every phone is a carriage, and one sneezy Stowaway runs across them all. Com…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838375199"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "カジュアル"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "e4c251220ef7",
+      "url": "https://emma.bji.cl/",
+      "host": "emma.bji.cl",
+      "region": "global",
+      "title": "A Emma no le gusta",
+      "headline": "Benito Ibacache / ファミリー・カジュアル · App Store 新着",
+      "description": "Acompaña a Emma y a su perrito Pistachito en 5 minijuegos llenos de humor, 33 niveles, 37 stickers coleccionables y mús…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6753885205"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "a88f0682e4a1",
+      "url": "https://apps.apple.com/jp/app/id6825684532",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Animal Connect 3D: World Trip",
+      "headline": "Le Thi Quynh Ny / カジュアル・パズル · App Store 新着",
+      "description": "Le Thi Quynh Nyの「Animal Connect 3D: World Trip」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Animal Connect 3D: Wo…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6825684532"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/4e/f1/4a4ef1f0-1eb8-f96a-08af-9aa848655727/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "9ce2c12ab24a",
+      "url": "https://gametabout-site.vercel.app/archer-legacy.html",
+      "host": "gametabout-site.vercel.app",
+      "region": "global",
+      "title": "Archer Legacy: Dino Hunt",
+      "headline": "Huu Hai Nguyen / アクション・アドベンチャー · App Store 新着",
+      "description": "Archer Legacy: a deer archer against a forest full of dinosaurs. Hold to move, release to shoot, build legendary skill …",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836287674"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "4770fff8f657",
+      "url": "https://ostomachion.of-the-mathematics.app/",
+      "host": "ostomachion.of-the-mathematics.app",
+      "region": "global",
+      "title": "Archimedes'Ostomachion",
+      "headline": "IOANNIS OIKONOMOPOULOS / 教育・パズル · App Store 新着",
+      "description": "IOANNIS OIKONOMOPOULOS / 教育・パズル · App Store 新着",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6823197025"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "教育",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "e5715926319f",
+      "url": "https://ertgames.com/arrow-circuit/",
+      "host": "ertgames.com",
+      "region": "global",
+      "title": "Arrow Circuit",
+      "headline": "Ercan Taskiran / カジュアル・パズル · App Store 新着",
+      "description": "Okun ucundan tahta kenarına kadar bir çizgi düşün. Aradaki tek bir dolu kare bile yolu kapatır. Bu rehberde süre yok. K…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837644998"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "f2d4f26ee339",
+      "url": "https://apps.apple.com/jp/app/id6817726002",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Arrow Puzzle - Tap Puzzle Game",
+      "headline": "Gree Web solutions / パズル・エンターテインメント · App Store 新着",
+      "description": "Gree Web solutionsの「Arrow Puzzle - Tap Puzzle Game」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Arrow Puzzle - Ta…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6817726002"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/be/18/ccbe1817-2e1f-b34b-0144-25cb372fb4f0/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "523e550a3268",
+      "url": "https://jlprime.com.sg/games/arrows-escape/",
+      "host": "jlprime.com.sg",
+      "region": "global",
+      "title": "Arrows Escape by JL Prime",
+      "headline": "LIEW CHUN HAN / カジュアル・パズル · App Store 新着",
+      "description": "Arrows Escape is a free logic puzzle for Android. Untangle the arrows, clear 200 levels, collect 39 pictures and play a…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6833014415"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://jlprime.com.sg/img/games/arrows-escape/feature.jpg"
+    },
+    {
+      "id": "4a1e08dcfac8",
+      "url": "https://www.raklabs.com.tr/",
+      "host": "raklabs.com.tr",
+      "region": "global",
+      "title": "Arrow Wars",
+      "headline": "Atilla AKKAYA / パズル · App Store 新着",
+      "description": "Oyunlar hissettirmek için var. iOS ve Android için bulmaca, aksiyon ve strateji oyunları geliştiren bağımsız mobil oyun…",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838004333"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.raklabs.com.tr/assets/og-image.jpg"
+    },
+    {
+      "id": "65d3a87b22b3",
+      "url": "https://apps.apple.com/jp/app/id6798651203",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ArtsnCrafts",
+      "headline": "CASORANTO LTD / ゲーム · App Store 新着",
+      "description": "CASORANTO LTDの「ArtsnCrafts」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ArtsnCrafts」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6798651203"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/09/8c/4f098c08-5418-086b-5d6e-0552a66c583c/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "456d9e26327f",
+      "url": "https://apps.apple.com/jp/app/id6826151164",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Aunerio",
+      "headline": "Matthias Pape / パズル・アドベンチャー · App Store 新着",
+      "description": "Matthias Papeの「Aunerio」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Aunerio」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6826151164"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/79/71/6d79711c-a43b-082d-0f8a-ad03d28ddaa7/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "0d921bcab4bb",
+      "url": "https://apps.apple.com/jp/app/id6835822700",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Backroad Rumble",
+      "headline": "ROGER BECKER / アクション・レーシング · App Store 新着",
+      "description": "ROGER BECKERの「Backroad Rumble」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Backroad Rumble」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835822700"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "レーシング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/a8/fd/16a8fdff-10ca-d237-81a7-e9dd4b8b2c7a/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "97a132f5fe87",
+      "url": "https://fiyati-ne-kadar-server-413187553286.europe-west1.run.app/support",
+      "host": "fiyati-ne-kadar-server-413187553286.europe-west1.run.app",
+      "region": "global",
+      "title": "Ballpark",
+      "headline": "Mustafa Talha Ahmet / ファミリー・トリビア · App Store 新着",
+      "description": "Mustafa Talha Ahmet / ファミリー・トリビア · App Store 新着",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6815557663"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "トリビア"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "52ceaa5fc81a",
+      "url": "https://www.udogames.com/",
+      "host": "udogames.com",
+      "region": "global",
+      "title": "Basketball Club: Scout & Draft",
+      "headline": "UDO GAMES OYUN YAZILIM ANONIM SIRKETI / ゲーム · App Store 新着",
+      "description": "UDO GAMES OYUN YAZILIM ANONIM SIRKETI / ゲーム · App Store 新着",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6822079435"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "41abcfb34456",
+      "url": "https://beadtime.vvwork.app/",
+      "host": "beadtime.vvwork.app",
+      "region": "global",
+      "title": "BeadTime: Cozy Bead Puzzle",
+      "headline": "阳阳 朱 / カジュアル・パズル · App Store 新着",
+      "description": "BeadTime is a calm bead-sorting puzzle. Sort the beads, iron your pixel art, and unwind before bed.",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836792633"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "23d4693c70ca",
+      "url": "https://bearphonics.homeberryshop.click/",
+      "host": "bearphonics.homeberryshop.click",
+      "region": "global",
+      "title": "Bear Phonics: Kids Reading",
+      "headline": "CHEONG CHOON HUI / 教育・ファミリー · App Store 新着",
+      "description": "From first sounds to real books with Crayon Bear. 44 sounds, 30 bedtime stories, 60 books to read yourself. No ads, no …",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6829773215"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "教育",
+        "ファミリー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://bearphonics.homeberryshop.click/images/app-icon.png"
+    },
+    {
+      "id": "03dd406cff49",
+      "url": "https://apps.apple.com/jp/app/id6825130247",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Beato：AI音楽リズム",
+      "headline": "KYOUNG HOON SONG / ミュージック・カジュアル · App Store 新着",
+      "description": "KYOUNG HOON SONGの「Beato：AI音楽リズム」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Beato：AI音楽リズム」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6825130247"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ミュージック",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/fb/9d/43fb9d30-5a84-2413-0c0c-ca17e4db86ee/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "e9641a06535d",
+      "url": "https://playbedlam.com/",
+      "host": "playbedlam.com",
+      "region": "global",
+      "title": "Bedlam: Party Games",
+      "headline": "Gantrytech Ltd / ファミリー・トリビア · App Store 新着",
+      "description": "Pass it round the room. Nobody else downloads a thing. Works with no Wi-Fi. No accounts, no ads, no tracking.",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6831759406"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "トリビア"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://playbedlam.com/og.jpg"
+    },
+    {
+      "id": "93419b095acd",
+      "url": "https://ganaconia.es/biotopo/",
+      "host": "ganaconia.es",
+      "region": "global",
+      "title": "Biotopo: sudoku de animales",
+      "headline": "Jose Maria Gonzalez Gonzalez / パズル・ボード · App Store 新着",
+      "description": "Jose Maria Gonzalez Gonzalez / パズル・ボード · App Store 新着",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-01T20:30:25.529Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840465800"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "ボード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "280e07aeb9f3",
@@ -4306,7 +5127,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/97/e1/c597e1d0-2257-6287-4f95-c10dbe7372e9/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/4e/6a/fe4e6a90-4e4a-4f7b-f765-09c6250b388b/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "c35a63a7e6f8",
@@ -4339,7 +5160,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/0c/77/e20c77da-59c6-5d95-c1f0-3e855c17f85a/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/ad/a8/2aada812-5f28-4c31-356c-53062c5211d2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "a08c7aff1b80",
@@ -11656,7 +12477,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeLIRXlC6u_ZY-edCC9wXhPNbFTtemoz_UoCnwkUWLskZJmvxhcpcb3tMRIcOEO7UGPjZrAMSKHZABZTcTybIZvej5wCdb7cQhxBO1Y7x7WLA2IqRuNsCauuz6eyba2vsC94-96GqIhxuqRibqLYmPPhL_9Lauq04hYzH_sKVBFCYC1npY8DkSOPo1LHDy_qZn8wD8ejUYi6N2HaqZ3mwhdxvdcx1oTHoaiPlcw0Z4=w1280"
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdyh0jETL-u6zSMQfpiPQWMjaMowA1fn6MgiXtCXWuMNyV7i5BKxBPSuQJqvbw7jggfe0fPNei6mQp2sA9qET-CB_PHihY1h3P75QdzkWTL0fl29Fq4h_ye5W61z3TftXMKqfd9Mh4cLsq6ZW4PKQbHu0pbsHdTmI_PaXhZTuWovZGRHGTsJ22pvgunbDC1vZ_zUL_D0-NMHHZUjgoJaygx-k3P0nCEL-sRbIWX03Y=w1280"
     },
     {
       "id": "dca3cfb20f36",
@@ -23724,7 +24545,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/67/60/25676062-22c4-f32a-d85d-ac70697c39c6/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/b1/e8/13b1e8d8-45cf-87af-1ac5-08827974aec0/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "645e2ff83606",
