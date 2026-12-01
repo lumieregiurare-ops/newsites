@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-01T01:00:20.475Z",
+  "updatedAt": "2026-12-01T01:30:23.763Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1364,
+  "total": 1365,
   "regions": {
     "jp": 1030,
-    "global": 334
+    "global": 335
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 107
+      "count": 106
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 267
+      "count": 268
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 449
     },
     {
       "id": "indie",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 56
+      "count": 57
     },
     {
       "id": "goods",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 144
+      "count": 145
     },
     {
       "id": "mobile",
@@ -121,16 +121,72 @@
     }
   ],
   "sources": [
-    "Inside",
     "4Gamer",
+    "電ファミニコゲーマー",
+    "Inside",
     "App Store",
     "Game*Spark",
     "AppBank",
-    "電ファミニコゲーマー",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "e7775d3f3172",
+      "url": "https://ondydev.com/",
+      "host": "ondydev.com",
+      "region": "global",
+      "title": "Space Cat Forever",
+      "headline": "宇宙で猫が飛びまわり，犬型ロボットを蹴散らす！ 最大8人で共闘できる2Dアクション「Space Cat Forever」，Steamストアページを公開",
+      "description": "game developer",
+      "publishedAt": "2026-12-01T01:12:27.000Z",
+      "addedAt": "2026-12-01T01:30:23.763Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/062/G106260/20261201003/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://ondydev.com/assets/images/share.jpg?v=272cf435"
+    },
+    {
+      "id": "a61606ebab4c",
+      "url": "https://thegameawards.com/brackets/players-voice-1",
+      "host": "thegameawards.com",
+      "region": "jp",
+      "title": "GTA6",
+      "headline": "世界的ゲーム表彰イベント「The Game Awards 2026」ファン投票部門のノミネート30作品が発表。『GTA6』『ぽこ あ ポケモン』などが選出",
+      "description": "世界的ゲーム表彰イベント「The Game Awards 2026」ファン投票部門のノミネート30作品が発表。『GTA6』『ぽこ あ ポケモン』などが選出",
+      "publishedAt": "2026-12-01T01:02:52.000Z",
+      "addedAt": "2026-12-01T01:30:23.763Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261201i"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "fb8614573d90",
       "url": "https://wso.ws-tcg.com/",
@@ -146,6 +202,14 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/01/191857.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/974/G097473/20261130030/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261201c"
         }
       ],
       "tags": [
@@ -6609,7 +6673,7 @@
       "region": "jp",
       "title": "Alík: Hry a učení pro nejmenší",
       "headline": "Martin Zitnik / 教育・ファミリー · App Store 新着",
-      "description": "Martin Zitnikの「Alík: Hry a učení pro nejmenší」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Alík: Hry a učení pro …",
+      "description": "Martin Zitnikの「Alik: Toddler Learning Games」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Alik: Toddler Learning G…",
       "publishedAt": "2026-11-24T08:00:00.000Z",
       "addedAt": "2026-11-25T00:00:20.327Z",
       "source": "App Store",
@@ -6699,7 +6763,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/59/12/245912b5-fbf2-3a39-5ee3-2503dab2ef73/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/d9/35/5dd93561-cb41-d430-1d9a-66c62950f23d/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "34d148d81683",
@@ -18504,7 +18568,8 @@
         "スマホ",
         "iOS",
         "カジュアル",
-        "ストラテジー"
+        "ストラテジー",
+        "パズル"
       ],
       "categories": [
         "goods"
@@ -41795,35 +41860,6 @@
       ],
       "points": null,
       "image": "https://www.monsterhunter.com/rise-steam/ja/assets/images/common/share.png"
-    },
-    {
-      "id": "22e8a5309110",
-      "url": "https://www.tv-asahi.co.jp/ex-aid/",
-      "host": "tv-asahi.co.jp",
-      "region": "jp",
-      "title": "仮面ライダーエグゼイド",
-      "headline": "【無料】『仮面ライダーエグゼイド』全45話がYouTubeで配信決定！2026年10月2日は放送10周年、嘘だ…僕を騙そうとしている……",
-      "description": "テレビ朝日「仮面ライダーエグゼイド」番組公式サイト",
-      "publishedAt": "2026-10-02T01:28:03.000Z",
-      "addedAt": "2026-10-02T01:30:16.314Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261002h"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.tv-asahi.co.jp/ex-aid/OG.jpg"
     },
     {
       "id": "9784b434ba77",
