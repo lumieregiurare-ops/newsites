@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T11:00:17.904Z",
+  "updatedAt": "2026-12-01T11:30:21.497Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1366,
+  "total": 1367,
   "regions": {
-    "jp": 1028,
+    "jp": 1029,
     "global": 338
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 112
+      "count": 113
     },
     {
       "id": "campaign",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "Game*Spark",
     "Inside",
-    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
     "App Store",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "a1b6b6996738",
+      "url": "http://moncolle-tcg.com/",
+      "host": "moncolle-tcg.com",
+      "region": "jp",
+      "title": "モンコレ",
+      "headline": "30周年を迎える「モンコレ」が復活。内容固定の買い切り型「モンスター・コレクションLCG」，クラファンの支援受付をスタート",
+      "description": "30周年を迎える「モンコレ」が復活。内容固定の買い切り型「モンスター・コレクションLCG」，クラファンの支援受付をスタート",
+      "publishedAt": "2026-12-01T11:28:00.000Z",
+      "addedAt": "2026-12-01T11:30:21.497Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/133/G013304/20261201056/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "c8a0dc0d1575",
       "url": "https://city-connection.co.jp/league-man/",
@@ -16296,6 +16324,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2611262d"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/01/191921.html"
         }
       ],
       "tags": [
