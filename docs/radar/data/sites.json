@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-01T00:30:18.940Z",
+  "updatedAt": "2026-12-01T01:00:20.475Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1362,
+  "total": 1364,
   "regions": {
-    "jp": 1028,
+    "jp": 1030,
     "global": 334
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 450
     },
     {
       "id": "indie",
@@ -77,17 +77,17 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 28
+      "count": 29
     },
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 31
+      "count": 32
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 31
+      "count": 32
     },
     {
       "id": "xbox",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 143
+      "count": 144
     },
     {
       "id": "mobile",
@@ -121,16 +121,76 @@
     }
   ],
   "sources": [
+    "Inside",
+    "4Gamer",
     "App Store",
     "Game*Spark",
-    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "fb8614573d90",
+      "url": "https://wso.ws-tcg.com/",
+      "host": "wso.ws-tcg.com",
+      "region": "jp",
+      "title": "ヴァイスシュヴァルツ オンライン",
+      "headline": "新作『ヴァイスシュヴァルツ オンライン』Steam体験版が配信！「あおぎり高校」「五等分の花嫁」「東方Project」など8タイトルのデッキで対戦できる",
+      "description": "ヴァイスシュヴァルツが、デジタルカードゲームに。Nintendo Switch 2／Nintendo Switch／Steamで遊べるヴァイスシュヴァルツ オンライン（WSO）では、世界中のプレイヤーとオンライン対戦が楽しめます。",
+      "publishedAt": "2026-12-01T01:00:03.000Z",
+      "addedAt": "2026-12-01T01:00:20.475Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/01/191857.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch",
+        "switch2",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://wso.ws-tcg.com/wordpress/wp-content/themes/wso/assets/images/ogp-ja.jpg"
+    },
+    {
+      "id": "54cf2f404fa4",
+      "url": "https://www.gamecity.ne.jp/shingeki3/jp/",
+      "host": "gamecity.ne.jp",
+      "region": "jp",
+      "title": "進撃の巨人３",
+      "headline": "PS5版「進撃の巨人３」，体験版を公開。カジュアル操作と難度変更に対応し，作成したキャラの外見は製品版へ引き継ぎ可能",
+      "description": "「進撃の巨人」の物語を冒頭からクライマックスまで網羅した、シリーズ集大成となるアクションゲーム。進化した立体機動で、シリーズ最高峰の爽快かつスタイリッシュなアクションを体験せよ。",
+      "publishedAt": "2026-12-01T00:47:23.000Z",
+      "addedAt": "2026-12-01T01:00:20.475Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/013/G101377/20261201002/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "ps"
+      ],
+      "points": null,
+      "image": "https://www.gamecity.ne.jp/shingeki3/assets/img/og.jpg"
+    },
     {
       "id": "f09bad4c0674",
       "url": "https://rollcall-jp.com/",
@@ -19889,7 +19949,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?6wC5t2qhtJZtllO-YhLcO"
+      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR"
     },
     {
       "id": "fbcfdb5b22ae",
