@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:30:19.447Z",
+  "updatedAt": "2026-12-01T05:00:21.438Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 110
+      "count": 111
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 204
+      "count": 203
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 449
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 145
+      "count": 144
     },
     {
       "id": "media",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "Game*Spark",
+    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b24a996c078a",
+      "url": "https://www.pocketpair.jp/games/palworld",
+      "host": "pocketpair.jp",
+      "region": "jp",
+      "title": "パルワールド",
+      "headline": "『パルワールド』は最大の転機に―ポケットペアが語る11年の挑戦。「またツッパニャンとスパくんを戦わせましょう（笑）」【Game*Spark20周年】",
+      "description": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
+      "publishedAt": "2026-12-01T05:00:03.000Z",
+      "addedAt": "2026-12-01T05:00:21.438Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/01/175509.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.getshifter.co/4cf51f4bd2c52300046e22057221adc8e88f21a9/uploads/2026/07/img-product.jpg"
+    },
     {
       "id": "2b402d8381cf",
       "url": "http://www.hamster.co.jp/arcadearchives/",
@@ -42048,40 +42076,6 @@
       ],
       "points": null,
       "image": "https://puyo-puyo-trainer.jp/wp-content/themes/puyotrai/assets/og-image.jpg"
-    },
-    {
-      "id": "d010352a4494",
-      "url": "https://www.nijisanji.jp/",
-      "host": "nijisanji.jp",
-      "region": "jp",
-      "title": "にじさんじ",
-      "headline": "「にじさんじ」のカードゲーム「NIJISANJI 7 Colors Card Game」，プロモーション映像を公開。情報番組が10月7日に配信決定",
-      "description": "ANYCOLOR株式会社が運営するVTuber/バーチャルライバーグループ「にじさんじ」公式サイトです。にじさんじの最新情報やライバー紹介、お問い合わせフォームなどを掲載しています。",
-      "publishedAt": "2026-10-02T04:33:10.000Z",
-      "addedAt": "2026-10-02T05:00:20.132Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/958/G095872/20261002014/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611253d"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "特設サイト"
-      ],
-      "categories": [
-        "campaign",
-        "release",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.nijisanji.jp/ogp.png"
     },
     {
       "id": "9784b434ba77",
