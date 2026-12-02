@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:00:37.655Z",
+  "updatedAt": "2026-12-02T08:30:49.792Z",
   "platforms": [
     {
       "id": "switch",
@@ -68,6 +68,23 @@
       "headline": "オンラインサッカーゲーム「FreeStyle Football 2」，12月3日に発売決定。プレオーダーもスタート",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/988/G098878/20261015025/"
+    },
+    {
+      "id": "0aa340289090",
+      "title": "テクモカップ",
+      "date": "2026-12-03",
+      "dateText": "2026年12月3日",
+      "sortKey": "2026-12-03",
+      "priority": 0,
+      "platforms": [
+        "arcade"
+      ],
+      "url": "https://www.arcadearchives.com/",
+      "image": "https://www.arcadearchives.com/wp/wp-content/themes/hamster-arcadearchives/common/img/ogp/arcade-archives-ogp-jp.png",
+      "maker": "",
+      "headline": "『テクモカップ』が「アケアカ」「アケアカ2」で12月3日より配信開始。1986年にテクモから発売されたサッカーゲーム",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261202w"
     },
     {
       "id": "edbd6525a1ae",
@@ -265,23 +282,6 @@
       "headline": "「コマンドス オリジンズ デラックスエディション」，Switch2向けに12月15日配信決定。Joy-Con 2のマウス操作や2人協力プレイに対応",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/059/G105909/20261117037/"
-    },
-    {
-      "id": "840e044dd556",
-      "title": "聖痕のアルテミスト",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/e7/76/83e776c9-105a-3746-f160-3a283048c7bf/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "ローグライトTD RPG『聖痕のアルテミスト』が12月15日配信決定！ 事前登録開始、鈴代紗弓・本多真梨子ら声優陣も発表",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/11/16/game/3168035.php"
     }
   ],
   "prereg": [
@@ -467,6 +467,18 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T08:30:49.792Z",
+      "type": "new",
+      "label": "新規",
+      "title": "テクモカップ",
+      "url": "https://www.arcadearchives.com/",
+      "image": "https://www.arcadearchives.com/wp/wp-content/themes/hamster-arcadearchives/common/img/ogp/arcade-archives-ogp-jp.png",
+      "platforms": [
+        "arcade"
+      ],
+      "to": "2026年12月3日"
+    },
+    {
       "at": "2026-12-02T05:00:34.753Z",
       "type": "delayed",
       "label": "発売延期",
@@ -525,18 +537,6 @@
       ],
       "from": "2027",
       "to": "2027年3月4日"
-    },
-    {
-      "at": "2026-12-01T19:00:36.959Z",
-      "type": "new",
-      "label": "新規",
-      "title": "パリア (Palia)",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000139314",
-      "image": "https://img-eshop.cdn.nintendo.net/i/5408f45a122d3960885c38643f725e7bbe8db54800d172d0ebb77ebda623b044.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年12月9日"
     }
   ]
 }

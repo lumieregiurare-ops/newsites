@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T08:00:17.316Z",
+  "updatedAt": "2026-12-02T08:30:26.759Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1396,
+  "total": 1398,
   "regions": {
-    "jp": 1042,
+    "jp": 1044,
     "global": 354
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 159
     },
     {
       "id": "anniversary",
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 198
+      "count": 199
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 263
+      "count": 264
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 456
+      "count": 457
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 629
+      "count": 630
     },
     {
       "id": "browser",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 10
+      "count": 11
     },
     {
       "id": "vr",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Game*Spark",
     "4Gamer",
     "Inside",
-    "電ファミニコゲーマー",
-    "App Store",
     "AppBank",
+    "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "0325657a56ba",
+      "url": "https://www.arcadearchives.com/",
+      "host": "arcadearchives.com",
+      "region": "jp",
+      "title": "テクモカップ",
+      "headline": "『テクモカップ』が「アケアカ」「アケアカ2」で12月3日より配信開始。1986年にテクモから発売されたサッカーゲーム",
+      "description": "1980年～90年代のアーケードゲームを忠実に再現することをコンセプトに開発をしているダウンロード配信タイトル「アーケードアーカイブス」シリーズの最新トピックスやタイトルラインナップをご紹介する公式サイトです。一時代を築いた名作を「アケア…",
+      "publishedAt": "2026-12-02T08:00:19.000Z",
+      "addedAt": "2026-12-02T08:30:26.759Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261202w"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://www.arcadearchives.com/wp/wp-content/themes/hamster-arcadearchives/common/img/ogp/arcade-archives-ogp-jp.png"
+    },
     {
       "id": "e683e89f7efe",
       "url": "https://www.danganronpa.com/",
@@ -509,6 +538,41 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "cd4c1fafecbe",
+      "url": "https://apps.apple.com/jp/app/id6757841977",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "三國志 戦棋版",
+      "headline": "『三國志 戦棋版』が12月1日に正式サービス開始！ 事前登録60万人突破、FFTコラボも開催",
+      "description": "Qookka Entertainment Limitedの「三國志 戦棋版」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「三國志 戦棋版」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T01:30:00.000Z",
+      "addedAt": "2026-12-02T08:30:26.759Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/02/game/3186007.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "事前登録",
+        "Android"
+      ],
+      "categories": [
+        "prereg",
+        "campaign",
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/6d/84/f46d84f3-9831-d10b-cccd-7d1f8a9a4bae/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "eff1c5101761",
