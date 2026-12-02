@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:30:33.456Z",
+  "updatedAt": "2026-12-02T10:00:41.522Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,6 +39,23 @@
     }
   ],
   "releases": [
+    {
+      "id": "0f676fbb834b",
+      "title": "リネージュ",
+      "date": "2026-12-02",
+      "dateText": "2026年12月2日",
+      "sortKey": "2026-12-02",
+      "priority": 0,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://lineageclassic.ncsoft.jp/ja-jp/2610_teasing",
+      "image": "https://st.ncjapan.co.jp/ncjapan/ncsoft/lc/official/teasing/ogImg.jpg",
+      "maker": "",
+      "headline": "2000年代初頭のMMORPG『リネージュ』ベースの新作『リネージュ クラシック』プレオープンが本日12月2日より“無料”で配信開始。12月5日まで",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612022h"
+    },
     {
       "id": "df149b2ff73d",
       "title": "地図にない島",
@@ -265,23 +282,6 @@
       "headline": "『白銀の城』が12月14日に全世界同時リリース！ PC・PS5・iOS・Androidに対応",
       "source": "AppBank",
       "sourceUrl": "https://www.appbank.net/2026/11/01/game/3150980.php"
-    },
-    {
-      "id": "57d0b0fac0da",
-      "title": "コマンドス オリジンズ デラックスエディション",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "switch2"
-      ],
-      "url": "https://kalypsomedia.co.jp/commandos-origins/",
-      "image": "",
-      "maker": "",
-      "headline": "「コマンドス オリジンズ デラックスエディション」，Switch2向けに12月15日配信決定。Joy-Con 2のマウス操作や2人協力プレイに対応",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/059/G105909/20261117037/"
     }
   ],
   "prereg": [
@@ -467,6 +467,18 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T10:00:41.522Z",
+      "type": "new",
+      "label": "新規",
+      "title": "リネージュ",
+      "url": "https://lineageclassic.ncsoft.jp/ja-jp/2610_teasing",
+      "image": "https://st.ncjapan.co.jp/ncjapan/ncsoft/lc/official/teasing/ogImg.jpg",
+      "platforms": [
+        "pc"
+      ],
+      "to": "2026年12月2日"
+    },
+    {
       "at": "2026-12-02T08:30:49.792Z",
       "type": "new",
       "label": "新規",
@@ -524,19 +536,6 @@
         "mobile"
       ],
       "to": "2026年12月6日"
-    },
-    {
-      "at": "2026-12-02T03:00:48.756Z",
-      "type": "date_fixed",
-      "label": "発売日決定",
-      "title": "星のカービィ ワールドビヨンド",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000135064",
-      "image": "https://img-eshop.cdn.nintendo.net/i/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "from": "2027",
-      "to": "2027年3月4日"
     }
   ]
 }
