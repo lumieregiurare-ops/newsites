@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:00:38.121Z",
+  "updatedAt": "2026-12-02T04:30:40.019Z",
   "platforms": [
     {
       "id": "switch",
@@ -467,6 +467,16 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T04:30:40.019Z",
+      "type": "new",
+      "label": "新規",
+      "title": "MoonHack",
+      "url": "https://moonhack.net/",
+      "image": "https://moonhack.net/wp-content/themes/moonhack_fake/assets/images/ogp.jpg",
+      "platforms": [],
+      "to": "2027年夏"
+    },
+    {
       "at": "2026-12-02T03:30:36.989Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -524,18 +534,6 @@
       "image": "https://killuminate-official.com/assets/og/ogp_jp.jpg",
       "platforms": [],
       "to": "2027年秋"
-    },
-    {
-      "at": "2026-12-01T06:00:44.188Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "ODIN Q: VALKYRIE’S CALL",
-      "url": "https://odinq.kakaogames.com/",
-      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
     }
   ]
 }

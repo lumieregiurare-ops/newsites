@@ -93671,21 +93671,25 @@
       "sortKey": "2026-12-03",
       "prereg": false,
       "firstSeen": "2026-12-02T04:00:38.121Z"
+    },
+    "セヴンデイズ見知らぬ密室生活": {
+      "title": "セヴンデイズ 見知らぬ密室生活",
+      "dateText": "2026年12月2日",
+      "date": "2026-12-02",
+      "sortKey": "2026-12-02",
+      "prereg": false,
+      "firstSeen": "2026-12-02T04:30:40.019Z"
+    },
+    "moonhack": {
+      "title": "MoonHack",
+      "dateText": "2027年夏",
+      "date": null,
+      "sortKey": "2027-07-33",
+      "prereg": false,
+      "firstSeen": "2026-12-02T04:30:40.019Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-04T16:00:48.430Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Ex-Master, Zombie",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000138641",
-      "image": "https://img-eshop.cdn.nintendo.net/i/bfdf606028edfdde2dbdcbb011c1ec6f88fa2f5765c5438cba21a30214520240.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月12日"
-    },
     {
       "at": "2026-11-04T16:00:48.430Z",
       "type": "new",
@@ -98466,6 +98470,16 @@
         "mobile"
       ],
       "to": "2026年12月6日"
+    },
+    {
+      "at": "2026-12-02T04:30:40.019Z",
+      "type": "new",
+      "label": "新規",
+      "title": "MoonHack",
+      "url": "https://moonhack.net/",
+      "image": "https://moonhack.net/wp-content/themes/moonhack_fake/assets/images/ogp.jpg",
+      "platforms": [],
+      "to": "2027年夏"
     }
   ],
   "initialized": true,
