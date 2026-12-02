@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:00:39.043Z",
+  "updatedAt": "2026-12-02T15:30:49.206Z",
   "platforms": [
     {
       "id": "switch",
@@ -171,6 +171,21 @@
       "dateSource": "appstore"
     },
     {
+      "id": "35f436e13a2c",
+      "title": "ぽこ あ ポケモン",
+      "date": "2026-12-09",
+      "dateText": "2026年12月9日",
+      "sortKey": "2026-12-09",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://www.pocoapokemon.jp/dlc/ja/2nd/",
+      "image": "https://www.pocoapokemon.jp/dlc/assets/og/ja/og.jpg?v2",
+      "maker": "",
+      "headline": "『ぽこ あ ポケモン』に「マホぽよ」登場！ エキスパンションパス第2弾「どきどきデコレーション」特別映像公開、12月9日に配信へ",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612023c"
+    },
+    {
       "id": "bdd26cfd55f7",
       "title": "Sugar Lies",
       "date": "2026-12-10",
@@ -267,23 +282,6 @@
       "headline": "「コマンドス オリジンズ デラックスエディション」，Switch2向けに12月15日配信決定。Joy-Con 2のマウス操作や2人協力プレイに対応",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/059/G105909/20261117037/"
-    },
-    {
-      "id": "840e044dd556",
-      "title": "聖痕のアルテミスト",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/e7/76/83e776c9-105a-3746-f160-3a283048c7bf/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "ローグライトTD RPG『聖痕のアルテミスト』が12月15日配信決定！ 事前登録開始、鈴代紗弓・本多真梨子ら声優陣も発表",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/11/16/game/3168035.php"
     }
   ],
   "prereg": [
@@ -469,6 +467,16 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T15:30:49.206Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ぽこ あ ポケモン",
+      "url": "https://www.pocoapokemon.jp/dlc/ja/2nd/",
+      "image": "https://www.pocoapokemon.jp/dlc/assets/og/ja/og.jpg?v2",
+      "platforms": [],
+      "to": "2026年12月9日"
+    },
+    {
       "at": "2026-12-02T12:00:37.103Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -526,16 +534,6 @@
       ],
       "from": "2026年12月6日",
       "to": "2026年12月8日"
-    },
-    {
-      "at": "2026-12-02T04:30:40.019Z",
-      "type": "new",
-      "label": "新規",
-      "title": "MoonHack",
-      "url": "https://moonhack.net/",
-      "image": "https://moonhack.net/wp-content/themes/moonhack_fake/assets/images/ogp.jpg",
-      "platforms": [],
-      "to": "2027年夏"
     }
   ]
 }

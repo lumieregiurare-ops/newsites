@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T15:00:22.053Z",
+  "updatedAt": "2026-12-02T15:30:28.501Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1409,
+  "total": 1410,
   "regions": {
-    "jp": 1055,
+    "jp": 1056,
     "global": 354
   },
   "categories": [
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 138
+      "count": 139
     }
   ],
   "platforms": [
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
-    "電ファミニコゲーマー",
     "Inside",
     "AppBank",
     "App Store",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "09eb0e877d9c",
+      "url": "https://www.pocoapokemon.jp/dlc/ja/2nd/",
+      "host": "pocoapokemon.jp",
+      "region": "jp",
+      "title": "ぽこ あ ポケモン",
+      "headline": "『ぽこ あ ポケモン』に「マホぽよ」登場！ エキスパンションパス第2弾「どきどきデコレーション」特別映像公開、12月9日に配信へ",
+      "description": "『ぽこ あ ポケモン エキスパンションパス』公式サイト。『ぽこ あ ポケモン』での街づくりやポケモンたちとのスローライフをより長く、深く楽しめます。第1弾「ブクブクうみぞこの街」は2026年8月配信予定！",
+      "publishedAt": "2026-12-02T14:03:36.000Z",
+      "addedAt": "2026-12-02T15:30:28.501Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612023c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.pocoapokemon.jp/dlc/assets/og/ja/og.jpg?v2"
+    },
     {
       "id": "0b3bdabfed0c",
       "url": "https://d2-megaten-l.sega.jp/",
