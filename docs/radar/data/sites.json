@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T11:30:18.360Z",
+  "updatedAt": "2026-12-02T12:00:19.115Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1405,
+  "total": 1407,
   "regions": {
-    "jp": 1051,
+    "jp": 1053,
     "global": 354
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 157
+      "count": 158
     },
     {
       "id": "anniversary",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 138
+      "count": 139
     }
   ],
   "platforms": [
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "4Gamer",
     "電ファミニコゲーマー",
-    "Game*Spark",
     "Inside",
     "AppBank",
     "App Store",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "fb166e5eeea9",
+      "url": "https://arcraiders.nexon.com/ja-JP/",
+      "host": "arcraiders.nexon.com",
+      "region": "jp",
+      "title": "ARC Raiders",
+      "headline": "『ARC Raiders』“PvE常設化”発表にプレイヤー間で議論巻き起こる―「友達と平和に遊びたい」「本作ならではの面白さが失われる」",
+      "description": "生き残るために奮闘する荒廃した未来地球で、致命的な機械軍団「アーク」とあなたを妨害する「レイダー」に対抗して生き残ってください。",
+      "publishedAt": "2026-12-02T12:00:03.000Z",
+      "addedAt": "2026-12-02T12:00:19.115Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175595.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://sht-vod.dn.nexoncdn.co.kr/arcraiders/static-assets/images/shared/arc-raiders-social.jpg"
+    },
     {
       "id": "051cb3e5d85c",
       "url": "https://chronicle.sega-net.com/",
@@ -24652,6 +24679,34 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "b4090537c7d3",
+      "url": "https://gbc-firstriff.com/",
+      "host": "gbc-firstriff.com",
+      "region": "jp",
+      "title": "ガールズバンドクライ First Riff",
+      "headline": "「ガールズバンドクライ First Riff」で事前登録の受付がスタート。描き下ろしのキービジュアルやPV第1弾も公開に",
+      "description": "「ガールズバンドクライ」オリジナルゲーム『ガールズバンドクライ First Riff（ガルリフ）』公式サイト",
+      "publishedAt": "2026-11-02T00:00:00.000Z",
+      "addedAt": "2026-12-02T12:00:19.115Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/834/G083422/20261102040/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/ogp-v6.jpg"
     },
     {
       "id": "ff99257c3914",

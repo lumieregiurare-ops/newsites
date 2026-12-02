@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:30:30.110Z",
+  "updatedAt": "2026-12-02T12:00:37.103Z",
   "platforms": [
     {
       "id": "switch",
@@ -467,6 +467,30 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T12:00:37.103Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ガールズバンドクライ First Riff",
+      "url": "https://gbc-firstriff.com/",
+      "image": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/ogp-v6.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-02T12:00:37.103Z",
+      "type": "new",
+      "label": "新規",
+      "title": "コメンテーター",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000122523",
+      "image": "https://img-eshop.cdn.nintendo.net/i/2ea677c24aecc12f40baf875a3c231c7068f704eb9905b28957a9bcf11992188.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月10日"
+    },
+    {
       "at": "2026-12-02T11:30:30.110Z",
       "type": "new",
       "label": "新規",
@@ -512,28 +536,6 @@
       ],
       "from": "2026年12月6日",
       "to": "2026年12月8日"
-    },
-    {
-      "at": "2026-12-02T04:30:40.019Z",
-      "type": "new",
-      "label": "新規",
-      "title": "MoonHack",
-      "url": "https://moonhack.net/",
-      "image": "https://moonhack.net/wp-content/themes/moonhack_fake/assets/images/ogp.jpg",
-      "platforms": [],
-      "to": "2027年夏"
-    },
-    {
-      "at": "2026-12-02T03:30:36.989Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "コールサイン - KEDR",
-      "url": "https://apps.apple.com/jp/app/id6804906573",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2026年12月8日"
     }
   ]
 }
