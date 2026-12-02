@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T00:00:19.972Z",
+  "updatedAt": "2026-12-02T00:30:18.016Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1384,
+  "total": 1385,
   "regions": {
-    "jp": 1032,
+    "jp": 1033,
     "global": 352
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 449
     },
     {
       "id": "indie",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Game*Spark",
     "App Store",
     "4Gamer",
     "Inside",
     "AppBank",
-    "電ファミニコゲーマー",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "f629ae7f7872",
+      "url": "https://www.taito.co.jp/estpolis",
+      "host": "taito.co.jp",
+      "region": "jp",
+      "title": "エストポリス伝記 I＆II",
+      "headline": "『エストポリス伝記 I＆II』の発売日が2027年4月22日に決定。どこでもセーブとロードができるほか、経験値4倍や敵とのエンカウント率を半分にする機能などが追加",
+      "description": "心を揺さぶる2つのRPGが復活「エストポリス伝記 I&II」2027年発売！",
+      "publishedAt": "2026-12-02T00:20:43.000Z",
+      "addedAt": "2026-12-02T00:30:18.016Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261202g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.taito.co.jp/Content/images/estpolis/banner_1200675_estpolis202611.jpg"
+    },
     {
       "id": "ea99a87aec81",
       "url": "https://gaming.tobii.com/product/tobii-tracker-6/",
