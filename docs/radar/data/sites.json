@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T10:30:29.004Z",
+  "updatedAt": "2026-12-02T11:00:21.393Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1400,
+  "total": 1401,
   "regions": {
-    "jp": 1047,
+    "jp": 1048,
     "global": 353
   },
   "categories": [
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 199
+      "count": 200
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 267
+      "count": 268
     },
     {
       "id": "release",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
-    "4Gamer",
     "AppBank",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "7c124c5de88a",
+      "url": "https://p3re.jp/",
+      "host": "p3re.jp",
+      "region": "jp",
+      "title": "12月PICK UPセール",
+      "headline": "アトラス， 「12月PICK UPセール」を開催中。「ペルソナ」シリーズなどが対象に",
+      "description": "オリジナルの王道JRPG感はそのままに、より美しく、より遊びやすく。最新機種でより鮮明に、”あの感動”が蘇る！",
+      "publishedAt": "2026-12-02T10:38:49.000Z",
+      "addedAt": "2026-12-02T11:00:21.393Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/716/G071645/20261202043/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p3re.jp/resources/img/ogp.png"
+    },
     {
       "id": "f57057fd033f",
       "url": "https://lineageclassic.ncsoft.jp/ja-jp/2610_teasing",
