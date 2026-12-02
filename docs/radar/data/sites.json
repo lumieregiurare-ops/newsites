@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T16:00:19.688Z",
+  "updatedAt": "2026-12-02T16:43:14.022Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1410,
+  "total": 1411,
   "regions": {
     "jp": 1056,
-    "global": 354
+    "global": 355
   },
   "categories": [
     {
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 146
+      "count": 147
     },
     {
       "id": "media",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 141
+      "count": 142
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
+    "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
     "AppBank",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "023ef03e2611",
+      "url": "https://divinevisitation.sbs/",
+      "host": "divinevisitation.sbs",
+      "region": "global",
+      "title": "Cleave and Polish",
+      "headline": "原石を光に透かし，削って磨いて宝石に。工程を細かく再現した宝石加工シミュレーション「Cleave and Polish」，Steamストアページを公開",
+      "description": "DivineVisitation is a small independent studio in Ontario, Canada, making cozy strategy games. Habitat: The Endless Ter…",
+      "publishedAt": "2026-12-02T16:30:35.000Z",
+      "addedAt": "2026-12-02T16:43:14.022Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/063/G106330/20261203002/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://divinevisitation.sbs/img/habitat-rainbow-spring.jpg"
+    },
     {
       "id": "09eb0e877d9c",
       "url": "https://www.pocoapokemon.jp/dlc/ja/2nd/",
