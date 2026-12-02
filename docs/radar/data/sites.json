@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:00:19.115Z",
+  "updatedAt": "2026-12-02T12:30:20.321Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 202
+      "count": 203
     },
     {
       "id": "event",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 474
+      "count": 475
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 138
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 630
+      "count": 631
     },
     {
       "id": "browser",
@@ -236,6 +236,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612022j"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175597.html"
         }
       ],
       "tags": [
@@ -8552,7 +8556,7 @@
       "region": "jp",
       "title": "ポケモン",
       "headline": "『ポケモン』モンスターボール型のイヤホンケースが可愛い！ ピクセルアートで描かれたテックアクセサリーコレクションが発表",
-      "description": "Pokémon",
+      "description": "ポケモン30周年を記念して、大人気コレクションがカムバック。<br> ポケモンたちをピクセルアートで表現したスマホケースやチャーム、コレクターズアイテムが大集合。<br> 冒険は、どこまでも続く！",
       "publishedAt": "2026-11-24T10:10:03.000Z",
       "addedAt": "2026-11-24T10:30:22.518Z",
       "source": "Inside",
@@ -8566,9 +8570,12 @@
         "ゲーム"
       ],
       "categories": [
-        "official"
+        "anniversary",
+        "goods"
       ],
-      "platforms": [],
+      "platforms": [
+        "mobile"
+      ],
       "points": null,
       "image": "https://cdn-stamplib.casetify.com/cms/image/a39c84ceae456a2777374594c28990a4.png"
     },
@@ -34852,10 +34859,12 @@
         "事前登録",
         "iOS",
         "Android",
-        "スマホ"
+        "スマホ",
+        "特設サイト"
       ],
       "categories": [
-        "prereg"
+        "prereg",
+        "campaign"
       ],
       "platforms": [
         "pc",
