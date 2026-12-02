@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T17:21:18.852Z",
+  "updatedAt": "2026-12-02T18:07:15.278Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1411,
+  "total": 1439,
   "regions": {
-    "jp": 1056,
-    "global": 355
+    "jp": 1068,
+    "global": 371
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 460
+      "count": 461
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 147
+      "count": 149
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 475
+      "count": 503
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 632
+      "count": 660
     },
     {
       "id": "browser",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 11
+      "count": 12
     },
     {
       "id": "vr",
@@ -121,16 +121,181 @@
     }
   ],
   "sources": [
+    "App Store",
     "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
     "AppBank",
-    "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "7576f5544e12",
+      "url": "https://aethermender.com/ja/",
+      "host": "aethermender.com",
+      "region": "jp",
+      "title": "Aethermender カフェと農業の物語",
+      "headline": "Sefa Kerem Kocakoglu / シミュレーション・アドベンチャー · App Store 新着",
+      "description": "空を守るために、人々は鉄の雲をつくった。ある日その雲は壊れ、雪だけを降らせ続けた。雪は一度も止まなかった。人々は地下へ移り住み、やがて空を忘れた。ただひとり、雲の修理士だけは忘れず、弟子に最後の手紙を残した。上へ掘り進み、鉄の雲を直し、雨…",
+      "publishedAt": "2026-12-02T18:07:20.566Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6827739662"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://aethermender.com/assets/img/og.jpg"
+    },
+    {
+      "id": "8ca712c075e0",
+      "url": "https://sagelarkstudios.com/",
+      "host": "sagelarkstudios.com",
+      "region": "global",
+      "title": "Constellations：一筆書きパズル",
+      "headline": "Sagelark Studios / パズル・エンターテインメント · App Store 新着",
+      "description": "Calm puzzles for sharp minds. Minimalist puzzle games for iOS and Android.",
+      "publishedAt": "2026-12-02T18:07:20.566Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6825856415"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://sagelarkstudios.com/img/og/og-default.png"
+    },
+    {
+      "id": "ab8670f8e69e",
+      "url": "https://www.zeptolab.com/",
+      "host": "zeptolab.com",
+      "region": "global",
+      "title": "Cut the Rope Remastered",
+      "headline": "ZeptoLab UK Limited / パズル・カジュアル · App Store 新着",
+      "description": "We are dedicated to the science of fun. We mix fun into every experience",
+      "publishedAt": "2026-12-02T18:07:20.566Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6790417429"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www-cms.zeptolab.com/uploads/social_zeptolabcom_4388b9fa05.jpg"
+    },
+    {
+      "id": "ef052505873b",
+      "url": "https://apps.apple.com/jp/app/id6828058687",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Good Night Teddy!",
+      "headline": "Shanghai Youwei Culture Media Co., Ltd. / ゲーム · App Store 新着",
+      "description": "Shanghai Youwei Culture Media Co., Ltd.の「Good Night Teddy!」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Good Nigh…",
+      "publishedAt": "2026-12-02T18:07:20.566Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6828058687"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/61/8c/dd618ce6-e03b-665e-6db2-1030f5a770e6/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "39e86cb3f8df",
+      "url": "https://hideandcheck.whypixel.com/",
+      "host": "hideandcheck.whypixel.com",
+      "region": "global",
+      "title": "Hide & Check",
+      "headline": "欣宇 王 / パズル・ボード · App Store 新着",
+      "description": "欣宇 王 / パズル・ボード · App Store 新着",
+      "publishedAt": "2026-12-02T18:07:20.566Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6820404295"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "ボード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "023ef03e2611",
       "url": "https://divinevisitation.sbs/",
@@ -426,6 +591,39 @@
       "image": "https://forever-entertainment.com/images/page_images/foto_main/1/slider-1-s.jpg"
     },
     {
+      "id": "c8027d48f723",
+      "url": "https://www.maxetom.com/",
+      "host": "maxetom.com",
+      "region": "global",
+      "title": "Max&Tom - Jeux éducatifs",
+      "headline": "Cecile FERAY / 教育・カジュアル · App Store 新着",
+      "description": "Plus de 400 jeux éducatifs pour les 4-8 ans : lecture, maths, langues. En ligne et à imprimer, gratuits, sans inscripti…",
+      "publishedAt": "2026-12-02T10:40:06.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6821288790"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "教育",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.maxetom.com/wp-content/uploads/2022/06/Facebook-share-maxetom.png"
+    },
+    {
       "id": "7c124c5de88a",
       "url": "https://p3re.jp/",
       "host": "p3re.jp",
@@ -568,6 +766,73 @@
       "image": "https://www.otomate.jp/aya-ari/img/ogp.jpg"
     },
     {
+      "id": "ee3b1612c515",
+      "url": "https://orbitpopgame.com/",
+      "host": "orbitpopgame.com",
+      "region": "global",
+      "title": "Orbit Pop: Ring Puzzle",
+      "headline": "Replient, LLC / パズル・カジュアル · App Store 新着",
+      "description": "Turn one ring, launch the marbles from the centre and pop three or more of a colour. A free puzzle game for iPhone and …",
+      "publishedAt": "2026-12-02T09:09:06.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6838427035"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://orbitpopgame.com/assets/app-icon-512.png"
+    },
+    {
+      "id": "b4a497c11e50",
+      "url": "https://apps.apple.com/jp/app/id6839763277",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Lumen Arcade",
+      "headline": "digital solutions Christian Tonke / アクション · App Store 新着",
+      "description": "digital solutions Christian Tonkeの「Lumen Arcade」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Lumen Arcade」に似たゲームを…",
+      "publishedAt": "2026-12-02T08:49:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6839763277"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile",
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/45/65/024565c6-0601-d684-18b3-0c25d3e2232c/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
       "id": "0325657a56ba",
       "url": "https://www.arcadearchives.com/",
       "host": "arcadearchives.com",
@@ -595,6 +860,664 @@
       ],
       "points": null,
       "image": "https://www.arcadearchives.com/wp/wp-content/themes/hamster-arcadearchives/common/img/ogp/arcade-archives-ogp-jp.png"
+    },
+    {
+      "id": "11301aac4e8b",
+      "url": "https://apps.apple.com/jp/app/id6836091481",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "韩life",
+      "headline": "天宇 杨 / 教育・シミュレーション · App Store 新着",
+      "description": "天宇 杨の「韩life」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「韩life」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836091481"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "教育",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/78/98/d2789817-e156-1bea-8bf9-59952ce1ee7b/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "2cce3b42682b",
+      "url": "https://apps.apple.com/jp/app/id6837295017",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Apollo's Quest",
+      "headline": "ThreadCode / ストラテジー・アドベンチャー · App Store 新着",
+      "description": "ThreadCodeの「Apollo",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837295017"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/44/93/db4493a9-d192-3e77-6f9e-8d25b272f8ab/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "666763801e03",
+      "url": "https://apps.apple.com/jp/app/id6829320036",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Appi Learn & Play",
+      "headline": "Sharon Porat / 単語・パズル · App Store 新着",
+      "description": "Sharon Poratの「Appi Learn & Play」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Appi Learn & Play」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6829320036"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "単語",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/08/ee/0e08eef5-6df5-33f1-afab-da3c584e5ef0/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "48a442aa19b9",
+      "url": "https://vnworldtrade.pro/",
+      "host": "vnworldtrade.pro",
+      "region": "global",
+      "title": "Archer Fever",
+      "headline": "VN World Trade Inc / エンターテインメント・カジュアル · App Store 新着",
+      "description": "VN World Trade Inc / エンターテインメント・カジュアル · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835744499"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "7158b2c2ec57",
+      "url": "https://arcshard.app/en/",
+      "host": "arcshard.app",
+      "region": "global",
+      "title": "Arcshard - Card Battle Game",
+      "headline": "Florian Charnace / カード・ストラテジー · App Store 新着",
+      "description": "Florian Charnace / カード・ストラテジー · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6826374505"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カード",
+        "ストラテジー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "3e7d44468875",
+      "url": "https://apps.apple.com/jp/app/id6828511663",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Arid Outpost: Sandstorm",
+      "headline": "Viktor Palchey / ストラテジー・カジュアル · App Store 新着",
+      "description": "Viktor Palcheyの「Arid Outpost: Sandstorm」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Arid Outpost: Sandstorm」に似たゲ…",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6828511663"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/14/7b/4d147be6-df95-0945-ca2c-d08d67e799d4/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "2756d3e8b685",
+      "url": "https://apps.apple.com/jp/app/id6839834099",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Astral Forge: Bastion",
+      "headline": "SpacePlant Corporation / ストラテジー・アクション · App Store 新着",
+      "description": "SpacePlant Corporationの「Astral Forge: Bastion」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Astral Forge: Bastion」…",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6839834099"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/d0/c8/bfd0c82e-14c2-9854-84ba-53340d4353ab/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "7b6f3b2c2a8c",
+      "url": "https://apps.apple.com/jp/app/id6761657299",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Astro Shredder",
+      "headline": "manolofdez / ミュージック・アクション · App Store 新着",
+      "description": "manolofdezの「Astro Shredder」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Astro Shredder」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6761657299"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ミュージック",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/9b/32/dd9b3277-6dfc-ebab-b5e3-201061aa943e/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "ed6554a764d1",
+      "url": "https://barykayd-game.netlify.app/",
+      "host": "barykayd-game.netlify.app",
+      "region": "global",
+      "title": "Barykayd: 壁・道・ブロック",
+      "headline": "AppUnik / ボード・ストラテジー · App Store 新着",
+      "description": "Barykayd is a wall strategy game: race your pawn across the grid and block your rival with walls. Play vs AI, on one de…",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6831145085"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード",
+        "ストラテジー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "f14d6172a917",
+      "url": "https://quietmill.app/apps/belote-coinche/fr/",
+      "host": "quietmill.app",
+      "region": "global",
+      "title": "Belote-Coinche : Donne du Jour",
+      "headline": "Quietmill Ltd / ストラテジー・カード · App Store 新着",
+      "description": "Quietmill Ltd / ストラテジー・カード · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836265596"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "カード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "1d4303974c2b",
+      "url": "https://biedtrainer.nl/",
+      "host": "biedtrainer.nl",
+      "region": "global",
+      "title": "Biedtrainer",
+      "headline": "Dafydd Williams / 教育・カード · App Store 新着",
+      "description": "Biedtrainer maakt bridge makkelijker om te leren, te spelen en samen beter te worden. Gratis voor iedere speler.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6834363268"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "教育",
+        "カード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "62cb737a5780",
+      "url": "https://apps.apple.com/jp/app/id6834446969",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Blizumo",
+      "headline": "Magnus Endre Neverdal / パズル · App Store 新着",
+      "description": "Magnus Endre Neverdalの「Blizumo」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Blizumo」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6834446969"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/a4/55/05a45572-6da7-1ebf-7ef6-3a18eb9a0257/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "f83ec25aa423",
+      "url": "https://apps.apple.com/jp/app/id6824544188",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "BLOCK MOSA",
+      "headline": "VERTALIX S.A.S / ボード・パズル · App Store 新着",
+      "description": "VERTALIX S.A.Sの「BLOCK MOSA」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「BLOCK MOSA」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6824544188"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/ac/19/88ac19e4-08bb-1347-c1ea-2d5ad0712ff0/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "f4e8d357635d",
+      "url": "https://obloop.app/",
+      "host": "obloop.app",
+      "region": "global",
+      "title": "BLOOP – O Jogo Impossível",
+      "headline": "Lurea / カジュアル・アクション · App Store 新着",
+      "description": "Teste seus reflexos. Será que você está no 1%?",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6824551274"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://obloop.app/video/poster.jpg"
+    },
+    {
+      "id": "810309f34a5a",
+      "url": "https://catbyte-apps.com/",
+      "host": "catbyte-apps.com",
+      "region": "global",
+      "title": "Bolt Out: Screw Match",
+      "headline": "TesterMAX / パズル · App Store 新着",
+      "description": "TesterMAX / パズル · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6830115738"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "0c008685093a",
+      "url": "https://botukir.com/",
+      "host": "botukir.com",
+      "region": "global",
+      "title": "Botu Kandır",
+      "headline": "Mehmet Sirac Gul / パズル・単語 · App Store 新着",
+      "description": "Mehmet Sirac Gul / パズル・単語 · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840588192"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "単語"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "6ba37a3e2a9c",
+      "url": "https://boxcarkits.com/",
+      "host": "boxcarkits.com",
+      "region": "global",
+      "title": "Boxcar Balance",
+      "headline": "JOSHUA D MCDOUGAL / カジュアル・パズル · App Store 新着",
+      "description": "Funny graphic tees, hoodies and custom name apparel. Free shipping on US orders.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6832984797"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://boxcarkits.com/og.png"
+    },
+    {
+      "id": "098de58ce88d",
+      "url": "https://www.theboxingmanagergame.com/",
+      "host": "theboxingmanagergame.com",
+      "region": "global",
+      "title": "Boxing Manager 26",
+      "headline": "Sport and Financial Limited / シミュレーション・スポーツ · App Store 新着",
+      "description": "Boxing Manager video games for iPhone, iPad and Android.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6820612057"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://static1.squarespace.com/static/61c323c72fb0aa7b066b1736/t/6ab4f8c187d43d747eea5b83/1790245057577/logo.png?format=1500w"
+    },
+    {
+      "id": "03182c1c4cdc",
+      "url": "https://www.storystl.com/",
+      "host": "storystl.com",
+      "region": "global",
+      "title": "BracketBall College Basketball",
+      "headline": "Story STL LLC / シミュレーション・スポーツ · App Store 新着",
+      "description": "Since 2019, Story has been experts at brand storytelling — creating immersive brand worlds and pinpoint strategies that…",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6829045997"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "77008b0ab78b",
+      "url": "https://apps.apple.com/jp/app/id6752123952",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Brain Gym: Train Your Mind",
+      "headline": "Abdalazeez Alsallal / パズル・エンターテインメント · App Store 新着",
+      "description": "Abdalazeez Alsallalの「Brain Gym: Train Your Mind」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Brain Gym: Train You…",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-02T18:07:15.278Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6752123952"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/02/61/e302611b-2eb6-3339-3257-1a4afd48de89/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e683e89f7efe",
@@ -12970,7 +13893,7 @@
         "arcade"
       ],
       "points": null,
-      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261202"
+      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261203"
     },
     {
       "id": "fd5fc58dcc35",
