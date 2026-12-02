@@ -4000,7 +4000,7 @@
       }
     },
     "太鼓の達人": {
-      "at": "2026-11-29T02:30:42.697Z",
+      "at": "2026-12-02T03:00:49.098Z",
       "entry": {
         "trackId": "1463360242",
         "title": "太鼓の達人 Pop Tap Beat",
@@ -12953,9 +12953,9 @@
     },
     "星のカービィワールドビヨンド": {
       "title": "星のカービィ ワールドビヨンド",
-      "dateText": "2027",
-      "date": null,
-      "sortKey": "2027-13-00",
+      "dateText": "2027年3月4日",
+      "date": "2027-03-04",
+      "sortKey": "2027-03-04",
       "prereg": false,
       "firstSeen": "2026-09-16T23:59:08.413Z"
     },
@@ -93644,18 +93644,6 @@
       "at": "2026-11-04T16:00:48.430Z",
       "type": "new",
       "label": "新規",
-      "title": "The Day I Became A Bird OST & Artbook",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000081551",
-      "image": "https://img-eshop.cdn.nintendo.net/i/e2db73f3d367651fdfb9821d67bd25adf4ba41194dfc1ffafcc439fb5faf13b2.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月5日"
-    },
-    {
-      "at": "2026-11-04T16:00:48.430Z",
-      "type": "new",
-      "label": "新規",
       "title": "ローリングガンナー+オーバーパワー",
       "url": "https://store-jp.nintendo.com/item/software/D70010000128286",
       "image": "https://img-eshop.cdn.nintendo.net/i/a9a492ae76cabc8893877d2c3e212cb7f96f1f9b86207bc36c8acedabebd2012.jpg",
@@ -98431,6 +98419,19 @@
         "switch2"
       ],
       "to": "2026年12月9日"
+    },
+    {
+      "at": "2026-12-02T03:00:48.756Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "星のカービィ ワールドビヨンド",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000135064",
+      "image": "https://img-eshop.cdn.nintendo.net/i/3c99048380e6145204fe3ecb54f61c0b4a01f395efd7ab6ce81f85aed005da80.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "from": "2027",
+      "to": "2027年3月4日"
     }
   ],
   "initialized": true,
