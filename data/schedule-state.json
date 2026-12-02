@@ -93658,9 +93658,9 @@
     },
     "コールサイン-kedr": {
       "title": "コールサイン - KEDR",
-      "dateText": "2026年12月6日",
-      "date": "2026-12-06",
-      "sortKey": "2026-12-06",
+      "dateText": "2026年12月8日",
+      "date": "2026-12-08",
+      "sortKey": "2026-12-08",
       "prereg": true,
       "firstSeen": "2026-12-02T03:30:36.989Z"
     },
@@ -93687,21 +93687,17 @@
       "sortKey": "2027-07-33",
       "prereg": false,
       "firstSeen": "2026-12-02T04:30:40.019Z"
+    },
+    "remache": {
+      "title": "REMACHE",
+      "dateText": "2026年12月3日",
+      "date": "2026-12-03",
+      "sortKey": "2026-12-03",
+      "prereg": false,
+      "firstSeen": "2026-12-02T05:00:34.753Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-04T16:00:48.430Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Marble Saga - The Curse of the Sun Temple",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000139733",
-      "image": "https://img-eshop.cdn.nintendo.net/i/25d7885767ccd5190d7731794671133c95382f6127f85bb70b0a8417bb374e0a.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月12日"
-    },
     {
       "at": "2026-11-04T16:00:48.430Z",
       "type": "new",
@@ -98480,6 +98476,19 @@
       "image": "https://moonhack.net/wp-content/themes/moonhack_fake/assets/images/ogp.jpg",
       "platforms": [],
       "to": "2027年夏"
+    },
+    {
+      "at": "2026-12-02T05:00:34.753Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "コールサイン - KEDR",
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月6日",
+      "to": "2026年12月8日"
     }
   ],
   "initialized": true,

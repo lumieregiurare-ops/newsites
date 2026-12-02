@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:30:40.019Z",
+  "updatedAt": "2026-12-02T05:00:34.753Z",
   "platforms": [
     {
       "id": "switch",
@@ -135,25 +135,6 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "842caa232404",
-      "title": "コールサイン - KEDR",
-      "date": "2026-12-06",
-      "dateText": "2026年12月6日",
-      "sortKey": "2026-12-06",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6804906573",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/12/02/191943.html",
-      "announcedText": "2026年12月3日",
-      "dateSource": "appstore"
-    },
-    {
       "id": "034511f4a4ae",
       "title": "EverQuest Legends",
       "date": "2026-12-08",
@@ -167,6 +148,25 @@
       "headline": "EverQuestの現代版「EverQuest Legends」初の拡張パック「Rulers of Kunark」が12月8日にリリース決定",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/993/G099328/20261113018/"
+    },
+    {
+      "id": "842caa232404",
+      "title": "コールサイン - KEDR",
+      "date": "2026-12-08",
+      "dateText": "2026年12月8日",
+      "sortKey": "2026-12-08",
+      "priority": 0,
+      "platforms": [
+        "mobile"
+      ],
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "maker": "",
+      "headline": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
+      "source": "Inside",
+      "sourceUrl": "https://www.inside-games.jp/article/2026/12/02/191943.html",
+      "announcedText": "2026年12月3日",
+      "dateSource": "appstore"
     },
     {
       "id": "bdd26cfd55f7",
@@ -294,7 +294,7 @@
         "mobile"
       ],
       "startedAt": "2026-12-02T03:15:02.000Z",
-      "releaseText": "2026年12月6日",
+      "releaseText": "2026年12月8日",
       "releaseSource": "appstore",
       "count": "",
       "reward": "",
@@ -305,7 +305,7 @@
       "appStore": {
         "url": "https://apps.apple.com/jp/app/id6804906573",
         "preorder": true,
-        "releaseDate": "2026-12-06T08:00:00Z"
+        "releaseDate": "2026-12-08T08:00:00Z"
       },
       "trackId": "6804906573"
     },
@@ -467,6 +467,19 @@
   ],
   "changes": [
     {
+      "at": "2026-12-02T05:00:34.753Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "コールサイン - KEDR",
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月6日",
+      "to": "2026年12月8日"
+    },
+    {
       "at": "2026-12-02T04:30:40.019Z",
       "type": "new",
       "label": "新規",
@@ -486,7 +499,7 @@
       "platforms": [
         "mobile"
       ],
-      "to": "App Store 2026年12月6日"
+      "to": "App Store 2026年12月8日"
     },
     {
       "at": "2026-12-02T03:30:36.989Z",
@@ -524,16 +537,6 @@
         "switch2"
       ],
       "to": "2026年12月9日"
-    },
-    {
-      "at": "2026-12-01T13:30:44.919Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ファタモルガーナの館",
-      "url": "https://killuminate-official.com/",
-      "image": "https://killuminate-official.com/assets/og/ogp_jp.jpg",
-      "platforms": [],
-      "to": "2027年秋"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T04:30:23.495Z",
+  "updatedAt": "2026-12-02T05:00:20.962Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1391,
+  "total": 1390,
   "regions": {
     "jp": 1038,
-    "global": 353
+    "global": 352
   },
   "categories": [
     {
@@ -25,17 +25,17 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 114
+      "count": 115
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 198
+      "count": 197
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 262
+      "count": 263
     },
     {
       "id": "release",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 136
+      "count": 135
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 140
+      "count": 139
     },
     {
       "id": "mobile",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "Inside",
     "Game*Spark",
-    "電ファミニコゲーマー",
     "App Store",
     "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "564050a9d49b",
+      "url": "https://undertale10thconcert.com/",
+      "host": "undertale10thconcert.com",
+      "region": "jp",
+      "title": "UNDERTALE",
+      "headline": "『UNDERTALE』史上、最大級のオーケストラコンサートが両国国技館で開催決定！約100名規模の大編成オーケストラと映像演出で没入感のある音楽体験が楽しめる",
+      "description": "「MUSICエンジン 10th Anniversary UNDERTALE GRAND CONCERT at KOKUGIKAN」公式サイト。2027年4月23日（金）〜25日（日）両国国技館にて開催！！UNDERTALE史上、最大級の音…",
+      "publishedAt": "2026-12-02T04:51:10.000Z",
+      "addedAt": "2026-12-02T05:00:20.962Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261202t"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://undertale10thconcert.com/ogp2027_img.jpg"
+    },
     {
       "id": "31c9a815a80a",
       "url": "https://moonhack.net/",
@@ -42685,62 +42713,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/6d/84/f46d84f3-9831-d10b-cccd-7d1f8a9a4bae/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "05fce3fa83eb",
-      "url": "https://ryuhastudio.com/",
-      "host": "ryuhastudio.com",
-      "region": "global",
-      "title": "フリッキー",
-      "headline": "お母さんドラゴンが愛の力で大活躍。「フリッキー」や「ファンタジーゾーン」にインスパイアされたゲームボーイカラー向けの新作「Drakoko」のクラウドファンディング実施中",
-      "description": "お母さんドラゴンが愛の力で大活躍。「フリッキー」や「ファンタジーゾーン」にインスパイアされたゲームボーイカラー向けの新作「Drakoko」のクラウドファンディング実施中",
-      "publishedAt": "2026-10-03T04:51:46.000Z",
-      "addedAt": "2026-10-03T05:00:20.071Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/999/G999903/20261003006/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "0c701bf7987b",
-      "url": "https://www.kojimaproductions.jp/index.php/ja",
-      "host": "kojimaproductions.jp",
-      "region": "jp",
-      "title": "デス・ストランディング",
-      "headline": "『デス・ストランディング』SteamのDC版が「75%オフ」セール中。死んでも蘇る伝説の配達人が“赤ちゃん”とともに北米大陸を繋ぐ。名優マッツ・ミケルセンやノーマン・リーダスが主…",
-      "description": "『デス・ストランディング』SteamのDC版が「75%オフ」セール中。死んでも蘇る伝説の配達人が“赤ちゃん”とともに北米大陸を繋ぐ。名優マッツ・ミケルセンやノーマン・リーダスが主演のオープンワールド移動ゲーム",
-      "publishedAt": "2026-10-03T04:33:36.000Z",
-      "addedAt": "2026-10-03T05:00:20.071Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261003i"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "02d9eb216845",
