@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T01:30:16.164Z",
+  "updatedAt": "2026-12-02T02:00:17.018Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1387,
+  "total": 1388,
   "regions": {
-    "jp": 1034,
+    "jp": 1035,
     "global": 353
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 112
+      "count": 113
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 449
+      "count": 450
     },
     {
       "id": "indie",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
-    "Game*Spark",
     "App Store",
     "4Gamer",
     "AppBank",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b866e6a622ce",
+      "url": "https://paramount.jp/streetfighter-the-movie/",
+      "host": "paramount.jp",
+      "region": "jp",
+      "title": "ストリートファイター／ザ・ムービー",
+      "headline": "実写映画「ストリートファイター／ザ・ムービー」Amazonなどでデジタル配信開始！吹替版8分超の映像も公開。脚本に賛否もキャスティングと再現性は一見の価値アリ",
+      "description": "格ゲーの金字塔、「ストリートファイター」が世界最高峰の製作陣とキャストによってついに待望のハリウッド実写映画化！『ストリートファイター／ザ・ムービー』デジタル配信中",
+      "publishedAt": "2026-12-02T01:48:58.000Z",
+      "addedAt": "2026-12-02T02:00:17.018Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175561.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "eff1c5101761",
       "url": "https://time.com/",
@@ -1661,9 +1688,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
+        "anniversary",
         "release"
       ],
       "platforms": [
@@ -8229,7 +8258,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/5e/61/a05e61d4-3a61-7e26-b6cf-93c81c364867/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/61/31/1a613146-d0dd-fd39-1614-1ac0489eab98/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "7173b4a8f708",
@@ -26595,6 +26624,10 @@
         {
           "name": "App Store",
           "url": "https://apps.apple.com/jp/app/id6757841977"
+        },
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/02/game/3186016.php"
         }
       ],
       "tags": [
