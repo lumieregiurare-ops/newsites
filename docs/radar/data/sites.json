@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-02T05:30:23.354Z",
+  "updatedAt": "2026-12-02T06:00:16.506Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1390,
+  "total": 1394,
   "regions": {
-    "jp": 1038,
-    "global": 352
+    "jp": 1041,
+    "global": 353
   },
   "categories": [
     {
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 115
+      "count": 116
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 197
+      "count": 198
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 454
+      "count": 455
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 146
+      "count": 147
     },
     {
       "id": "media",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 474
+      "count": 475
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 135
+      "count": 136
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 629
+      "count": 630
     },
     {
       "id": "browser",
@@ -121,16 +121,132 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
+    "Game*Spark",
     "4Gamer",
     "Inside",
-    "Game*Spark",
+    "電ファミニコゲーマー",
     "App Store",
     "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b078fbda1b4c",
+      "url": "https://www.deepsilver.com/ja/games/metro2039",
+      "host": "deepsilver.com",
+      "region": "global",
+      "title": "天地創造",
+      "headline": "あの『天地創造』が32年ぶりに帰ってくる！『メトロ2039』も控えるPLAIONが語る、ゲームを届けることへの情熱【Game*Spark20周年】",
+      "description": "METRO 2039 is the next landmark FPS from acclaimed storytellers, 4A Games. Journey into the dark heart of post-apocalyp…",
+      "publishedAt": "2026-12-02T06:00:04.000Z",
+      "addedAt": "2026-12-02T06:00:16.506Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175573.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.deepsilver.com/media/ovhokrxn/metro2039-keyart.jpg"
+    },
+    {
+      "id": "d63f776ec661",
+      "url": "https://zeta.krafton.com/",
+      "host": "zeta.krafton.com",
+      "region": "jp",
+      "title": "Project ZETA",
+      "headline": "3人×4チームが同時に戦うアリーナTPS「Project ZETA」，第3回GCTのパッチノートを公開。テスト開始は12月3日20：00",
+      "description": "3人×4チームが同時に戦うアリーナTPS「Project ZETA」，第3回GCTのパッチノートを公開。テスト開始は12月3日20：00",
+      "publishedAt": "2026-12-02T05:59:22.000Z",
+      "addedAt": "2026-12-02T06:00:16.506Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/691/G069145/20261202022/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "212eb756a8fb",
+      "url": "https://galgun.com/SC/",
+      "host": "galgun.com",
+      "region": "jp",
+      "title": "ぎゃる☆がん",
+      "headline": "モテモテガンシューティング『ぎゃる☆がん』シリーズ3作品がひとつに！DLCも収録したお得なパッケージが発売決定",
+      "description": "モテモテガンシューティング『ぎゃる☆がん』シリーズ3作品がひとつに！DLCも収録したお得なパッケージが発売決定",
+      "publishedAt": "2026-12-02T05:40:02.000Z",
+      "addedAt": "2026-12-02T06:00:16.506Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/02/191951.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "e289f53a0560",
+      "url": "https://apps.apple.com/jp/app/id6737473225",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "まのさば",
+      "headline": "『まのさば』コラボ第2弾で剣を振るうヒロ参戦！PvEすごろく『アストラル☆パーティー』にエマも含めて12月8日より登場―ヒロエマの組みあわせがいい…",
+      "description": "Shanghai Feimo Technology Co.,LTDの「アストラルパーティー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「アストラルパーティー」に似たゲームを見ること…",
+      "publishedAt": "2026-12-02T05:35:02.000Z",
+      "addedAt": "2026-12-02T06:00:16.506Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175572.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "campaign",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/8d/04/a58d0421-0c4c-edd7-a754-7697a425523b/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "564050a9d49b",
       "url": "https://undertale10thconcert.com/",
