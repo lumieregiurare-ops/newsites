@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T00:30:18.016Z",
+  "updatedAt": "2026-12-02T01:00:17.745Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1385,
+  "total": 1386,
   "regions": {
-    "jp": 1033,
+    "jp": 1034,
     "global": 352
   },
   "categories": [
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 135
+      "count": 136
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 628
+      "count": 629
     },
     {
       "id": "browser",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "Inside",
     "電ファミニコゲーマー",
     "Game*Spark",
     "App Store",
     "4Gamer",
-    "Inside",
     "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "0e395f5b806b",
+      "url": "https://www.pokemontcgpocket.com/ja/",
+      "host": "pokemontcgpocket.com",
+      "region": "jp",
+      "title": "ポケポケ",
+      "headline": "『ポケポケ』最新情報が12月2日21時に公開！予告映像では「海」のような演出、みずタイプ主役の新パック追加か",
+      "description": "『Pokémon Trading Card Game Pocket（ポケポケ）』は、「ポケモンカード」を手軽にコレクションできるアプリ。拡張パックを毎日2パック無料で開封して、スマートフォンでポケモンカードを楽しもう！",
+      "publishedAt": "2026-12-02T00:45:03.000Z",
+      "addedAt": "2026-12-02T01:00:17.745Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/02/191933.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.pokemontcgpocket.com/assets/img/ja/ogp.png"
+    },
     {
       "id": "f629ae7f7872",
       "url": "https://www.taito.co.jp/estpolis",
