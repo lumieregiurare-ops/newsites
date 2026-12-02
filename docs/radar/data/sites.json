@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T03:00:28.038Z",
+  "updatedAt": "2026-12-02T03:30:19.864Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1388,
+  "total": 1390,
   "regions": {
-    "jp": 1035,
+    "jp": 1037,
     "global": 353
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 452
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 146
+      "count": 147
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 473
+      "count": 474
     },
     {
       "id": "official",
@@ -92,7 +92,7 @@
     {
       "id": "xbox",
       "label": "Xbox",
-      "count": 5
+      "count": 6
     },
     {
       "id": "pc",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 629
+      "count": 630
     },
     {
       "id": "browser",
@@ -121,16 +121,78 @@
     }
   ],
   "sources": [
+    "Inside",
+    "4Gamer",
     "Game*Spark",
     "電ファミニコゲーマー",
-    "Inside",
     "App Store",
-    "4Gamer",
     "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "7c4efc0b8f06",
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "コールサイン - KEDR",
+      "headline": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
+      "description": "GENMUGAME CO., LTD.の「コールサイン - KEDR」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「コールサイン - KEDR」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-02T03:15:02.000Z",
+      "addedAt": "2026-12-02T03:30:19.864Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/02/191943.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "02d2f29d841b",
+      "url": "https://enshrouded.com/ja-JP",
+      "host": "enshrouded.com",
+      "region": "jp",
+      "title": "Enshrouded〜霧の王国〜",
+      "headline": "「Enshrouded〜霧の王国〜」の2027年ロードマップ公開。XBOX Series X|S版は春に発売予定，クリエイティブモードやマウントを無料追加へ",
+      "description": "Keen Gamesの新しいサバイバルアクションRPGを今すぐプレイして、霧に包まれた謎めいた世界を探索しよう。",
+      "publishedAt": "2026-12-02T03:08:12.000Z",
+      "addedAt": "2026-12-02T03:30:19.864Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/712/G071291/20261202004/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "xbox"
+      ],
+      "points": null,
+      "image": "https://enshrouded.com/uploads/og_image_1200x628_994fd7a3b7.jpg"
+    },
     {
       "id": "b866e6a622ce",
       "url": "https://paramount.jp/streetfighter-the-movie/",
@@ -9262,6 +9324,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/999/G999905/20261120039/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/02/175565.html"
         }
       ],
       "tags": [
