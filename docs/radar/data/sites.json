@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T11:30:16.396Z",
+  "updatedAt": "2026-12-03T12:00:16.799Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1450,
+  "total": 1451,
   "regions": {
-    "jp": 1074,
+    "jp": 1075,
     "global": 376
   },
   "categories": [
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 276
+      "count": 277
     },
     {
       "id": "release",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "4Gamer",
+    "Game*Spark",
     "電ファミニコゲーマー",
     "AppBank",
     "App Store",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c87f93e124ac",
+      "url": "https://p.eagate.573.jp/game/popn/unilab/index.html",
+      "host": "p.eagate.573.jp",
+      "region": "jp",
+      "title": "ポップンSUKIキャラグランプリ",
+      "headline": "650種類以上のキャラクターから頂点が決まる。「ポップンSUKIキャラグランプリ」は12月20日のリアルイベントで結果発表。シリーズの新情報も",
+      "description": "コナミのBEMANIシリーズ「pop",
+      "publishedAt": "2026-12-03T11:43:30.000Z",
+      "addedAt": "2026-12-03T12:00:16.799Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/656/G065679/20261203047/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p.eagate.573.jp/game/popn/unilab/images/p/common/ogp.jpg"
+    },
     {
       "id": "b103a0b68f1a",
       "url": "https://darkswarm.com/one-more-round-for-the-swarm-darkswarmclosed-alpha-opens-on-tuesday-8-december",
