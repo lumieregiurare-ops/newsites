@@ -431,7 +431,7 @@
       "entry": null
     },
     "MIRESI 視えない未来": {
-      "at": "2026-09-14T07:38:19.027Z",
+      "at": "2026-12-03T05:30:35.921Z",
       "entry": null
     },
     "クロノ レストラン 追憶のレシピを求めて": {
@@ -3581,7 +3581,7 @@
       }
     },
     "僕のヒーローアカデミア ULTRA RUMBLE モバイル": {
-      "at": "2026-11-30T05:00:39.344Z",
+      "at": "2026-12-03T05:30:37.365Z",
       "entry": {
         "trackId": "6761741781",
         "title": "僕のヒーローアカデミア ULTRA RUMBLE モバイル",
@@ -3592,7 +3592,7 @@
           "アクション"
         ],
         "releaseDate": "2026-11-30T08:00:00Z",
-        "isPreorder": true,
+        "isPreorder": false,
         "storeUrl": "https://apps.apple.com/jp/app/id6761741781",
         "sellerUrl": "https://mhaur.bn-ent.net/mobile/jp/",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/35/f5/0c35f529-2220-0fb7-16ed-9fa4bfdf6cb3/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
@@ -7827,7 +7827,7 @@
     },
     "miresi：視えない未来": {
       "title": "MIRESI：視えない未来",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-09-14T07:37:27.850Z"
     },
     "alivingcornerdemo": {
@@ -95160,16 +95160,6 @@
   },
   "changeLog": [
     {
-      "at": "2026-11-05T07:30:31.639Z",
-      "type": "new",
-      "label": "新規",
-      "title": "DAMON and BABY:RISE OF THE ORACLE",
-      "url": "https://www.arcsystemworks.jp/damonandbaby/",
-      "image": "https://www.arcsystemworks.jp/damonandbaby/ogp_jp.png",
-      "platforms": [],
-      "to": "2027年2月18日"
-    },
-    {
       "at": "2026-11-05T16:00:32.066Z",
       "type": "new",
       "label": "新規",
@@ -99951,6 +99941,18 @@
       ],
       "from": "2026年12月8日",
       "to": "2026年12月3日"
+    },
+    {
+      "at": "2026-12-03T05:30:35.680Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "MIRESI：視えない未来",
+      "url": "https://miresi.onstove.com/ja/home",
+      "image": "https://static-pubcomm.onstove.com/live/template/STOVE_MIRESI/common/img_og_ja.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,

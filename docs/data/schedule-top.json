@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:00:36.160Z",
+  "updatedAt": "2026-12-03T05:30:35.680Z",
   "platforms": [
     {
       "id": "switch",
@@ -278,6 +278,26 @@
   ],
   "prereg": [
     {
+      "id": "d23d229201f3",
+      "title": "MIRESI：視えない未来",
+      "url": "https://miresi.onstove.com/ja/home",
+      "image": "https://static-pubcomm.onstove.com/live/template/STOVE_MIRESI/common/img_og_ja.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-03T05:00:00.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "ターンの巻き戻しや時間停止を駆使して戦うRPG「MIRESI：視えない未来」，第1回クローズドβテストの参加者募集を開始",
+      "description": "今すぐ事前登録して、MIRESIの最新情報をいち早く受け取りましょう。",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/939/G093947/20261203012/",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
       "id": "7c4efc0b8f06",
       "title": "コールサイン - KEDR",
       "url": "https://apps.apple.com/jp/app/id6804906573",
@@ -430,34 +450,21 @@
       "sourceUrl": "https://www.4gamer.net/games/014/G101490/20261120049/",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "f2c4c7cb70f1",
-      "title": "雨のちハレ女",
-      "url": "https://www.hare-onna.jp/",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/1b/fa/431bfa4f-0da5-72c0-507e-b6b35ff8abc0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-20T11:48:01.000Z",
-      "releaseText": "2026年12月17日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "スマホアプリ「雨のちハレ女」，メインキャラクターの情報が公開に。二次創作・配信ガイドラインも発表",
-      "description": "スマホアプリ「雨のちハレ女」，メインキャラクターの情報が公開に。二次創作・配信ガイドラインも発表",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/042/G104241/20261120041/",
-      "appleId": "6760698900",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6760698900",
-        "preorder": true,
-        "releaseDate": "2026-12-17T08:00:00Z"
-      },
-      "trackId": "6760698900"
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-03T05:30:35.680Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "MIRESI：視えない未来",
+      "url": "https://miresi.onstove.com/ja/home",
+      "image": "https://static-pubcomm.onstove.com/live/template/STOVE_MIRESI/common/img_og_ja.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
     {
       "at": "2026-12-03T04:30:39.926Z",
       "type": "moved_up",
@@ -515,18 +522,6 @@
       "title": "こんな美人が彼女だったら… 妄想デートコーデパズル",
       "url": "https://store-jp.nintendo.com/item/software/D70010000140633",
       "image": "https://img-eshop.cdn.nintendo.net/i/88b78452cb502a3c7587eda74b5571c989a0c27ab3d1366ae2e8a85589152782.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年12月10日"
-    },
-    {
-      "at": "2026-12-02T16:43:32.121Z",
-      "type": "new",
-      "label": "新規",
-      "title": "OK JELLY",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000144927",
-      "image": "https://img-eshop.cdn.nintendo.net/i/632f8c7ab737957580cd0172fa0e59f699a7ad1679e8a3cba10d2d27e9083736.jpg",
       "platforms": [
         "switch"
       ],
