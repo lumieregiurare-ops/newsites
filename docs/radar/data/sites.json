@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:30:20.652Z",
+  "updatedAt": "2026-12-03T23:00:27.050Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1460,
   "regions": {
-    "jp": 1081,
-    "global": 379
+    "jp": 1082,
+    "global": 378
   },
   "categories": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 277
+      "count": 276
     },
     {
       "id": "release",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 63
+      "count": 62
     },
     {
       "id": "goods",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 142
+      "count": 143
     }
   ],
   "platforms": [
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "AppBank",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c052233c912a",
+      "url": "https://overwatch.blizzard.com/ja-jp/",
+      "host": "overwatch.blizzard.com",
+      "region": "jp",
+      "title": "オーバーウォッチ",
+      "headline": "『オーバーウォッチ』新ヒーロー・ハドソンのトレーラーが公開。スモークで目をくらませ、伸びる左手で壁をつかんで移動、シールドを張ってスライディングで迫る",
+      "description": "「オーバーウォッチ」は基本プレイ無料のチーム制アクションゲームです。近未来を舞台とした本作では、5対5の白熱した戦いを楽しめます。自由自在に時空を行き来するトレーサーに、ビートで仲間の士気を上げるDJのルシオなど、登場するヒーローは30人…",
+      "publishedAt": "2026-12-03T22:46:41.000Z",
+      "addedAt": "2026-12-03T23:00:27.050Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204o"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt45586c965db08717/6823abc24dee72d806fff5e2/OpenGraph.jpg"
+    },
     {
       "id": "834f261f0b68",
       "url": "https://fate-extra-record.typemoon.com/",
@@ -44923,34 +44950,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/61/70/276170a9-4aaf-ba93-c2cc-c0c7ddf7bbfb/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "2116d67b2d1c",
-      "url": "https://www.bitemegames.com/",
-      "host": "bitemegames.com",
-      "region": "global",
-      "title": "MMO98",
-      "headline": "MMOを運営する「MMO98」と，XP風UIの新作「Silicon Architect」。BiteMe Gamesが出展する2タイトルを紹介［OIGS2026］",
-      "description": "We create fun and engaging games while sharing educational content for game developers.",
-      "publishedAt": "2026-10-04T22:30:00.000Z",
-      "addedAt": "2026-10-04T23:00:16.743Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/047/G104758/20261004004/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "a3ed7e1e194d",
