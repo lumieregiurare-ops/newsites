@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T01:00:26.079Z",
+  "updatedAt": "2026-12-03T01:30:19.535Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1438,
+  "total": 1439,
   "regions": {
-    "jp": 1066,
+    "jp": 1067,
     "global": 372
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "App Store",
     "4Gamer",
-    "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
     "AppBank",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "22e8a5309110",
+      "url": "https://www.tv-asahi.co.jp/ex-aid/",
+      "host": "tv-asahi.co.jp",
+      "region": "jp",
+      "title": "仮面ライダーエグゼイド",
+      "headline": "『仮面ライダーエグゼイド』髪がふさふさに。放送10周年を機に名称不明の新ビジュアル&新ベルト解禁、10年でレベルアップ（進化）した高解像度ゲームをイメージ",
+      "description": "テレビ朝日「仮面ライダーエグゼイド」番組公式サイト",
+      "publishedAt": "2026-12-03T01:00:37.000Z",
+      "addedAt": "2026-12-03T01:30:19.535Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612032x"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.tv-asahi.co.jp/ex-aid/OG.jpg"
+    },
     {
       "id": "7576f5544e12",
       "url": "https://aethermender.com/ja/",
