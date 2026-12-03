@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-03T20:30:20.137Z",
+  "updatedAt": "2026-12-03T21:00:18.771Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1458,
+  "total": 1459,
   "regions": {
     "jp": 1080,
-    "global": 378
+    "global": 379
   },
   "categories": [
     {
@@ -55,12 +55,12 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 151
+      "count": 152
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 62
+      "count": 63
     },
     {
       "id": "goods",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
-    "電ファミニコゲーマー",
     "Game*Spark",
     "App Store",
     "Inside",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "6263ab88ab3d",
+      "url": "https://www.methodical.com/",
+      "host": "methodical.com",
+      "region": "global",
+      "title": "Halo",
+      "headline": "アクティビジョン、『Halo』次回作を「Methodical Games」が開発すると発表。シリーズに特化した専属スタジオとして迎え入れる",
+      "description": "Welcome to Methodical Games, a game development studio built by developers, for developers. If you’re passionate about …",
+      "publishedAt": "2026-12-03T20:51:38.000Z",
+      "addedAt": "2026-12-03T21:00:18.771Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company",
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.prod.website-files.com/66841c9ed18971242a1d6d85/66f32a5d9ba9af8456a89549_og-image.gif"
+    },
     {
       "id": "ed7c1af3f23f",
       "url": "https://www.arcsystemworks.jp/guiltygear/",
