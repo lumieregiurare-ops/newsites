@@ -2710,7 +2710,7 @@
       "entry": null
     },
     "マスエフェクト": {
-      "at": "2026-11-19T04:30:38.878Z",
+      "at": "2026-12-03T04:30:40.208Z",
       "entry": null
     },
     "ゆるキャン△ つなげるみんなのオールインワン!! ちるタイム": {
@@ -93674,9 +93674,9 @@
     },
     "コールサイン-kedr": {
       "title": "コールサイン - KEDR",
-      "dateText": "2026年12月8日",
-      "date": "2026-12-08",
-      "sortKey": "2026-12-08",
+      "dateText": "2026年12月3日",
+      "date": "2026-12-03",
+      "sortKey": "2026-12-03",
       "prereg": true,
       "firstSeen": "2026-12-02T03:30:36.989Z"
     },
@@ -95132,21 +95132,17 @@
       "sortKey": "2026-12-03",
       "prereg": false,
       "firstSeen": "2026-12-03T04:00:32.467Z"
+    },
+    "deadpolydesert": {
+      "title": "DeadPoly Desert",
+      "dateText": "2026年12月3日",
+      "date": "2026-12-03",
+      "sortKey": "2026-12-03",
+      "prereg": false,
+      "firstSeen": "2026-12-03T04:30:39.926Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-05T07:00:31.967Z",
-      "type": "new",
-      "label": "新規",
-      "title": "追加コンテンツ第2弾「どきどきデコレーション」",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000072883",
-      "image": "https://img-eshop.cdn.nintendo.net/i/df17a3b96f74418b8a4874496dd5ea8048dc28ebd4320386e20d29514d92a93c.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年12月9日"
-    },
     {
       "at": "2026-11-05T07:30:31.639Z",
       "type": "new",
@@ -99926,6 +99922,19 @@
       ],
       "from": "2026年10月14日",
       "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-03T04:30:39.926Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "コールサイン - KEDR",
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月8日",
+      "to": "2026年12月3日"
     }
   ],
   "initialized": true,

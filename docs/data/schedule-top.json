@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:00:32.467Z",
+  "updatedAt": "2026-12-03T04:30:39.926Z",
   "platforms": [
     {
       "id": "switch",
@@ -53,6 +53,23 @@
       "headline": "オンラインサッカーゲーム「FreeStyle Football 2」，12月3日に発売決定。プレオーダーもスタート",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/988/G098878/20261015025/"
+    },
+    {
+      "id": "842caa232404",
+      "title": "コールサイン - KEDR",
+      "date": "2026-12-03",
+      "dateText": "2026年12月3日",
+      "sortKey": "2026-12-03",
+      "priority": 0,
+      "platforms": [
+        "mobile"
+      ],
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "maker": "",
+      "headline": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
+      "source": "Inside",
+      "sourceUrl": "https://www.inside-games.jp/article/2026/12/02/191943.html"
     },
     {
       "id": "0aa340289090",
@@ -144,25 +161,6 @@
       "headline": "EverQuestの現代版「EverQuest Legends」初の拡張パック「Rulers of Kunark」が12月8日にリリース決定",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/993/G099328/20261113018/"
-    },
-    {
-      "id": "842caa232404",
-      "title": "コールサイン - KEDR",
-      "date": "2026-12-08",
-      "dateText": "2026年12月8日",
-      "sortKey": "2026-12-08",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6804906573",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/12/02/191943.html",
-      "announcedText": "2026年12月3日",
-      "dateSource": "appstore"
     },
     {
       "id": "35f436e13a2c",
@@ -288,7 +286,7 @@
         "mobile"
       ],
       "startedAt": "2026-12-02T03:15:02.000Z",
-      "releaseText": "2026年12月8日",
+      "releaseText": "2026年12月3日",
       "releaseSource": "appstore",
       "count": "",
       "reward": "",
@@ -299,7 +297,7 @@
       "appStore": {
         "url": "https://apps.apple.com/jp/app/id6804906573",
         "preorder": true,
-        "releaseDate": "2026-12-08T08:00:00Z"
+        "releaseDate": "2026-12-03T08:00:00Z"
       },
       "trackId": "6804906573"
     },
@@ -442,8 +440,8 @@
         "mobile"
       ],
       "startedAt": "2026-11-20T11:48:01.000Z",
-      "releaseText": "",
-      "releaseSource": "",
+      "releaseText": "2026年12月17日",
+      "releaseSource": "appstore",
       "count": "",
       "reward": "",
       "headline": "スマホアプリ「雨のちハレ女」，メインキャラクターの情報が公開に。二次創作・配信ガイドラインも発表",
@@ -454,12 +452,25 @@
       "appStore": {
         "url": "https://apps.apple.com/jp/app/id6760698900",
         "preorder": true,
-        "releaseDate": "2026-12-31T08:00:00Z"
+        "releaseDate": "2026-12-17T08:00:00Z"
       },
       "trackId": "6760698900"
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-03T04:30:39.926Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "コールサイン - KEDR",
+      "url": "https://apps.apple.com/jp/app/id6804906573",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/ce/75/3ace752e-61b3-ed14-f53d-b5ffe3ed18d9/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月8日",
+      "to": "2026年12月3日"
+    },
     {
       "at": "2026-12-02T16:43:32.121Z",
       "type": "delayed",
@@ -516,18 +527,6 @@
       "title": "OK JELLY",
       "url": "https://store-jp.nintendo.com/item/software/D70010000144927",
       "image": "https://img-eshop.cdn.nintendo.net/i/632f8c7ab737957580cd0172fa0e59f699a7ad1679e8a3cba10d2d27e9083736.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年12月10日"
-    },
-    {
-      "at": "2026-12-02T16:43:32.121Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Math Pals – Number Circus",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000116937",
-      "image": "https://img-eshop.cdn.nintendo.net/i/18678aa4de627a7ffd997ed8f5994da203a5e3034b49469fe926c3ee2bf17fad.jpg",
       "platforms": [
         "switch"
       ],
