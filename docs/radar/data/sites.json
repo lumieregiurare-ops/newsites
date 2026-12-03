@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T22:00:19.489Z",
+  "updatedAt": "2026-12-03T22:30:20.652Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1459,
+  "total": 1460,
   "regions": {
-    "jp": 1080,
+    "jp": 1081,
     "global": 379
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 465
+      "count": 466
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
+    "電ファミニコゲーマー",
     "AppBank",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,37 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "834f261f0b68",
+      "url": "https://fate-extra-record.typemoon.com/",
+      "host": "fate-extra-record.typemoon.com",
+      "region": "jp",
+      "title": "Fate/EXTRA Record",
+      "headline": "「Fate/EXTRA Record」，体験版を12月18日に配信。セーブデータは製品版に引き継げる",
+      "description": "『Fate』シリーズ初の本格RPGが、ここに新生──至高のグラフィックと戦略的なバトルシステムで楽しむ、胸を打つ物語体験。これは現代の魔術師達の、命と願いを賭した戦火の記録。Fate/EXTRA Record（フェイト エクストラ レコー…",
+      "publishedAt": "2026-12-03T22:00:00.000Z",
+      "addedAt": "2026-12-03T22:30:20.652Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/520/G052062/20261203029/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612042a"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://fate-extra-record.typemoon.com/ogp.png?v2"
+    },
     {
       "id": "6263ab88ab3d",
       "url": "https://www.methodical.com/",
@@ -8049,7 +8080,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/50/65/13506507-2c3e-4311-7649-a6982f2de883/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/ed/92/69ed92cf-0386-33bd-6b98-bfc9e09bde86/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "5c9456fbf7eb",
@@ -15222,7 +15253,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfTbtuNcSZS5ZSufMEU2mvW_ta1dlzD_ag-XNcVUPiU98QEy3WDmEE0gXVIVncjbNAsxIcjO_f0NgGSCf_xyEhX3JhhpGqjeFOq6i75FuEg9f8G_nMh5NAC842mnOI2gYJK3tLBdTqSNz8pYo6rap-JykUGDqJFQL7e_ylbrBMRhAhlTtCy4UM1WAL9k2vs8-gWjMN4BnbuqmQRS79kDvZwrhq978CVw0r58NWYdnY=w1280"
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfFrD97fYJ7EF1Psdv0xBtk_K3nKnH-N672xnYV8iwcwq49f0v6itZGapQ4VNBq9c-HIB0rRxYte2H4HcI-Iixu-KVTd7rHHtGNYLr08VKRjjKw4U-8vCYkZ1lS0clnVTbA4Rbn7Can2-hUgFCczKoeVBKdBg_np4rqnJNAFmzoQDTSQt0pGG0dNJGrjuynEyJyhUu5b0j0EY_5a5Ugjox6BQfIEMw82bQTb0LGBas=w1280"
     },
     {
       "id": "dca3cfb20f36",
@@ -20180,7 +20211,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/15/d5/5215d517-e76c-becc-b888-80939053d06b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/16/aa/e516aa1b-8a26-07b2-d897-164126abc79e/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "286ad75c6e58",
@@ -23878,6 +23909,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2611062c"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/056/G105630/20261203046/"
         }
       ],
       "tags": [
