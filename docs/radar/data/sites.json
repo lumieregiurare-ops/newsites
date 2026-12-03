@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:30:19.074Z",
+  "updatedAt": "2026-12-03T07:00:23.997Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 204
+      "count": 205
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 273
+      "count": 274
     },
     {
       "id": "release",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 504
+      "count": 503
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 659
+      "count": 658
     },
     {
       "id": "browser",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "AppBank",
     "4Gamer",
     "電ファミニコゲーマー",
     "App Store",
     "Game*Spark",
     "Inside",
-    "AppBank",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "a089ecdd610f",
+      "url": "https://www.sega.jp/special/sale/",
+      "host": "sega.jp",
+      "region": "jp",
+      "title": "龍が如く 極＆極２セットパック",
+      "headline": "「12月オススメセール」開催中！『龍が如く 極＆極２セットパック』30％オフ、『SHINOBI 復讐の斬撃』60％オフ",
+      "description": "「12月オススメセール」開催中！『龍が如く 極＆極２セットパック』30％オフ、『SHINOBI 復讐の斬撃』60％オフ",
+      "publishedAt": "2026-12-03T06:30:00.000Z",
+      "addedAt": "2026-12-03T07:00:23.997Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/03/game/3187290.php"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "65fa39dfd82c",
       "url": "https://www.konami.com/games/silenthill/f/",
@@ -270,6 +298,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/03/192009.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/03/175628.html"
         }
       ],
       "tags": [
@@ -44706,7 +44738,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/fc/d8/14fcd860-9ffc-e3fb-9513-f40c3ee7dfdc/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/75/21/93752122-d186-fb45-d96f-94f30e3738eb/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "4a97eaea26d6",
@@ -45082,39 +45114,6 @@
       ],
       "points": null,
       "image": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg"
-    },
-    {
-      "id": "9af74bf2bf2a",
-      "url": "https://apps.apple.com/jp/app/id6778029370",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "Order Automatica",
-      "headline": "Pixel Perfect Dude S.A. / カード・ストラテジー · App Store 新着",
-      "description": "Pixel Perfect Dude S.A.の「Order Automatica」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Order Automatica」に似たゲームを見る…",
-      "publishedAt": "2026-09-04T07:00:00.000Z",
-      "addedAt": "2026-10-10T10:30:14.454Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6778029370"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "カード",
-        "ストラテジー"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/fe/64/52fe64a5-fefb-76c8-7c28-ee5f4d76cb21/Placeholder.mill/1200x630wa.jpg"
     }
   ]
 }
