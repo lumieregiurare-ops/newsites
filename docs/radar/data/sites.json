@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:00:18.629Z",
+  "updatedAt": "2026-12-03T08:30:28.223Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 205
+      "count": 206
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 463
+      "count": 462
     },
     {
       "id": "indie",
@@ -35510,12 +35510,13 @@
       "tags": [
         "ゲーム",
         "スマホ",
-        "Android"
+        "Android",
+        "特設サイト"
       ],
       "categories": [
+        "campaign",
         "event",
-        "anniversary",
-        "release"
+        "anniversary"
       ],
       "platforms": [
         "mobile"
