@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T02:30:18.521Z",
+  "updatedAt": "2026-12-03T03:00:16.402Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1439,
+  "total": 1440,
   "regions": {
-    "jp": 1067,
+    "jp": 1068,
     "global": 372
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 461
+      "count": 462
     },
     {
       "id": "indie",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 29
+      "count": 30
     },
     {
       "id": "switch2",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 142
+      "count": 143
     },
     {
       "id": "mobile",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "電ファミニコゲーマー",
     "App Store",
-    "4Gamer",
     "Game*Spark",
     "Inside",
     "AppBank",
@@ -131,6 +131,36 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "e87583bcb547",
+      "url": "https://sat-box.jp/Game/parttimemaster_switch.html",
+      "host": "sat-box.jp",
+      "region": "jp",
+      "title": "カゴつめ！バイトマスター",
+      "headline": "レジのお仕事を体験できるゲーム「カゴつめ！バイトマスター」，PC/Switch向けに配信開始。腕前は5つの項目で評価される",
+      "description": "レジのお仕事を体験できるゲーム「カゴつめ！バイトマスター」，PC/Switch向けに配信開始。腕前は5つの項目で評価される",
+      "publishedAt": "2026-12-03T02:54:59.000Z",
+      "addedAt": "2026-12-03T03:00:16.402Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/063/G106331/20261203006/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://sat-box.jp/Game/icon/application_icon_parttimemaster.jpg"
+    },
     {
       "id": "22e8a5309110",
       "url": "https://www.tv-asahi.co.jp/ex-aid/",
@@ -3464,7 +3494,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://ondydev.com/assets/images/share.jpg?v=272cf435"
+      "image": "https://ondydev.com/assets/images/share.jpg?v=6440233e"
     },
     {
       "id": "a61606ebab4c",
