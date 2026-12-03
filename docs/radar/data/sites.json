@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T15:00:23.403Z",
+  "updatedAt": "2026-12-03T15:30:21.601Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1454,
+  "total": 1455,
   "regions": {
-    "jp": 1077,
+    "jp": 1078,
     "global": 377
   },
   "categories": [
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 207
+      "count": 208
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 276
+      "count": 277
     },
     {
       "id": "release",
@@ -45,7 +45,7 @@
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 21
+      "count": 22
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Game*Spark",
     "App Store",
     "Inside",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "58d79eb8c028",
+      "url": "https://kyotogameholiday.com/",
+      "host": "kyotogameholiday.com",
+      "region": "jp",
+      "title": "京都ゲームホリデー2026",
+      "headline": "京都のまちを巡り，インディーゲームと作り手に出会う。周遊イベント「京都ゲームホリデー2026」が12月12日に初開催",
+      "description": "2026年12月12日（土）11:00〜17:00、京都市役所前のゼスト御池とQUESTIONで開催。ゲーム展示・試遊、クリエイターズトーク、スタンプラリー、コラボカフェを楽しめます。入場無料（トークイベントのみ有料）。",
+      "publishedAt": "2026-12-03T15:13:43.000Z",
+      "addedAt": "2026-12-03T15:30:21.601Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/991/G999111/20261204001/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "campaign",
+        "indie"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://kyotogameholiday.com/assets/images/ogp-2026.jpg"
+    },
     {
       "id": "37d26074aa02",
       "url": "https://apps.apple.com/jp/app/id6765637031",
