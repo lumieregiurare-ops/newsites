@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-03T10:30:17.015Z",
+  "updatedAt": "2026-12-03T11:00:20.123Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1447,
+  "total": 1450,
   "regions": {
-    "jp": 1073,
-    "global": 374
+    "jp": 1074,
+    "global": 376
   },
   "categories": [
     {
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 206
+      "count": 207
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 274
+      "count": 276
     },
     {
       "id": "release",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 140
     }
   ],
   "platforms": [
@@ -87,7 +87,7 @@
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 33
+      "count": 34
     },
     {
       "id": "xbox",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 12
+      "count": 13
     },
     {
       "id": "vr",
@@ -121,16 +121,102 @@
     }
   ],
   "sources": [
+    "Game*Spark",
+    "4Gamer",
     "電ファミニコゲーマー",
     "AppBank",
-    "4Gamer",
     "App Store",
-    "Game*Spark",
     "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b103a0b68f1a",
+      "url": "https://darkswarm.com/one-more-round-for-the-swarm-darkswarmclosed-alpha-opens-on-tuesday-8-december",
+      "host": "darkswarm.com",
+      "region": "global",
+      "title": "DarkSwarm",
+      "headline": "数千体もの敵が押し寄せるタクティカルCo-opシューター『DarkSwarm』クローズドアルファが追加開催決定！",
+      "description": "数千体もの敵が押し寄せるタクティカルCo-opシューター『DarkSwarm』クローズドアルファが追加開催決定！",
+      "publishedAt": "2026-12-03T11:00:03.000Z",
+      "addedAt": "2026-12-03T11:00:20.123Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/03/175643.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "60eb51443d90",
+      "url": "https://www.residentevil.com/requiem",
+      "host": "residentevil.com",
+      "region": "global",
+      "title": "BIOHAZARD requiem",
+      "headline": "「BIOHAZARD requiem」「紅の砂漠」がGRAND AWARDなど3部門で受賞。「PlayStation Partner Awards 2026 Japan Asia…",
+      "description": "Resident Evil Requiem is the ninth title in the mainline Resident Evil series. Prepare to escape death in a heart-stopp…",
+      "publishedAt": "2026-12-03T10:58:46.000Z",
+      "addedAt": "2026-12-03T11:00:20.123Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/917/G091774/20261203040/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "ps"
+      ],
+      "points": null,
+      "image": "https://www.residentevil.com/requiem/assets/images/share.jpg"
+    },
+    {
+      "id": "4b93101bfae5",
+      "url": "https://chunithm.sega.jp/",
+      "host": "chunithm.sega.jp",
+      "region": "jp",
+      "title": "超かぐや姫！",
+      "headline": "『超かぐや姫！』とアーケード音ゲー『チュウニズム』のコラボが12月10日より開催。「Ex-Otogibanashi」「Reply」の2曲が新バージョン『Mate PLUS』の稼働…",
+      "description": "『超かぐや姫！』とアーケード音ゲー『チュウニズム』のコラボが12月10日より開催。「Ex-Otogibanashi」「Reply」の2曲が新バージョン『Mate PLUS』の稼働と同時に登場",
+      "publishedAt": "2026-12-03T10:39:52.000Z",
+      "addedAt": "2026-12-03T11:00:20.123Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612032i"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "693f1c1186e0",
       "url": "https://www.bokumono.com/",
