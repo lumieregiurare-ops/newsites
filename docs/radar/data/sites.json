@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T14:00:29.475Z",
+  "updatedAt": "2026-12-03T14:30:25.506Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1453,
+  "total": 1454,
   "regions": {
-    "jp": 1076,
+    "jp": 1077,
     "global": 377
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 161
     },
     {
       "id": "anniversary",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 206
+      "count": 207
     },
     {
       "id": "event",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 150
+      "count": 151
     },
     {
       "id": "media",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 659
+      "count": 660
     },
     {
       "id": "browser",
@@ -121,16 +121,52 @@
     }
   ],
   "sources": [
+    "AppBank",
     "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
     "App Store",
-    "AppBank",
     "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "37d26074aa02",
+      "url": "https://apps.apple.com/jp/app/id6765637031",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ラグナロク：アドベンチャーズ",
+      "headline": "『ラグナロク：アドベンチャーズ』正式サービスが12月9日開始！ Amazonギフトカード5,000円分が当たるキャンペーンも",
+      "description": "GungHo Online Entertainment, Inc.の「ラグナロク：アドベンチャーズ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ラグナロク：アドベンチャーズ」に似た…",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "addedAt": "2026-12-03T14:30:25.506Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/03/game/3187404.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "特設サイト",
+        "事前登録",
+        "Android"
+      ],
+      "categories": [
+        "campaign",
+        "prereg",
+        "company"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/dc/03/fcdc033b-a8a1-f3f6-64b1-481f5a9bb825/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "6e56ea9c0668",
       "url": "https://starblazers-yamato.net/",
