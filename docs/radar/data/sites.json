@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-03T07:00:23.997Z",
+  "updatedAt": "2026-12-03T07:30:19.112Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1445,
+  "total": 1448,
   "regions": {
-    "jp": 1072,
-    "global": 373
+    "jp": 1074,
+    "global": 374
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 120
+      "count": 121
     },
     {
       "id": "campaign",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 503
+      "count": 505
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 658
+      "count": 660
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "AppBank",
     "4Gamer",
-    "電ファミニコゲーマー",
     "App Store",
     "Game*Spark",
     "Inside",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "693f1c1186e0",
+      "url": "https://www.bokumono.com/",
+      "host": "bokumono.com",
+      "region": "jp",
+      "title": "牧場物語",
+      "headline": "なぜ、何気ない日常に夢中になるのか？スローライフゲームの開発者が語る、魚が一匹釣れただけでうれしくて、農作業に追われているのに不思議と“まったり”できる日々──30周年を迎えた『…",
+      "description": "「牧場物語公式ウェブサイト」は、第1作目から最新作までのゲーム紹介など情報盛りだくさんです♪",
+      "publishedAt": "2026-12-03T07:00:03.000Z",
+      "addedAt": "2026-12-03T07:30:19.112Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/interview/261203p"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.bokumono.com/img/sns_bokumono2.jpg"
+    },
     {
       "id": "a089ecdd610f",
       "url": "https://www.sega.jp/special/sale/",
@@ -1810,6 +1838,38 @@
         "スマホ",
         "iOS",
         "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "cb3890ff257d",
+      "url": "https://genstargames.com/",
+      "host": "genstargames.com",
+      "region": "global",
+      "title": "辞書乱闘",
+      "headline": "GenStar Games Limited / カジュアル · App Store 新着",
+      "description": "GenStar Games Limited / カジュアル · App Store 新着",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-03T07:30:19.112Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6818458270"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル"
       ],
       "categories": [
         "goods"
@@ -4314,6 +4374,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/73/41/35734174-155e-efda-f98d-3232c3b3ab2f/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "46b8a3384608",
+      "url": "https://tepcii.github.io/hs-baseball-manager-support/",
+      "host": "tepcii.github.io",
+      "region": "jp",
+      "title": "高校野球マネージャー",
+      "headline": "Tenma Endou / シミュレーション・スポーツ · App Store 新着",
+      "description": "Tenma Endou / シミュレーション・スポーツ · App Store 新着",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "addedAt": "2026-12-03T07:30:19.112Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837376476"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "eafe524725b6",
@@ -9039,6 +9132,39 @@
       ],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "59f4859b51ae",
+      "url": "https://apps.apple.com/jp/app/id6791800873",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "[グリパチ]オールスターII",
+      "headline": "CommSeed Corporation / シミュレーション・カジノ · App Store 新着",
+      "description": "CommSeed Corporationの「[グリパチ]オールスターII」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「[グリパチ]オールスターII」に似たゲームを見ることなどができ…",
+      "publishedAt": "2026-11-25T08:00:00.000Z",
+      "addedAt": "2026-12-03T07:30:19.112Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6791800873"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジノ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/17/d6/5a17d685-d664-0529-a5c1-53274fbfc1a2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "266c7f486b81",
@@ -28973,7 +29099,8 @@
         "スマホ",
         "iOS",
         "カジノ",
-        "エンターテインメント"
+        "エンターテインメント",
+        "シミュレーション"
       ],
       "categories": [
         "campaign",
@@ -44501,39 +44628,6 @@
       ],
       "points": null,
       "image": "https://noicekit.com/wp-content/themes/cocoon-master/screenshot.jpg"
-    },
-    {
-      "id": "02d9eb216845",
-      "url": "https://maratan.appful.tokyo/",
-      "host": "maratan.appful.tokyo",
-      "region": "jp",
-      "title": "麻辣湯ものがたり（マーラータン）",
-      "headline": "Ryusei Okamoto / シミュレーション・エンターテインメント · App Store 新着",
-      "description": "小さな麻辣湯（マーラータン）屋さんの店長になって、街いちばんの人気店を目指そう。画面をなぞって店長を動かし、具材の補充やレジ、片付けをこなして、テーブルや厨房、新しいエリアをどんどん開放していくスマホゲームです（iPhone・Androi…",
-      "publishedAt": "2026-10-02T07:00:00.000Z",
-      "addedAt": "2026-10-04T07:30:16.211Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6816625266"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "シミュレーション",
-        "エンターテインメント"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://maratan.appful.tokyo/maratan/app-icon.png"
     },
     {
       "id": "9784b434ba77",
