@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T14:00:18.021Z",
+  "updatedAt": "2026-12-04T14:30:17.269Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1470,
+  "total": 1472,
   "regions": {
-    "jp": 1092,
+    "jp": 1094,
     "global": 378
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
@@ -25,22 +25,22 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 120
+      "count": 121
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 206
+      "count": 205
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 274
+      "count": 273
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 469
+      "count": 470
     },
     {
       "id": "indie",
@@ -50,7 +50,7 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 34
+      "count": 35
     },
     {
       "id": "company",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 148
+      "count": 149
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
@@ -121,16 +121,49 @@
     }
   ],
   "sources": [
-    "Game*Spark",
-    "4Gamer",
-    "電ファミニコゲーマー",
-    "Inside",
     "AppBank",
+    "Game*Spark",
+    "電ファミニコゲーマー",
+    "4Gamer",
+    "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "5c58ea446030",
+      "url": "https://play.google.com/store/apps/details?id=net.commseed.evahajimarinokioku",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "e新世紀エヴァンゲリオン ～はじまりの記憶～",
+      "headline": "『e新世紀エヴァンゲリオン ～はじまりの記憶～』スマホアプリが12月3日配信開始！ IMPACT MODE・暴走モードのミニゲームも",
+      "description": "「e新世紀エヴァンゲリオン ～はじまりの記憶～」がアプリで登場！",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "addedAt": "2026-12-04T14:30:17.269Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/04/game/3188882.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "iOS"
+      ],
+      "categories": [
+        "release",
+        "browser"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/6wh7RzLfYk-wxvnPLYPKYb1wnNJpOv9jvHP7aa8gtRYhX2DpGFzzvYeUJVtGJE6LvJ9Vayos9DZyUoXLUoD4LA=s0-br30"
+    },
     {
       "id": "e1a73e7d7986",
       "url": "https://p.eagate.573.jp/game/mfg/1/special/c109/index.html",
@@ -157,6 +190,33 @@
       "platforms": [],
       "points": null,
       "image": "https://p.eagate.573.jp/game/mfg/1/images/common/ogp.png"
+    },
+    {
+      "id": "90b6b4dc2c67",
+      "url": "https://genshin-cafe.jp/",
+      "host": "genshin-cafe.jp",
+      "region": "jp",
+      "title": "原神",
+      "headline": "『原神』新★5キャラ「アナスターシャ（CV：戸松遥）」「ダニカ（CV：原由実）」のプレイ映像が公開！2027年1月20日オープンの「原神CAFE」予約やメニューに関する新情報も公開",
+      "description": "原神CAFEの公式サイト。",
+      "publishedAt": "2026-12-04T12:14:21.000Z",
+      "addedAt": "2026-12-04T14:30:17.269Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612044e"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://genshin-cafe.jp/ico/og.jpg?v122604"
     },
     {
       "id": "1f37baca276a",
@@ -674,6 +734,35 @@
       ],
       "categories": [
         "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "32823165d21f",
+      "url": "https://senren.deregula.com/",
+      "host": "senren.deregula.com",
+      "region": "jp",
+      "title": "千恋＊万花",
+      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
+      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
+      "publishedAt": "2026-12-04T03:00:10.000Z",
+      "addedAt": "2026-12-04T14:30:17.269Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204y"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -11862,7 +11951,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/da/03/a4da03c0-a7c1-b5f4-b8e4-df807081b6af/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/d3/27/abd3277f-5958-ff00-a0e9-593d4ff7efe5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3dfbb18245d7",
@@ -13975,7 +14064,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://play-lh.googleusercontent.com/zbnyWkojOmMUkioUSbZ8vGBzRMdap4bqlCNsOS6VqS5hgM7wfZkH2nzWsaPGYLQEEm1dC0KG-deGQ_DYA587Og=s0-br30"
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphYXsqcobMuT1_TBn3HCP1tpfjqeWF9EHUseWvH61S4tY9e31l67XT2UCoBNaecAiG5c5IqR1Epd-JpdEJtc9GByfDgBM90=s0-br30"
     },
     {
       "id": "cc763ff11054",
@@ -45128,34 +45217,6 @@
       "platforms": [],
       "points": null,
       "image": "https://tiffcom.jp/wp-content/uploads/2026/05/OGP_0512.png"
-    },
-    {
-      "id": "1af73e1d134a",
-      "url": "https://paselabo.pasela.co.jp/collaboration/8427/",
-      "host": "paselabo.pasela.co.jp",
-      "region": "jp",
-      "title": "バイオハザード",
-      "headline": "『バイオハザード』×「パセラリゾーツ」コラボが10月13日より開催。ゾンビ・アイ・キーマカレーや特製バイオ・プチハニトーの見た目がガチすぎる",
-      "description": "バイオ30th",
-      "publishedAt": "2026-10-05T14:12:34.000Z",
-      "addedAt": "2026-10-05T14:30:16.325Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610052x"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://paselabo.pasela.co.jp/images/ogp_image.png"
     },
     {
       "id": "e0a0cfd286d6",
