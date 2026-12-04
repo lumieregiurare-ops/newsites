@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:30:18.739Z",
+  "updatedAt": "2026-12-04T07:00:16.871Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -15,7 +15,7 @@
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 120
+      "count": 119
     },
     {
       "id": "campaign",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 146
+      "count": 147
     }
   ],
   "platforms": [
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "Inside",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "091f67cc2b1f",
+      "url": "https://atari.com/pages/reboop",
+      "host": "atari.com",
+      "region": "jp",
+      "title": "Reboop",
+      "headline": "人類が消えた世界でロボが廃墟を解体するオープンワールド・サバクラ『Reboop』発表！最大4人協力にも対応。1月実施のテスト参加受付中",
+      "description": "人類が消えた世界でロボが廃墟を解体するオープンワールド・サバクラ『Reboop』発表！最大4人協力にも対応。1月実施のテスト参加受付中",
+      "publishedAt": "2026-12-04T06:50:50.000Z",
+      "addedAt": "2026-12-04T07:00:16.871Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/04/175677.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "b19c265b91ea",
       "url": "https://mahjongsoul.com/Jproject/",
@@ -382,35 +409,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "32823165d21f",
-      "url": "https://senren.deregula.com/",
-      "host": "senren.deregula.com",
-      "region": "jp",
-      "title": "千恋＊万花",
-      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
-      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
-      "publishedAt": "2026-12-04T03:00:10.000Z",
-      "addedAt": "2026-12-04T06:30:18.739Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261204y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -5331,7 +5329,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/16/58/3716582f-42cc-9bd9-51fa-ecce2ad3e605/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/88/dc/3788dc66-348c-fb02-29f1-c574107384a3/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3e6619cf2e47",
@@ -12398,7 +12396,7 @@
       "region": "jp",
       "title": "SERENDY",
       "headline": "線を閉じるたびにアイドルが現れる！ 陣取りアーケード『SERENDY』が配信開始",
-      "description": "線を引いて陣地を取り、閉じ込められたアイドル7人を救おう。片手で遊べるネオンアーケード！",
+      "description": "あの頃ゲーセンで遊んだ陣取りゲームがアイドルで復活！線を引いて陣地を取り、7人を救おう。",
       "publishedAt": "2026-11-23T03:20:00.000Z",
       "addedAt": "2026-11-23T03:30:16.561Z",
       "source": "AppBank",
@@ -16178,7 +16176,8 @@
         "ゲーム",
         "iOS",
         "Android",
-        "スマホ"
+        "スマホ",
+        "特設サイト"
       ],
       "categories": [
         "campaign",
