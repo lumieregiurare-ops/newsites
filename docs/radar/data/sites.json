@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:30:18.692Z",
+  "updatedAt": "2026-12-04T14:00:18.021Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -15,7 +15,7 @@
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 121
+      "count": 120
     },
     {
       "id": "campaign",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 273
+      "count": 274
     },
     {
       "id": "release",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "Game*Spark",
+    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
     "AppBank",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "e1a73e7d7986",
+      "url": "https://p.eagate.573.jp/game/mfg/1/special/c109/index.html",
+      "host": "p.eagate.573.jp",
+      "region": "jp",
+      "title": "麻雀ファイトガール",
+      "headline": "パツパツ子持ちママで現役魔法少女の「ミツモト・ダイア」ロングクッションカバーも登場！コミックマーケット109に『麻雀ファイトガール』が出展決定",
+      "description": "コナミが送る…ほんかくマージャンゲーム&hearts;麻雀ファイトガール",
+      "publishedAt": "2026-12-04T13:39:08.000Z",
+      "addedAt": "2026-12-04T14:00:18.021Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/04/175701.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p.eagate.573.jp/game/mfg/1/images/common/ogp.png"
+    },
     {
       "id": "1f37baca276a",
       "url": "https://www.azurlane.jp/",
@@ -647,35 +674,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "32823165d21f",
-      "url": "https://senren.deregula.com/",
-      "host": "senren.deregula.com",
-      "region": "jp",
-      "title": "千恋＊万花",
-      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
-      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
-      "publishedAt": "2026-12-04T03:00:10.000Z",
-      "addedAt": "2026-12-04T13:30:18.692Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261204y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "anniversary"
       ],
       "platforms": [],
       "points": null,
