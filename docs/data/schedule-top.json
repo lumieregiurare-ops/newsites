@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:30:30.404Z",
+  "updatedAt": "2026-12-04T11:00:35.722Z",
   "platforms": [
     {
       "id": "switch",
@@ -257,19 +257,21 @@
       "sourceUrl": "https://news.denfaminicogamer.jp/news/2611122g"
     },
     {
-      "id": "2024cb9e3566",
-      "title": "鉄廻城砦の灰花",
+      "id": "ef5950e97e57",
+      "title": "Chill with You : Lo-Fi Story",
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
       "priority": 0,
-      "platforms": [],
-      "url": "https://va-scripts.com/tekkaijosai",
-      "image": "https://storage.googleapis.com/production-os-assets/assets/41fe17d5-c9b4-4b5d-b3d9-a0d44df01987",
+      "platforms": [
+        "mobile"
+      ],
+      "url": "https://apps.apple.com/jp/app/id6757417650",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/1e/25/251e25dc-cc11-c6b6-36d7-ca710d3e7502/Placeholder.mill/1200x630wa.jpg",
       "maker": "",
-      "headline": "“死ぬための宝”を探す少女と廃墟に隠された真実とは。ビジュアルノベル「鉄廻城砦の灰花」，12月18日に発売決定",
+      "headline": "「Chill with You : Lo-Fi Story」のDLC「Room & Cozy Activities Expansion」，12月18日に発売決定",
       "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/000/G100083/20261023025/"
+      "sourceUrl": "https://www.4gamer.net/games/906/G090607/20261204050/"
     }
   ],
   "prereg": [
@@ -451,6 +453,18 @@
   ],
   "changes": [
     {
+      "at": "2026-12-04T11:00:35.722Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Chill with You : Lo-Fi Story",
+      "url": "https://apps.apple.com/jp/app/id6757417650",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/1e/25/251e25dc-cc11-c6b6-36d7-ca710d3e7502/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月18日"
+    },
+    {
       "at": "2026-12-04T06:00:32.006Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -508,19 +522,6 @@
         "switch"
       ],
       "to": "2026年12月11日"
-    },
-    {
-      "at": "2026-12-03T16:00:58.396Z",
-      "type": "new",
-      "label": "新規",
-      "title": "マイサーヴァント＆主人公 スペシャル衣装パック",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000083387",
-      "image": "https://img-eshop.cdn.nintendo.net/i/30eb32c169879c6fd7b82d124c825a6d8a2f7b217390f3f2dbf62bdab21def23.jpg",
-      "platforms": [
-        "switch2",
-        "switch"
-      ],
-      "to": "2027年1月28日"
     }
   ]
 }

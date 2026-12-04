@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T10:30:16.892Z",
+  "updatedAt": "2026-12-04T11:00:16.257Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1471,
+  "total": 1469,
   "regions": {
-    "jp": 1092,
+    "jp": 1090,
     "global": 379
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
@@ -25,22 +25,22 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 120
+      "count": 119
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 209
+      "count": 207
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 275
+      "count": 274
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 468
+      "count": 469
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 150
+      "count": 151
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 506
+      "count": 507
     },
     {
       "id": "official",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 144
+      "count": 143
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 661
+      "count": 662
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "Game*Spark",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Inside",
     "AppBank",
     "App Store",
@@ -131,6 +131,40 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "fd5cbbace69f",
+      "url": "https://apps.apple.com/jp/app/id6757417650",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Chill with You : Lo-Fi Story",
+      "headline": "「Chill with You : Lo-Fi Story」のDLC「Room & Cozy Activities Expansion」，12月18日に発売決定",
+      "description": "Nestopi Inc.の「Chill with You : Lo-Fi Story」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Chill with You : Lo-Fi St…",
+      "publishedAt": "2026-12-04T10:43:02.000Z",
+      "addedAt": "2026-12-04T11:00:16.257Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/906/G090607/20261204050/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/1e/25/251e25dc-cc11-c6b6-36d7-ca710d3e7502/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "ea3b7bc454a9",
       "url": "https://nippon1.jp/consumer/classicdungeon_x3/",
@@ -520,35 +554,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "32823165d21f",
-      "url": "https://senren.deregula.com/",
-      "host": "senren.deregula.com",
-      "region": "jp",
-      "title": "千恋＊万花",
-      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
-      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
-      "publishedAt": "2026-12-04T03:00:10.000Z",
-      "addedAt": "2026-12-04T10:30:16.892Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261204y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -17275,7 +17280,7 @@
         "switch2"
       ],
       "points": null,
-      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612031010"
+      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612041048"
     },
     {
       "id": "00e80838bf52",
@@ -20657,7 +20662,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.dragonquest.jp/monsters4/_assets/img/common/sns.png?261203"
+      "image": "https://www.dragonquest.jp/monsters4/_assets/img/common/sns.png?261204"
     },
     {
       "id": "3bca2b9d4d65",
@@ -45123,63 +45128,6 @@
       "platforms": [],
       "points": null,
       "image": "https://static.wixstatic.com/media/87ce2e_ed1fb3a8f9364c229fcb9ae723d00e48~mv2.gif/v1/fill/w_400,h_233,al_c/87ce2e_ed1fb3a8f9364c229fcb9ae723d00e48~mv2.gif"
-    },
-    {
-      "id": "b269f3fd5d04",
-      "url": "https://jojoasbr.bn-ent.net/",
-      "host": "jojoasbr.bn-ent.net",
-      "region": "jp",
-      "title": "ジョジョ",
-      "headline": "【80%オフ】『ジョジョ』キャラが部を超えて激突する格闘ゲーム『ジョジョASBR』を1535円で買えるセールがSteamで開催中ッ！「DIO VS ジョルノ」や「ホル・ホース V…",
-      "description": "ジョジョの奇妙な冒険 オールスターバトル R 公式サイト",
-      "publishedAt": "2026-10-05T10:31:05.000Z",
-      "addedAt": "2026-10-05T11:00:15.881Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610052s"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://jojoasbr.bn-ent.net/ogp.jpg"
-    },
-    {
-      "id": "f4bc408e6c4d",
-      "url": "https://www.gu-global.com/jp/ja/feature/contents/collaboration/chiikawa",
-      "host": "gu-global.com",
-      "region": "jp",
-      "title": "ちいかわ",
-      "headline": "「ちいかわ」×「GU」コラボのテーマは、「さむ～い雪の日も楽しもう！」おでかけ着やルームウェアなど、むちゃかわなラインナップ",
-      "description": "「ちいかわ」×「GU」コラボのテーマは、「さむ～い雪の日も楽しもう！」おでかけ着やルームウェアなど、むちゃかわなラインナップ",
-      "publishedAt": "2026-10-05T10:15:03.000Z",
-      "addedAt": "2026-10-05T10:30:17.478Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/05/188801.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "e0a0cfd286d6",
