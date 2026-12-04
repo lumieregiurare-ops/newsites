@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T07:00:16.871Z",
+  "updatedAt": "2026-12-04T07:30:15.882Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1467,
+  "total": 1471,
   "regions": {
-    "jp": 1092,
-    "global": 375
+    "jp": 1093,
+    "global": 378
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 120
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 467
+      "count": 468
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 507
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 661
+      "count": 663
     },
     {
       "id": "browser",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
     "4Gamer",
     "AppBank",
-    "電ファミニコゲーマー",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "e2e39a1fa933",
+      "url": "https://adhocstudio.com/games/dispatch",
+      "host": "adhocstudio.com",
+      "region": "global",
+      "title": "Dispatch",
+      "headline": "「圧倒的に好評」のヒーロー派遣会社ゲーム『Dispatch』シーズン2が発表。かつて伝説のヒーローとして活躍していた主人公が元ヴィランたちを管理・更生させて危険なミッションに送り…",
+      "description": "Dispatch is a superhero workplace comedy where choices matter. Manage a team of misfit heroes, make tough decisions and…",
+      "publishedAt": "2026-12-04T07:16:45.000Z",
+      "addedAt": "2026-12-04T07:30:15.882Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612043i"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/c9bfa76eb24cc7796a3324a614f7d975.png"
+    },
     {
       "id": "091f67cc2b1f",
       "url": "https://atari.com/pages/reboop",
@@ -409,6 +436,35 @@
       ],
       "categories": [
         "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "32823165d21f",
+      "url": "https://senren.deregula.com/",
+      "host": "senren.deregula.com",
+      "region": "jp",
+      "title": "千恋＊万花",
+      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
+      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
+      "publishedAt": "2026-12-04T03:00:10.000Z",
+      "addedAt": "2026-12-04T07:30:15.882Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204y"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -989,6 +1045,72 @@
       ],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "db619ecef786",
+      "url": "https://inthekillhouse.com/doorkickers2/",
+      "host": "inthekillhouse.com",
+      "region": "global",
+      "title": "Door Kickers 2",
+      "headline": "KILLHOUSE GAMES SRL / ストラテジー・シミュレーション · App Store 新着",
+      "description": "BUY NOW The Game Command military Special Ops Teams in gripping tactical combat against a Middle East-based terrorist n…",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "addedAt": "2026-12-04T07:30:15.882Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6817019580"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://inthekillhouse.com/wordpress/wp-content/uploads/2025/02/gif_steamdeck.gif"
+    },
+    {
+      "id": "ba1d801ec6e9",
+      "url": "https://undead-legion-guide.pages.dev/",
+      "host": "undead-legion-guide.pages.dev",
+      "region": "global",
+      "title": "ネクロマンサー：アンデッド軍団 RPG",
+      "headline": "Ingyoon An / アクション・ロールプレイング · App Store 新着",
+      "description": "Cut down the guard at the gate and raise him as your first soldier. When the next enemy falls, use the body to reinforc…",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "addedAt": "2026-12-04T07:30:15.882Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6819219526"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://undead-legion-guide.pages.dev/og/en.jpg"
     },
     {
       "id": "693f1c1186e0",
