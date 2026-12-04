@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T05:00:21.253Z",
+  "updatedAt": "2026-12-04T05:30:16.273Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1464,
+  "total": 1466,
   "regions": {
-    "jp": 1089,
+    "jp": 1091,
     "global": 375
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 53
+      "count": 54
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 120
     },
     {
       "id": "campaign",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 145
+      "count": 146
     }
   ],
   "platforms": [
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "Inside",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c09b96f323ec",
+      "url": "https://heitenjiken.com/",
+      "host": "heitenjiken.com",
+      "region": "jp",
+      "title": "閉店事件 The Closing Shift",
+      "headline": "映画「閉店事件 The Closing Shift」，2027年初夏に全国で公開決定。カフェでアルバイトをする女子大生の日常に少しずつ異変が起こり始める",
+      "description": "累計観客動員約30万人の異例のスマッシュヒット『夜勤事件』に続く、待望のChilla",
+      "publishedAt": "2026-12-04T05:06:25.000Z",
+      "addedAt": "2026-12-04T05:30:16.273Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/623/G062335/20261204014/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://heitenjiken.com/img/heitenjiken_ogp.jpg"
+    },
     {
       "id": "867c37eb5548",
       "url": "https://apps.apple.com/jp/app/id6824556823",
@@ -325,6 +352,35 @@
       ],
       "categories": [
         "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "32823165d21f",
+      "url": "https://senren.deregula.com/",
+      "host": "senren.deregula.com",
+      "region": "jp",
+      "title": "千恋＊万花",
+      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
+      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
+      "publishedAt": "2026-12-04T03:00:10.000Z",
+      "addedAt": "2026-12-04T05:30:16.273Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204y"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
