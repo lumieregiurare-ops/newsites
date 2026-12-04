@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T09:30:18.085Z",
+  "updatedAt": "2026-12-04T10:00:16.677Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1471,
+  "total": 1470,
   "regions": {
-    "jp": 1092,
+    "jp": 1091,
     "global": 379
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 507
+      "count": 506
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 662
+      "count": 661
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "電ファミニコゲーマー",
     "4Gamer",
-    "Game*Spark",
     "Inside",
     "AppBank",
     "App Store",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ea3b7bc454a9",
+      "url": "https://nippon1.jp/consumer/classicdungeon_x3/",
+      "host": "nippon1.jp",
+      "region": "jp",
+      "title": "ほの暮しの庭",
+      "headline": "『ほの暮しの庭』は「近年最大のヒット」に！日本一ソフトウェア社長が語る『マール王国』『ディスガイア』から続く挑戦【Game*Spark20周年】",
+      "description": "カスタム自在・自由度高すぎドット絵アクションRPG『クラシックダンジョンX3』 2025年2月27日(木)発売",
+      "publishedAt": "2026-12-04T09:32:06.000Z",
+      "addedAt": "2026-12-04T10:00:16.677Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/04/175688.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://nippon1.jp/consumer/classicdungeon_x3/img/ogp.jpg"
+    },
     {
       "id": "064ad944745e",
       "url": "https://www.takaratomy.co.jp/products/tsparkofficial/realize/",
@@ -491,35 +520,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "32823165d21f",
-      "url": "https://senren.deregula.com/",
-      "host": "senren.deregula.com",
-      "region": "jp",
-      "title": "千恋＊万花",
-      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
-      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
-      "publishedAt": "2026-12-04T03:00:10.000Z",
-      "addedAt": "2026-12-04T09:30:18.085Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261204y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -45151,39 +45151,6 @@
       "platforms": [],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "7a95f65f815e",
-      "url": "https://apps.apple.com/jp/app/id6499562253",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "ドラゴンビレッジ3",
-      "headline": "『ドラゴンビレッジ3』日本で正式リリース！ 10月は交配研究のテックツリーやワールドレイドが追加予定",
-      "description": "Highbrowの「ドラゴンビレッジ3 X RESCENE」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ドラゴンビレッジ3 X RESCENE」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-05T09:50:00.000Z",
-      "addedAt": "2026-10-05T10:00:16.012Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/05/game/3121236.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/63/ce/4f63ce75-2bc7-37e6-6fb4-1990b710ac46/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e0a0cfd286d6",
