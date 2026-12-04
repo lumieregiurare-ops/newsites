@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T08:00:18.430Z",
+  "updatedAt": "2026-12-04T08:30:17.458Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1469,
+  "total": 1472,
   "regions": {
-    "jp": 1091,
-    "global": 378
+    "jp": 1093,
+    "global": 379
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 120
     },
     {
       "id": "campaign",
@@ -55,12 +55,12 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 149
+      "count": 150
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 61
+      "count": 62
     },
     {
       "id": "goods",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 147
+      "count": 148
     }
   ],
   "platforms": [
@@ -122,15 +122,70 @@
   ],
   "sources": [
     "電ファミニコゲーマー",
+    "4Gamer",
     "Game*Spark",
     "Inside",
-    "4Gamer",
     "AppBank",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "064ad944745e",
+      "url": "https://www.takaratomy.co.jp/products/tsparkofficial/realize/",
+      "host": "takaratomy.co.jp",
+      "region": "jp",
+      "title": "デュエル・マスターズ",
+      "headline": "『デュエル・マスターズ』プラモデル化決定！「燃える革命 ドギラゴン」と「轟く侵略 レッドゾーン」のカードが映る画像を公開",
+      "description": "「超可動」「組み立てやすさ」「コレクション性」を高めた1/100 スケールのアクションプラキットシリーズ。パーツ数・サイズ感・デザイン・構造だけでなく、開発者がコーザー目線を追求することで、あらゆる理想を具現化していく。",
+      "publishedAt": "2026-12-04T08:08:56.000Z",
+      "addedAt": "2026-12-04T08:30:17.458Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612043t"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.takaratomy.co.jp/products/tsparkofficial/realize/_image/ogp.jpg"
+    },
+    {
+      "id": "ba471640bf19",
+      "url": "https://adhocstudio.com/",
+      "host": "adhocstudio.com",
+      "region": "global",
+      "title": "Dispatch",
+      "headline": "スーパーヒーロー派遣会社を舞台にした人気作「Dispatch」の続編「Dispatch Season 2」が発表。現在は開発初期段階にあり，前作のストーリーの続きを描く",
+      "description": "AdHoc Studio is an independent game developer creating distinctive interactive stories, including the award-winning sup…",
+      "publishedAt": "2026-12-04T08:03:11.000Z",
+      "addedAt": "2026-12-04T08:30:17.458Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/064/G106407/20261204035/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company",
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://adhoc-studios-website-assets.lon1.digitaloceanspaces.com/848c2d5df6fe0f980827da3dba9fed2e.png"
+    },
     {
       "id": "e2e39a1fa933",
       "url": "https://adhocstudio.com/games/dispatch",
@@ -436,6 +491,35 @@
       ],
       "categories": [
         "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "32823165d21f",
+      "url": "https://senren.deregula.com/",
+      "host": "senren.deregula.com",
+      "region": "jp",
+      "title": "千恋＊万花",
+      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
+      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
+      "publishedAt": "2026-12-04T03:00:10.000Z",
+      "addedAt": "2026-12-04T08:30:17.458Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204y"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -14572,7 +14656,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/1a/08/0c1a0827-4feb-ef40-9a89-0c1862cb66fc/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/13/cb/c613cbd9-7c18-20a5-a06c-1d5cb468c3c3/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3cf67ec85a96",
@@ -26147,7 +26231,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/18/e5/bb18e52e-74bb-468b-6d46-8a20a97f3054/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/91/49/f79149a9-329c-334c-7cfe-abe35e0e3613/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9de44778d939",
