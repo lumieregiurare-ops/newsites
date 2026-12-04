@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T04:00:25.490Z",
+  "updatedAt": "2026-12-04T04:30:18.939Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1463,
+  "total": 1465,
   "regions": {
-    "jp": 1087,
+    "jp": 1089,
     "global": 376
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 120
+      "count": 121
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 466
+      "count": 467
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 150
+      "count": 149
     },
     {
       "id": "media",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "Inside",
     "電ファミニコゲーマー",
-    "Game*Spark",
     "4Gamer",
+    "Game*Spark",
     "AppBank",
     "App Store",
-    "Inside",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "af922f4df071",
+      "url": "https://www.super-sentai-friends.com/",
+      "host": "super-sentai-friends.com",
+      "region": "jp",
+      "title": "ルパパト",
+      "headline": "クリスマスにはシャケを食え！「ルパパト」の人気怪人サモーン・シャケキスタンチンのポップアップストアがまさかの開催",
+      "description": "たくさんのヒーローたちを、お子さまを中心にファミリーで楽しんでいただくための公式ポータルサイトです。番組の情報や医療保育のためのイラスト素材など、盛りだくさんでお届けします。",
+      "publishedAt": "2026-12-04T04:05:03.000Z",
+      "addedAt": "2026-12-04T04:30:18.939Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/04/192074.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.super-sentai-friends.com/assets/images/common/sns/ogp.png"
+    },
     {
       "id": "b7ad5342f095",
       "url": "https://www.1101.com/mother_project/items/",
@@ -187,6 +215,33 @@
       "image": "https://jra-fun.jp/jojoarima/assets/img/ogp.png"
     },
     {
+      "id": "2d224d9db0a8",
+      "url": "https://crimsondesert.pearlabyss.com/ja-JP/Main/Index",
+      "host": "crimsondesert.pearlabyss.com",
+      "region": "jp",
+      "title": "紅の砂漠",
+      "headline": "「紅の砂漠」，ローンチ後も続く迅速なコンテンツ追加を支えたのは全体システムの構築。「ドケビ」などの新作にも言及し，今後のアップデートは速度が落ちる可能性",
+      "description": "力を取り戻し、限界を超えろ。今、あなたの旅が始まる。",
+      "publishedAt": "2026-12-04T03:33:23.000Z",
+      "addedAt": "2026-12-04T04:30:18.939Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/484/G048495/20261204013/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://s1.pearlcdn.com/cd/brand/metatag/2025/09/25/9bfc4760bba20250925065841384.jpg"
+    },
+    {
       "id": "4b2bb64e1015",
       "url": "https://thegameawards.com/watch",
       "host": "thegameawards.com",
@@ -235,6 +290,35 @@
       ],
       "categories": [
         "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "32823165d21f",
+      "url": "https://senren.deregula.com/",
+      "host": "senren.deregula.com",
+      "region": "jp",
+      "title": "千恋＊万花",
+      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
+      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
+      "publishedAt": "2026-12-04T03:00:10.000Z",
+      "addedAt": "2026-12-04T04:30:18.939Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261204y"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -6766,7 +6850,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/8c/73/2e8c7345-993f-ff28-7dae-12ed22b8979b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/07/83/1c0783f0-d3dd-f907-b1bd-2989277e0dd1/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "53a9df7108ad",
@@ -44994,43 +45078,6 @@
       "image": "https://framerusercontent.com/assets/hm10rFAiZDb8nDpDxztoPH58.png"
     },
     {
-      "id": "4144e05100cd",
-      "url": "https://hololive.hololivepro.com/news/20261013-01-416/",
-      "host": "hololive.hololivepro.com",
-      "region": "jp",
-      "title": "鷹嶺ルイ",
-      "headline": "ホロライブ「鷹嶺ルイ」の1stソロライブ「REBELLION」が12月16日開催決定。チケットの先行抽選と配信チケットがスタート",
-      "description": "カバー株式会社（本社：東京都港区、代表取締役社長：谷郷元昭）は、メディア制作会社、Critical Roleとの初のコラボレーション企画『Shattered Legends（シャタード・レジェンズ）』を実施することをお知らせいたします。C…",
-      "publishedAt": "2026-10-05T04:13:32.000Z",
-      "addedAt": "2026-10-05T04:30:17.609Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/760/G076029/20261005019/"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/13/189202.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261129b"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://hololive.hololivepro.com/wp-content/uploads/2026/10/261013_main.webp"
-    },
-    {
       "id": "a3ed7e1e194d",
       "url": "https://services.trip-mile.com/",
       "host": "services.trip-mile.com",
@@ -45332,6 +45379,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/04/192066.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/04/175673.html"
         }
       ],
       "tags": [
