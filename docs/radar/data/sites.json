@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-04T04:30:18.939Z",
+  "updatedAt": "2026-12-04T05:00:21.253Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1465,
+  "total": 1464,
   "regions": {
     "jp": 1089,
-    "global": 376
+    "global": 375
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 53
     },
     {
       "id": "prereg",
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 121
+      "count": 119
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 209
+      "count": 210
     },
     {
       "id": "event",
@@ -50,7 +50,7 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 33
+      "count": 34
     },
     {
       "id": "company",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 660
+      "count": 661
     },
     {
       "id": "browser",
@@ -121,16 +121,51 @@
     }
   ],
   "sources": [
+    "AppBank",
     "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
-    "AppBank",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "867c37eb5548",
+      "url": "https://apps.apple.com/jp/app/id6824556823",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "JAMCADE",
+      "headline": "AIとチャットでミニゲームが作れる『JAMCADE』配信開始！ えらべるPay当たるXキャンペーンは12月3日から",
+      "description": "CASCADE, K.K.の「JAMCADE - AIとゲームを作って遊ぶ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「JAMCADE - AIとゲームを作って遊ぶ」に似たゲームを…",
+      "publishedAt": "2026-12-04T04:35:00.000Z",
+      "addedAt": "2026-12-04T05:00:21.253Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/04/game/3188390.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "特設サイト",
+        "Android"
+      ],
+      "categories": [
+        "campaign",
+        "release",
+        "browser"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/1f/00/b71f001b-f2b7-c0f7-0219-0a7b31f120e8/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "af922f4df071",
       "url": "https://www.super-sentai-friends.com/",
@@ -290,35 +325,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "32823165d21f",
-      "url": "https://senren.deregula.com/",
-      "host": "senren.deregula.com",
-      "region": "jp",
-      "title": "千恋＊万花",
-      "headline": "ゆずソフトのノベルゲーム『千恋＊万花』のTVアニメが2027年4月より放送決定。ティザービジュアルと制作スタッフが公開",
-      "description": "全世界ダウンロード100万本突破！大人気美少女ゲーム「千恋＊万花」がついにアニメ化！",
-      "publishedAt": "2026-12-04T03:00:10.000Z",
-      "addedAt": "2026-12-04T04:30:18.939Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261204y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -15000,7 +15006,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?ibq8LvYPOTFfFz2InOvCR"
+      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?JlKaxhkyL1Vt2oq-rwlYO"
     },
     {
       "id": "8ef4b29a5827",
@@ -45046,36 +45052,6 @@
       ],
       "points": null,
       "image": "https://oddada.com/assets/images/og-card.jpg"
-    },
-    {
-      "id": "07377ce73684",
-      "url": "https://www.runefest.com/",
-      "host": "runefest.com",
-      "region": "global",
-      "title": "RuneScape",
-      "headline": "25周年を迎えた「RuneScape」の新章が開幕。Unreal Engine採用の完全新作「RS4」発表で沸いた「RuneFest 2026」まとめ",
-      "description": "RuneFest is a real-life celebration of all things RuneScape! It",
-      "publishedAt": "2026-10-05T04:30:18.000Z",
-      "addedAt": "2026-10-05T05:00:15.458Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/047/G104766/20261005020/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "teaser",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://framerusercontent.com/assets/hm10rFAiZDb8nDpDxztoPH58.png"
     },
     {
       "id": "a3ed7e1e194d",
