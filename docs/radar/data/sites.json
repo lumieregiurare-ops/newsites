@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T03:00:16.298Z",
+  "updatedAt": "2026-12-05T03:30:17.116Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1467,
+  "total": 1466,
   "regions": {
     "jp": 1090,
-    "global": 377
+    "global": 376
   },
   "categories": [
     {
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 162
+      "count": 163
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 121
+      "count": 120
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 270
+      "count": 269
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 470
+      "count": 469
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 508
+      "count": 509
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 666
+      "count": 665
     },
     {
       "id": "browser",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "Game*Spark",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "2969f8c7ad91",
+      "url": "https://genshin.hoyoverse.com/ja/",
+      "host": "genshin.hoyoverse.com",
+      "region": "jp",
+      "title": "原神",
+      "headline": "「原神」日本初の常設カフェ「原神CAFE」の来店予約受付がスタート。公式サイトではグランドメニューやグッズの情報も",
+      "description": "「原神」日本初の常設カフェ「原神CAFE」の来店予約受付がスタート。公式サイトではグランドメニューやグッズの情報も",
+      "publishedAt": "2026-12-05T03:00:00.000Z",
+      "addedAt": "2026-12-05T03:30:17.116Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/486/G048621/20261205003/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "998d9bbf5cb4",
       "url": "https://play.google.com/store/apps/details?id=com.neowizgames.game.browndust2",
@@ -44990,35 +45018,6 @@
       "image": "https://a.storyblok.com/f/286129504682394/2560x1440/4fd1a12ae7/hero-static.png"
     },
     {
-      "id": "4b0d468604f4",
-      "url": "https://www.jp.playblackdesert.com/ja-JP/Intro/hyperboost",
-      "host": "jp.playblackdesert.com",
-      "region": "global",
-      "title": "黒い砂漠",
-      "headline": "『黒い砂漠』11周年ありがとう！弓を引いてゲーム飯も楽しむオフラインイベント「冒険者感謝祭 2026 ～オルビア・アカデミー学園祭～」レポート",
-      "description": "From combat to life, experience it all - A heart-pounding open world MMORPG full of action and adventure",
-      "publishedAt": "2026-10-06T03:30:03.000Z",
-      "addedAt": "2026-10-06T03:30:15.686Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/06/173211.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://static.pearlcdn.com/asset/brand/bdo/contents_bdo/img/meta/default.jpg"
-    },
-    {
       "id": "ec747cc06a3c",
       "url": "https://apps.apple.com/jp/app/id6807328098",
       "host": "apps.apple.com",
@@ -45049,38 +45048,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/45/6b/83456b06-53bd-0d7b-7307-ae96b00c3b06/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "b27f77dff39e",
-      "url": "https://play.google.com/store/apps/details?id=com.mythicowl.truckful",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "Truckful / トラックフル",
-      "headline": "配達謎解きADV『Truckful / トラックフル』の価格が2,200円に決定！ 10月10日発売",
-      "description": "ピックアップトラックを運転して一見平和そうな田舎の谷間を走り抜け、地元の人々に必要な物資を届け、小さな町の謎を解き明かそう。気をつけて、古い森が見ているよ。",
-      "publishedAt": "2026-10-06T03:20:00.000Z",
-      "addedAt": "2026-10-06T03:30:15.686Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/06/game/3123240.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/gUUCuaPTg9qb5D4m4nvoQxKzgtClTAgaJwhEQVGQPhxyXjC0ehpOApQ6uS6lWSB1VRwL0zwQT8wkwyofyZPi9Nc=s0-br30"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/9a/4f/2f9a4f44-57ba-c78a-3eac-2fa72a8007a6/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e0a0cfd286d6",
