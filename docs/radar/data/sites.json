@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T06:00:15.281Z",
+  "updatedAt": "2026-12-05T06:30:17.021Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1468,
+  "total": 1470,
   "regions": {
-    "jp": 1090,
-    "global": 378
+    "jp": 1091,
+    "global": 379
   },
   "categories": [
     {
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 511
+      "count": 512
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 147
+      "count": 148
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 667
+      "count": 668
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "4Gamer",
+    "AppBank",
     "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "16efcb8f02c9",
+      "url": "https://marianagamestudio.wixsite.com/yareta",
+      "host": "marianagamestudio.wixsite.com",
+      "region": "global",
+      "title": "アレタ",
+      "headline": "空へ伸びるロープで宙を進み，自分の目で手がかりを探して謎を解く。戦闘のないオープンワールドADV「アレタ」を試遊［G-EIGHT］",
+      "description": "空へ伸びるロープで宙を進み，自分の目で手がかりを探して謎を解く。戦闘のないオープンワールドADV「アレタ」を試遊［G-EIGHT］",
+      "publishedAt": "2026-12-05T06:15:22.000Z",
+      "addedAt": "2026-12-05T06:30:17.021Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/844/G084454/20261205016/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "ce50b03f877b",
       "url": "https://apps.apple.com/jp/app/id1469186379",
@@ -5878,7 +5905,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/0d/40/2d0d40e8-3e21-e819-9a5f-29d6a2ca073d/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/cd/0f/f1cd0fd8-232f-f332-62cd-0a72d41b2f24/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "46b8a3384608",
@@ -9345,6 +9372,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/11/27/175365.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/975/G097529/20261205013/"
         }
       ],
       "tags": [
@@ -20204,6 +20235,39 @@
       ],
       "points": null,
       "image": "https://gonsoft-labs.de/assets/og-image.png"
+    },
+    {
+      "id": "26675b3b5a6c",
+      "url": "https://apps.apple.com/jp/app/id6795243822",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Aether Strike",
+      "headline": "Florian Baungartner / カジュアル・アクション · App Store 新着",
+      "description": "Florian Baungartnerの「Aether Strike」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Aether Strike」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "addedAt": "2026-11-13T22:30:18.057Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6795243822"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/27/46/9a274653-5622-52da-842b-da685afd6520/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "0bcf6655fa68",
