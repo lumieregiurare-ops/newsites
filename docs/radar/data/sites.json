@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:00:16.202Z",
+  "updatedAt": "2026-12-05T05:30:16.143Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,14 +8,14 @@
   },
   "total": 1468,
   "regions": {
-    "jp": 1089,
-    "global": 379
+    "jp": 1090,
+    "global": 378
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 53
     },
     {
       "id": "prereg",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 270
+      "count": 271
     },
     {
       "id": "release",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 151
+      "count": 152
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 510
+      "count": 511
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 666
+      "count": 667
     },
     {
       "id": "browser",
@@ -117,12 +117,12 @@
     {
       "id": "vr",
       "label": "VR",
-      "count": 4
+      "count": 3
     }
   ],
   "sources": [
-    "4Gamer",
     "AppBank",
+    "4Gamer",
     "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,40 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ce50b03f877b",
+      "url": "https://apps.apple.com/jp/app/id1469186379",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "雀魂 鉄道杯",
+      "headline": "「雀魂 鉄道杯」開催決定！ 東西鉄道4社が対戦、ユーザー代表選考は1月4日から",
+      "description": "Yostar, Inc.の「雀魂 -じゃんたま-」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「雀魂 -じゃんたま-」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-05T05:10:00.000Z",
+      "addedAt": "2026-12-05T05:30:16.143Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/05/game/3189474.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "event",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/b8/c4/dfb8c41c-10c1-ddb2-1dd5-54b1bed9ffb4/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "79048477b129",
       "url": "https://www.agfkorea.com/",
@@ -5086,7 +5120,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://storage.googleapis.com/production-os-assets/assets/0df135cb-9c68-4f2e-9d17-0934d538683b"
+      "image": "https://storage.googleapis.com/production-os-assets/assets/aa519691-df50-4bd5-8fc6-38b6828447db"
     },
     {
       "id": "eba8bd9e758e",
@@ -45077,36 +45111,6 @@
         "release"
       ],
       "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "3a590cc3e1d1",
-      "url": "https://segaarcade.com/games/house-of-the-dead-reawakened",
-      "host": "segaarcade.com",
-      "region": "global",
-      "title": "ザ・ハウス・オブ・ザ・デッド",
-      "headline": "「ザ・ハウス・オブ・ザ・デッド」再始動？ 海外のテーマパーク/アトラクション専門サイトが報じる。怪しげな扉と銃のティザー動画も",
-      "description": "House of the Dead Reawakened marks SEGA Amusements International's most ambitious VR title to date! | SEE MORE",
-      "publishedAt": "2026-10-06T04:58:10.000Z",
-      "addedAt": "2026-10-06T05:00:17.330Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/999/G999905/20261006009/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser"
-      ],
-      "platforms": [
-        "vr"
-      ],
       "points": null,
       "image": ""
     },
