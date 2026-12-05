@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T04:00:24.815Z",
+  "updatedAt": "2026-12-05T04:30:19.570Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1465,
+  "total": 1468,
   "regions": {
-    "jp": 1088,
-    "global": 377
+    "jp": 1089,
+    "global": 379
   },
   "categories": [
     {
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 269
+      "count": 270
     },
     {
       "id": "release",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 508
+      "count": 510
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 666
     },
     {
       "id": "browser",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "79048477b129",
+      "url": "https://www.agfkorea.com/",
+      "host": "agfkorea.com",
+      "region": "global",
+      "title": "韓国のサブカルイベント，今年はゲ",
+      "headline": "韓国のサブカルイベント，今年はゲームがアツい。多数の新作や大勢のコスプレイヤーで盛り上がる，急成長中の総合展示会［AGF2026］",
+      "description": "AGF는 애니메이션과 게임을 메인으로 폭넓은 콘텐츠를 소개하는 국내 최대 규모의 공식 종합 이벤트입니다. 각종 전시 및 팝업 스토어, 유명 아티스트의 무대 행사, 애니와 게임을 모티브로 한 콜라보레이션 카페, 다양…",
+      "publishedAt": "2026-12-05T04:14:30.000Z",
+      "addedAt": "2026-12-05T04:30:19.570Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/991/G999110/20261205005/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.agfkorea.com/img/AGF_LD_2026.png"
+    },
     {
       "id": "6eb58049bc19",
       "url": "https://arkhamhorrorcgd.com/",
@@ -4729,6 +4756,38 @@
       "image": "https://three-kingdoms-cow.web.app/og-image.jpg"
     },
     {
+      "id": "31179e38f982",
+      "url": "https://hello-sewing-apps.vercel.app/today-color/support/",
+      "host": "hello-sewing-apps.vercel.app",
+      "region": "jp",
+      "title": "今日の色：筆で絵の具を混ぜる",
+      "headline": "YOUNGOCK SON / パズル · App Store 新着",
+      "description": "YOUNGOCK SON / パズル · App Store 新着",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "addedAt": "2026-12-05T04:30:19.570Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836861888"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "280e07aeb9f3",
       "url": "https://skyblivion.com/",
       "host": "skyblivion.com",
@@ -7132,7 +7191,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/75/c6/4275c6ef-ff2e-6471-399d-e696b6b46e73/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/d8/f5/add8f543-5ba3-aac3-f163-3d2b84697953/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "bbc14e2b4b6d",
@@ -13036,6 +13095,39 @@
       ],
       "points": null,
       "image": "https://goodneighboursgame.netlify.app/img/share.jpg"
+    },
+    {
+      "id": "b0a95f54ab8c",
+      "url": "https://www.superboost.info/",
+      "host": "superboost.info",
+      "region": "global",
+      "title": "Little Tidy Home",
+      "headline": "Superboost Soft Limited / カジュアル・パズル · App Store 新着",
+      "description": "Superboost Soft Limited empowers businesses with cutting-edge technology solutions to drive success and efficiency.",
+      "publishedAt": "2026-11-22T08:00:00.000Z",
+      "addedAt": "2026-12-05T04:30:19.570Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6833767677"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.superboost.info/images/og-image.jpg"
     },
     {
       "id": "cb60c38a7352",
