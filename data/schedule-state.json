@@ -98736,7 +98736,7 @@
     },
     "リワインディング・カデンス": {
       "title": "リワインディング・カデンス",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-12-06T18:00:35.813Z"
     },
     "slimetopia": {
@@ -98746,22 +98746,17 @@
       "sortKey": "2026-12-14",
       "prereg": false,
       "firstSeen": "2026-12-06T19:00:34.910Z"
+    },
+    "hunt:showdown1896–pearlofthebayou": {
+      "title": "Hunt: Showdown 1896 – Pearl of the Bayou",
+      "dateText": "2026年12月9日",
+      "date": "2026-12-09",
+      "sortKey": "2026-12-09",
+      "prereg": false,
+      "firstSeen": "2026-12-06T21:30:37.319Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-10T04:00:37.732Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "アナザーエデン ビギンズ - 追加キャラクターパックVol.5「アシュティア＆ヴィクト」",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000071345",
-      "image": "https://img-eshop.cdn.nintendo.net/i/2dfc24e99e1c0c16bea04b00592b8fae50295a4b55c702e5d8f2fe6d0f5b56cc.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "from": "2026年12月31日",
-      "to": "2026年12月10日"
-    },
     {
       "at": "2026-11-10T05:00:37.584Z",
       "type": "new",
@@ -103535,6 +103530,18 @@
     },
     {
       "at": "2026-12-06T18:00:35.813Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-06T21:30:37.319Z",
       "type": "prereg_start",
       "label": "事前登録開始",
       "title": "リワインディング・カデンス",

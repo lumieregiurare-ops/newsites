@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:57:43.103Z",
+  "updatedAt": "2026-12-06T21:30:37.319Z",
   "platforms": [
     {
       "id": "switch",
@@ -303,6 +303,26 @@
       "trackId": "6758292278"
     },
     {
+      "id": "7abd9b008517",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-05T10:30:02.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "タイムループ・オープンワールドRPG『リワインディング・カデンス』日本向け公式サイト公開！『運命のトリガー』開発元手掛ける―12月8日に新情報を予告",
+      "description": "また昨日で会おう。『リワインディング・カデンス』は、死に戻りのタイムループをストーリーの軸とした新作アニメ調オープンワールドゲームです。",
+      "source": "Game*Spark",
+      "sourceUrl": "http://www.gamespark.jp/article/2026/12/05/175727.html",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
       "id": "b19c265b91ea",
       "title": "雀魂",
       "url": "https://mahjongsoul.com/Jproject/",
@@ -435,29 +455,33 @@
         "releaseDate": "2026-12-17T08:00:00Z"
       },
       "trackId": "6760698900"
-    },
-    {
-      "id": "da221312498b",
-      "title": "三国志:九州覇業",
-      "url": "https://ninekingdomsjp.rastargames.com/pre",
-      "image": "https://gw-apk.resources.rastargames.com/gw-front/gw-files/uploads/2026-11-10/nlUBtPGSVy7fxYTq2pAVSCV7zzHnHbE0dCrOPMqD.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-20T22:30:00.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "「三国志:九州覇業」日本向けAndroid版クローズドβテストがスタート。事前登録も開始され，武将「趙雲」や最大390連分のガチャなどの特典が明らかに",
-      "description": "今すぐ『三国志:九州覇業』を事前登録、神将・趙雲を無料で入手、初週で最大390連ガチャも無料！立体的な戦場、空陸連携による攻撃、平面を超えよ。武将レベルはすべて共有され、新編成で即座に戦闘を開始可能。自動攻城、同盟委託機能、夜間門限など、…",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/060/G106031/20261121001/",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-06T21:30:37.319Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-06T18:00:35.813Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
     {
       "at": "2026-12-06T16:00:41.701Z",
       "type": "new",
@@ -505,28 +529,6 @@
         "mobile"
       ],
       "to": "2026年12月18日"
-    },
-    {
-      "at": "2026-12-04T06:00:32.006Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "雀魂",
-      "url": "https://mahjongsoul.com/Jproject/",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
-    {
-      "at": "2026-12-04T04:00:40.234Z",
-      "type": "new",
-      "label": "新規",
-      "title": "MOTHER2",
-      "url": "https://www.1101.com/mother_project/items/",
-      "image": "https://www.1101.com/mother_project/img/og_index.jpg",
-      "platforms": [],
-      "to": "2026年12月8日"
     }
   ]
 }
