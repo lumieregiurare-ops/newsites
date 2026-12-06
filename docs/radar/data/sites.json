@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T00:00:16.493Z",
+  "updatedAt": "2026-12-06T00:30:15.345Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1455,
+  "total": 1456,
   "regions": {
-    "jp": 1081,
+    "jp": 1082,
     "global": 374
   },
   "categories": [
@@ -20,17 +20,17 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 159
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 120
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 199
+      "count": 200
     },
     {
       "id": "event",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 665
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "Game*Spark",
-    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
     "App Store",
@@ -131,6 +131,53 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "6964e1d57769",
+      "url": "https://silverpalace.elementagames.com/ja-jp",
+      "host": "silverpalace.elementagames.com",
+      "region": "jp",
+      "title": "白銀の城",
+      "headline": "「白銀の城」，ガチャ100回分以上のリリース記念特典や★5キャラクターの獲得特典を発表。コナン・ドイル財団とのグローバルコラボ企画も",
+      "description": "フェリアーナ3年。探偵はここに戻ってきた。シルバニアは繁栄と衰退の狭間に揺れ、現実と寓話が混じり合っている。 交際、調査、判断、戦闘——引き金を引いた「その真実」を突き止めるとき、あなたは、己と他者の運命を決する。",
+      "publishedAt": "2026-12-05T12:30:00.000Z",
+      "addedAt": "2026-12-06T00:30:15.345Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/908/G090896/20261204059/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/05/175728.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/05/192152.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261205l"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "anniversary",
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg"
+    },
     {
       "id": "30ebd979b6f8",
       "url": "https://apps.apple.com/jp/app/id6737783441",
@@ -8150,7 +8197,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/d8/0b/96d80b0d-f34b-a87f-b143-6e099ba3cbe1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/3d/2a/df3d2a1f-8b13-6886-cffa-c66d2235ad1f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "d8c357889206",
@@ -24060,7 +24107,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/3a/f0/e53af026-75f3-33c6-dd8b-1f8aad011d4e/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/de/f1/56def17e-c49d-bf0c-5e8d-625c8a3e9a48/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "d6908755f776",
