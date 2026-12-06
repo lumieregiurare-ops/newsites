@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T21:30:19.485Z",
+  "updatedAt": "2026-12-06T22:00:15.762Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1436,
+  "total": 1437,
   "regions": {
-    "jp": 1066,
+    "jp": 1067,
     "global": 370
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 149
+      "count": 150
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 506
+      "count": 507
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 661
+      "count": 662
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "AppBank",
+    "4Gamer",
     "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,41 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "726899e5b273",
+      "url": "https://apps.apple.com/jp/app/id6836667873",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "スマスロ 獣王",
+      "headline": "『スマスロ 獣王』が「777Real」で12月10日配信！ 事前登録は12月4日スタート",
+      "description": "Sammy Networks Co., Ltd.の「[777Real] スマスロ 獣王」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「[777Real] スマスロ 獣王」に似たゲーム…",
+      "publishedAt": "2026-12-06T21:30:00.000Z",
+      "addedAt": "2026-12-06T22:00:15.762Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/07/game/3191400.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "事前登録",
+        "Android"
+      ],
+      "categories": [
+        "prereg",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/0c/60/ae0c6025-89ca-8d91-4222-efe3f8b18b86/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "6964e1d57769",
       "url": "https://silverpalace.elementagames.com/ja-jp",

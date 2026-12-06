@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:30:37.319Z",
+  "updatedAt": "2026-12-06T22:00:36.237Z",
   "platforms": [
     {
       "id": "switch",
@@ -278,6 +278,32 @@
   ],
   "prereg": [
     {
+      "id": "726899e5b273",
+      "title": "スマスロ 獣王",
+      "url": "https://apps.apple.com/jp/app/id6836667873",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/0c/60/ae0c6025-89ca-8d91-4222-efe3f8b18b86/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-06T21:30:00.000Z",
+      "releaseText": "2026年12月11日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "『スマスロ 獣王』が「777Real」で12月10日配信！ 事前登録は12月4日スタート",
+      "description": "Sammy Networks Co., Ltd.の「[777Real] スマスロ 獣王」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「[777Real] スマスロ 獣王」に似たゲーム…",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/07/game/3191400.php",
+      "appleId": "6836667873",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6836667873",
+        "preorder": true,
+        "releaseDate": "2026-12-11T08:00:00Z"
+      },
+      "announcedText": "12月10日配信",
+      "trackId": "6836667873"
+    },
+    {
       "id": "6964e1d57769",
       "title": "白銀の城",
       "url": "https://silverpalace.elementagames.com/ja-jp",
@@ -431,33 +457,21 @@
       "sourceUrl": "https://www.inside-games.jp/article/2026/11/22/191405.html",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "34a56b3af1c2",
-      "title": "雨のちハレ女",
-      "url": "https://apps.apple.com/jp/app/id6760698900",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/25/e3/b425e325-5b4c-cd53-a359-ffe54f56cf09/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-22T00:00:00.000Z",
-      "releaseText": "2026年12月17日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "『雨のちハレ女』メインキャラ30人が公開！ 二次創作・配信ガイドラインも制定",
-      "description": "GAME FREAK Inc.の「雨のちハレ女」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「雨のちハレ女」に似たゲームを見ることなどができます。",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/11/22/game/3173281.php",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6760698900",
-        "preorder": true,
-        "releaseDate": "2026-12-17T08:00:00Z"
-      },
-      "trackId": "6760698900"
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-06T22:00:36.237Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "スマスロ 獣王",
+      "url": "https://apps.apple.com/jp/app/id6836667873",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/0c/60/ae0c6025-89ca-8d91-4222-efe3f8b18b86/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "App Store 2026年12月11日"
+    },
     {
       "at": "2026-12-06T21:30:37.319Z",
       "type": "prereg_start",
@@ -517,18 +531,6 @@
         "xbox"
       ],
       "to": "2026年12月7日"
-    },
-    {
-      "at": "2026-12-04T11:00:35.722Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Chill with You : Lo-Fi Story",
-      "url": "https://apps.apple.com/jp/app/id6757417650",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/1e/25/251e25dc-cc11-c6b6-36d7-ca710d3e7502/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2026年12月18日"
     }
   ]
 }

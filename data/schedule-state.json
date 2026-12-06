@@ -4855,6 +4855,25 @@
     "リワインディング カデンス": {
       "at": "2026-12-06T18:00:35.958Z",
       "entry": null
+    },
+    "スマスロ 獣王": {
+      "at": "2026-12-06T22:00:36.729Z",
+      "entry": {
+        "trackId": "6836667873",
+        "title": "[777Real] スマスロ 獣王",
+        "artist": "Sammy Networks Co., Ltd.",
+        "genres": [
+          "カジノ",
+          "エンターテインメント",
+          "シミュレーション"
+        ],
+        "releaseDate": "2026-12-11T08:00:00Z",
+        "isPreorder": true,
+        "storeUrl": "https://apps.apple.com/jp/app/id6836667873",
+        "sellerUrl": "",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/25/bd/3e25bdbd-5805-83ae-832a-8b998dcc200e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "isGame": true
+      }
     }
   },
   "titles": {
@@ -98754,19 +98773,14 @@
       "sortKey": "2026-12-09",
       "prereg": false,
       "firstSeen": "2026-12-06T21:30:37.319Z"
+    },
+    "スマスロ獣王": {
+      "title": "スマスロ 獣王",
+      "prereg": true,
+      "firstSeen": "2026-12-06T22:00:36.237Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-10T05:00:37.584Z",
-      "type": "new",
-      "label": "新規",
-      "title": "TEMPPAL: OVERGEARED",
-      "url": "https://temppal.nexon.com/reservation",
-      "image": "",
-      "platforms": [],
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-10T05:00:37.584Z",
       "type": "prereg_start",
@@ -103551,6 +103565,18 @@
         "mobile"
       ],
       "to": ""
+    },
+    {
+      "at": "2026-12-06T22:00:36.237Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "スマスロ 獣王",
+      "url": "https://apps.apple.com/jp/app/id6836667873",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/0c/60/ae0c6025-89ca-8d91-4222-efe3f8b18b86/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月11日"
     }
   ],
   "initialized": true,
