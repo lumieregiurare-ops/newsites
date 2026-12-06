@@ -4851,6 +4851,10 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/af/4c/7eaf4c8e-bf9f-00c2-2dac-e827623ca8a0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "isGame": true
       }
+    },
+    "リワインディング カデンス": {
+      "at": "2026-12-06T18:00:35.958Z",
+      "entry": null
     }
   },
   "titles": {
@@ -98729,22 +98733,14 @@
       "sortKey": "2026-12-09",
       "prereg": false,
       "firstSeen": "2026-12-06T16:00:41.701Z"
+    },
+    "リワインディング・カデンス": {
+      "title": "リワインディング・カデンス",
+      "prereg": true,
+      "firstSeen": "2026-12-06T18:00:35.813Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-10T04:00:37.732Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "アナザーエデン ビギンズ - 追加キャラクターパックVol.4「イスカ＆クロード」",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000071344",
-      "image": "https://img-eshop.cdn.nintendo.net/i/07320ec6a62eb9537d7c9842ec0bb235fc827f152e470a5aec9889a6c96d05ff.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "from": "2026年11月30日",
-      "to": "2026年11月12日"
-    },
     {
       "at": "2026-11-10T04:00:37.732Z",
       "type": "moved_up",
@@ -103528,6 +103524,18 @@
         "switch"
       ],
       "to": "2026年12月9日"
+    },
+    {
+      "at": "2026-12-06T18:00:35.813Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,

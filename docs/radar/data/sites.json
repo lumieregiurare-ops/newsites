@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:30:19.068Z",
+  "updatedAt": "2026-12-06T18:00:20.816Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 159
     },
     {
       "id": "anniversary",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 138
     }
   ],
   "platforms": [
@@ -227,10 +227,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "事前登録"
       ],
       "categories": [
-        "official"
+        "prereg"
       ],
       "platforms": [],
       "points": null,
