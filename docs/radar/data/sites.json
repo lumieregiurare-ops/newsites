@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:30:19.646Z",
+  "updatedAt": "2026-12-07T16:00:20.984Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 138
+      "count": 137
     }
   ],
   "platforms": [
@@ -146,6 +146,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/07/192256.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175782.html"
         }
       ],
       "tags": [
@@ -18008,10 +18012,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
-        "official"
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
