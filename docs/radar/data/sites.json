@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T04:30:18.818Z",
+  "updatedAt": "2026-12-07T05:00:16.579Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1427,
+  "total": 1429,
   "regions": {
-    "jp": 1058,
+    "jp": 1060,
     "global": 369
   },
   "categories": [
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 261
+      "count": 262
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -102,12 +102,12 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 660
+      "count": 661
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 17
+      "count": 16
     },
     {
       "id": "arcade",
@@ -121,16 +121,75 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
+    "Inside",
     "AppBank",
+    "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
-    "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "23757fc208d5",
+      "url": "https://www.ctv.co.jp/kyoryulabo/",
+      "host": "ctv.co.jp",
+      "region": "jp",
+      "title": "恐竜ラボ！ギガ・ミッション from DINO-A-LIVE",
+      "headline": "『恐竜ラボ！ギガ・ミッション from DINO-A-LIVE』が2027年1月9日より全国17都市で開催決定！ギガノトサウルスが初登場",
+      "description": "恐竜全国横断中⚠あなたの街に大迫力の恐竜がやってくる！世界で大絶賛されているリアルな恐竜体験があなたの街に！学説に基づいて恐竜の生態を解説！まるで本物のような大迫力の恐竜たちを目の前に、見て、考えて、参加する！驚くべき体験が今ここに！君も…",
+      "publishedAt": "2026-12-07T05:00:03.000Z",
+      "addedAt": "2026-12-07T05:00:16.579Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/07/192219.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.ctv.co.jp/kyoryulabo/img/ogp.jpg"
+    },
+    {
+      "id": "49788c6388ff",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.fany.masumasusou",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "銀次チャーハン道 -益々荘おもてなし生活-",
+      "headline": "『銀次チャーハン道 -益々荘おもてなし生活-』が12月4日配信開始！ YouTubeで人気の「銀次チャーハン」がゲームに",
+      "description": "中華鍋を振って、腹ぺこの益田を満腹に。銀次チャーハンを作って育てる料理ゲーム",
+      "publishedAt": "2026-12-07T04:20:00.000Z",
+      "addedAt": "2026-12-07T05:00:16.579Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/07/game/3191885.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "iOS"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/FJYSOxAn6zZeyzlq5yML_KPxy4SoeEL6TiYWLJ-mhHV6zfcJ-VS_af5VkeS8J7t_B-yw8y1P-_QJ7DAX2BSWlv0=s0-br30"
+    },
     {
       "id": "ddb6d33ddacf",
       "url": "https://www.zancottistudios.com/",
@@ -42772,7 +42831,7 @@
       "region": "jp",
       "title": "リプライ・シグナルズ - Echoes Still Wait",
       "headline": "囚われた子どもたちと会話して，彼らの脱出を助ける対話ADV「リプライ・シグナルズ - Echoes Still Wait」，体験版をSteamで公開",
-      "description": "閉ざされた世界にいる子どもとチャットして、脱出を助ける、対話式アドベンチャー。ブラウザ体験版を期間限定で公開中。",
+      "description": "閉ざされた世界にいる子どもとチャットして、脱出を助ける、対話式アドベンチャー。2026年12月10日、Steam で発売。",
       "publishedAt": "2026-10-09T07:43:43.000Z",
       "addedAt": "2026-10-09T08:00:20.190Z",
       "source": "4Gamer",
@@ -42789,8 +42848,7 @@
         "release"
       ],
       "platforms": [
-        "pc",
-        "browser"
+        "pc"
       ],
       "points": null,
       "image": "https://repray-signals.tetherea.com/v2/assets/ogp.jpg?v=20260928"
