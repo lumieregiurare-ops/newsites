@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T11:30:20.271Z",
+  "updatedAt": "2026-12-07T12:00:31.783Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1426,
+  "total": 1427,
   "regions": {
-    "jp": 1057,
+    "jp": 1058,
     "global": 369
   },
   "categories": [
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 137
+      "count": 138
     }
   ],
   "platforms": [
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 12
+      "count": 13
     },
     {
       "id": "vr",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "AppBank",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,35 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "81d6607d7b96",
+      "url": "https://exa.ac/ja/games/exa-043/",
+      "host": "exa.ac",
+      "region": "jp",
+      "title": "うみねこのなく頃に",
+      "headline": "『うみねこのなく頃に』格ゲー『黄金夢想曲』新作アーケードゲームのロケテストが12月9日より実施。東京・大阪の2店舗で15日まで稼働",
+      "description": "『うみねこのなく頃に』格ゲー『黄金夢想曲』新作アーケードゲームのロケテストが12月9日より実施。東京・大阪の2店舗で15日まで稼働",
+      "publishedAt": "2026-12-07T11:40:47.000Z",
+      "addedAt": "2026-12-07T12:00:31.783Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612072f"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://exa.ac/wp-content/uploads/2026/08/exa-043-golden-fantasia-hero-logo-v2.webp"
+    },
     {
       "id": "2cc1f8781de6",
       "url": "http://sega-mj.com/",
@@ -4133,6 +4162,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/02/175572.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/743/G074345/20261207043/"
         }
       ],
       "tags": [
@@ -16067,7 +16100,7 @@
       "region": "jp",
       "title": "Sol",
       "headline": "夕焼けの色づきを4段階で予報！ iPhoneアプリ『Sol』が日本で配信開始",
-      "description": "Neonsol LLCの「Sol：夕焼け予報とマジックアワー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Sol：夕焼け予報とマジックアワー」に似たゲームを見ることなどができます。",
+      "description": "Neonsol LLCの「Sol · 夕焼け予報とマジックアワー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Sol · 夕焼け予報とマジックアワー」に似たゲームを見ることなどがで…",
       "publishedAt": "2026-11-20T06:30:00.000Z",
       "addedAt": "2026-11-20T07:00:18.095Z",
       "source": "AppBank",
@@ -16090,7 +16123,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/f5/73/37f5730f-1df1-8418-a6ce-a0108453f6ce/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/f5/6f/a5f56fd1-547b-5cde-596e-099c0dfd9487/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cfa49f4e4ca7",
