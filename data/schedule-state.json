@@ -98755,7 +98755,7 @@
     },
     "リワインディング・カデンス": {
       "title": "リワインディング・カデンス",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-12-06T18:00:35.813Z"
     },
     "slimetopia": {
@@ -98893,18 +98893,6 @@
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-10T05:00:37.584Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "TEMPPAL: OVERGEARED",
-      "url": "https://temppal.nexon.com/reservation",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-10T15:00:35.987Z",
       "type": "new",
@@ -103689,6 +103677,18 @@
         "mobile"
       ],
       "to": "2026年12月11日"
+    },
+    {
+      "at": "2026-12-07T03:30:34.652Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リワインディング・カデンス",
+      "url": "https://rewindingcadence.com/ja-jp",
+      "image": "https://rewindingcadence.com/icon.ico",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,
