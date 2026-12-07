@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T11:00:26.734Z",
+  "updatedAt": "2026-12-07T11:30:20.271Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1424,
+  "total": 1426,
   "regions": {
-    "jp": 1055,
+    "jp": 1057,
     "global": 369
   },
   "categories": [
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 260
+      "count": 261
     },
     {
       "id": "release",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 136
+      "count": 137
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 133
+      "count": 134
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 659
+      "count": 661
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
+    "電ファミニコゲーマー",
     "AppBank",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,70 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "2cc1f8781de6",
+      "url": "http://sega-mj.com/",
+      "host": "sega-mj.com",
+      "region": "jp",
+      "title": "セガNET麻雀 MJ",
+      "headline": "「セガNET麻雀 MJ」， “第2回とある科学の超電磁砲T CUP” を開催",
+      "description": "『セガNET麻雀 MJ』はセガが運営するネットワーク対戦麻雀ゲームです。PCとiPhoneとAndroidで、いつでもどこでも手軽に対局可能！登録不要ですぐに遊べます。",
+      "publishedAt": "2026-12-07T11:25:54.000Z",
+      "addedAt": "2026-12-07T11:30:20.271Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/226/G022697/20261207040/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://sega-mj.com/ogp02.png?upd"
+    },
+    {
+      "id": "8357ee614c87",
+      "url": "https://puyopuyoquest.sega-net.com/",
+      "host": "puyopuyoquest.sega-net.com",
+      "region": "jp",
+      "title": "ぷよぷよ ぷよっとじかん #13",
+      "headline": "「ぷよぷよ ぷよっとじかん #13」が12月8日に公開",
+      "description": "【ぷよクエ】ひとりでも、友達とでも、いつでも楽しく遊べる！連鎖の爽快感のトリコになるはず♪",
+      "publishedAt": "2026-12-07T11:07:38.000Z",
+      "addedAt": "2026-12-07T11:30:20.271Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/202/G020261/20261207039/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://puyopuyoquest.sega-net.com/assets/images/common/facebook.png"
+    },
     {
       "id": "c6252024df6f",
       "url": "https://www.inazuma.jp/victory-road/",
@@ -146,6 +210,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612072d"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/819/G081980/20261207041/"
         }
       ],
       "tags": [
