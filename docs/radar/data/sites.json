@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T05:30:16.250Z",
+  "updatedAt": "2026-12-07T06:00:20.376Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1429,
+  "total": 1427,
   "regions": {
-    "jp": 1059,
+    "jp": 1057,
     "global": 370
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 159
     },
     {
       "id": "anniversary",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 262
+      "count": 261
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 446
     },
     {
       "id": "indie",
@@ -60,12 +60,12 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 60
+      "count": 61
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 506
+      "count": 507
     },
     {
       "id": "official",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 133
+      "count": 132
     },
     {
       "id": "mobile",
@@ -122,15 +122,71 @@
   ],
   "sources": [
     "Inside",
+    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b90a6332f212",
+      "url": "https://furyuprize.com/kuji/lineup/43400",
+      "host": "furyuprize.com",
+      "region": "jp",
+      "title": "Nachoneko",
+      "headline": "「Nachoneko」フリューくじが12月19日発売！テーマは「部屋でゆったりと過ごす姿」、新作描き下ろしに注目",
+      "description": "フリュー公式くじ情報サイト【フリューくじ】の フリューくじ Nachoneko へんにゃのとごろごろくじ の商品情報です。フリューくじではフリューくじ Nachoneko へんにゃのとごろごろくじの取扱店舗や関連の特集・キャンペーンなどの…",
+      "publishedAt": "2026-12-07T06:00:03.000Z",
+      "addedAt": "2026-12-07T06:00:20.376Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/07/192225.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "release",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://furyuprize.com/files/images/lot/lt-main1-43400.jpg"
+    },
+    {
+      "id": "5737f7da46c6",
+      "url": "https://www.dotemu.com/games/dungeons-dragons-long-rest-tavern/",
+      "host": "dotemu.com",
+      "region": "global",
+      "title": "ダンジョンズ＆ドラゴンズ",
+      "headline": "「ダンジョンズ＆ドラゴンズ」の世界で酒場を経営する「Dungeons & Dragons: Long Rest Tavern」，最新トレイラーを公開",
+      "description": "In Dungeons & Dragons: Long Rest Tavern, build the home of the local adventuring community. Welcome fearless heroes int…",
+      "publishedAt": "2026-12-07T05:52:45.000Z",
+      "addedAt": "2026-12-07T06:00:20.376Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/064/G106446/20261207016/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.dotemu.com/wp-content/uploads/2026/08/DD_Long_Rest_Tavern_Keyart_small-1024x576.png"
+    },
     {
       "id": "470b9bb65160",
       "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/miffy-summertime",
@@ -33669,7 +33725,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d8/06/d5d80686-c0bf-0251-929e-9c2a8136db28/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/66/b9/3466b9cb-cde0-53f5-0b26-64ac1aeb4acb/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "eefd5065d1d5",
@@ -43800,117 +43856,6 @@
       ],
       "points": null,
       "image": "https://www.kemco.jp/game/undermirage/ja/img/share_thumb.png"
-    },
-    {
-      "id": "f87208f27b69",
-      "url": "https://amata.games/game/sno/",
-      "host": "amata.games",
-      "region": "jp",
-      "title": "SN&#216;: Ultimate Freeriding",
-      "headline": "スキーゲーム「SN&#216;: Ultimate Freeriding」，コンシューマ版が10月29日に発売決定。無限に自動生成される雪山を滑り降りる",
-      "description": "SNØ: Ultimate Freeridingは、無限に広がる雪山を滑走する、シンプルなデザインで滑走の気持ちよさを追求したダウンヒルスキーゲームです。",
-      "publishedAt": "2026-10-08T05:50:00.000Z",
-      "addedAt": "2026-10-08T06:00:17.317Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/048/G104861/20261008020/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://amata.games/wp-content/uploads/2026/10/471ad68f09e3ba8b50e2c075cad248bf.png"
-    },
-    {
-      "id": "da6036ad3cb5",
-      "url": "http://www.microsoft.com/surface/ja-jp",
-      "host": "microsoft.com",
-      "region": "jp",
-      "title": "RTX Spark",
-      "headline": "ついに来た！ NVIDIA独自SoC「RTX Spark」を搭載するノートPC「Surface Laptop Ultra」の予約受付をMicrosoftが開始",
-      "description": "Microsoft Surface をご覧ください。パフォーマンス、柔軟性、携帯性、そして毎日の生産性向上を実現するように設計されたプレミアムな Windows ノート PC、デスクトップ PC、そして 2 in 1 タブレット PC か…",
-      "publishedAt": "2026-10-08T05:40:24.000Z",
-      "addedAt": "2026-10-08T06:00:17.317Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/237/G023732/20261008023/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://images.ctfassets.net/jy9s7k22hbg4/bPyR4d56RSSOiaVbkcwg3/e979ebcb5da20ab19c5df6964b96adff/COM_100_Heo_Desktop_Poster__1_.jpg"
-    },
-    {
-      "id": "f5b75431a253",
-      "url": "https://3coins-campaign.jp/kurasushi",
-      "host": "3coins-campaign.jp",
-      "region": "jp",
-      "title": "ビッくらポン！",
-      "headline": "あの「ビッくらポン！」が家で遊べる！くら寿司 × 3COINSコラボアイテムが10月16日より発売",
-      "description": "あの「ビッくらポン！」が家で遊べる！くら寿司 × 3COINSコラボアイテムが10月16日より発売",
-      "publishedAt": "2026-10-08T05:25:37.000Z",
-      "addedAt": "2026-10-08T05:30:19.471Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610082j"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://media.swipe-lp.link/media-library%2F2bb21b9c-8d4c-4f97-8a75-99afcd689d6b%2F17909167646383f82mg-%E3%81%8F%E3%82%89%E5%AF%BF%E5%8F%B8-09.jpg"
-    },
-    {
-      "id": "5416e677dcf0",
-      "url": "https://www.japanhouselondon.uk/whats-on/traditionrebellion-coming-of-age-style-in-kitakyushu-japan/",
-      "host": "japanhouselondon.uk",
-      "region": "global",
-      "title": "成人式文化",
-      "headline": "北九州の「成人式文化」をテーマにした企画展がロンドンで開催決定。“ド派手”な衣装に込められた思いや、その装いを支える地域文化に迫る",
-      "description": "From fur-trimmed kimono to gravity-defying hair, Tradition/Rebellion is a world of colour and creativity. Visit this fr…",
-      "publishedAt": "2026-10-08T05:04:07.000Z",
-      "addedAt": "2026-10-08T05:30:19.471Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610082g"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.japanhouselondon.uk/cdn-cgi/image/format=auto,q=75/https://assets.japanhouselondon.uk/production/uploads/2026/09/traditionrebellion-coming-of-age-style-in-kitakyushu-japan-1193827728.jpg"
     },
     {
       "id": "e6c7ce83f70f",
