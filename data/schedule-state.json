@@ -66659,9 +66659,9 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2026年11月10日",
-      "date": "2026-11-10",
-      "sortKey": "2026-11-10",
+      "dateText": "2026年12月14日",
+      "date": "2026-12-14",
+      "sortKey": "2026-12-14",
       "prereg": false,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
@@ -99892,19 +99892,17 @@
       "sortKey": "2026-12-08",
       "prereg": false,
       "firstSeen": "2026-12-07T20:30:39.092Z"
+    },
+    "卓球マネージャー27": {
+      "title": "卓球マネージャー 27",
+      "dateText": "2026年12月9日",
+      "date": "2026-12-09",
+      "sortKey": "2026-12-09",
+      "prereg": false,
+      "firstSeen": "2026-12-07T22:00:41.156Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-11T07:30:38.351Z",
-      "type": "new",
-      "label": "新規",
-      "title": "真・女神転生V",
-      "url": "https://www.kadokawa.co.jp/product/322603000600/",
-      "image": "https://cdn.kdkw.jp/cover_1000/322603/322603000600.webp",
-      "platforms": [],
-      "to": "2026年11月11日"
-    },
     {
       "at": "2026-11-11T11:30:35.058Z",
       "type": "prereg_start",
@@ -104688,6 +104686,19 @@
         "switch"
       ],
       "to": "2027年1月20日"
+    },
+    {
+      "at": "2026-12-07T22:00:41.156Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年11月10日",
+      "to": "2026年12月14日"
     }
   ],
   "initialized": true,
