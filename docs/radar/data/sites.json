@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T06:00:20.376Z",
+  "updatedAt": "2026-12-07T06:30:24.864Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1427,
+  "total": 1428,
   "regions": {
-    "jp": 1057,
+    "jp": 1058,
     "global": 370
   },
   "categories": [
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 194
+      "count": 195
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 261
+      "count": 262
     },
     {
       "id": "release",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Inside",
     "4Gamer",
     "AppBank",
-    "電ファミニコゲーマー",
     "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "6b3d8335e1f5",
+      "url": "https://www.astralparty.jp/home",
+      "host": "astralparty.jp",
+      "region": "jp",
+      "title": "まのさば",
+      "headline": "『まのさば』桜羽エマと二階堂ヒロがオンラインパーティゲーム『アストラル☆パーティー』に参戦。コラボ第2弾が12月8日より開催",
+      "description": "協力×裏切り！史上最狂パーティーが君を待っている！",
+      "publishedAt": "2026-12-07T06:21:31.000Z",
+      "addedAt": "2026-12-07T06:30:24.864Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261207q"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.astralparty.jp/images/fb_thumbnail.png"
+    },
     {
       "id": "b90a6332f212",
       "url": "https://furyuprize.com/kuji/lineup/43400",
