@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T10:30:19.814Z",
+  "updatedAt": "2026-12-07T11:00:26.734Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1423,
+  "total": 1424,
   "regions": {
-    "jp": 1054,
+    "jp": 1055,
     "global": 369
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 449
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "AppBank",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c6252024df6f",
+      "url": "https://www.inazuma.jp/victory-road/",
+      "host": "inazuma.jp",
+      "region": "jp",
+      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
+      "headline": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版が12月14日に配信決定。ストーリーモード第3章まで遊べる",
+      "description": "原点回帰し、新生する「イナズマイレブン」最新作",
+      "publishedAt": "2026-12-07T10:40:51.000Z",
+      "addedAt": "2026-12-07T11:00:26.734Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612072d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.inazuma.jp/victory-road/assets/img/shared/ogp.jpg"
+    },
     {
       "id": "daaf3a6f3638",
       "url": "https://nerdyguygames.github.io/",
@@ -4398,6 +4425,10 @@
         {
           "name": "App Store",
           "url": "https://apps.apple.com/jp/app/id6746660517"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/064/G106467/20261207037/"
         }
       ],
       "tags": [
@@ -18323,7 +18354,7 @@
         "switch2"
       ],
       "points": null,
-      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612061044"
+      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612071011"
     },
     {
       "id": "00e80838bf52",
