@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T20:30:18.879Z",
+  "updatedAt": "2026-12-07T21:00:17.889Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1423,
+  "total": 1424,
   "regions": {
     "jp": 1058,
-    "global": 365
+    "global": 366
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
     "App Store",
-    "Game*Spark",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "f5b0fbe4897b",
+      "url": "https://starwarsgalacticracer.com/",
+      "host": "starwarsgalacticracer.com",
+      "region": "global",
+      "title": "スター・ウォーズ：ギャラクティック・レーサー",
+      "headline": "「非常に好評」10月発売『スター・ウォーズ：ギャラクティック・レーサー』初の大型アプデ無料配信開始―映画「エピソード1/ファントム・メナス」から2人の新プレイアブルレーサー＆新シ…",
+      "description": "Star Wars: Galactic Racer™ is a runs-based, high-stakes reinvention of racing born in the Outer Rim.",
+      "publishedAt": "2026-12-07T21:00:03.000Z",
+      "addedAt": "2026-12-07T21:00:17.889Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175784.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://starwarsgalacticracer.com/wp-content/uploads/2026/02/swgr-hero-bg-desktop-1822-v2.jpg"
+    },
     {
       "id": "d1adad9bdcda",
       "url": "https://jp.finalfantasyxiv.com/benchmark/",
@@ -29348,7 +29375,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/96/9e/f3969e0f-6d25-7bc7-347b-96e217b703f2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7d/48/467d4812-5d65-5c6e-431d-a3fc346ffea0/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "4352e4a73efd",
@@ -32244,7 +32271,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/0f/ef/8d0fefc6-e804-a422-4e5c-e9e0da8dcf69/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/0e/5e/c00e5eda-339f-a09a-2fc6-ed7c5aeee5e4/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "adc0f0b5d710",
