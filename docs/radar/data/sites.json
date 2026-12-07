@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T01:30:17.050Z",
+  "updatedAt": "2026-12-07T02:00:16.905Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1434,
+  "total": 1433,
   "regions": {
-    "jp": 1065,
-    "global": 369
+    "jp": 1063,
+    "global": 370
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 451
+      "count": 450
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 507
+      "count": 506
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 137
+      "count": 138
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 132
+      "count": 133
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 662
+      "count": 661
     },
     {
       "id": "browser",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "AppBank",
     "4Gamer",
     "Game*Spark",
-    "電ファミニコゲーマー",
     "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "ddb6d33ddacf",
+      "url": "https://www.zancottistudios.com/",
+      "host": "zancottistudios.com",
+      "region": "global",
+      "title": "Diggerdale",
+      "headline": "もこもこ毛糸の住人が暮らす村を小さな重機で発展させる癒し系建築ゲーム『Diggerdale』Steamストアページが公開。おもちゃみたいなショベルカーやクレーンが家作りに大活躍",
+      "description": "Warm, unhurried games. Discover Diggerdale, a cozy construction sandbox, and Little Questbook, an interactive storybook…",
+      "publishedAt": "2026-12-07T01:57:35.000Z",
+      "addedAt": "2026-12-07T02:00:16.905Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261207f"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.zancottistudios.com/assets/img/og-image.jpg"
+    },
     {
       "id": "726899e5b273",
       "url": "https://apps.apple.com/jp/app/id6836667873",
@@ -27038,7 +27067,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/d2/db/73d2db5d-0538-6d69-ee39-081fe96213e1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5d/80/865d8049-0f91-5166-7c1a-443b5cbe4ec5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cb6051fd3c9b",
@@ -44012,33 +44041,6 @@
       "image": "https://www.viture.jp/opengraph-image?376fa9d8052ebb8e"
     },
     {
-      "id": "5e7f6cbbe3d1",
-      "url": "https://www.takaratomy.co.jp/products/nijisanji-7colors/",
-      "host": "takaratomy.co.jp",
-      "region": "jp",
-      "title": "NIJISANJI 7 Colors Card Game",
-      "headline": "にじさんじの完全新作カードゲーム『NIJISANJI 7 Colors Card Game』12月26日発売決定！月ノ美兎や葛葉らスターターデッキ4種、ブースターパックも登場",
-      "description": "にじさんじ公式トレーディングカードゲーム「NIJISANJI 7 Colors Card Game」の公式サイトです。最新情報やストーリー、商品情報はこちらからご覧ください。",
-      "publishedAt": "2026-10-08T01:15:03.000Z",
-      "addedAt": "2026-10-08T01:30:17.738Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/08/188918.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.takaratomy.co.jp/fb.png"
-    },
-    {
       "id": "e6c7ce83f70f",
       "url": "https://apps.apple.com/jp/app/id6819836440",
       "host": "apps.apple.com",
@@ -44445,39 +44447,6 @@
       ],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "4a97eaea26d6",
-      "url": "https://apps.apple.com/jp/app/id6769318336",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "ピクセル放置RPG：俺の絵だけ解像度がおかしい",
-      "headline": "ANTIC TECNOLOGY LIMITED / アクション・シミュレーション · App Store 新着",
-      "description": "ANTIC TECNOLOGY LIMITEDの「ピクセル放置RPG：俺の絵だけ解像度がおかしい」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ピクセル放置RPG：俺の絵だけ解像度が…",
-      "publishedAt": "2026-09-21T07:00:00.000Z",
-      "addedAt": "2026-10-08T01:30:17.738Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6769318336"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "アクション",
-        "シミュレーション"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/17/55/5a175567-c222-9d90-5bad-7e0f2a2b29da/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "66d77cdcb0bf",
