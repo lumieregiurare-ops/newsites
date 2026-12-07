@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T13:30:20.674Z",
+  "updatedAt": "2026-12-07T14:00:22.327Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1426,
+  "total": 1427,
   "regions": {
-    "jp": 1057,
+    "jp": 1058,
     "global": 369
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 449
+      "count": 450
     },
     {
       "id": "indie",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
-    "Inside",
     "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "d1adad9bdcda",
+      "url": "https://jp.finalfantasyxiv.com/benchmark/",
+      "host": "jp.finalfantasyxiv.com",
+      "region": "jp",
+      "title": "FF14 白銀のワンダラー",
+      "headline": "『FF14 白銀のワンダラー』ベンチマークソフトが配信開始！髪や肌の色を自由に選べるカラーピッカーなど、新たなキャラメイクをひと足先に体験可能",
+      "description": "ファイナルファンタジーXIV: 白銀のワンダラー ベンチマークサイトです。",
+      "publishedAt": "2026-12-07T13:45:02.000Z",
+      "addedAt": "2026-12-07T14:00:22.327Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/07/192256.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://lds-img.finalfantasyxiv.com/promo/h/y/-AI52l04ZiaX6Cowi05H20DZwI.jpg"
+    },
     {
       "id": "81d6607d7b96",
       "url": "https://exa.ac/ja/games/exa-043/",
