@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T08:00:19.697Z",
+  "updatedAt": "2026-12-07T08:30:17.173Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1425,
+  "total": 1426,
   "regions": {
-    "jp": 1056,
+    "jp": 1057,
     "global": 369
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 446
+      "count": 447
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 150
+      "count": 151
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 660
+      "count": 661
     },
     {
       "id": "browser",
@@ -121,16 +121,50 @@
     }
   ],
   "sources": [
+    "AppBank",
     "電ファミニコゲーマー",
     "Inside",
     "4Gamer",
-    "AppBank",
     "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "6d3785367232",
+      "url": "https://apps.apple.com/jp/app/id6816263112",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ライラの魔晶鉱店",
+      "headline": "指でなぞって15秒採掘！ ドット絵RPG『ライラの魔晶鉱店』iPhone・iPad版が12月5日配信開始",
+      "description": "Code and DESIGN inc.の「ライラの魔晶鉱店 - 採掘×放置RPG」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ライラの魔晶鉱店 - 採掘×放置RPG」に似たゲーム…",
+      "publishedAt": "2026-12-07T08:15:00.000Z",
+      "addedAt": "2026-12-07T08:30:17.173Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/07/game/3192420.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/3c/81/6b3c81cc-dfd3-d844-3205-eedb4ad19940/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "6b3d8335e1f5",
       "url": "https://www.astralparty.jp/home",
@@ -11304,7 +11338,7 @@
       "region": "jp",
       "title": "ファタモルガーナの館",
       "headline": "「ファタモルガーナの館」開発レーベルによる新作「Project Code M」，「INDIE Live Expo 2026.12.1」で続報を公開",
-      "description": "「ファタモルガーナの館」の開発チームが送る完全新作は、現代日本の下町を舞台とした推理アドベンチャーゲーム！プレイヤーであるあなたは殺人鬼として殺人現場を作り上げ、そして探偵として連続殺人事件の真相を追求する",
+      "description": "『ファタモルガーナの館』を制作したNOVECTが贈る、現代東京を舞台とした「タクラム／アカス ミステリーアドベンチャー」。清掃屋と罪人、ふたつの道筋が交差したとき、浮かび上がる真相とは──。『キルミネイト（KILLUMINATE）』202…",
       "publishedAt": "2026-11-25T04:49:00.000Z",
       "addedAt": "2026-11-25T05:00:18.753Z",
       "source": "4Gamer",
@@ -11323,7 +11357,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://novect.net/m/img/Thumbnail_JP.jpg"
+      "image": "https://killuminate-official.com/assets/og/ogp_jp.jpg"
     },
     {
       "id": "5feb6e5beee6",
@@ -16806,7 +16840,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/68/1e/5d681e1b-722c-e514-4172-900ff3b1975a/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/0f/98/000f982f-800a-40d9-5bf8-61e41a5276ec/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "6a6e71cdd9cb",
