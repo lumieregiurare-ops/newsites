@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T02:30:15.361Z",
+  "updatedAt": "2026-12-08T03:00:21.146Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1421,
+  "total": 1422,
   "regions": {
-    "jp": 1056,
+    "jp": 1057,
     "global": 365
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 446
+      "count": 447
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "Game*Spark",
+    "AppBank",
     "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
@@ -131,6 +131,37 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "21640381b438",
+      "url": "https://www.anantagame.com/jp/",
+      "host": "anantagame.com",
+      "region": "jp",
+      "title": "無限大ANANTA",
+      "headline": "「キャラガチャなし」の都市型オープンワールドRPG『無限大ANANTA』約8分の最新映像！女性主人公が初披露、性別はいつでも切り替え可能",
+      "description": "『無限大ANANTA』は都市を舞台にしたオープンワールドRPG、2027年1月15日グローバルリリース。 危機と日常が交差するこの世界で、闇に潜む脅威に立ち向かうか、熱気溢れる都市生活を満喫するか、その選択は常にあなたに。2027年1月1…",
+      "publishedAt": "2026-12-08T02:44:12.000Z",
+      "addedAt": "2026-12-08T03:00:21.146Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175792.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/08/192278.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.anantagame.com/images/20260826/1787736675477_7ddc592807.jpg"
+    },
     {
       "id": "76139007f957",
       "url": "https://apps.apple.com/jp/app/id6499253500",
