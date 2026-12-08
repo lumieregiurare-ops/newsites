@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T08:00:26.578Z",
+  "updatedAt": "2026-12-08T08:30:21.291Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1417,
+  "total": 1420,
   "regions": {
-    "jp": 1054,
+    "jp": 1057,
     "global": 363
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 194
+      "count": 195
     },
     {
       "id": "event",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 154
+      "count": 155
     },
     {
       "id": "media",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 134
+      "count": 135
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 665
     },
     {
       "id": "browser",
@@ -121,16 +121,70 @@
     }
   ],
   "sources": [
+    "Game*Spark",
+    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "4Gamer",
-    "Game*Spark",
     "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "6bcfcdeca32e",
+      "url": "https://thegameawards.com/brackets/players-voice-3",
+      "host": "thegameawards.com",
+      "region": "jp",
+      "title": "GTA6",
+      "headline": "ユーザーが選ぶ2026年ナンバーワンは？TGA2026ファン投票「Players' Voice」最終候補5作品が決定―『GTA6』『バイオ レクイエム』『時オカ』など",
+      "description": "ユーザーが選ぶ2026年ナンバーワンは？TGA2026ファン投票「Players' Voice」最終候補5作品が決定―『GTA6』『バイオ レクイエム』『時オカ』など",
+      "publishedAt": "2026-12-08T08:15:03.000Z",
+      "addedAt": "2026-12-08T08:30:21.291Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175804.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "40de2528ddea",
+      "url": "https://www.solutions2go.co.jp/",
+      "host": "solutions2go.co.jp",
+      "region": "jp",
+      "title": "ARK",
+      "headline": "Solutions 2 GO Asia，日本を拠点としたゲームパブリッシング事業を開始。「ARK」シリーズの国内運営を含む6タイトルの展開を発表",
+      "description": "Solutions 2 GO Asia合同会社の公式サイト。世界のゲームをアジアへ、アジアのゲームを世界へ。",
+      "publishedAt": "2026-12-08T08:10:20.000Z",
+      "addedAt": "2026-12-08T08:30:21.291Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999905/20261208031/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.solutions2go.co.jp/assets/img/solutions_2_go_share_tight_906x474.jpg"
+    },
     {
       "id": "59fb9847cda6",
       "url": "https://apps.apple.com/us/app/id6787595542",
@@ -164,6 +218,37 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/a4/af/22a4af31-dc6a-62f2-d9c4-6252ff624aa0/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "15484e8dbd56",
+      "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGRGS",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "RADIO 4Gamer Tap（仮）",
+      "headline": "今夜22時から放送の「RADIO 4Gamer Tap（仮）」では，アニメ「僕のヒーローアカデミア」とコラボ中のタワーディフェンスRPG「LINE レンジャー」を紹介します",
+      "description": "LINE レンジャー×アニメ『僕のヒーローアカデミア』コラボ ブラウンやコニーなどLINEの仲間と一緒に大戦争！ キャラクターを育成してPvPを勝ち上がれ！",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "addedAt": "2026-12-08T08:30:21.291Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/249/G024935/20261208007/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZZsdtwOFA7a4kgbLTGlnEZxk9mcoipcDthROTFO3g-Ye1sl-Tt3v97wdZUZHsej5_NVvKH_N4vzZZzJPUC2upjsk2Arg=s0-br30"
     },
     {
       "id": "4254bf88cba6",
