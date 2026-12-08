@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-08T12:00:22.458Z",
+  "updatedAt": "2026-12-08T12:30:18.917Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1415,
+  "total": 1417,
   "regions": {
-    "jp": 1054,
-    "global": 361
+    "jp": 1055,
+    "global": 362
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 439
+      "count": 441
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "電ファミニコゲーマー",
+    "Game*Spark",
     "Inside",
     "AppBank",
     "4Gamer",
@@ -131,6 +131,64 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "608f9058ee03",
+      "url": "https://www.gamecity.ne.jp/winningpost10/2026/",
+      "host": "gamecity.ne.jp",
+      "region": "jp",
+      "title": "ウイニングポスト",
+      "headline": "『ウイニングポスト』最新作『Winning Post DREAMS』が2027年3月25日に発売決定！新たな秘書のほか、馬主モード、ドリーム配合モード、ジョッキーモードなどを収録",
+      "description": "その蹄跡を、歴史に刻め。 シリーズ最新作『Winning Post 10 2026』2026年3月26日（木）発売！",
+      "publishedAt": "2026-12-08T12:20:48.000Z",
+      "addedAt": "2026-12-08T12:30:18.917Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612083e"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.gamecity.ne.jp/winningpost10/2026/assets/img/og_kv.jpg"
+    },
+    {
+      "id": "fa2303bc3b6a",
+      "url": "https://www.gamecity.ne.jp/winningpost_dreams/",
+      "host": "gamecity.ne.jp",
+      "region": "jp",
+      "title": "Winning Post DREAMS",
+      "headline": "ウイポ最新作『Winning Post DREAMS』が2027年3月25日発売！馬主やドリーム配合、そしてジョッキーモードを収録",
+      "description": "愛馬の感情に寄り添う新たな育成により奥深く進化した「馬主モード」に加えて、騎手として名馬にまたがる「ジョッキーモード」、時代を超えた配合で夢の一頭を生み出す「ドリーム配合モード」など、競馬総合エンタテインメントとして競馬ゲームの様々な楽し…",
+      "publishedAt": "2026-12-08T11:49:10.000Z",
+      "addedAt": "2026-12-08T12:30:18.917Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175820.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/08/192317.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.gamecity.ne.jp/winningpost_dreams/assets/img/og.jpg"
+    },
     {
       "id": "5650f3b620f4",
       "url": "https://www.project4seasons.com/ja/summer/novel/",
@@ -22204,10 +22262,10 @@
       "id": "a3f03f6c0bba",
       "url": "https://apps.apple.com/us/app/id6825222264",
       "host": "apps.apple.com",
-      "region": "jp",
+      "region": "global",
       "title": "Gravemark",
       "headline": "縦持ち片手のダークファンタジーハクスラ『Gravemark』iOS版がApp Storeで配信開始！ Android版に続き基本プレイ無料",
-      "description": "Download Gravemark by Tokyo hammock Co.,Ltd. on the App Store. See screenshots, ratings and reviews, user tips, and mor…",
+      "description": "Download Gravemark: Dark Fantasy Loot by Tokyo hammock Co.,Ltd. on the App Store. See screenshots, ratings and reviews,…",
       "publishedAt": "2026-11-13T04:55:00.000Z",
       "addedAt": "2026-11-13T05:00:15.841Z",
       "source": "AppBank",
@@ -22232,7 +22290,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/11/8a/20118a33-2cfd-10bf-a0e6-573853802827/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/d3/be/0ed3be51-28cd-6d58-96ac-2de899dfdbb2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "266a49f753b5",
