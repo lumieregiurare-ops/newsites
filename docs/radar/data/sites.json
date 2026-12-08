@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:30:15.048Z",
+  "updatedAt": "2026-12-08T11:00:18.680Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1417,
   "regions": {
-    "jp": 1055,
-    "global": 362
+    "jp": 1056,
+    "global": 361
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 440
+      "count": 439
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 130
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 665
     },
     {
       "id": "browser",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
     "AppBank",
-    "Game*Spark",
     "4Gamer",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "5650f3b620f4",
+      "url": "https://www.project4seasons.com/ja/summer/novel/",
+      "host": "project4seasons.com",
+      "region": "jp",
+      "title": "コウマクの夏",
+      "headline": "【完全無料】ライトな百合あり、青春ありのSFストーリー。超能力持つ少女たちと異星人の戦い描くターン制SRPG『コウマクの夏』Steamストア公開",
+      "description": "【完全無料】ライトな百合あり、青春ありのSFストーリー。超能力持つ少女たちと異星人の戦い描くターン制SRPG『コウマクの夏』Steamストア公開",
+      "publishedAt": "2026-12-08T11:00:03.000Z",
+      "addedAt": "2026-12-08T11:00:18.680Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175817.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "60dc1f8bc840",
       "url": "https://kimetsu.com/",
@@ -177,6 +206,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612082x"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175815.html"
         }
       ],
       "tags": [
@@ -14347,6 +14380,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/b3/73/c7b37399-c8f7-e47b-cfab-a7260fe0be77/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "350b1bcd5a6d",
+      "url": "https://palcon.ai/mini-three-kingdoms/",
+      "host": "palcon.ai",
+      "region": "global",
+      "title": "ミニ三国志：天下統一",
+      "headline": "Soyoun Kwon / ストラテジー・シミュレーション · App Store 新着",
+      "description": "수천 병사가 대열을 지어 걷고 싸우는 실시간 삼국지. 광고도 뽑기도 없이, 700명의 장수와 함께 천하를 통일하세요.",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "addedAt": "2026-12-08T11:00:18.680Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835441691"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://palcon.ai/tk-assets/key-charge.jpg"
     },
     {
       "id": "27aa28397fbd",
@@ -43511,68 +43577,6 @@
       "platforms": [],
       "points": null,
       "image": "https://gundam-official.com/assets/ogp-default.png"
-    },
-    {
-      "id": "07bfe23f36db",
-      "url": "https://hungryhorrorsgame.com/",
-      "host": "hungryhorrorsgame.com",
-      "region": "global",
-      "title": "ハングリー・ホラーズ",
-      "headline": "Steamレビュー98%好評の料理×デッキ構築ローグライトADV『ハングリー・ホラーズ』10月13日に正式版配信！倒すのではなく満腹にさせる",
-      "description": "Feed legendary Horrors from British and Irish folklore real traditional dishes before they feed on you. A roguelite dec…",
-      "publishedAt": "2026-10-09T11:00:03.000Z",
-      "addedAt": "2026-10-09T11:00:16.315Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/09/173440.html"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/976/G097651/20261005028/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://hungryhorrorsgame.com/icons/hungry_horrors-art.jpg"
-    },
-    {
-      "id": "3318e7cc1420",
-      "url": "https://vaultbreakers.com/en",
-      "host": "vaultbreakers.com",
-      "region": "global",
-      "title": "VAULTBREAKERS",
-      "headline": "見下ろし型脱出系アクションRPG「VAULTBREAKERS」，体験版をSteamで本日配信。2人のキャラから1人を選び，序盤マップを探索",
-      "description": "Vaultbreakers is a hardcore top-down PvPvE ARPG that blends epic brawler combat with tense, tactical extraction gamepla…",
-      "publishedAt": "2026-10-09T10:19:37.000Z",
-      "addedAt": "2026-10-09T10:30:18.316Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/926/G092689/20261009035/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://vaultbreakers.com/image/VB_KeyArtwLogo.png"
     },
     {
       "id": "5a8d3565b734",
