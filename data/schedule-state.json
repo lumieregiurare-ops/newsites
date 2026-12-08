@@ -100422,19 +100422,33 @@
       "sortKey": "2026-12-15",
       "prereg": false,
       "firstSeen": "2026-12-08T10:00:36.912Z"
+    },
+    "thewashingcase": {
+      "title": "The Washing Case",
+      "dateText": "2026年12月9日",
+      "date": "2026-12-09",
+      "sortKey": "2026-12-09",
+      "prereg": false,
+      "firstSeen": "2026-12-08T10:30:30.534Z"
+    },
+    "saimingakuen:intrusionedition": {
+      "title": "Saimin Gakuen: Intrusion Edition",
+      "dateText": "2026年12月10日",
+      "date": "2026-12-10",
+      "sortKey": "2026-12-10",
+      "prereg": false,
+      "firstSeen": "2026-12-08T10:30:30.534Z"
+    },
+    "鬼滅の刃": {
+      "title": "鬼滅の刃",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
+      "prereg": false,
+      "firstSeen": "2026-12-08T10:30:30.534Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-11T12:00:35.500Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ネタバレが激しすぎるRPG",
-      "url": "https://ksb0.com/ksbgames/kinoseirpg/",
-      "image": "https://ksb0.com/wp-content/themes/cocoon-master/screenshot.jpg",
-      "platforms": [],
-      "to": "2026年11月11日"
-    },
     {
       "at": "2026-11-11T16:00:34.794Z",
       "type": "new",
@@ -105221,6 +105235,16 @@
         "mobile"
       ],
       "to": "2026年12月21日"
+    },
+    {
+      "at": "2026-12-08T10:30:30.534Z",
+      "type": "new",
+      "label": "新規",
+      "title": "鬼滅の刃",
+      "url": "https://kimetsu.com/",
+      "image": "https://kimetsu.com/assets/ogp.png",
+      "platforms": [],
+      "to": "2026年12月15日"
     }
   ],
   "initialized": true,

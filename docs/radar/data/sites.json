@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T10:00:21.331Z",
+  "updatedAt": "2026-12-08T10:30:15.048Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1415,
+  "total": 1417,
   "regions": {
-    "jp": 1053,
+    "jp": 1055,
     "global": 362
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 439
+      "count": 440
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 135
+      "count": 136
     }
   ],
   "platforms": [
@@ -121,16 +121,74 @@
     }
   ],
   "sources": [
-    "AppBank",
     "電ファミニコゲーマー",
+    "Inside",
+    "AppBank",
     "Game*Spark",
     "4Gamer",
-    "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "60dc1f8bc840",
+      "url": "https://kimetsu.com/",
+      "host": "kimetsu.com",
+      "region": "jp",
+      "title": "鬼滅の刃",
+      "headline": "『鬼滅の刃』アプリゲームの最新情報を届ける「鬼殺隊報 特別版」が12月15日より配信決定。竈門禰豆子役・鬼頭明里さんが出演",
+      "description": "「週刊少年ジャンプ」の大人気漫画『鬼滅の刃』コミックス最終23巻絶賛発売中！",
+      "publishedAt": "2026-12-08T10:19:53.000Z",
+      "addedAt": "2026-12-08T10:30:15.048Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612082y"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://kimetsu.com/assets/ogp.png"
+    },
+    {
+      "id": "403ee027d518",
+      "url": "https://www.pokemon.co.jp/ex/wildcard/",
+      "host": "pokemon.co.jp",
+      "region": "jp",
+      "title": "ポケモン：ワイルドカード",
+      "headline": "ポケモン映画最新作「ポケモン：ワイルドカード」2027年夏公開！舞台は日本、主人公に立ちはだかるのは…エンテイ！？",
+      "description": "「ポケモン：ワイルドカード」公式サイト。7年ぶりとなるポケモンの長編アニメーション映画！ 2027年より全世界公開決定",
+      "publishedAt": "2026-12-08T10:06:50.000Z",
+      "addedAt": "2026-12-08T10:30:15.048Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/08/192314.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612082x"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.pokemon.co.jp/ex/wildcard/assets/og/og.jpg"
+    },
     {
       "id": "2668715b772b",
       "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.revengers",
@@ -16413,7 +16471,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/8f/53/368f5312-fa6c-ec37-8150-7b0bc7161abe/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/75/30/64753018-1ae7-cc30-979b-134a057bcb58/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3cf67ec85a96",
@@ -28000,7 +28058,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/fc/b9/1cfcb9a4-ffda-49c1-04f2-8fa0fa5c2e78/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/36/24/513624ad-3416-1eab-54bb-573154438bdd/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9de44778d939",
