@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T12:30:18.917Z",
+  "updatedAt": "2026-12-08T13:00:19.363Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1417,
+  "total": 1418,
   "regions": {
-    "jp": 1055,
+    "jp": 1056,
     "global": 362
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 441
+      "count": 442
     },
     {
       "id": "indie",
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 33
+      "count": 34
     },
     {
       "id": "xbox",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "Game*Spark",
+    "電ファミニコゲーマー",
     "Inside",
     "AppBank",
     "4Gamer",
@@ -131,6 +131,36 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "214f5a56606f",
+      "url": "https://corpse2.jp/top/",
+      "host": "corpse2.jp",
+      "region": "jp",
+      "title": "コープスパーティーII Darkness Distortion",
+      "headline": "2023年発表の伝説的ホラゲ新作『コープスパーティーII Darkness Distortion』ついに2027年7月22日発売へ！“恐怖のASMR”を味わえる",
+      "description": "Switch2/Switch/PS5/PS4 伝説のホラーゲーム「コープスパーティー」完全新作が登場",
+      "publishedAt": "2026-12-08T13:00:02.000Z",
+      "addedAt": "2026-12-08T13:00:19.363Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/08/175825.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch2",
+        "ps"
+      ],
+      "points": null,
+      "image": "https://corpse2.jp/common/img/ogimage.jpg?20261208"
+    },
     {
       "id": "608f9058ee03",
       "url": "https://www.gamecity.ne.jp/winningpost10/2026/",
@@ -177,6 +207,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/08/192317.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612083e"
         }
       ],
       "tags": [
