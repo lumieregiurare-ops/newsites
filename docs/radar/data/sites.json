@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T07:00:21.809Z",
+  "updatedAt": "2026-12-08T07:30:19.521Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1417,
+  "total": 1418,
   "regions": {
-    "jp": 1055,
+    "jp": 1056,
     "global": 362
   },
   "categories": [
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 193
+      "count": 194
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 261
+      "count": 262
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 444
+      "count": 443
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 31
+      "count": 32
     },
     {
       "id": "switch2",
@@ -87,7 +87,7 @@
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "xbox",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 132
+      "count": 133
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 662
+      "count": 663
     },
     {
       "id": "browser",
@@ -121,16 +121,48 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "AppBank",
     "4Gamer",
     "Game*Spark",
     "Inside",
-    "電ファミニコゲーマー",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "4254bf88cba6",
+      "url": "https://www.capcom-games.com/megaman/exe/ja-jp/",
+      "host": "capcom-games.com",
+      "region": "jp",
+      "title": "ロックマンエグゼ",
+      "headline": "【75％オフ】『ロックマンエグゼ』コレクションが75％オフの「1497円」で購入できるセールがSteamにて開催中！12月18日までの期間限定",
+      "description": "いまでもボクらは、つながっている！「ロックマンエグゼ」シリーズのナンバリング10作品をまとめて収録した「ロックマンエグゼ アドバンスドコレクション」が、新要素を追加してNintendo Switch/PlayStation4/Steamに…",
+      "publishedAt": "2026-12-08T07:06:00.000Z",
+      "addedAt": "2026-12-08T07:30:19.521Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612082h"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [
+        "switch",
+        "ps",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.capcom-games.com/megaman/exe/assets/images/common/share.png"
+    },
     {
       "id": "fa28ec3c0e1e",
       "url": "https://play.google.com/store/apps/details?id=com.twoeexgames.itchycapybara",
@@ -607,6 +639,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/3c/81/6b3c81cc-dfd3-d844-3205-eedb4ad19940/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "97d7f44e6b77",
+      "url": "https://apps.apple.com/jp/app/id6842279802",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "人外魔境 ダイスレギオン",
+      "headline": "Tokoi Yuuma / ストラテジー・ロールプレイング · App Store 新着",
+      "description": "Tokoi Yuumaの「人外魔境 ダイスレギオン」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「人外魔境 ダイスレギオン」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "addedAt": "2026-12-08T07:30:19.521Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6842279802"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/aa/ea/39aaea0d-7f60-4fe0-a379-23ae1c2be7ed/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "6b3d8335e1f5",
@@ -6326,6 +6391,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/01/191888.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/kikakuthetower/2612082j"
         }
       ],
       "tags": [
@@ -20402,7 +20471,7 @@
       "region": "global",
       "title": "スイッチリングス",
       "headline": "Fleon Labs / パズル・ファミリー · App Store 新着",
-      "description": "Sokoban-inspired arrow-trading puzzles for iPhone, iPad, Mac, Apple TV and Android. The first world is free; unlock the…",
+      "description": "Sokoban-inspired arrow-trading puzzles for iPhone, iPad, Mac, Apple TV and Android. The first world is free; one purcha…",
       "publishedAt": "2026-11-13T22:30:28.336Z",
       "addedAt": "2026-11-13T22:30:18.057Z",
       "source": "App Store",
@@ -43529,33 +43598,6 @@
       ],
       "points": null,
       "image": "https://repray-signals.tetherea.com/v2/assets/ogp.jpg?v=20260928"
-    },
-    {
-      "id": "9a64fd9597e4",
-      "url": "https://www.nishikawa-store.com/pages/lp-pokemon",
-      "host": "nishikawa-store.com",
-      "region": "jp",
-      "title": "ポケスリ",
-      "headline": "『ポケスリ』毎日を心地よく過ごせる新作寝具が10月16日順次発売！ブランケットやギガ枕EX、着る毛布など全19アイテム",
-      "description": "Pok&eacute;mon Sleep × SHOWA NISHIKAWA 2026秋冬新商品登場",
-      "publishedAt": "2026-10-09T07:30:03.000Z",
-      "addedAt": "2026-10-09T07:30:17.164Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/09/189022.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "5a8d3565b734",
