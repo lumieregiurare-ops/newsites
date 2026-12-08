@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T09:30:20.953Z",
+  "updatedAt": "2026-12-08T10:00:21.331Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1414,
+  "total": 1415,
   "regions": {
-    "jp": 1052,
+    "jp": 1053,
     "global": 362
   },
   "categories": [
@@ -25,17 +25,17 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 117
+      "count": 118
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 192
+      "count": 193
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 259
+      "count": 260
     },
     {
       "id": "release",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
@@ -121,16 +121,79 @@
     }
   ],
   "sources": [
-    "Game*Spark",
-    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
+    "Game*Spark",
+    "4Gamer",
     "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "2668715b772b",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.revengers",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "東京リベンジャーズ ぱずりべ！",
+      "headline": "『東京リベンジャーズ ぱずりべ！』4周年キャンペーン開催！ 毎日20連無料や復刻ガチャも12月31日まで",
+      "description": "『東京リベンジャーズ』のスマートフォン向けパズルゲームが登場！日本全国で抗争勃発！？ 不良を蹴散らして全国制覇を目指そう",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "addedAt": "2026-12-08T10:00:21.331Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/08/game/3194958.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "特設サイト",
+        "周年",
+        "iOS"
+      ],
+      "categories": [
+        "campaign",
+        "anniversary",
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/Ou6IxddWxnXwmlhnXoyLDC4S6fl6PRjeN_X9o52SQQ3lo1kDaZZfbrvgrlXW2oTZhebfBUq9vbDeOrnMaWflCQ=s0-br30"
+    },
+    {
+      "id": "34a8751780c7",
+      "url": "https://riku.ink/",
+      "host": "riku.ink",
+      "region": "jp",
+      "title": "RIKU",
+      "headline": "KADOKAWA、AIに相談しながら小説を書けるエディタ「RIKU」の無料オープンβテストを開始。はてなと共同開発",
+      "description": "KADOKAWA × はてなが贈る、次世代小説エディタ「RIKU」。話すうちに、書きたい物語が見えてくる。",
+      "publishedAt": "2026-12-08T09:57:00.000Z",
+      "addedAt": "2026-12-08T10:00:21.331Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612082v"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://riku.ink/images/ogp/brand.png"
+    },
     {
       "id": "6bcfcdeca32e",
       "url": "https://thegameawards.com/brackets/players-voice-3",
@@ -2091,6 +2154,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261204t"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/968/G096855/20261208038/"
         }
       ],
       "tags": [
@@ -4871,7 +4938,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/6d/84/f46d84f3-9831-d10b-cccd-7d1f8a9a4bae/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/21/06/5821064d-4701-6589-b6be-5cf2a13e7db9/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "eff1c5101761",
@@ -43448,34 +43515,6 @@
       ],
       "points": null,
       "image": "https://vaultbreakers.com/image/VB_KeyArtwLogo.png"
-    },
-    {
-      "id": "ce916eb57277",
-      "url": "https://g123.jp/game/nouka?lang=ja",
-      "host": "g123.jp",
-      "region": "jp",
-      "title": "異世界のんびり農家 ドリーミーライフ",
-      "headline": "「異世界のんびり農家 ドリーミーライフ」，事前登録者数が10万件を突破",
-      "description": "人気TVアニメ「異世界のんびり農家」のオリジナルゲームがG123で登場",
-      "publishedAt": "2026-10-09T09:54:53.000Z",
-      "addedAt": "2026-10-09T10:00:19.210Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/939/G093966/20261009034/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/266f50a2ac551f9bb788a06631fe7af43aaf28b54b922e7641984cce.png"
     },
     {
       "id": "5a8d3565b734",
