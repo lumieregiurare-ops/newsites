@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:00:36.514Z",
+  "updatedAt": "2026-12-08T02:30:29.970Z",
   "platforms": [
     {
       "id": "switch",
@@ -274,6 +274,30 @@
   ],
   "prereg": [
     {
+      "id": "76139007f957",
+      "title": "ポーカークイーンズ",
+      "url": "https://apps.apple.com/jp/app/id6499253500",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2a/42/402a423d-1e81-12d0-4eab-05e9577c5ec4/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-08T02:00:00.000Z",
+      "releaseText": "2026年12月21日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "美少女×テキサスホールデム『ポーカークイーンズ』が12月21日配信！ iOS版は予約受付中",
+      "description": "Freeny Inc.の「ポーカークイーンズ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ポーカークイーンズ」に似たゲームを見ることなどができます。",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/08/game/3194479.php",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6499253500",
+        "preorder": true,
+        "releaseDate": "2026-12-21T08:00:00Z"
+      },
+      "trackId": "6499253500"
+    },
+    {
       "id": "726899e5b273",
       "title": "スマスロ 獣王",
       "url": "https://apps.apple.com/jp/app/id6836667873",
@@ -437,29 +461,21 @@
         "releaseDate": "2026-12-24T08:00:00Z"
       },
       "trackId": "6779082914"
-    },
-    {
-      "id": "f4fede870cd3",
-      "title": "ODIN Q: VALKYRIE’S CALL",
-      "url": "https://odinq.kakaogames.com/",
-      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-24T02:53:20.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "「ODIN Q: VALKYRIE’S CALL」，2027年1月26日に日本，韓国，台湾でサービス開始。「オーディン：ヴァルハラ・ライジング」の世界観を継承する新作MMORPG",
-      "description": "Coming soon 2027.01.26",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-08T02:30:29.970Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ポーカークイーンズ",
+      "url": "https://apps.apple.com/jp/app/id6499253500",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2a/42/402a423d-1e81-12d0-4eab-05e9577c5ec4/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "App Store 2026年12月21日"
+    },
     {
       "at": "2026-12-07T22:00:41.156Z",
       "type": "delayed",
@@ -520,16 +536,6 @@
         "switch2"
       ],
       "to": "2027年4月7日"
-    },
-    {
-      "at": "2026-12-07T11:00:41.268Z",
-      "type": "new",
-      "label": "新規",
-      "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
-      "url": "https://www.inazuma.jp/victory-road/",
-      "image": "https://www.inazuma.jp/victory-road/assets/img/shared/ogp.jpg",
-      "platforms": [],
-      "to": "2026年12月14日"
     }
   ]
 }
