@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T03:30:19.436Z",
+  "updatedAt": "2026-12-09T04:00:20.728Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1418,
+  "total": 1419,
   "regions": {
-    "jp": 1058,
+    "jp": 1059,
     "global": 360
   },
   "categories": [
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 255
+      "count": 256
     },
     {
       "id": "release",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "Inside",
     "Game*Spark",
     "AppBank",
-    "電ファミニコゲーマー",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "c9c3972fda13",
+      "url": "https://www.bungie.net/7/ja/",
+      "host": "bungie.net",
+      "region": "jp",
+      "title": "Marathon",
+      "headline": "Bungieの脱出シューターFPS『Marathon』無料プレイが12月16日まで開催。初の常設PvEモード「遠征」も登場し、期間終了後に購入すれば内容を引き継げる",
+      "description": "Bungieの脱出シューターFPS『Marathon』無料プレイが12月16日まで開催。初の常設PvEモード「遠征」も登場し、期間終了後に購入すれば内容を引き継げる",
+      "publishedAt": "2026-12-09T03:34:14.000Z",
+      "addedAt": "2026-12-09T04:00:20.728Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261209q"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "52c7aae49d88",
       "url": "https://game.mages.co.jp/shikai/",
@@ -33519,7 +33546,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261208033034"
+      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261209035432"
     },
     {
       "id": "2f282a7a4a54",
@@ -33722,7 +33749,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124120/608896088d59e418cfbbcd0dd4551ceb29832a05/capsule_616x353_alt_assets_10_japanese.jpg?t=1796318917"
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124120/608896088d59e418cfbbcd0dd4551ceb29832a05/capsule_616x353_alt_assets_10_japanese.jpg?t=1796318917"
     },
     {
       "id": "cb5b9e49d7eb",
@@ -35724,7 +35751,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/af/00/cdaf004c-7df1-8b8e-a5ff-af0c7033fb65/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/32/ec/ab32ec44-9d90-ddc3-562b-81ed602addc7/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "bf46b04908f6",
