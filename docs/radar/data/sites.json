@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T12:30:18.304Z",
+  "updatedAt": "2026-12-09T13:00:20.704Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1425,
+  "total": 1426,
   "regions": {
-    "jp": 1062,
+    "jp": 1063,
     "global": 363
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 114
+      "count": 115
     },
     {
       "id": "campaign",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 255
+      "count": 256
     },
     {
       "id": "release",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "AppBank",
+    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,40 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "21a5a20e539e",
+      "url": "https://play.google.com/store/apps/details?id=jp.MarvelousAQL.logres",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "剣と魔法のログレス いにしえの女神",
+      "headline": "『剣と魔法のログレス いにしえの女神』ソウルレルム～黒竜の章～に後編追加！ 13周年イベント開催中",
+      "description": "【ロールプレイングゲームの最高峰】900万ダウンロード突破の人気RPGゲーム！協力プレイもよし、可愛いアバターで遊ぶもよし！さあ、仲間たちと胸躍る冒険の旅へ！",
+      "publishedAt": "2026-12-09T12:30:00.000Z",
+      "addedAt": "2026-12-09T13:00:20.704Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/09/game/3196882.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "周年",
+        "iOS"
+      ],
+      "categories": [
+        "anniversary",
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/u088mJI9hqi-c5g-jqI5qERGWR3KwT8gCHECMhz4coPiJeUY4BBXITS4YGMnGKR0RjRvtqRl8E5NJPGD6ahRjA=s0-br30"
+    },
     {
       "id": "a86f0fdf1fac",
       "url": "https://eduardogarbayo.com/tycapge/",
