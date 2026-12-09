@@ -18651,9 +18651,9 @@
     },
     "ポケモン": {
       "title": "ポケモン",
-      "dateText": "2026年11月17日",
-      "date": "2026-11-17",
-      "sortKey": "2026-11-17",
+      "dateText": "2027年4月",
+      "date": null,
+      "sortKey": "2027-04-32",
       "prereg": false,
       "firstSeen": "2026-09-24T10:00:34.922Z"
     },
@@ -101368,22 +101368,17 @@
       "sortKey": "2026-12-09",
       "prereg": false,
       "firstSeen": "2026-12-09T01:00:40.322Z"
+    },
+    "江湖タワーディフェンス2": {
+      "title": "江湖タワーディフェンス2",
+      "dateText": "2026年12月9日",
+      "date": "2026-12-09",
+      "sortKey": "2026-12-09",
+      "prereg": false,
+      "firstSeen": "2026-12-09T01:30:42.889Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-11T16:00:34.794Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "STEEL VANGUARD:Project ARES",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140754",
-      "image": "https://img-eshop.cdn.nintendo.net/i/113fef2271ce5e293512fbae6acc394a9c29d7ff4a43664a68d0ccc714f86a24.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "from": "2026年10月6日",
-      "to": "2026年11月19日"
-    },
     {
       "at": "2026-11-11T16:00:34.794Z",
       "type": "new",
@@ -106162,6 +106157,17 @@
         "switch2"
       ],
       "to": "2027年4月8日"
+    },
+    {
+      "at": "2026-12-09T01:30:42.889Z",
+      "type": "date_changed",
+      "label": "発売日変更",
+      "title": "ポケモン",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/pokemon-27ss",
+      "image": "",
+      "platforms": [],
+      "from": "2026年11月17日",
+      "to": "2027年4月"
     }
   ],
   "initialized": true,
