@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T14:30:22.012Z",
+  "updatedAt": "2026-12-09T15:00:20.131Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/08 比）",
+      "note": "Steam の同時接続数ランキング（12/09 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -119,9 +119,9 @@
           "url": "https://store.steampowered.com/app/440/",
           "metric": "同時接続 111,683人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -132,8 +132,8 @@
           "url": "https://store.steampowered.com/app/4150720/",
           "metric": "同時接続 109,934人",
           "delta": {
-            "kind": "new",
-            "label": "NEW",
+            "kind": "same",
+            "label": "–",
             "value": 0
           },
           "deltaNote": "前日比"
@@ -145,7 +145,7 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/08 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/09 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
@@ -246,9 +246,9 @@
           "url": "https://apps.apple.com/jp/app/hole-it-3d/id6740699102",
           "metric": "SUPERSONIC STUDIOS LTD",
           "delta": {
-            "kind": "up",
-            "label": "+2",
-            "value": 2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -272,9 +272,9 @@
           "url": "https://apps.apple.com/jp/app/%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-ultra-rumble-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB/id6761741781",
           "metric": "Bandai Namco Entertainment Inc.",
           "delta": {
-            "kind": "down",
-            "label": "-2",
-            "value": -2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         }
