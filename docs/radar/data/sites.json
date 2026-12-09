@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T06:00:16.753Z",
+  "updatedAt": "2026-12-09T06:30:17.825Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1419,
+  "total": 1421,
   "regions": {
-    "jp": 1060,
-    "global": 359
+    "jp": 1061,
+    "global": 360
   },
   "categories": [
     {
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 156
+      "count": 157
     },
     {
       "id": "media",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 135
+      "count": 136
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 130
+      "count": 131
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "Inside",
     "Game*Spark",
     "AppBank",
@@ -131,6 +131,62 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b21e3826a85f",
+      "url": "https://www.wristwork.com/",
+      "host": "wristwork.com",
+      "region": "global",
+      "title": "Fulfillment Center",
+      "headline": "最後の人間が“最適化システム”に排除されないよう荷物を運ぶゲーム『Fulfillment Center』Steamストアページ公開。事前にルートを計画し、倉庫内を走り回る",
+      "description": "Experimental independent game studio. Creators of FACEMINER and the upcoming Pigeon: A Love Story.",
+      "publishedAt": "2026-12-09T06:16:30.000Z",
+      "addedAt": "2026-12-09T06:30:17.825Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261209y"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://wristwork.com/images/faceminer/1920x1080.png"
+    },
+    {
+      "id": "44f61ced7ffd",
+      "url": "https://www.toei-video.co.jp/shirobako/",
+      "host": "toei-video.co.jp",
+      "region": "jp",
+      "title": "SHIROBAKO",
+      "headline": "アニメ『SHIROBAKO』の実写映画化が決定。2027年春に全国公開へ",
+      "description": "【お仕事アニメの金字塔】として今もなお多くのファンから熱い支持を受けているアニメーション作品『SHIROBAKO』の実写映画化が決定！2027年春、全国公開！",
+      "publishedAt": "2026-12-09T06:09:27.000Z",
+      "addedAt": "2026-12-09T06:30:17.825Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612092d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.toei-video.co.jp/shirobako/wp-content/themes/shirobako/img/ogp.jpg"
+    },
     {
       "id": "050909140c2f",
       "url": "https://ifchronicle.com/iconology/",
