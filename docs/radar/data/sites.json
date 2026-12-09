@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T11:00:21.676Z",
+  "updatedAt": "2026-12-09T11:30:19.992Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1425,
+  "total": 1427,
   "regions": {
     "jp": 1064,
-    "global": 361
+    "global": 363
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 159
     },
     {
       "id": "anniversary",
@@ -50,7 +50,7 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 34
+      "count": 35
     },
     {
       "id": "company",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 59
+      "count": 60
     },
     {
       "id": "goods",
@@ -102,12 +102,12 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 16
+      "count": 17
     },
     {
       "id": "arcade",
@@ -122,23 +122,86 @@
   ],
   "sources": [
     "4Gamer",
+    "AppBank",
     "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
-    "AppBank",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
     {
+      "id": "a86f0fdf1fac",
+      "url": "https://eduardogarbayo.com/tycapge/",
+      "host": "eduardogarbayo.com",
+      "region": "global",
+      "title": "TyCAPGE",
+      "headline": "ルーカスアーツ風のADVを作れるゲームエンジン「TyCAPGE」が無料公開。制作したゲームはブラウザで動作し，商用利用も可能",
+      "description": "Motor de aventuras gráficas Point & Click estilo SCUMM en TypeScript y HTML5 Canvas 2D. Funciona en escritorio, tablet …",
+      "publishedAt": "2026-12-09T11:21:34.000Z",
+      "addedAt": "2026-12-09T11:30:19.992Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999901/20261209050/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "browser",
+        "media"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "points": null,
+      "image": "https://eduardogarbayo.com/og-default.jpg"
+    },
+    {
+      "id": "bc008e4ffeaa",
+      "url": "https://play.google.com/store/apps/details?id=inc.infos.kusuriya.maomaji",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "薬屋のひとりごと",
+      "headline": "『薬屋のひとりごと』公式初のパズルゲーム『まおまじ』事前登録開始！ 2027年春配信予定",
+      "description": "大人気アニメ『薬屋のひとりごと』がパズルゲームで登場！",
+      "publishedAt": "2026-12-09T11:10:00.000Z",
+      "addedAt": "2026-12-09T11:30:19.992Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/09/game/3196526.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "事前登録",
+        "iOS"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/MpVuWIt7Qmx4ALdknxTv_pWL6Ll4NWriygFhi92p50gT3Zp-QIgZ3klHliXKeVz-swj7UNdLzNTcrsORyRuQng=s0-br30"
+    },
+    {
       "id": "6134bfcc52fd",
       "url": "https://linktr.ee/SouthHorse",
       "host": "linktr.ee",
-      "region": "jp",
+      "region": "global",
       "title": "Nacidos del Caos: Genesis",
       "headline": "1984年のアルゼンチンを舞台にしたステルスホラー「Nacidos del Caos: Genesis」が発表。闇に潜む脅威の正体を探れ",
-      "description": "1984年のアルゼンチンを舞台にしたステルスホラー「Nacidos del Caos: Genesis」が発表。闇に潜む脅威の正体を探れ",
+      "description": "Estudio Argentino de desarrollo de videojuegos",
       "publishedAt": "2026-12-09T10:52:46.000Z",
       "addedAt": "2026-12-09T11:00:21.676Z",
       "source": "4Gamer",
@@ -156,7 +219,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": ""
+      "image": "https://linktr.ee/og/image/SouthHorse.jpg"
     },
     {
       "id": "e25574d39975",

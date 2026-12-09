@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:00:37.988Z",
+  "updatedAt": "2026-12-09T11:30:40.834Z",
   "platforms": [
     {
       "id": "switch",
@@ -276,6 +276,32 @@
   ],
   "prereg": [
     {
+      "id": "bc008e4ffeaa",
+      "title": "薬屋のひとりごと",
+      "url": "https://play.google.com/store/apps/details?id=inc.infos.kusuriya.maomaji",
+      "image": "https://play-lh.googleusercontent.com/MpVuWIt7Qmx4ALdknxTv_pWL6Ll4NWriygFhi92p50gT3Zp-QIgZ3klHliXKeVz-swj7UNdLzNTcrsORyRuQng=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-09T11:10:00.000Z",
+      "releaseText": "2027年3月9日",
+      "releaseSource": "appstore",
+      "count": "事前登録者数が20万人",
+      "reward": "",
+      "headline": "『薬屋のひとりごと』公式初のパズルゲーム『まおまじ』事前登録開始！ 2027年春配信予定",
+      "description": "大人気アニメ『薬屋のひとりごと』がパズルゲームで登場！",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/09/game/3196526.php",
+      "appleId": "6828252851",
+      "trackId": "6828252851",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6828252851",
+        "preorder": true,
+        "releaseDate": "2027-03-09T08:00:00Z"
+      },
+      "announcedText": "2027年春配信"
+    },
+    {
       "id": "76139007f957",
       "title": "ポーカークイーンズ",
       "url": "https://apps.apple.com/jp/app/id6499253500",
@@ -438,29 +464,34 @@
       "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "cb60c38a7352",
-      "title": "星溯",
-      "url": "https://space.bilibili.com/3546670734247958",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-22T06:00:03.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "アニメ調ソウルライク『星溯』は戦闘の歯ごたえと育成のしやすさを両立？中国現地メディアのインタビューが公開中―日本未上陸の注目ゲーム3選【2026年11月22日】",
-      "description": "アニメ調ソウルライク『星溯』は戦闘の歯ごたえと育成のしやすさを両立？中国現地メディアのインタビューが公開中―日本未上陸の注目ゲーム3選【2026年11月22日】",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/11/22/191405.html",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-09T11:30:40.834Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "薬屋のひとりごと",
+      "url": "https://play.google.com/store/apps/details?id=inc.infos.kusuriya.maomaji",
+      "image": "https://play-lh.googleusercontent.com/MpVuWIt7Qmx4ALdknxTv_pWL6Ll4NWriygFhi92p50gT3Zp-QIgZ3klHliXKeVz-swj7UNdLzNTcrsORyRuQng=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "App Store 2027年3月9日"
+    },
+    {
+      "at": "2026-12-09T11:30:40.834Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "薬屋のひとりごと",
+      "url": "https://play.google.com/store/apps/details?id=inc.infos.kusuriya.maomaji",
+      "image": "https://play-lh.googleusercontent.com/MpVuWIt7Qmx4ALdknxTv_pWL6Ll4NWriygFhi92p50gT3Zp-QIgZ3klHliXKeVz-swj7UNdLzNTcrsORyRuQng=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2027年春",
+      "to": "2027年3月9日"
+    },
     {
       "at": "2026-12-09T01:30:42.889Z",
       "type": "date_changed",
@@ -503,30 +534,6 @@
       "title": "デジタルミニサウンドトラック＆デジタルアートブック",
       "url": "https://store-jp.nintendo.com/item/software/D70050000076136",
       "image": "https://img-eshop.cdn.nintendo.net/i/0f96b7b98b6513bccee489e1cb3fc1f9f9d33eb4b656fe51c64be2897f9afd63.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年4月8日"
-    },
-    {
-      "at": "2026-12-08T15:00:30.400Z",
-      "type": "new",
-      "label": "新規",
-      "title": "アクセサリ：ブレイズチョーカー",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000076108",
-      "image": "https://img-eshop.cdn.nintendo.net/i/851e8b9de8bcb1067ef8ffc9a1e8bfc768a1e7a54cab4e245a8b280e6b82edb6.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年4月8日"
-    },
-    {
-      "at": "2026-12-08T15:00:30.400Z",
-      "type": "new",
-      "label": "新規",
-      "title": "アクセサリ：トリートチョーカー＆冒険アイテムセット",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000076117",
-      "image": "https://img-eshop.cdn.nintendo.net/i/f6e6dce8e008c651c8856ad9c37e6c2823ed2f1c259b82211be4e57afa2d8700.jpg",
       "platforms": [
         "switch2"
       ],
