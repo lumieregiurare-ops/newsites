@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-09T03:00:20.495Z",
+  "updatedAt": "2026-12-09T03:30:19.436Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1419,
+  "total": 1418,
   "regions": {
     "jp": 1058,
-    "global": 361
+    "global": 360
   },
   "categories": [
     {
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 256
+      "count": 255
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 445
+      "count": 444
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 508
+      "count": 507
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 134
+      "count": 135
     }
   ],
   "platforms": [
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 33
+      "count": 34
     },
     {
       "id": "xbox",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 663
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Inside",
     "4Gamer",
+    "Inside",
     "Game*Spark",
     "AppBank",
     "電ファミニコゲーマー",
@@ -131,6 +131,36 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "52c7aae49d88",
+      "url": "https://game.mages.co.jp/shikai/",
+      "host": "game.mages.co.jp",
+      "region": "jp",
+      "title": "覗怪",
+      "headline": "怪談の謎を雑誌編集者の視点で追うオカルトサスペンスADV「覗怪」，「観察モード」の紹介動画を公開",
+      "description": "Switch2/Switch/PS5 オカルトサスペンスアドベンチャー 赤い屋根の家を、覗くな。",
+      "publishedAt": "2026-12-09T03:00:00.000Z",
+      "addedAt": "2026-12-09T03:30:19.436Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/065/G106500/20261208051/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "switch2",
+        "ps"
+      ],
+      "points": null,
+      "image": "https://game.mages.co.jp/shikai/assets/img/ogp.jpg"
+    },
     {
       "id": "5fd9a8818128",
       "url": "https://www.starwars.com/",
@@ -43596,66 +43626,6 @@
       "platforms": [],
       "points": null,
       "image": "https://sagabarcelonagamefest.cat/wp-content/uploads/2026/02/cropped-01_SBCF_Imagotip-Color_CMYK-scaled-1.png"
-    },
-    {
-      "id": "2c169113aa4c",
-      "url": "https://www.brasilgameshow.com.br/",
-      "host": "brasilgameshow.com.br",
-      "region": "global",
-      "title": "Brasil Game Show 2026",
-      "headline": "「Brasil Game Show 2026」開幕。オープニングイベントでセガが「クレイジータクシー：ワールドツアー」新マップ「ブラジル」を発表［BGS2026］",
-      "description": "Onde Tudo É Game! A BGS reúne as maiores empresas de games do mundo, centenas de atrações, influenciadores, campeonatos…",
-      "publishedAt": "2026-10-10T03:02:19.000Z",
-      "addedAt": "2026-10-10T03:30:16.840Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999110/20261010006/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "fcf913b9928f",
-      "url": "https://apps.apple.com/jp/app/id6783606955",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "ねこマンション",
-      "headline": "脱力系放置ゲーム『ねこマンション』配信開始！ ねこが暮らすマンションを経営",
-      "description": "GlobalGear Co. Ltd.の「ねこマンション」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ねこマンション」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-10T03:00:00.000Z",
-      "addedAt": "2026-10-10T03:30:16.840Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/10/game/3126962.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/35/1c/9c351cde-f1e0-5fa1-be24-056d00bdaab9/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "5a8d3565b734",
