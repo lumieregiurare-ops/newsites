@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T08:30:17.985Z",
+  "updatedAt": "2026-12-09T09:00:17.568Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1422,
+  "total": 1424,
   "regions": {
-    "jp": 1062,
+    "jp": 1064,
     "global": 360
   },
   "categories": [
@@ -30,12 +30,12 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 191
+      "count": 193
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 255
+      "count": 256
     },
     {
       "id": "release",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
@@ -131,6 +131,67 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "b7aba2309f4c",
+      "url": "https://www.round1.co.jp/collaboration/tales/index.html",
+      "host": "round1.co.jp",
+      "region": "jp",
+      "title": "テイルズ オブ",
+      "headline": "『テイルズ オブ』シリーズと「ラウンドワン」とのコラボキャンペーンが開催決定。ラウンドワンの制服に身を包んだクレスやリッド、アイゼン、エドナらのキービジュアルも公開",
+      "description": "ROUND1 コラボキャンペーン",
+      "publishedAt": "2026-12-09T08:55:35.000Z",
+      "addedAt": "2026-12-09T09:00:17.568Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612092r"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "68649bc1b304",
+      "url": "https://endfield.gryphline.com/ja-jp",
+      "host": "endfield.gryphline.com",
+      "region": "jp",
+      "title": "アークナイツ：エンドフィールド",
+      "headline": "「アークナイツ：エンドフィールド」，劉慈欣氏のSF小説を原作とする映画「流転の地球3」とのコラボを発表",
+      "description": "「アークナイツ：エンドフィールド」はHypergryphが贈る3Dリアルタイム戦略RPG。",
+      "publishedAt": "2026-12-09T08:48:50.000Z",
+      "addedAt": "2026-12-09T09:00:17.568Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/622/G062211/20261209030/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/share-oversea.6f430b84.jpg"
+    },
     {
       "id": "64575613eb5b",
       "url": "https://fyc.projecthailmary.com/",
