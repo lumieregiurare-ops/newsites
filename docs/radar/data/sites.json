@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T04:00:20.728Z",
+  "updatedAt": "2026-12-09T04:30:18.792Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1419,
+  "total": 1420,
   "regions": {
-    "jp": 1059,
+    "jp": 1060,
     "global": 360
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 444
+      "count": 445
     },
     {
       "id": "indie",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
+    "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
     "AppBank",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "050909140c2f",
+      "url": "https://ifchronicle.com/iconology/",
+      "host": "ifchronicle.com",
+      "region": "jp",
+      "title": "ICONOLOGY",
+      "headline": "容疑者の脳内を心象風景画像として読み解き，真相に迫る「ICONOLOGY」，公式サイトとキャスト発表ムービーを公開",
+      "description": "IDEA FACTORYより発売されるゲームソフト「ICONOLOGY」。容疑者の脳を解析する、クライムサスペンスADVが幕を開ける！",
+      "publishedAt": "2026-12-09T04:10:49.000Z",
+      "addedAt": "2026-12-09T04:30:18.792Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/046/G104623/20261209011/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://ifchronicle.com/iconology/img/ogp.jpg"
+    },
     {
       "id": "c9c3972fda13",
       "url": "https://www.bungie.net/7/ja/",
