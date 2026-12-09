@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-09T15:00:17.828Z",
+  "updatedAt": "2026-12-09T15:30:20.110Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1424,
+  "total": 1425,
   "regions": {
-    "jp": 1061,
+    "jp": 1062,
     "global": 363
   },
   "categories": [
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 137
+      "count": 138
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 132
     },
     {
       "id": "mobile",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "AppBank",
     "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
-    "Game*Spark",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "999632ef6931",
+      "url": "https://tomeapp.jp/",
+      "host": "tomeapp.jp",
+      "region": "jp",
+      "title": "プリンキピア：マスター・オブ・サイエンス",
+      "headline": "ニュートンにもなれる17世紀舞台の科学SLG『プリンキピア：マスター・オブ・サイエンス』2027年にSteam早期アクセスから正式版へ移行！",
+      "description": "TOMEのホームページ。17世紀のヨーロッパ科学界を題材にしたシミュレーションゲーム「PRINCIPIA: Master of Science」の正式版を開発中です。",
+      "publishedAt": "2026-12-09T15:02:06.000Z",
+      "addedAt": "2026-12-09T15:30:20.110Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/10/175877.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "21a5a20e539e",
       "url": "https://play.google.com/store/apps/details?id=jp.MarvelousAQL.logres",
