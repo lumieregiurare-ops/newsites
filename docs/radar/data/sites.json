@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:30:18.475Z",
+  "updatedAt": "2026-12-09T01:00:25.108Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,14 +8,14 @@
   },
   "total": 1416,
   "regions": {
-    "jp": 1055,
-    "global": 361
+    "jp": 1056,
+    "global": 360
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 50
+      "count": 49
     },
     {
       "id": "prereg",
@@ -35,17 +35,17 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 256
+      "count": 255
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 442
+      "count": 443
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 22
+      "count": 21
     },
     {
       "id": "browser",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 155
+      "count": 156
     },
     {
       "id": "media",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "4Gamer",
     "AppBank",
-    "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
     "App Store",
@@ -131,6 +131,34 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "28ba5a829b8c",
+      "url": "https://teyon.jp/games/thomas-and-friends-wos-jp/",
+      "host": "teyon.jp",
+      "region": "jp",
+      "title": "Train Sim World",
+      "headline": "「トーマス」ゲーに緑のヘンリーが登場！『Train Sim World』の名門が手がける『きかんしゃトーマス：ソドー島の不思議』新DLC配信開始",
+      "description": "海外のゲームを日本で販売するビデオゲームパブリッシャー",
+      "publishedAt": "2026-12-09T01:00:03.000Z",
+      "addedAt": "2026-12-09T01:00:25.108Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/09/175839.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "3f7d22204136",
       "url": "https://www.meta.com/jp/quest/batman-arkham-shadow/",
@@ -29958,39 +29986,6 @@
       "platforms": [],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "51584af824af",
-      "url": "https://devlandmarketing.com/games-without-ai-showcase",
-      "host": "devlandmarketing.com",
-      "region": "global",
-      "title": "Games Without AI",
-      "headline": "生成AIを使わない“人の手で作ったゲーム”を集めた世界規模のインディーゲームショーケース「Games Without AI」始動！11月25日配信へ",
-      "description": "About the game event and more details . Games without AI made by real creators. Hand crafted .",
-      "publishedAt": "2026-10-30T09:45:02.000Z",
-      "addedAt": "2026-10-30T10:00:16.282Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/30/174308.html"
-        },
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/31/28519.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "indie",
-        "teaser",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/AR0L2v5j5NHW8lyY/untitled-design-26-NQRKpVFGytdb3eLC.png"
     },
     {
       "id": "d5ca7abfd744",
