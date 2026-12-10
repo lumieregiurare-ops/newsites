@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-10T13:30:19.889Z",
+  "updatedAt": "2026-12-10T14:00:20.573Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1446,
+  "total": 1447,
   "regions": {
     "jp": 1077,
-    "global": 369
+    "global": 370
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 50
+      "count": 51
     },
     {
       "id": "prereg",
@@ -132,6 +132,34 @@
   ],
   "items": [
     {
+      "id": "84d775341c8d",
+      "url": "https://dokev.pearlabyss.com/",
+      "host": "dokev.pearlabyss.com",
+      "region": "global",
+      "title": "紅の砂漠",
+      "headline": "「紅の砂漠」のPearl Abyssが手がける新作「ドケビ」，新たなゲームプレイ映像を12月16日23：00に公開。灯台のある海辺を映したティザー映像も",
+      "description": "Get ready to rock the world and embark on an adventure with your Dokebi friends in this creature-collecting open world …",
+      "publishedAt": "2026-12-10T13:40:33.000Z",
+      "addedAt": "2026-12-10T14:00:20.573Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/452/G045222/20261210057/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://s1.playblackdesert.com/dokev/contents/img/og_img.jpg"
+    },
+    {
       "id": "7f9ed60c38be",
       "url": "https://sonicrumble.sega.com/ja/",
       "host": "sonicrumble.sega.com",
@@ -234,6 +262,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/10/192441.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/10/175923.html"
         }
       ],
       "tags": [
