@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:30:30.858Z",
+  "updatedAt": "2026-12-10T21:00:38.381Z",
   "platforms": [
     {
       "id": "switch",
@@ -392,31 +392,6 @@
       "trackId": "6818448482"
     },
     {
-      "id": "6964e1d57769",
-      "title": "白銀の城",
-      "url": "https://silverpalace.elementagames.com/ja-jp",
-      "image": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-05T12:30:00.000Z",
-      "releaseText": "2026年12月14日",
-      "releaseSource": "appstore",
-      "count": "事前登録者数が全世界で3500万人",
-      "reward": "",
-      "headline": "「白銀の城」，ガチャ100回分以上のリリース記念特典や★5キャラクターの獲得特典を発表。コナン・ドイル財団とのグローバルコラボ企画も",
-      "description": "フェリアーナ3年。探偵はここに戻ってきた。シルバニアは繁栄と衰退の狭間に揺れ、現実と寓話が混じり合っている。 交際、調査、判断、戦闘——引き金を引いた「その真実」を突き止めるとき、あなたは、己と他者の運命を決する。",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/908/G090896/20261204059/",
-      "appleId": "6758292278",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6758292278",
-        "preorder": true,
-        "releaseDate": "2026-12-14T08:00:00Z"
-      },
-      "trackId": "6758292278"
-    },
-    {
       "id": "b19c265b91ea",
       "title": "雀魂",
       "url": "https://mahjongsoul.com/Jproject/",
@@ -460,21 +435,34 @@
         "releaseDate": "2027-03-22T07:00:00Z"
       },
       "trackId": "6809792283"
-    }
-  ],
-  "changes": [
+    },
     {
-      "at": "2026-12-10T19:30:31.703Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "白銀の城",
-      "url": "https://silverpalace.elementagames.com/ja-jp",
-      "image": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg",
+      "id": "953a8d971d6b",
+      "title": "SNKクロスオーバー",
+      "url": "https://www.snkcrossover.indexg.net/",
+      "image": "https://snkcrossover.indexg.net/brand/og-image.jpg",
       "platforms": [
         "mobile"
       ],
-      "to": "App Store 2026年12月14日"
-    },
+      "startedAt": "2026-11-26T09:30:06.000Z",
+      "releaseText": "2026年12月24日",
+      "releaseSource": "appstore",
+      "count": "事前登録者数が10万人",
+      "reward": "事前登録者数に応じて、ゲーム開始時に報酬が贈られます",
+      "headline": "草薙 京や不知火 舞らSNK作品のキャラクターたちが集結する「SNKクロスオーバー」，事前登録をApp StoreとGoogle Playで開始",
+      "description": "歴代の人気ファイターが作品の垣根を越えて集結する、オールスターRPG！",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/061/G106184/20261126032/",
+      "appleId": "6779082914",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6779082914",
+        "preorder": true,
+        "releaseDate": "2026-12-24T08:00:00Z"
+      },
+      "trackId": "6779082914"
+    }
+  ],
+  "changes": [
     {
       "at": "2026-12-10T06:30:45.579Z",
       "type": "prereg_start",
@@ -534,6 +522,18 @@
         "switch"
       ],
       "to": "2027年1月15日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "目覚めの時",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000140435",
+      "image": "https://img-eshop.cdn.nintendo.net/i/ad420bf7ef2a991116b0c4e12bdc753f9e2794d505b1621451ffa6d7551267f6.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月7日"
     }
   ]
 }
