@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:00:37.643Z",
+  "updatedAt": "2026-12-10T05:30:36.730Z",
   "platforms": [
     {
       "id": "switch",
@@ -276,6 +276,46 @@
   ],
   "prereg": [
     {
+      "id": "0eb398413494",
+      "title": "キックフライト",
+      "url": "https://kickflight.grenge.jp/cbt/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-10T05:28:04.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "『キックフライト』事前登録＆先行プレイ受付開始！先行プレイのランカーには称号バッジプレゼント!!",
+      "description": "『キックフライト』事前登録＆先行プレイ受付開始！先行プレイのランカーには称号バッジプレゼント!!",
+      "source": "Appliv Games",
+      "sourceUrl": "https://games.app-liv.jp/archives/399985/",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
+      "id": "9f2b6460f689",
+      "title": "アルテイルNEO",
+      "url": "https://alteilneo.com/kachikata/?PR01",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-10T05:27:36.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "事前登録6万人",
+      "reward": "の追加決定！",
+      "headline": "『アルテイルNEO』事前登録6万人突破！事前登録報酬の追加決定！",
+      "description": "『アルテイルNEO』事前登録6万人突破！事前登録報酬の追加決定！",
+      "source": "Appliv Games",
+      "sourceUrl": "https://games.app-liv.jp/archives/381027/",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
       "id": "bc008e4ffeaa",
       "title": "薬屋のひとりごと",
       "url": "https://play.google.com/store/apps/details?id=inc.infos.kusuriya.maomaji",
@@ -417,54 +457,33 @@
         "releaseDate": "2027-03-22T07:00:00Z"
       },
       "trackId": "6809792283"
-    },
-    {
-      "id": "953a8d971d6b",
-      "title": "SNKクロスオーバー",
-      "url": "https://www.snkcrossover.indexg.net/",
-      "image": "https://snkcrossover.indexg.net/brand/og-image.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-26T09:30:06.000Z",
-      "releaseText": "2026年12月24日",
-      "releaseSource": "appstore",
-      "count": "事前登録者数が10万人",
-      "reward": "事前登録者数に応じて、ゲーム開始時に報酬が贈られます",
-      "headline": "草薙 京や不知火 舞らSNK作品のキャラクターたちが集結する「SNKクロスオーバー」，事前登録をApp StoreとGoogle Playで開始",
-      "description": "歴代の人気ファイターが作品の垣根を越えて集結する、オールスターRPG！",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/061/G106184/20261126032/",
-      "appleId": "6779082914",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6779082914",
-        "preorder": true,
-        "releaseDate": "2026-12-24T08:00:00Z"
-      },
-      "trackId": "6779082914"
-    },
-    {
-      "id": "f4fede870cd3",
-      "title": "ODIN Q: VALKYRIE’S CALL",
-      "url": "https://odinq.kakaogames.com/",
-      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-24T02:53:20.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "「ODIN Q: VALKYRIE’S CALL」，2027年1月26日に日本，韓国，台湾でサービス開始。「オーディン：ヴァルハラ・ライジング」の世界観を継承する新作MMORPG",
-      "description": "Coming soon 2027.01.26",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-10T05:30:36.730Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "アルテイルNEO",
+      "url": "https://alteilneo.com/kachikata/?PR01",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-10T05:30:36.730Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "キックフライト",
+      "url": "https://kickflight.grenge.jp/cbt/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
     {
       "at": "2026-12-09T17:00:40.601Z",
       "type": "new",
@@ -508,30 +527,6 @@
       "title": "カブ山 Turnip Mountain",
       "url": "https://store-jp.nintendo.com/item/software/D70010000144658",
       "image": "https://img-eshop.cdn.nintendo.net/i/499da3a47993300b85780f0bd697fc8de237c56c978ee8febfdc5c1555d1e129.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年12月24日"
-    },
-    {
-      "at": "2026-12-09T17:00:40.601Z",
-      "type": "new",
-      "label": "新規",
-      "title": "DISCOPUP",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140196",
-      "image": "https://img-eshop.cdn.nintendo.net/i/17c37ce9a16cd6a1e96cc9803bbc33826c680acf395ae129fc8f67ab6267bca0.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年12月24日"
-    },
-    {
-      "at": "2026-12-09T17:00:40.601Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Brainrot : Card Match 4",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000145324",
-      "image": "https://img-eshop.cdn.nintendo.net/i/8efb1b82c8b45340369b1bb6b261c06e3833f3d1ef06a406a452520ca5311f5b.jpg",
       "platforms": [
         "switch"
       ],

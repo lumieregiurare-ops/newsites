@@ -4677,7 +4677,7 @@
       }
     },
     "東京リベンジャーズUNLIMITED": {
-      "at": "2026-12-07T05:30:35.599Z",
+      "at": "2026-12-10T05:30:45.286Z",
       "entry": {
         "trackId": "6698853161",
         "title": "東京リベンジャーズ UNLIMITED",
@@ -4742,7 +4742,7 @@
       "entry": null
     },
     "JAMCADE": {
-      "at": "2026-12-07T05:30:34.163Z",
+      "at": "2026-12-10T05:30:43.864Z",
       "entry": {
         "trackId": "6824556823",
         "title": "JAMCADE - AIとゲームを作って遊ぶ",
@@ -4861,7 +4861,7 @@
       }
     },
     "銀次チャーハン道": {
-      "at": "2026-12-07T05:00:38.281Z",
+      "at": "2026-12-10T05:30:42.560Z",
       "entry": {
         "trackId": "6831483491",
         "title": "銀次チャーハン道 -益々荘おもてなし生活-",
@@ -4875,7 +4875,7 @@
         "isPreorder": false,
         "storeUrl": "https://apps.apple.com/jp/app/id6831483491",
         "sellerUrl": "https://fctry.net/apps/ginji/",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/7a/09/007a0913-5995-457c-b669-e8b7aa18eb30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/f1/92/f9f1926f-8c61-bee2-e4d9-95112a5f33cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "isGame": true
       }
     },
@@ -5026,6 +5026,22 @@
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/d8/a5/d6d8a558-e846-e580-636d-139589aafc16/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
         "isGame": true
       }
+    },
+    "DMC5": {
+      "at": "2026-12-10T05:30:36.972Z",
+      "entry": null
+    },
+    "デビル メイ クライ 5": {
+      "at": "2026-12-10T05:30:38.389Z",
+      "entry": null
+    },
+    "キックフライト": {
+      "at": "2026-12-10T05:30:39.859Z",
+      "entry": null
+    },
+    "アルテイルNEO": {
+      "at": "2026-12-10T05:30:41.203Z",
+      "entry": null
     }
   },
   "titles": {
@@ -103255,33 +103271,35 @@
       "sortKey": "2026-12-11",
       "prereg": false,
       "firstSeen": "2026-12-10T05:00:37.643Z"
+    },
+    "swarmkeeper": {
+      "title": "Swarmkeeper",
+      "dateText": "2026年12月11日",
+      "date": "2026-12-11",
+      "sortKey": "2026-12-11",
+      "prereg": false,
+      "firstSeen": "2026-12-10T05:30:36.730Z"
+    },
+    "九幽卷": {
+      "title": "九幽卷",
+      "dateText": "2026年12月11日",
+      "date": "2026-12-11",
+      "sortKey": "2026-12-11",
+      "prereg": false,
+      "firstSeen": "2026-12-10T05:30:36.730Z"
+    },
+    "キックフライト": {
+      "title": "キックフライト",
+      "prereg": true,
+      "firstSeen": "2026-12-10T05:30:36.730Z"
+    },
+    "アルテイルneo": {
+      "title": "アルテイルNEO",
+      "prereg": true,
+      "firstSeen": "2026-12-10T05:30:36.730Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-13T07:00:37.109Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "シャングリラ・フロンティア～七つの最強種～",
-      "url": "https://shangfro7c.netmarble.com/",
-      "image": "https://sgimage.netmarble.com/images/netmarble/sf7/20260316/esba1773629845146.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
-    {
-      "at": "2026-11-13T08:30:35.474Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "ラグナロク：アドベンチャーズ",
-      "url": "https://ragnarokadv.gungho.jp/",
-      "image": "https://ragnarokadv.gungho.jp/_materials/img/ogp.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-13T08:30:35.474Z",
       "type": "prereg_start",
@@ -108057,6 +108075,30 @@
         "switch"
       ],
       "to": "2027年2月4日"
+    },
+    {
+      "at": "2026-12-10T05:30:36.730Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "キックフライト",
+      "url": "https://kickflight.grenge.jp/cbt/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-10T05:30:36.730Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "アルテイルNEO",
+      "url": "https://alteilneo.com/kachikata/?PR01",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,
