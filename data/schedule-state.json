@@ -3064,7 +3064,7 @@
       "entry": null
     },
     "BLEACH": {
-      "at": "2026-12-07T06:00:43.162Z",
+      "at": "2026-12-10T06:30:50.496Z",
       "entry": {
         "trackId": "6747328897",
         "title": "BLEACH Mirrors High【ミラハイ】",
@@ -3513,21 +3513,20 @@
       "entry": null
     },
     "スマスロ リコリス リコイル": {
-      "at": "2026-12-07T06:00:41.662Z",
+      "at": "2026-12-10T06:30:47.392Z",
       "entry": {
-        "trackId": "6823027426",
-        "title": "[777Real]スマスロ リコリス・リコイル",
+        "trackId": "6818448482",
+        "title": "スマスロ リコリス・リコイル",
         "artist": "Sammy Networks Co., Ltd.",
         "genres": [
-          "カジノ",
-          "エンターテインメント",
-          "シミュレーション"
+          "シミュレーション",
+          "カジノ"
         ],
-        "releaseDate": "2026-11-10T08:00:00Z",
-        "isPreorder": false,
-        "storeUrl": "https://apps.apple.com/jp/app/id6823027426",
+        "releaseDate": "2026-12-15T08:00:00Z",
+        "isPreorder": true,
+        "storeUrl": "https://apps.apple.com/jp/app/id6818448482",
         "sellerUrl": "",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/00/fb/29/00fb298d-2317-eb82-078b-653bb0e31b32/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/8a/b1/b08ab1cd-07ac-91dd-70e6-e9051cb6bd28/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
         "isGame": true
       }
     },
@@ -4392,7 +4391,7 @@
       }
     },
     "ポケモンチャンピオンズ": {
-      "at": "2026-11-26T06:30:33.856Z",
+      "at": "2026-12-10T06:30:48.897Z",
       "entry": null
     },
     "見習い錬金術師の雑貨店": {
@@ -5042,6 +5041,24 @@
     "アルテイルNEO": {
       "at": "2026-12-10T05:30:41.203Z",
       "entry": null
+    },
+    "混血のカレコレ": {
+      "at": "2026-12-10T06:30:45.830Z",
+      "entry": {
+        "trackId": "6762262584",
+        "title": "混血のカレコレ ミラーラッシュ！",
+        "artist": "Plott,Inc.",
+        "genres": [
+          "ロールプレイング",
+          "シミュレーション"
+        ],
+        "releaseDate": "2026-12-09T08:00:00Z",
+        "isPreorder": false,
+        "storeUrl": "https://apps.apple.com/jp/app/id6762262584",
+        "sellerUrl": "https://game.plott.tokyo/",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/9d/74/589d74c6-9be4-3dcd-b1af-462465d89012/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "isGame": true
+      }
     }
   },
   "titles": {
@@ -66793,10 +66810,10 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2026年12月14日",
-      "date": "2026-12-14",
-      "sortKey": "2026-12-14",
-      "prereg": false,
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
+      "prereg": true,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
     "changedynastiesdemo": {
@@ -103313,21 +103330,17 @@
       "sortKey": "2026-12-11",
       "prereg": false,
       "firstSeen": "2026-12-10T06:00:38.479Z"
+    },
+    "flightless": {
+      "title": "Flightless",
+      "dateText": "2026年12月11日",
+      "date": "2026-12-11",
+      "sortKey": "2026-12-11",
+      "prereg": false,
+      "firstSeen": "2026-12-10T06:30:45.579Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-13T08:30:35.474Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "シノビNEXUS -閃乱カグラ-",
-      "url": "https://hpgames.jp/shinovi-nexus/",
-      "image": "https://hpgames.jp/shinovi-nexus/assets/img/ogp.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-13T13:00:31.803Z",
       "type": "new",
@@ -108115,6 +108128,18 @@
         "mobile"
       ],
       "to": ""
+    },
+    {
+      "at": "2026-12-10T06:30:45.579Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月15日"
     }
   ],
   "initialized": true,

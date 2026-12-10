@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T06:00:16.861Z",
+  "updatedAt": "2026-12-10T06:30:25.689Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1437,
+  "total": 1438,
   "regions": {
-    "jp": 1072,
+    "jp": 1073,
     "global": 365
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 162
+      "count": 161
     },
     {
       "id": "anniversary",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 138
+      "count": 139
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 666
+      "count": 667
     },
     {
       "id": "browser",
@@ -121,16 +121,74 @@
     }
   ],
   "sources": [
+    "AppBank",
+    "Game*Spark",
     "4Gamer",
     "Appliv Games",
     "電ファミニコゲーマー",
-    "Game*Spark",
-    "AppBank",
     "Inside",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "87260d19b4ca",
+      "url": "https://play.google.com/store/apps/details?id=com.plott.karemira",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "混血のカレコレ",
+      "headline": "『混血のカレコレ』初のスマホゲーム『混血のカレコレ ミラーラッシュ』が配信開始！",
+      "description": "『混血のカレコレ』が爽快タワーディフェンスRPGに！カゲチヨたちを育成・編成し、簡単操作や放置で迫り来る敵を撃破。スキマ時間でもしっかりやり込める！",
+      "publishedAt": "2026-12-10T06:20:00.000Z",
+      "addedAt": "2026-12-10T06:30:25.689Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/10/game/3197112.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/Fn6i-B4W_LuqctWAeRkq7ZK5BWBxXWwhEcl0urfS2_OCYzQxTMKNvd0FjjMJzkfcgmDX3YYXt6v1FGvHHgqd=s0-br30"
+    },
+    {
+      "id": "64f5063bfab8",
+      "url": "https://thegameawards.com/nominees",
+      "host": "thegameawards.com",
+      "region": "jp",
+      "title": "バイオハザード RE:ベロニカ",
+      "headline": "『バイオハザード RE:ベロニカ』登場に、『ウィッチャー』もなにかあるかも！The Game Awards 2026の発表予告をひとまとめ",
+      "description": "『バイオハザード RE:ベロニカ』登場に、『ウィッチャー』もなにかあるかも！The Game Awards 2026の発表予告をひとまとめ",
+      "publishedAt": "2026-12-10T06:15:02.000Z",
+      "addedAt": "2026-12-10T06:30:25.689Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/10/175902.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "e344a2700ab5",
       "url": "https://www.72studio.tokyo/",
@@ -900,7 +958,7 @@
       "region": "global",
       "title": "Fulfillment Center",
       "headline": "最後の人間が“最適化システム”に排除されないよう荷物を運ぶゲーム『Fulfillment Center』Steamストアページ公開。事前にルートを計画し、倉庫内を走り回る",
-      "description": "Experimental independent game studio. Creators of FACEMINER and the upcoming Pigeon: A Love Story.",
+      "description": "Experimental independent game studio. Creators of FACEMINER, Pigeon: A Love Story and the upcoming Fulfillment Center.",
       "publishedAt": "2026-12-09T06:16:30.000Z",
       "addedAt": "2026-12-09T06:30:17.825Z",
       "source": "電ファミニコゲーマー",
@@ -920,7 +978,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://wristwork.com/images/faceminer/1920x1080.png"
+      "image": "https://www.wristwork.com/images/faceminer/1920x1080.png"
     },
     {
       "id": "44f61ced7ffd",
@@ -44258,35 +44316,6 @@
       ],
       "points": null,
       "image": "https://rawfury.com/wp-content/uploads/2022/04/DK_RF_Website_BoxArt_2.png"
-    },
-    {
-      "id": "52ab6f084262",
-      "url": "https://www.taptap.cn/app/582728?os=android",
-      "host": "taptap.cn",
-      "region": "jp",
-      "title": "深鳶",
-      "headline": "美少女×武装艦の新作RPG『深鳶』が中国で配信開始！人気アニメ原作『鎮魂街』新作アクションもテスト間近―日本未上陸の注目ゲーム3選【2026年10月11日】",
-      "description": "深鸢是一款角色扮演游戏，TapTap 提供深鸢最新1.0.9版官方正版下载，由于【大灾难】的出现，海洋吞没了全部的陆地。为了生存，人类建...",
-      "publishedAt": "2026-10-11T06:10:02.000Z",
-      "addedAt": "2026-10-11T06:30:15.077Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/11/189107.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://img-tc.tapimg.com/market/images/bc5094538e8345c59c3aaf6e2b3b6436.png/_tap_appicon.jpg"
     },
     {
       "id": "5a8d3565b734",
