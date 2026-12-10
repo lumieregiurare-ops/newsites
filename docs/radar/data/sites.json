@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T01:00:16.824Z",
+  "updatedAt": "2026-12-10T01:30:18.272Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1424,
+  "total": 1425,
   "regions": {
     "jp": 1061,
-    "global": 363
+    "global": 364
   },
   "categories": [
     {
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 136
+      "count": 137
     }
   ],
   "platforms": [
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "Game*Spark",
     "AppBank",
     "Inside",
@@ -131,6 +131,33 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "0e11ff6c98a6",
+      "url": "https://dokev.pearlabyss.com/en/Main/Index",
+      "host": "dokev.pearlabyss.com",
+      "region": "global",
+      "title": "DokeV",
+      "headline": "2019年に発表されたモンスター収集アクションゲーム『DokeV』12月16日に新映像を公開すると告知。「待っていた！」と喜びの声が集まる",
+      "description": "Get ready to rock the world and embark on an adventure with your Dokebi friends in this creature-collecting open world …",
+      "publishedAt": "2026-12-10T01:16:28.000Z",
+      "addedAt": "2026-12-10T01:30:18.272Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261210v"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://s1.playblackdesert.com/dokev/contents/img/og_img.jpg"
+    },
     {
       "id": "8f1db1ada592",
       "url": "https://www.dayofthedevs.com/events/",
