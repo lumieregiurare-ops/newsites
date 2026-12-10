@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-10T03:00:17.738Z",
+  "updatedAt": "2026-12-10T03:30:16.843Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1426,
+  "total": 1427,
   "regions": {
-    "jp": 1062,
+    "jp": 1063,
     "global": 364
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 49
+      "count": 50
     },
     {
       "id": "prereg",
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 116
+      "count": 117
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 193
+      "count": 194
     },
     {
       "id": "event",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "電ファミニコゲーマー",
+    "Game*Spark",
     "4Gamer",
     "AppBank",
     "Inside",
@@ -131,6 +131,38 @@
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "cdc02241078e",
+      "url": "https://jojo-portal.com/special/jojoanime15th/",
+      "host": "jojo-portal.com",
+      "region": "jp",
+      "title": "ジョジョの奇妙な冒険",
+      "headline": "アニメ『ジョジョの奇妙な冒険』15周年記念の特設サイトがオープン！歴代シリーズ作品を振り返るティザーPVも公開ッ",
+      "description": "『ジョジョの奇妙な冒険』アニメーションシリーズ15周年を記念して様々な企画が登場！",
+      "publishedAt": "2026-12-10T03:19:16.000Z",
+      "addedAt": "2026-12-10T03:30:16.843Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612102d"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト",
+        "特設サイト",
+        "周年"
+      ],
+      "categories": [
+        "teaser",
+        "campaign",
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://jojo-portal.com/special/jojoanime15th/wp-content/themes/jojo-anniv-15th/assets/images/common/ogp.png"
+    },
     {
       "id": "d21d398ba236",
       "url": "https://www.sun-denshi.co.jp/soft/retrogs2/",
@@ -4446,6 +4478,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/02/175597.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/823/G082322/20261210004/"
         }
       ],
       "tags": [
@@ -29153,7 +29189,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/5d/80/865d8049-0f91-5166-7c1a-443b5cbe4ec5/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/e0/72/30e07278-2940-f80e-1f4b-5e9260809106/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cb6051fd3c9b",
