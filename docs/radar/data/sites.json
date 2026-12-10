@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T07:00:18.413Z",
+  "updatedAt": "2026-12-10T07:30:19.327Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1439,
+  "total": 1441,
   "regions": {
-    "jp": 1073,
-    "global": 366
+    "jp": 1074,
+    "global": 367
   },
   "categories": [
     {
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 117
+      "count": 118
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 448
+      "count": 449
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 667
+      "count": 669
     },
     {
       "id": "browser",
@@ -121,16 +121,49 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "AppBank",
     "Game*Spark",
     "Appliv Games",
-    "電ファミニコゲーマー",
     "Inside",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "5576534d17d3",
+      "url": "https://play.google.com/store/apps/details?id=mu.note",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "ポケモン",
+      "headline": "noteの「みんなが語ったゲームランキング2026」発表、総合1位は30周年の『ポケモン』、新作1位は『Pokémon Champions』。11月発売のリメイク版『時オカ』も1…",
+      "description": "だれでも創作や交流を楽しめるメディアプラットフォームです。文章や画像、音声を公開できるだけでなく、好きなものやおもしろい人に出会えるチャンスも広がっています。",
+      "publishedAt": "2026-12-10T07:17:07.000Z",
+      "addedAt": "2026-12-10T07:30:19.327Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612102q"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/QB5VpXx6Z8waNYXCMZALRawyjtunt9BJRRmM-Xp_tcwfqtwz6-At7mrSHQJBFRiyJvNzwZyz4UrUOupzcl3xzw=s0-br30"
+    },
     {
       "id": "324b4b59784d",
       "url": "https://pm-studios-website-v1.webflow.io/games/twin-peaks",
@@ -146,6 +179,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/065/G106589/20261210028/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/10/175904.html"
         }
       ],
       "tags": [
@@ -2240,6 +2277,39 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/4e/17/864e174a-2313-9b69-417f-55b7e7ce454b/Placeholder.mill/1200x630wa.jpg"
     },
     {
+      "id": "945364194137",
+      "url": "https://line.me/ja/?game",
+      "host": "line.me",
+      "region": "jp",
+      "title": "LINE どうぶつ界隈：放置でポイ活",
+      "headline": "LINE Corporation / シミュレーション・カジュアル · App Store 新着",
+      "description": "メッセンジャーアプリを超え、新しいコミュニケーションの形を目指して、新時代のインフラ体験をLINEはひとりひとりに届けていきます。",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "addedAt": "2026-12-10T07:30:19.327Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6817607411"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://line.me/static/img/og.png"
+    },
+    {
       "id": "6b3d8335e1f5",
       "url": "https://www.astralparty.jp/home",
       "host": "astralparty.jp",
@@ -2453,6 +2523,10 @@
         {
           "name": "AppBank",
           "url": "https://www.appbank.net/2026/12/07/game/3191400.php"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6836667873"
         }
       ],
       "tags": [
@@ -2460,7 +2534,9 @@
         "スマホ",
         "iOS",
         "事前登録",
-        "Android"
+        "Android",
+        "カジノ",
+        "エンターテインメント"
       ],
       "categories": [
         "prereg",
@@ -4292,6 +4368,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/045/G104504/20261203021/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/10/175905.html"
         }
       ],
       "tags": [
@@ -10261,7 +10341,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/07/83/1c0783f0-d3dd-f907-b1bd-2989277e0dd1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/fc/21/dbfc2127-4958-6202-182c-654595ace2d5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "53a9df7108ad",
@@ -11042,7 +11122,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=57"
+      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=58"
     },
     {
       "id": "aa478d933a27",
@@ -18793,7 +18873,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/ac/e9/b1ace934-d7ea-36cb-9ac2-8b2a094c547c/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/36/30/0736308a-61df-ebc7-f14b-18a6c9a731da/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e0bf6de18b65",
@@ -30987,7 +31067,7 @@
       "id": "046dced89fb8",
       "url": "https://www.charmgames.com/",
       "host": "charmgames.com",
-      "region": "jp",
+      "region": "global",
       "title": "The Orphaned House",
       "headline": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
       "description": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
