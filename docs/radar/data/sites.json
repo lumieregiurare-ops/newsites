@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T09:00:18.695Z",
+  "updatedAt": "2026-12-10T09:30:22.609Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1440,
+  "total": 1441,
   "regions": {
-    "jp": 1073,
+    "jp": 1074,
     "global": 367
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 132
+      "count": 133
     },
     {
       "id": "mobile",
@@ -131,6 +131,36 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "bbf073ce90e5",
+      "url": "https://www.playonline.com/ff11/",
+      "host": "playonline.com",
+      "region": "jp",
+      "title": "FF11",
+      "headline": "『FF11』のインストーラーがリニューアル。今年で24周年を迎えた『ファイナルファンタジー』シリーズ初のMMORPG",
+      "description": "FFシリーズ初のMMORPG「ファイナルファンタジーXI（FF11）」冒険者専用サイト。ヴァナ・ディールの最新情報更新中！(Windows PC対応オンラインゲーム)",
+      "publishedAt": "2026-12-10T09:19:19.000Z",
+      "addedAt": "2026-12-10T09:30:22.609Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612102z"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.playonline.com/ff11/static/img/OGP-ja.png"
+    },
     {
       "id": "5576534d17d3",
       "url": "https://play.google.com/store/apps/details?id=mu.note",
