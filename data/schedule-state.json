@@ -8105,7 +8105,7 @@
     },
     "白銀の城": {
       "title": "白銀の城",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-09-14T07:37:27.850Z",
       "dateText": "2026年12月14日",
       "date": "2026-12-14",
@@ -104850,19 +104850,25 @@
       "sortKey": "2026-12-17",
       "prereg": false,
       "firstSeen": "2026-12-10T19:00:35.914Z"
+    },
+    "beerthirty": {
+      "title": "Beer Thirty",
+      "dateText": "2026年12月14日",
+      "date": "2026-12-14",
+      "sortKey": "2026-12-14",
+      "prereg": false,
+      "firstSeen": "2026-12-10T19:30:31.703Z"
+    },
+    "orion": {
+      "title": "ORION",
+      "dateText": "2026年12月21日",
+      "date": "2026-12-21",
+      "sortKey": "2026-12-21",
+      "prereg": false,
+      "firstSeen": "2026-12-10T19:30:31.703Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-13T16:00:36.158Z",
-      "type": "new",
-      "label": "新規",
-      "title": "モンスターハンター",
-      "url": "https://www.capcom.co.jp/amusement/game/shop/date",
-      "image": "",
-      "platforms": [],
-      "to": "2026年11月27日"
-    },
     {
       "at": "2026-11-14T01:03:06.081Z",
       "type": "new",
@@ -109650,6 +109656,18 @@
       "platforms": [],
       "from": "2026年9月23日",
       "to": "2026年12月10日"
+    },
+    {
+      "at": "2026-12-10T19:30:31.703Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "白銀の城",
+      "url": "https://silverpalace.elementagames.com/ja-jp",
+      "image": "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月14日"
     }
   ],
   "initialized": true,
