@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T06:30:25.689Z",
+  "updatedAt": "2026-12-10T07:00:18.413Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1438,
+  "total": 1439,
   "regions": {
     "jp": 1073,
-    "global": 365
+    "global": 366
   },
   "categories": [
     {
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 140
     }
   ],
   "platforms": [
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "Game*Spark",
-    "4Gamer",
     "Appliv Games",
     "電ファミニコゲーマー",
     "Inside",
@@ -131,6 +131,33 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "324b4b59784d",
+      "url": "https://pm-studios-website-v1.webflow.io/games/twin-peaks",
+      "host": "pm-studios-website-v1.webflow.io",
+      "region": "global",
+      "title": "ツイン・ピークス",
+      "headline": "デヴィッド・リンチのカルト的人気ドラマ「ツイン・ピークス」がゲームに。クーパー捜査官となって怪事件に挑む「Twin Peaks: The Game」の開発を発表",
+      "description": "デヴィッド・リンチのカルト的人気ドラマ「ツイン・ピークス」がゲームに。クーパー捜査官となって怪事件に挑む「Twin Peaks: The Game」の開発を発表",
+      "publishedAt": "2026-12-10T06:32:13.000Z",
+      "addedAt": "2026-12-10T07:00:18.413Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/065/G106589/20261210028/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.prod.website-files.com/6916373abb21267659191bf4/6b1a161da71f5e45cd381f79_OpenGraphImage-TwinPeaksTheGame.avif"
+    },
     {
       "id": "87260d19b4ca",
       "url": "https://play.google.com/store/apps/details?id=com.plott.karemira",
