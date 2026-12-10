@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:00:19.273Z",
+  "updatedAt": "2026-12-10T22:30:19.109Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 455
+      "count": 456
     },
     {
       "id": "indie",
@@ -60,12 +60,12 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 60
+      "count": 59
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 504
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 666
+      "count": 665
     },
     {
       "id": "browser",
@@ -131,6 +131,33 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "304a92d19f86",
+      "url": "https://sakura-horror.com/",
+      "host": "sakura-horror.com",
+      "region": "jp",
+      "title": "閉店事件",
+      "headline": "チラズアートのホラーゲーム『閉店事件』のコミカライズ版が2027年の春に配信決定。公式監修のもと、全10作品のコミカライズが進行中",
+      "description": "チラズアートのホラーゲーム『閉店事件』のコミカライズ版が2027年の春に配信決定。公式監修のもと、全10作品のコミカライズが進行中",
+      "publishedAt": "2026-12-10T22:00:19.000Z",
+      "addedAt": "2026-12-10T22:30:19.109Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261211o"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "d49b0a76caeb",
       "url": "https://sacrebleuprod.fr/",
@@ -2923,6 +2950,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261205l"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6758292278"
         }
       ],
       "tags": [
@@ -2930,7 +2961,8 @@
         "事前登録",
         "iOS",
         "Android",
-        "スマホ"
+        "スマホ",
+        "ロールプレイング"
       ],
       "categories": [
         "prereg",
@@ -34606,7 +34638,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/d5/14/96d514df-e98c-6414-346b-c92a40510671/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/33/2f/c0332f63-1156-dba0-47c5-b021fcf604b7/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "adc0f0b5d710",
@@ -44717,40 +44749,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/dd/5b/2ddd5bf0-d369-a6cd-961f-ff7f8ce4e068/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "e714b76954fe",
-      "url": "https://tactics-wiki.kiabema.com/",
-      "host": "tactics-wiki.kiabema.com",
-      "region": "jp",
-      "title": "ダンジョンの入口でタクティクスでもしようよ",
-      "headline": "Makio Abe / ロールプレイング・ストラテジー · App Store 新着",
-      "description": "ダンジョンの入口でタクティクスでもしようよ。攻略Wiki。キャラクター、装備、アビリティカード、クエスト、第二章、召喚確率を攻略情報と図鑑データを調べる。",
-      "publishedAt": "2026-10-06T07:00:00.000Z",
-      "addedAt": "2026-10-11T22:30:16.682Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6815756255"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "ロールプレイング",
-        "ストラテジー"
-      ],
-      "categories": [
-        "media",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "97028de1ec22",
