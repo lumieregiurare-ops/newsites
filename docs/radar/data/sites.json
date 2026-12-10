@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T05:30:16.471Z",
+  "updatedAt": "2026-12-10T06:00:16.861Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1436,
+  "total": 1437,
   "regions": {
-    "jp": 1071,
+    "jp": 1072,
     "global": 365
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 161
+      "count": 162
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 447
+      "count": 448
     },
     {
       "id": "indie",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 32
+      "count": 33
     },
     {
       "id": "switch2",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Appliv Games",
     "4Gamer",
+    "Appliv Games",
     "電ファミニコゲーマー",
     "Game*Spark",
     "AppBank",
@@ -131,6 +131,36 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "e344a2700ab5",
+      "url": "https://www.72studio.tokyo/",
+      "host": "72studio.tokyo",
+      "region": "jp",
+      "title": "BatteryNote",
+      "headline": "壊れかけのロボットを充電し，その余生を見届けるSFアドベンチャー「BatteryNote」，Switch版を2027年2月4日に発売。予約受付を開始",
+      "description": "人外キャラクターが登場するゲームを制作している個人ゲームスタジオ「72studio」の公式ウェブサイトです。",
+      "publishedAt": "2026-12-10T05:57:05.000Z",
+      "addedAt": "2026-12-10T06:00:16.861Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/065/G106585/20261210023/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [
+        "switch"
+      ],
+      "points": null,
+      "image": "https://www.72studio.tokyo/_astro/hero.CDT7IqxG_1IYDx5.jpg"
+    },
     {
       "id": "36b1a9e59585",
       "url": "https://zone-energy.jp/campaign/2021/02/653/",
@@ -43132,7 +43162,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=57"
+      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=58"
     },
     {
       "id": "3fd841df8e29",
