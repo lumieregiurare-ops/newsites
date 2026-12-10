@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T16:00:22.216Z",
+  "updatedAt": "2026-12-10T16:30:19.644Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1446,
+  "total": 1448,
   "regions": {
-    "jp": 1077,
-    "global": 369
+    "jp": 1078,
+    "global": 370
   },
   "categories": [
     {
@@ -45,7 +45,7 @@
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 22
+      "count": 23
     },
     {
       "id": "browser",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 139
+      "count": 140
     }
   ],
   "platforms": [
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "4Gamer",
     "Inside",
-    "電ファミニコゲーマー",
     "AppBank",
     "Game*Spark",
     "Appliv Games",
@@ -131,6 +131,60 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "d49b0a76caeb",
+      "url": "https://sacrebleuprod.fr/",
+      "host": "sacrebleuprod.fr",
+      "region": "global",
+      "title": "Road 96",
+      "headline": "高評価インディーゲーム『Road 96』の長編アニメ映画化が決定。脚本には『ライフ イズ ストレンジ』の脚本家も参加",
+      "description": "高評価インディーゲーム『Road 96』の長編アニメ映画化が決定。脚本には『ライフ イズ ストレンジ』の脚本家も参加",
+      "publishedAt": "2026-12-10T16:00:36.000Z",
+      "addedAt": "2026-12-10T16:30:19.644Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612112k"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "indie"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "a80d14055b83",
+      "url": "https://www.road96.com/",
+      "host": "road96.com",
+      "region": "jp",
+      "title": "Road 96",
+      "headline": "「Road 96」の長編アニメーション映画化が決定。ヒッチハイクで国境を目指すゲームを原作に，大統領選直前の4日間を描く",
+      "description": "「Road 96」の長編アニメーション映画化が決定。ヒッチハイクで国境を目指すゲームを原作に，大統領選直前の4日間を描く",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "addedAt": "2026-12-10T16:30:19.644Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/543/G054347/20261210058/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "ac2de260b4be",
       "url": "https://www.pokemon.co.jp/ex/legends_z-a/ja/",
