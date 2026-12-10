@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-10T12:00:27.821Z",
+  "updatedAt": "2026-12-10T12:30:20.686Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1443,
+  "total": 1445,
   "regions": {
     "jp": 1076,
-    "global": 367
+    "global": 369
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 452
+      "count": 454
     },
     {
       "id": "indie",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 134
+      "count": 135
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Inside",
     "4Gamer",
+    "Inside",
     "電ファミニコゲーマー",
     "AppBank",
     "Game*Spark",
@@ -131,6 +131,62 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "c7f2d40676ba",
+      "url": "https://jb-studi0.itch.io/dont-rewind",
+      "host": "jb-studi0.itch.io",
+      "region": "global",
+      "title": "DON'T REWIND",
+      "headline": "探索に必要な行為そのものが危険を招く。亡くなった父の家を舞台に，ボディカメラ視点で描かれるホラーゲーム「DON'T REWIND」，体験版公開中",
+      "description": "A bodycam horror game. Your father's camcorder replays what happened in this house in 1998. Don't rewind too long.",
+      "publishedAt": "2026-12-10T12:08:10.000Z",
+      "addedAt": "2026-12-10T12:30:20.686Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106605/20261210044/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://img.itch.zone/aW1nLzMyNzMzNDI2LnBuZw==/original/QRQjRg.png"
+    },
+    {
+      "id": "fabd6a1df6f3",
+      "url": "https://www.remedygames.com/games/control-2",
+      "host": "remedygames.com",
+      "region": "global",
+      "title": "CONTROL Resonant",
+      "headline": "「CONTROL Resonant」，序盤のストーリーや戦闘を楽しめる体験版をSteamで配信開始。製品版にはフォトモードや新衣装を追加",
+      "description": "CONTROL Resonant is the highly-anticipated sequel to critically acclaimed, multi-award-winning CONTROL.",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "addedAt": "2026-12-10T12:30:20.686Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/668/G066881/20261210039/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "06d143d12b1b",
       "url": "https://www.aniimo.com/ja",
@@ -20765,7 +20821,7 @@
         "switch2"
       ],
       "points": null,
-      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612091153"
+      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612101158"
     },
     {
       "id": "00e80838bf52",
