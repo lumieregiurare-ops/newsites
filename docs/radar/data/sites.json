@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T12:30:20.686Z",
+  "updatedAt": "2026-12-10T13:00:20.988Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1445,
+  "total": 1446,
   "regions": {
-    "jp": 1076,
+    "jp": 1077,
     "global": 369
   },
   "categories": [
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 257
+      "count": 258
     },
     {
       "id": "release",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 667
+      "count": 668
     },
     {
       "id": "browser",
@@ -131,6 +131,38 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "7f9ed60c38be",
+      "url": "https://sonicrumble.sega.com/ja/",
+      "host": "sonicrumble.sega.com",
+      "region": "jp",
+      "title": "ソニックランブル パーティ",
+      "headline": "「ソニックランブル パーティ」，ハッピーホリデー2026イベントを2027年1月11日まで開催",
+      "description": "Ready, set, rumble!",
+      "publishedAt": "2026-12-10T12:34:07.000Z",
+      "addedAt": "2026-12-10T13:00:20.988Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/797/G079769/20261210054/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://sonicrumble.sega.com/ogp.jpg"
+    },
     {
       "id": "c7f2d40676ba",
       "url": "https://jb-studi0.itch.io/dont-rewind",
@@ -19872,7 +19904,7 @@
       "region": "jp",
       "title": "雀魂",
       "headline": "『雀魂』と『葬送のフリーレン』コラボが本日開催。「フリーレン」「フェルン」「シュタルク」「ユーベル」たちがコラボ雀士として登場",
-      "description": "麻雀を無料で気軽に遊べる雀魂（じゃんたま）",
+      "description": "雀魂（じゃんたま）は麻雀を無料で気軽に遊べるゲーム",
       "publishedAt": "2026-11-18T05:26:29.000Z",
       "addedAt": "2026-11-18T05:30:22.732Z",
       "source": "電ファミニコゲーマー",
