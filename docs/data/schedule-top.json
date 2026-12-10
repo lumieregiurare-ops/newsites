@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:00:35.082Z",
+  "updatedAt": "2026-12-10T10:30:33.981Z",
   "platforms": [
     {
       "id": "switch",
@@ -55,6 +55,21 @@
       "headline": "嘘嫌いの青年と嘘つき少女の短編ビジュアルノベル『Sugar Lies』Steam版が12月10日発売へ―ヒロイン2人のASMRや主題歌リリックビデオも公開決定",
       "source": "Game*Spark",
       "sourceUrl": "http://www.gamespark.jp/article/2026/11/27/175367.html"
+    },
+    {
+      "id": "2a7730fb65a9",
+      "title": "アニモ",
+      "date": "2026-12-10",
+      "dateText": "2026年12月10日",
+      "sortKey": "2026-12-10",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://www.aniimo.com/ja",
+      "image": "https://kg-web-cdn.akamaized.net/master/official-website/worldx_office_frontend/images/ogImage.png",
+      "maker": "",
+      "headline": "オープンワールドモンスター収集RPG『アニモ』シーズン2「鳴海での音拾い」が12月10日開幕！新伝説アニモや4つの新エリアが登場",
+      "source": "Inside",
+      "sourceUrl": "https://www.inside-games.jp/article/2026/12/10/192441.html"
     },
     {
       "id": "ad246b40563a",
@@ -259,21 +274,6 @@
       "headline": "「Chill with You : Lo-Fi Story」のDLC「Room & Cozy Activities Expansion」，12月18日に発売決定",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/906/G090607/20261204050/"
-    },
-    {
-      "id": "2024cb9e3566",
-      "title": "鉄廻城砦の灰花",
-      "date": "2026-12-18",
-      "dateText": "2026年12月18日",
-      "sortKey": "2026-12-18",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://va-scripts.com/tekkaijosai",
-      "image": "https://storage.googleapis.com/production-os-assets/assets/41fe17d5-c9b4-4b5d-b3d9-a0d44df01987",
-      "maker": "",
-      "headline": "“死ぬための宝”を探す少女と廃墟に隠された真実とは。ビジュアルノベル「鉄廻城砦の灰花」，12月18日に発売決定",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/000/G100083/20261023025/"
     }
   ],
   "prereg": [
@@ -465,6 +465,17 @@
   ],
   "changes": [
     {
+      "at": "2026-12-10T10:30:33.981Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "アニモ",
+      "url": "https://www.aniimo.com/ja",
+      "image": "https://kg-web-cdn.akamaized.net/master/official-website/worldx_office_frontend/images/ogImage.png",
+      "platforms": [],
+      "from": "2026年9月23日",
+      "to": "2026年12月10日"
+    },
+    {
       "at": "2026-12-10T06:30:45.579Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -523,18 +534,6 @@
         "switch"
       ],
       "to": "2027年1月15日"
-    },
-    {
-      "at": "2026-12-09T17:00:40.601Z",
-      "type": "new",
-      "label": "新規",
-      "title": "目覚めの時",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140435",
-      "image": "https://img-eshop.cdn.nintendo.net/i/ad420bf7ef2a991116b0c4e12bdc753f9e2794d505b1621451ffa6d7551267f6.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2027年1月7日"
     }
   ]
 }

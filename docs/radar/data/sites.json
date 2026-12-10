@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-10T10:00:18.713Z",
+  "updatedAt": "2026-12-10T10:30:18.795Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1442,
+  "total": 1443,
   "regions": {
-    "jp": 1075,
+    "jp": 1076,
     "global": 367
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 118
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 258
+      "count": 257
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 452
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 667
     },
     {
       "id": "browser",
@@ -121,16 +121,70 @@
     }
   ],
   "sources": [
+    "Inside",
     "4Gamer",
     "電ファミニコゲーマー",
     "AppBank",
     "Game*Spark",
     "Appliv Games",
-    "Inside",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "06d143d12b1b",
+      "url": "https://www.aniimo.com/ja",
+      "host": "aniimo.com",
+      "region": "jp",
+      "title": "アニモ",
+      "headline": "オープンワールドモンスター収集RPG『アニモ』シーズン2「鳴海での音拾い」が12月10日開幕！新伝説アニモや4つの新エリアが登場",
+      "description": "次世代アクションRPG『アニモ』の世界へ飛び込もう！カワイくて少し奇妙な生き物たちと絆を結び、広大なファンタジーオープンワールドを冒険！気の合う仲間とチームを作り、一緒に多彩なアクションクエストに挑みましょう！",
+      "publishedAt": "2026-12-10T10:20:03.000Z",
+      "addedAt": "2026-12-10T10:30:18.795Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/10/192441.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://kg-web-cdn.akamaized.net/master/official-website/worldx_office_frontend/images/ogImage.png"
+    },
+    {
+      "id": "20c70a9025c4",
+      "url": "https://deadaccount.onstove.com/ja/home",
+      "host": "deadaccount.onstove.com",
+      "region": "jp",
+      "title": "デッドアカウント〜二つの蒼い炎〜",
+      "headline": "国内でのリリースも迫る「デッドアカウント〜二つの蒼い炎〜」，最新インプレッション。強化されたローグライト要素を，いち早く体験してみた［プレイレポ］",
+      "description": "選べ、壊せ、ブッ祓え！フルボッコ電能アクションRPG",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "addedAt": "2026-12-10T10:30:18.795Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/952/G095270/20261202042/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://static-pubcomm.onstove.com/live/template/STOVE_DDAC/common/img_og_ja.jpg"
+    },
     {
       "id": "76cd901915f0",
       "url": "https://www.pomeswi.com/%E3%83%9F%E3%82%AB%E3%82%B4%E3%83%A4%E3%83%9E%E3%81%AB%E3%81%A6/",
@@ -2776,7 +2830,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://storage.googleapis.com/cr-resource/image/8a538ee7c90c8c1061ab963e3fa97621/aircapseoul/aircapseoul-screen-thumb.png?_1796810434"
+      "image": "https://storage.googleapis.com/cr-resource/image/8a538ee7c90c8c1061ab963e3fa97621/aircapseoul/aircapseoul-screen-thumb.png?_1796898630"
     },
     {
       "id": "6ab9d524b121",
@@ -29196,7 +29250,8 @@
         "スマホ",
         "iOS",
         "エンターテインメント",
-        "アドベンチャー"
+        "アドベンチャー",
+        "パズル"
       ],
       "categories": [
         "company",
@@ -44384,39 +44439,6 @@
       "platforms": [],
       "points": null,
       "image": "https://tekken.com/open-graph-tekken-8.jpg"
-    },
-    {
-      "id": "894bb7921cc9",
-      "url": "https://play.google.com/store/apps/details?id=com.haoplay.game.and.exilium",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "ドルフロ2",
-      "headline": "「ドルフロ2」2周年記念オーケストラコンサート「人形たちのホワイト・ノクターン」が1月15日に東京で開催！",
-      "description": "2周年大型イベント「イリオン包囲網」後編開催！エリート人形「アステリア」が期間限定で登場！",
-      "publishedAt": "2026-10-11T10:00:00.000Z",
-      "addedAt": "2026-10-11T10:30:16.995Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/11/game/3127392.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/N0Cq4MZ9VszB5TH_Wq229R62IuSVn1LfWwB3uhdjb0J_fsRn2hfHWc8XOEH7kAUs7Hg4SB2HLl_LEOj17YkwNQ=s0-br30"
     },
     {
       "id": "6821644f264f",
