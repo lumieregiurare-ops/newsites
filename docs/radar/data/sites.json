@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-09T23:30:26.963Z",
+  "updatedAt": "2026-12-10T00:00:02.966Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1423,
+  "total": 1424,
   "regions": {
     "jp": 1061,
-    "global": 362
+    "global": 363
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 48
+      "count": 49
     },
     {
       "id": "prereg",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 256
+      "count": 257
     },
     {
       "id": "release",
@@ -45,7 +45,7 @@
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 21
+      "count": 22
     },
     {
       "id": "browser",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
     "AppBank",
-    "4Gamer",
     "Inside",
     "App Store",
     "GameBusiness.jp",
     "Appliv Games"
   ],
   "items": [
+    {
+      "id": "8f1db1ada592",
+      "url": "https://www.dayofthedevs.com/events/",
+      "host": "dayofthedevs.com",
+      "region": "global",
+      "title": "Salt and Sacrilege",
+      "headline": "2Dソウルライク「Salt and Sacrilege」など，7タイトルが世界初公開。インディー作品の発表イベント「Day of the Devs」情報まとめ",
+      "description": "Our in-person events are single day festivals where we celebrate the magic of games, the culture that surrounds them an…",
+      "publishedAt": "2026-12-09T23:30:00.000Z",
+      "addedAt": "2026-12-10T00:00:02.966Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999901/20261209028/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser",
+        "event",
+        "indie"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://transforms.dayofthedevs.org/production/images/day-of-the-devs-seo-thumbnail.jpg?w=1200&h=630&q=82&auto=format&fit=min&dm=1743516274&s=2384c978cac45c64cb09769cab12f0d8"
+    },
     {
       "id": "92db144f30d9",
       "url": "https://www.apple.com/jp/apple-tv/",
