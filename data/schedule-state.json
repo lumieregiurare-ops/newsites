@@ -66810,9 +66810,9 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2026年12月15日",
-      "date": "2026-12-15",
-      "sortKey": "2026-12-15",
+      "dateText": "2027年1月15日",
+      "date": "2027-01-15",
+      "sortKey": "2027-01-15",
       "prereg": true,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
@@ -105042,19 +105042,17 @@
       "sortKey": "2027-03-31",
       "prereg": false,
       "firstSeen": "2026-12-11T00:30:37.625Z"
+    },
+    "tankrat": {
+      "title": "TankRat",
+      "dateText": "2027年1月15日",
+      "date": "2027-01-15",
+      "sortKey": "2027-01-15",
+      "prereg": false,
+      "firstSeen": "2026-12-11T01:30:34.065Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-14T01:03:06.081Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ガールズ＆パンツァー 白熱！麻雀タッグバトルです！",
-      "url": "https://girls-und-panzer.mages.co.jp/",
-      "image": "https://girls-und-panzer.mages.co.jp/common/img/ogimage.jpg?20261029",
-      "platforms": [],
-      "to": "2027年内"
-    },
     {
       "at": "2026-11-14T04:00:35.109Z",
       "type": "prereg_start",
@@ -109844,6 +109842,19 @@
         "mobile"
       ],
       "to": "2026年12月14日"
+    },
+    {
+      "at": "2026-12-11T01:30:34.065Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月15日",
+      "to": "2027年1月15日"
     }
   ],
   "initialized": true,

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T01:00:20.920Z",
+  "updatedAt": "2026-12-11T01:30:18.266Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1446,
+  "total": 1449,
   "regions": {
-    "jp": 1076,
+    "jp": 1079,
     "global": 370
   },
   "categories": [
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 258
+      "count": 259
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 456
+      "count": 457
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 140
+      "count": 141
     }
   ],
   "platforms": [
@@ -121,16 +121,100 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
+    "Game*Spark",
     "4Gamer",
+    "電ファミニコゲーマー",
     "Inside",
     "AppBank",
-    "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "cb357fdb34ac",
+      "url": "https://jp-odin.kakaogames.com/newsfeed/update/view/?id=8229",
+      "host": "jp-odin.kakaogames.com",
+      "region": "jp",
+      "title": "オーディン：ヴァルハラ・ライジング",
+      "headline": "『オーディン：ヴァルハラ・ライジング』3.5周年アップデートで新クラス「フロストボーン」実装！[伝説]ウェポンや最大154回分の召喚券配布も",
+      "description": "北欧神話オープンワールドRPG",
+      "publishedAt": "2026-12-11T01:18:44.000Z",
+      "addedAt": "2026-12-11T01:30:18.266Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175949.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://jp-odin.kakaogames.com/og-image.jpg"
+    },
+    {
+      "id": "c5351139af92",
+      "url": "https://www.monsterhunter.com/wilds-ascendance/",
+      "host": "monsterhunter.com",
+      "region": "jp",
+      "title": "モンスターハンターワイルズ：アセンダンス",
+      "headline": "「モンスターハンターワイルズ：アセンダンス」のオープンβテストが本日開催決定",
+      "description": "Continuing on from the story set up in Monster Hunter Wilds, Ascendance expands on the world and gameplay with new area…",
+      "publishedAt": "2026-12-11T01:09:49.000Z",
+      "addedAt": "2026-12-11T01:30:18.266Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/013/G101399/20261211012/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.monsterhunter.com/wilds-ascendance/assets/images/share.png"
+    },
+    {
+      "id": "976a958bfc0f",
+      "url": "https://prc.nao.ac.jp/publication/sandcastle/index-j.html",
+      "host": "prc.nao.ac.jp",
+      "region": "jp",
+      "title": "サンドキャッスルTRPG",
+      "headline": "国立天文台が開発する「サンドキャッスルTRPG」，ルールブックが2万ダウンロードを突破。実際の観測画像から船の進路を選ぶシナリオも公開中",
+      "description": "国立天文台が開発する「サンドキャッスルTRPG」，ルールブックが2万ダウンロードを突破。実際の観測画像から船の進路を選ぶシナリオも公開中",
+      "publishedAt": "2026-12-11T01:02:49.000Z",
+      "addedAt": "2026-12-11T01:30:18.266Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106612/20261211011/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "304a92d19f86",
       "url": "https://sakura-horror.com/",
