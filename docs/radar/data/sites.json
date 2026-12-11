@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-11T03:30:18.736Z",
+  "updatedAt": "2026-12-11T04:00:18.618Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1469,
+  "total": 1474,
   "regions": {
-    "jp": 1095,
-    "global": 374
+    "jp": 1098,
+    "global": 376
   },
   "categories": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 197
+      "count": 198
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 465
+      "count": 467
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 143
+      "count": 145
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 666
+      "count": 668
     },
     {
       "id": "browser",
@@ -122,8 +122,8 @@
   ],
   "sources": [
     "4Gamer",
-    "Game*Spark",
     "電ファミニコゲーマー",
+    "Game*Spark",
     "AppBank",
     "Inside",
     "Appliv Games",
@@ -131,6 +131,121 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "92ad1fea03da",
+      "url": "https://hsr.hoyoverse.com/ja-jp/home",
+      "host": "hsr.hoyoverse.com",
+      "region": "jp",
+      "title": "崩壊：スターレイル",
+      "headline": "「崩壊：スターレイル」と「FINAL FANTASY VII」リメイクのコラボが2027年第3四半期に実施決定。ティファが登場するトレイラーが公開に",
+      "description": "Honkai: Star Rail is an all-new strategy-RPG title in the Honkai series that takes players on a cosmic adventure across…",
+      "publishedAt": "2026-12-11T03:45:35.000Z",
+      "addedAt": "2026-12-11T04:00:18.618Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/599/G059992/20261211046/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "9ea80083ef81",
+      "url": "https://p-ch.jp/",
+      "host": "p-ch.jp",
+      "region": "jp",
+      "title": "ペルソナ6",
+      "headline": "「ペルソナ6」の主人公か？ The Game Awardsでの「ペルソナ」シリーズ楽曲の演奏後に，キャラクターの姿がちらりと公開に",
+      "description": "ペルソナチャンネルでは、ペルソナシリーズの最新情報・関連情報をお届けします。",
+      "publishedAt": "2026-12-11T03:45:10.000Z",
+      "addedAt": "2026-12-11T04:00:18.618Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/014/G101432/20261211045/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p-ch.jp/wp-content/themes/pch/resources/img/ogp.jpg"
+    },
+    {
+      "id": "abbd1754af39",
+      "url": "https://www.probablymonsters.com/en/nekome/",
+      "host": "probablymonsters.com",
+      "region": "global",
+      "title": "Nekome:Nazi Hunter",
+      "headline": "ナチス兵への復讐を果たすアクションコンバットゲーム『Nekome:Nazi Hunter』の最新映像が公開。即席の武器やステルスを活用し、戦闘を有利に進めていく",
+      "description": "Nekome: Nazi Hunter is a single-player, third-person action combat game where you step into the role of Vano Nastasu, a…",
+      "publishedAt": "2026-12-11T03:41:25.000Z",
+      "addedAt": "2026-12-11T04:00:18.618Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113v"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.probablymonsters.com/nekome/nekome_meta_image.jpg"
+    },
+    {
+      "id": "f0ff0e4463ce",
+      "url": "https://www.ghoststorygames.com/games/judas/",
+      "host": "ghoststorygames.com",
+      "region": "global",
+      "title": "BioShock",
+      "headline": "「BioShock」生みの親が手掛ける新作FPS「Judas」，2027年発売決定。選択によって物語が変化する最新映像が公開に",
+      "description": "「BioShock」生みの親が手掛ける新作FPS「Judas」，2027年発売決定。選択によって物語が変化する最新映像が公開に",
+      "publishedAt": "2026-12-11T03:40:51.000Z",
+      "addedAt": "2026-12-11T04:00:18.618Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/673/G067381/20261211044/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://cdn.ghoststorygames.com/assets/images/social-logo.png"
+    },
     {
       "id": "d4f184ca94aa",
       "url": "https://www.cyberpunk.net/ja/",
@@ -173,6 +288,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/11/175990.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192498.html"
         }
       ],
       "tags": [
@@ -184,6 +303,37 @@
       "platforms": [],
       "points": null,
       "image": "https://www.monsterhunter.com/wilds-ascendance/assets/images/share.png"
+    },
+    {
+      "id": "1148ead79b7c",
+      "url": "https://www.armoredcore.net/",
+      "host": "armoredcore.net",
+      "region": "jp",
+      "title": "アーマード・コア PRISONER'S VIGIL",
+      "headline": "新作「アーマード・コア PRISONER'S VIGIL」が2027年発売！ ACVDのように“VI”にかけたナンバリング6作目の続編か？",
+      "description": "メカアクションゲーム「アーマード・コア」シリーズの公式サイト。シリーズ最新作『ARMORED CORE PRISONER'S VIGIL』が遂に登場。パーツを組み替えて自分だけのオリジナルメカを操り、立体的で緩急あるステージを三次元機動で…",
+      "publishedAt": "2026-12-11T03:25:43.000Z",
+      "addedAt": "2026-12-11T04:00:18.618Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999901/20261211042/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
     },
     {
       "id": "a475bdcd82fc",
@@ -18517,7 +18667,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/7d/9a/cc7d9aaf-1ae6-28b7-9dff-c95a5570d726/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/ac/5f/ffac5f29-2b98-f164-5f88-fd7b634295c9/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "ca4fc758c9ef",
