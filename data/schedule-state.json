@@ -4020,7 +4020,7 @@
       "entry": null
     },
     "スヌーピー ゲームズ サクッと脳トレパズル": {
-      "at": "2026-12-08T06:30:40.015Z",
+      "at": "2026-12-11T07:00:41.846Z",
       "entry": {
         "trackId": "6797800901",
         "title": "スヌーピー ゲームズ ～サクッと脳トレパズル",
@@ -9913,9 +9913,9 @@
     },
     "バズー！魔法世界": {
       "title": "バズー！ 魔法世界",
-      "dateText": "2026年11月26日",
-      "date": "2026-11-26",
-      "sortKey": "2026-11-26",
+      "dateText": "2027年1月14日",
+      "date": "2027-01-14",
+      "sortKey": "2027-01-14",
       "prereg": false,
       "firstSeen": "2026-09-14T08:07:27.954Z"
     },
@@ -105264,57 +105264,41 @@
       "title": "LOST ORDER",
       "prereg": true,
       "firstSeen": "2026-12-11T06:30:37.053Z"
+    },
+    "americantrucksimulator-roadtrip:ram&dodge": {
+      "title": "American Truck Simulator - Road Trip: RAM & Dodge",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
+      "prereg": false,
+      "firstSeen": "2026-12-11T07:00:41.258Z"
+    },
+    "theduskbloodsデジタルアートブック＆サウンドセレクション": {
+      "title": "The Duskbloods デジタルアートブック＆サウンドセレクション",
+      "dateText": "2027年3月18日",
+      "date": "2027-03-18",
+      "sortKey": "2027-03-18",
+      "prereg": false,
+      "firstSeen": "2026-12-11T07:00:41.258Z"
+    },
+    "theduskbloodsデジタルデラックスエディション": {
+      "title": "The Duskbloods デジタルデラックスエディション",
+      "dateText": "2027年3月18日",
+      "date": "2027-03-18",
+      "sortKey": "2027-03-18",
+      "prereg": false,
+      "firstSeen": "2026-12-11T07:00:41.258Z"
+    },
+    "ザ・シンプソンズ": {
+      "title": "ザ・シンプソンズ",
+      "dateText": "2027年夏",
+      "date": null,
+      "sortKey": "2027-07-33",
+      "prereg": false,
+      "firstSeen": "2026-12-11T07:00:41.258Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-17T09:30:35.310Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "デジモンカードゲーム",
-      "url": "https://www.digimon-alysion.com/",
-      "image": "https://www.digimon-alysion.com/ogp.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2026年12月23日"
-    },
-    {
-      "at": "2026-11-17T15:00:33.952Z",
-      "type": "new",
-      "label": "新規",
-      "title": "007 ファースト・ライト",
-      "url": "https://www.h2int.com/games/007fl/",
-      "image": "https://image.directg.net/g8329q5ad5",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年3月18日"
-    },
-    {
-      "at": "2026-11-17T15:00:33.952Z",
-      "type": "new",
-      "label": "新規",
-      "title": "007 ファーストライト - デラックスエディション",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000099815",
-      "image": "https://img-eshop.cdn.nintendo.net/i/1d32eef60eb07ae4ddb9dc45aecc86e55ba2f8e05d1345b39d78dab7474f6a40.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年3月18日"
-    },
-    {
-      "at": "2026-11-17T15:00:33.952Z",
-      "type": "new",
-      "label": "新規",
-      "title": "戦刃アレスタ",
-      "url": "https://m2stg.com/senxin-aleste-cs/",
-      "image": "https://m2stg.com/senxin-aleste-cs/assets/img/ogp.jpg",
-      "platforms": [
-        "ps"
-      ],
-      "to": "2027年3月18日"
-    },
     {
       "at": "2026-11-17T16:00:42.406Z",
       "type": "new",
@@ -110069,6 +110053,53 @@
         "mobile"
       ],
       "to": ""
+    },
+    {
+      "at": "2026-12-11T07:00:41.258Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "バズー！ 魔法世界",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000111649",
+      "image": "https://img-eshop.cdn.nintendo.net/i/a1c38526ebc1d798916d2b2c2f92d3672cba36eddd6dda0ebe170fc9eeb63da9.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "from": "2026年11月26日",
+      "to": "2027年1月14日"
+    },
+    {
+      "at": "2026-12-11T07:00:41.258Z",
+      "type": "new",
+      "label": "新規",
+      "title": "The Duskbloods デジタルアートブック＆サウンドセレクション",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000086200",
+      "image": "https://img-eshop.cdn.nintendo.net/i/829a307a2b5f85f368843d8dc399057459cd13794747f97f173742cabea0f51e.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年3月18日"
+    },
+    {
+      "at": "2026-12-11T07:00:41.258Z",
+      "type": "new",
+      "label": "新規",
+      "title": "The Duskbloods デジタルデラックスエディション",
+      "url": "https://store-jp.nintendo.com/item/software/D70070000043089",
+      "image": "https://img-eshop.cdn.nintendo.net/i/f43bc35dcd6a36a723127169a56172ed21604a7bf918b8026e9d6c1e5f904e5b.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年3月18日"
+    },
+    {
+      "at": "2026-12-11T07:00:41.258Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ザ・シンプソンズ",
+      "url": "https://www.activision.com/en/hitandrunthegame",
+      "image": "https://gcp-na-images.contentstack.com/v3/assets/blt8a6718d8dc90ea8c/blt83750088f65c484f/6b12ea109a20bc13ed9066f4/Carbon_Logo.webp?format=jpg&quality=85&width=1200",
+      "platforms": [],
+      "to": "2027年夏"
     }
   ],
   "initialized": true,

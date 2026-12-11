@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-11T06:30:15.654Z",
+  "updatedAt": "2026-12-11T07:00:19.433Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1493,
+  "total": 1494,
   "regions": {
     "jp": 1112,
-    "global": 381
+    "global": 382
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 57
+      "count": 58
     },
     {
       "id": "prereg",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 506
+      "count": 505
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 669
+      "count": 668
     },
     {
       "id": "browser",
@@ -146,6 +146,14 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/11/192514.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/176019.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612112o"
         }
       ],
       "tags": [
@@ -174,6 +182,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/938/G093811/20261211068/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113s"
         }
       ],
       "tags": [
@@ -894,6 +906,33 @@
       "image": "https://www.arcsystemworks.jp/portal/images/ogp.png"
     },
     {
+      "id": "86ec797a162c",
+      "url": "https://www.residentevil.com/fragments/ja-jp/",
+      "host": "residentevil.com",
+      "region": "jp",
+      "title": "バイオ",
+      "headline": "『バイオ』の新作アニメ「バイオハザード フラグメンツ」始動！歴代作品の裏で起きた、“語られざる9つの物語”を描く",
+      "description": "『バイオハザード フラグメンツ』は『バイオハザード0』から『バイオハザード ヴィレッジ』までの、ナンバリングタイトル9作品をテーマに、それぞれ異なる監督・スタジオによって制作された、全9エピソードのアニメーション短編集です。ゲームと地続き…",
+      "publishedAt": "2026-12-11T03:03:16.000Z",
+      "addedAt": "2026-12-11T07:00:19.433Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192490.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.residentevil.com/fragments/assets/images/share_bh.png"
+    },
+    {
       "id": "f8780e206cdc",
       "url": "https://www.residentevil.com/village/jp/",
       "host": "residentevil.com",
@@ -919,6 +958,33 @@
       "platforms": [],
       "points": null,
       "image": "https://www.residentevil.com/village/assets/images-jp/common/share.png"
+    },
+    {
+      "id": "48b0cce0c342",
+      "url": "https://www.activision.com/en/hitandrunthegame",
+      "host": "activision.com",
+      "region": "global",
+      "title": "ザ・シンプソンズ",
+      "headline": "『ザ・シンプソンズ』の新作ゲーム『The Simpsons: Hit & Run』リマスター版が発表、2027年夏に発売へ。2003年に発売された、人気海外アニメを原作とするオー…",
+      "description": "It’s time to return to Springfield in The Simpsons: Hit & Run! Take the wheel with the Simpson family and hit the gas i…",
+      "publishedAt": "2026-12-11T02:59:48.000Z",
+      "addedAt": "2026-12-11T07:00:19.433Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261211m"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://gcp-na-images.contentstack.com/v3/assets/blt8a6718d8dc90ea8c/blt83750088f65c484f/6b12ea109a20bc13ed9066f4/Carbon_Logo.webp?format=jpg&quality=85&width=1200"
     },
     {
       "id": "25611f637cc3",
@@ -45939,38 +46005,6 @@
       ],
       "points": null,
       "image": "https://namyunwoo.github.io/saltpilgrim/img/sp/moment05.png"
-    },
-    {
-      "id": "2815a185e1da",
-      "url": "https://apps.apple.com/jp/app/id6795510674",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "終ヶ原",
-      "headline": "亡くなった人のスマホを調べる推理ゲーム『終ヶ原』がiOSで9月26日配信開始！",
-      "description": "SECOND LABO, K.K.の「終ヶ原｜スマホを漁る探偵・謎解き推理ゲーム」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「終ヶ原｜スマホを漁る探偵・謎解き推理ゲーム」に似たゲー…",
-      "publishedAt": "2026-10-12T06:00:00.000Z",
-      "addedAt": "2026-10-12T06:30:15.881Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/12/game/3128441.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/6f/d9/746fd9bb-68f3-b9b3-d399-555621e8f049/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "6821644f264f",
