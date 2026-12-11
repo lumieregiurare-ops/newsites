@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-11T01:30:18.266Z",
+  "updatedAt": "2026-12-11T02:00:28.455Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1449,
+  "total": 1452,
   "regions": {
-    "jp": 1079,
-    "global": 370
+    "jp": 1081,
+    "global": 371
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 51
+      "count": 53
     },
     {
       "id": "prereg",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 259
+      "count": 261
     },
     {
       "id": "release",
@@ -45,7 +45,7 @@
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 23
+      "count": 24
     },
     {
       "id": "browser",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 155
+      "count": 156
     },
     {
       "id": "media",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 141
+      "count": 142
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 665
     },
     {
       "id": "browser",
@@ -121,16 +121,77 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "4Gamer",
+    "AppBank",
+    "Game*Spark",
     "電ファミニコゲーマー",
     "Inside",
-    "AppBank",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "a7b4f225a51b",
+      "url": "https://www.thewitcher.com/jp/ja/witcher4",
+      "host": "thewitcher.com",
+      "region": "jp",
+      "title": "The Witcher IV",
+      "headline": "「The Witcher IV」の最新トレイラー公開。シリやゲラルトに加えて，レディー・ガガさん演じるオーレリアなどのキャラが登場",
+      "description": "CD PROJEKT REDが贈る新作――『ウィッチャー4』は、過酷なダークファンタジーの世界を旅する主人公、シリを操るシングルプレイ専用のオープンワールドRPG。",
+      "publishedAt": "2026-12-11T01:45:40.000Z",
+      "addedAt": "2026-12-11T02:00:28.455Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/623/G062332/20261211005/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://public.cdn.cdpr.app/thewitcher/website/home/og-image/en.png"
+    },
+    {
+      "id": "06d2b1ffd041",
+      "url": "https://apps.apple.com/jp/app/id658511662",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "モンスト",
+      "headline": "『モンスト』年越しカウントダウン特番が12月31日開催！ サナギ新宿から生配信",
+      "description": "XFLAG, Inc.の「モンスターストライク」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「モンスターストライク」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-11T01:40:00.000Z",
+      "addedAt": "2026-12-11T02:00:28.455Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3198346.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "teaser",
+        "event",
+        "company"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/9f/38/799f3894-5d07-c4a8-91da-c99a6980d153/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "cb357fdb34ac",
       "url": "https://jp-odin.kakaogames.com/newsfeed/update/view/?id=8229",
@@ -20547,6 +20608,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261118d"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/013/G101379/20261211020/"
         }
       ],
       "tags": [
@@ -31618,6 +31683,39 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "51584af824af",
+      "url": "https://devlandmarketing.com/games-without-ai-showcase",
+      "host": "devlandmarketing.com",
+      "region": "global",
+      "title": "Games Without AI",
+      "headline": "生成AIを使わない“人の手で作ったゲーム”を集めた世界規模のインディーゲームショーケース「Games Without AI」始動！11月25日配信へ",
+      "description": "About the game event and more details . Games without AI made by real creators. Hand crafted .",
+      "publishedAt": "2026-10-30T09:45:02.000Z",
+      "addedAt": "2026-10-30T10:00:16.282Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/10/30/174308.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/10/31/28519.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "indie",
+        "teaser",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/AR0L2v5j5NHW8lyY/untitled-design-26-NQRKpVFGytdb3eLC.png"
     },
     {
       "id": "d5ca7abfd744",
