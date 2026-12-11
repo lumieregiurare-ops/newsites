@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T02:30:19.172Z",
+  "updatedAt": "2026-12-11T03:00:17.219Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1458,
+  "total": 1464,
   "regions": {
-    "jp": 1085,
-    "global": 373
+    "jp": 1090,
+    "global": 374
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 54
+      "count": 55
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 162
+      "count": 163
     },
     {
       "id": "anniversary",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 196
+      "count": 197
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 460
+      "count": 462
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 504
+      "count": 505
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 142
+      "count": 143
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 665
+      "count": 666
     },
     {
       "id": "browser",
@@ -121,16 +121,169 @@
     }
   ],
   "sources": [
-    "4Gamer",
-    "AppBank",
     "Game*Spark",
+    "4Gamer",
     "電ファミニコゲーマー",
+    "AppBank",
     "Inside",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "25611f637cc3",
+      "url": "https://apps.apple.com/jp/app/id6758292278",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "白銀の城",
+      "headline": "探偵が謎に挑むオープンワールドARPG『白銀の城』12月14日配信決定！事前ダウンロードも開始【TGA2026】",
+      "description": "ELEMENTA GAMES PTE. LTD.の「白銀の城」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「白銀の城」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-11T02:57:40.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175982.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/a1/f8/c7a1f89b-10ee-8c9a-54bc-b3db3bf08805/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "63b71cd376ab",
+      "url": "https://lostorder.jp/",
+      "host": "lostorder.jp",
+      "region": "jp",
+      "title": "LOST ORDER",
+      "headline": "約10年の時を経て再始動した「LOST ORDER」。大きく変わったゲーム性と，変わらなかった世界観を開発陣に聞く［インタビュー］",
+      "description": "世界に混沌が訪れる時、名も無き若者たちの冒険が始まる── | LOST ORDER",
+      "publishedAt": "2026-12-11T02:54:54.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/386/G038618/20261209033/"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192486.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/interview/261211s"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://lostorder.jp/assets/images/ogp.png"
+    },
+    {
+      "id": "09982d138643",
+      "url": "https://www.playtombraider.com/ja-jp",
+      "host": "playtombraider.com",
+      "region": "jp",
+      "title": "トゥームレイダー：レガシー・オブ・アトランティス",
+      "headline": "『トゥームレイダー：レガシー・オブ・アトランティス』の最新映像が公開。ペルーの山々からギリシャとエジプトの墓所まで、ララが冒険する姿を確認できるストーリートレーラー",
+      "description": "1996年に誕生し、アクションアドベンチャーの金字塔となったララ・クロフトの冒険を、圧感のビジュアルと革新的な操作性で蘇らせつつも、オリジナルの魂は受け継ぎ、新たな驚きとともに鮮やかに再構築。",
+      "publishedAt": "2026-12-11T02:44:42.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113u"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://images.ctfassets.net/er9ta1axz3q5/2KmtHf4hwREf6u59Tb7ZS4/3afa3d97019bd72ee6b3f87bfc072d2f/TR_ATLANTIS_OPENGRAPH_1200x630_CT-000021785.jpg"
+    },
+    {
+      "id": "e29931dd81fe",
+      "url": "https://ioi.dk/hitman",
+      "host": "ioi.dk",
+      "region": "global",
+      "title": "ヒットマン",
+      "headline": "『ヒットマン』ジャンカルロ・エスポジートとのコラボミッションが発表。『HITMAN World of Assassination』の追加コンテンツとして2027年2月より無料配信",
+      "description": "Enter the world of the ultimate assassin. HITMAN World of Assassination brings together the best of HITMAN, HITMAN 2 an…",
+      "publishedAt": "2026-12-11T02:41:54.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cms.ioi.dk/media/amadochm/02_woa_square.jpg?width=1200&quality=78&hmac=75fab5c3c4655709aa9251ae3b654998bf1866a0593cdd7a4547a32d6465dd51"
+    },
+    {
+      "id": "b7a5eb82251a",
+      "url": "https://www.exodusgame.com/ja-JP",
+      "host": "exodusgame.com",
+      "region": "jp",
+      "title": "EXODUS",
+      "headline": "SFシューター「EXODUS」の最新映像が公開に。本日よりデモ版も配信開始",
+      "description": "『EXODUS™』は、トラベラーとなってCelestialに立ち向かい、人類の存亡をめぐる戦いを導く、SF系アクションアドベンチャーRPG。",
+      "publishedAt": "2026-12-11T02:41:35.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/759/G075960/20261211030/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612112w"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://assets.exodusgame.com/a5a7aa9dc77c8ea1ad5b4cc21c1fd2edc510c1d0/3cd245c3e54bc43248689004c69dd21fb5667cdc.jpg"
+    },
     {
       "id": "b34330830f33",
       "url": "https://www.lufona.com/",
@@ -441,6 +594,33 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "15bcd360d15a",
+      "url": "https://www.monsterhunter.com/wilds/ja-jp/",
+      "host": "monsterhunter.com",
+      "region": "jp",
+      "title": "モンハンワイルズ アセンダンス",
+      "headline": "『モンハンワイルズ アセンダンス』オープンベータテストが“本日14時”から開始へ！",
+      "description": "荒々しく獰猛な自然が、襲い来る。刻一刻とダイナミックにその姿を変貌させるフィールド。モンスターが群れて争う過酷な環境と、豊かな生命が溢れる環境という二面性をもつ世界に生きる、モンスターと人々の物語。",
+      "publishedAt": "2026-12-11T00:42:22.000Z",
+      "addedAt": "2026-12-11T03:00:17.219Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261211h"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.monsterhunter.com/wilds/assets/img/thumb_main.jpg"
     },
     {
       "id": "304a92d19f86",
