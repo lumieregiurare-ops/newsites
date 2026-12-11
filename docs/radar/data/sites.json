@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T08:30:19.340Z",
+  "updatedAt": "2026-12-11T09:00:19.805Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1498,
+  "total": 1499,
   "regions": {
-    "jp": 1116,
+    "jp": 1117,
     "global": 382
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 476
+      "count": 477
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 669
+      "count": 670
     },
     {
       "id": "browser",
@@ -121,16 +121,47 @@
     }
   ],
   "sources": [
+    "AppBank",
     "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
-    "AppBank",
     "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "9d2d790b23ff",
+      "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGSDK24",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "LINE どうぶつ界隈",
+      "headline": "放置でポイ活！『LINE どうぶつ界隈』が配信開始 どうぶつの旅の写真でコインがたまる",
+      "description": "旅するどうぶつの放置系ポイ活ゲーム",
+      "publishedAt": "2026-12-11T08:35:00.000Z",
+      "addedAt": "2026-12-11T09:00:19.805Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3199574.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphbs5VVeY3y1jw6RGXZVDxRtLsQs1EblRjgG4JXxnDdtB8DO0NZnd6S1BfqLdxFefJKk-n0IG0Az52D0H4XqFzI8zmwlmris=s0-br30"
+    },
     {
       "id": "f5a5efe52991",
       "url": "https://bakkalgames.com/",
@@ -241,6 +272,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612112o"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/386/G038618/20261209033/"
         }
       ],
       "tags": [
@@ -3690,7 +3725,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/a4/af/22a4af31-dc6a-62f2-d9c4-6252ff624aa0/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/36/5f/52365ff4-925c-eb2c-428e-5bb795253a3e/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "15484e8dbd56",
@@ -15700,7 +15735,10 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
       ],
       "categories": [
         "teaser"
