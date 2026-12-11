@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-11T04:30:16.572Z",
+  "updatedAt": "2026-12-11T05:00:18.751Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1480,
+  "total": 1482,
   "regions": {
-    "jp": 1102,
-    "global": 378
+    "jp": 1105,
+    "global": 377
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 164
+      "count": 165
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 469
+      "count": 470
     },
     {
       "id": "indie",
@@ -50,12 +50,12 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 35
+      "count": 36
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 159
+      "count": 160
     },
     {
       "id": "media",
@@ -122,8 +122,8 @@
   ],
   "sources": [
     "4Gamer",
-    "電ファミニコゲーマー",
     "AppBank",
+    "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
     "Appliv Games",
@@ -131,6 +131,125 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "102f29973a4a",
+      "url": "http://voidinteractive.net/interactive/games/warrants/",
+      "host": "voidinteractive.net",
+      "region": "global",
+      "title": "Ready or Not",
+      "headline": "「Ready or Not」と同じ街を舞台にした新作「Warrants: A Ready or Not Story」が2027年に発売。単独で容疑者の捜査や令状の執行に挑む",
+      "description": "Warrants by Free Range Games. Game details and approved media will be added here.",
+      "publishedAt": "2026-12-11T04:55:56.000Z",
+      "addedAt": "2026-12-11T05:00:18.751Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999903/20261211058/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "d82d18c3abd5",
+      "url": "https://apps.apple.com/jp/app/id6819023287",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Vappa",
+      "headline": "AIに話すだけでミニゲームが作れる！『Vappa』iPhoneアプリが公開、点数つきの挑戦状で友だちと勝負",
+      "description": "SECOND LABO, K.K.の「Vappa」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Vappa」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-11T04:50:00.000Z",
+      "addedAt": "2026-12-11T05:00:18.751Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3199382.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "browser",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/eb/13/79eb133e-9343-2a91-58e8-d46fdf03d85e/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "c32c138c491c",
+      "url": "https://apps.apple.com/jp/app/id6832901525",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "タケシとヒロシ",
+      "headline": "『タケシとヒロシ』がApp Storeで配信開始！ 約2年ぶりのiOS版は900円、全編実況も可能に",
+      "description": "Oink Games Inc.の「Takeshi & Hiroshi」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Takeshi & Hiroshi」に似たゲームを見ることなどがで…",
+      "publishedAt": "2026-12-11T04:45:00.000Z",
+      "addedAt": "2026-12-11T05:00:18.751Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3199374.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/e2/41/3de24109-2889-f1b8-0ab4-af63b357592d/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "b2f9bcc19f45",
+      "url": "https://gt.siphongames.cn/",
+      "host": "gt.siphongames.cn",
+      "region": "jp",
+      "title": "無限速",
+      "headline": "実在する自動車をモチーフにした美少女たちを率いて疾走するレーシングRPG「無限速」，テクニカルベータテスト参加者を募集中",
+      "description": "《无限速》官方网站。引擎少女竞速冒险 RPG，准备好开启旅程了吗？探索游戏世界观、角色、实机画面、场景与最新官方资讯。",
+      "publishedAt": "2026-12-11T04:38:52.000Z",
+      "addedAt": "2026-12-11T05:00:18.751Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/063/G106374/20261211056/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://gt-cdn-prod.siphongames.cn/uploads/website/media/shared/shared/2026/12/01M8ZFZBAWBQ909S7K7NSD445Y.jpg"
+    },
     {
       "id": "aeac5a520e76",
       "url": "https://www.probablymonsters.com/ja/dawnfire/",
@@ -918,6 +1037,33 @@
       ],
       "points": null,
       "image": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png"
+    },
+    {
+      "id": "01d7739a5658",
+      "url": "https://unbound-games.co.jp/",
+      "host": "unbound-games.co.jp",
+      "region": "jp",
+      "title": "バイオハザード",
+      "headline": "『バイオハザード』生みの親・三上真司氏による謎の新作『Project Sanguis』発表。かねて伝えられていたUnbound GamesのAAA級タイトル。映像には血に濡れた壁…",
+      "description": "ハイエンドコンシューマーゲームの開発スタジオ。2022年に設立された完全独立会社で、オリジナルのAAAタイトルを制作。",
+      "publishedAt": "2026-12-11T02:05:24.000Z",
+      "addedAt": "2026-12-11T05:00:18.751Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114f"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://unbound-games.co.jp/assets/images/ogimg.png"
     },
     {
       "id": "bfded2f1d42b",
@@ -35956,7 +36102,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261210043052"
+      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261211045326"
     },
     {
       "id": "2f282a7a4a54",
@@ -45494,66 +45640,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/6f/d9/746fd9bb-68f3-b9b3-d399-555621e8f049/Placeholder.mill/1200x630wa.jpg"
     },
     {
-      "id": "d109c078ff15",
-      "url": "https://www.sifugame.com/",
-      "host": "sifugame.com",
-      "region": "global",
-      "title": "Sifu",
-      "headline": "Kepler Interactive / アクション · App Store 新着",
-      "description": "Sifu is the new game from Sloclap, the independent studio behind Absolver. A third person action game featuring intense…",
-      "publishedAt": "2026-10-12T04:30:27.210Z",
-      "addedAt": "2026-10-12T04:30:17.231Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6762813110"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "アクション"
-      ],
-      "categories": [
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://scontent-man2-1.xx.fbcdn.net/v/t1.6435-9/154249996_118257540301921_1506430860172275940_n.jpg?_nc_cat=110&ccb=1-5&_nc_sid=e3f864&_nc_ohc=xI3XRZO4osgAX_6YFB9&_nc_ht=scontent-man2-1.xx&oh=00_AT97mHi8hTXsKH1XWe9Y8RSGasD48Q33l7BUSpIN-51o8A&oe=62958E97"
-    },
-    {
-      "id": "1d29a21fed5c",
-      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/miffy-shining-days",
-      "host": "uniqlo.com",
-      "region": "jp",
-      "title": "ミッフィー",
-      "headline": "ユニクロから「ミッフィー」の新作UTが12月下旬発売！上品でモダンなデザインの全4種",
-      "description": "ユニクロから「ミッフィー」の新作UTが12月下旬発売！上品でモダンなデザインの全4種",
-      "publishedAt": "2026-10-12T04:30:03.000Z",
-      "addedAt": "2026-10-12T04:30:17.231Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/12/189141.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
       "id": "6821644f264f",
       "url": "https://rawfury.com/games/dome-keeper/",
       "host": "rawfury.com",
@@ -45719,39 +45805,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/dd/5b/2ddd5bf0-d369-a6cd-961f-ff7f8ce4e068/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "97028de1ec22",
-      "url": "http://www.poncle.net/",
-      "host": "poncle.net",
-      "region": "global",
-      "title": "Vampire Crawlers",
-      "headline": "Poncle / アクション・カード · App Store 新着",
-      "description": "Poncle / アクション・カード · App Store 新着",
-      "publishedAt": "2026-10-06T07:00:00.000Z",
-      "addedAt": "2026-10-12T04:30:17.231Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6749456796"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "アクション",
-        "カード"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "e0a0cfd286d6",
