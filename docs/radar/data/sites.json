@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T11:30:18.110Z",
+  "updatedAt": "2026-12-11T12:00:19.595Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1500,
+  "total": 1502,
   "regions": {
-    "jp": 1118,
+    "jp": 1120,
     "global": 382
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 475
+      "count": 476
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 153
+      "count": 154
     }
   ],
   "platforms": [
@@ -82,7 +82,7 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 32
+      "count": 33
     },
     {
       "id": "ps",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 669
+      "count": 670
     },
     {
       "id": "browser",
@@ -121,16 +121,77 @@
     }
   ],
   "sources": [
-    "4Gamer",
+    "Game*Spark",
     "AppBank",
+    "4Gamer",
     "電ファミニコゲーマー",
     "Inside",
-    "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "7eeba6b55c85",
+      "url": "https://www.theduskbloods.jp/product.html",
+      "host": "theduskbloods.jp",
+      "region": "jp",
+      "title": "The Duskbloods",
+      "headline": "フロム最新作『The Duskbloods』パッケージ版は「キーカード」限定との発表にやはり議論勃発…！オンライン専用理由に容認派優勢も根強い否定派意見",
+      "description": "Nintendo Switch 2 向けソフトウェアの『The Duskbloods』は、最大8人のプレイヤー同士の戦い、そしてプレイヤーと敵との戦いが展開されるPvPvEベースのマルチプレイアクションです。",
+      "publishedAt": "2026-12-11T12:00:03.000Z",
+      "addedAt": "2026-12-11T12:00:19.595Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/176040.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "switch2"
+      ],
+      "points": null,
+      "image": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png"
+    },
+    {
+      "id": "f3afe3379cd0",
+      "url": "https://apps.apple.com/jp/app/id6839951640",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "BIKE LIFE ーきままな旅と、小さな冒険ー",
+      "headline": "50ccで旅するドット絵RPG『BIKE LIFE ーきままな旅と、小さな冒険ー』がiPhoneで12月11日配信開始！ 基本無料、九州編は600円",
+      "description": "WIZ K.K.の「BIKE LIFE ーきままな旅と、小さな冒険ー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「BIKE LIFE ーきままな旅と、小さな冒険ー」に似たゲームを見…",
+      "publishedAt": "2026-12-11T11:40:00.000Z",
+      "addedAt": "2026-12-11T12:00:19.595Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3199676.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/78/9c/33789cd9-ec69-02e8-7564-97f08784ba75/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "77d2b6e3b0e3",
       "url": "https://wildbunchproductions.co.jp/",
@@ -762,6 +823,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/11/192495.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612115o"
         }
       ],
       "tags": [
@@ -908,6 +973,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/11/192498.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/11/29113.html"
         }
       ],
       "tags": [
@@ -14678,7 +14747,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/11/2c/bf112c47-8d16-045c-341c-6afe5e144403/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/b6/67/89b66706-ad6f-8da6-35b5-67a4d193e442/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "12affe9e5405",
