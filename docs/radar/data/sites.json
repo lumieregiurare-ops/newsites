@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-11T12:00:19.595Z",
+  "updatedAt": "2026-12-11T12:30:20.663Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1502,
+  "total": 1504,
   "regions": {
-    "jp": 1120,
+    "jp": 1122,
     "global": 382
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 59
+      "count": 60
     },
     {
       "id": "prereg",
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 121
+      "count": 122
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 202
+      "count": 203
     },
     {
       "id": "event",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 59
+      "count": 58
     },
     {
       "id": "goods",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 154
+      "count": 155
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 670
+      "count": 671
     },
     {
       "id": "browser",
@@ -122,8 +122,8 @@
   ],
   "sources": [
     "Game*Spark",
-    "AppBank",
     "4Gamer",
+    "AppBank",
     "電ファミニコゲーマー",
     "Inside",
     "Appliv Games",
@@ -131,6 +131,67 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "9f63be6fc8b5",
+      "url": "https://www.ace-attorney.com/anniversary/history/",
+      "host": "ace-attorney.com",
+      "region": "jp",
+      "title": "逆転裁判",
+      "headline": "約3年ぶりのX更新。『逆転裁判』完全新作発表を受け、生みの親・巧舟氏が驚きと感謝示す―「7人のチームで始まった極小のプロジェクト」が大舞台で想像を超えた大歓迎！",
+      "description": "「異議あり！」でおなじみの「逆転裁判」シリーズが、2021年10月12日で20周年を迎えました。",
+      "publishedAt": "2026-12-11T12:30:03.000Z",
+      "addedAt": "2026-12-11T12:30:20.663Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/176041.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser",
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.ace-attorney.com/anniversary/assets/img/common/share.png"
+    },
+    {
+      "id": "58d74ced159c",
+      "url": "https://gf2.haoplay.com/jp/",
+      "host": "gf2.haoplay.com",
+      "region": "jp",
+      "title": "ドルフロ2：エクシリウム",
+      "headline": "「ドルフロ2：エクシリウム」，コミックマーケット109の特設サイトを公開",
+      "description": "人形と切り開くポストアポカリプス戦略RPG 「ドールズフロントライン2：エクシリウム」の公式サイトです。好評配信中",
+      "publishedAt": "2026-12-11T12:15:42.000Z",
+      "addedAt": "2026-12-11T12:30:20.663Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/548/G054848/20261211100/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://res.17996cdn.net/gf2/kr/images/fbshare/jp.jpg"
+    },
     {
       "id": "7eeba6b55c85",
       "url": "https://www.theduskbloods.jp/product.html",
@@ -18844,7 +18905,7 @@
       "region": "global",
       "title": "Kelime Arena - Bilgi Oyunu",
       "headline": "TAHIR KILIC / 単語・ファミリー · App Store 新着",
-      "description": "TAHIR KILIC / 単語・ファミリー · App Store 新着",
+      "description": "Bilgisayar mühendisi Tahir Kılıç: Flutter mobil uygulama, WhatsApp ve Telegram botu, cafe otomasyonu ve SEO uyumlu web …",
       "publishedAt": "2026-11-20T14:20:33.000Z",
       "addedAt": "2026-11-21T05:00:16.126Z",
       "source": "App Store",
@@ -18868,7 +18929,7 @@
         "mobile"
       ],
       "points": null,
-      "image": ""
+      "image": "https://tahirkilic.com.tr/assets/img/og.png"
     },
     {
       "id": "3ccc8ef21159",
@@ -22038,7 +22099,7 @@
       "region": "global",
       "title": "The Game Awards 2026",
       "headline": "「The Game Awards 2026」のノミネート作品が発表。「グランド・セフト・オートVI」が最多8部門で候補入りし，「バイオハザード レクイエム」や「ゼルダの伝説 時の…",
-      "description": "007 First Light is a brand new James Bond video game developed and published by IO Interactive. Featuring a wholly orig…",
+      "description": "Lenny Kravitz returns as Bawma, the magnetic and unpredictable Pirate King of Aleph, and this time, he’s accompanied by…",
       "publishedAt": "2026-11-18T04:05:54.000Z",
       "addedAt": "2026-11-18T04:30:17.380Z",
       "source": "4Gamer",
@@ -22052,11 +22113,11 @@
         "ゲーム"
       ],
       "categories": [
-        "media"
+        "official"
       ],
       "platforms": [],
       "points": null,
-      "image": "https://cms.ioi.dk/media/bnij4cj4/extended-operations-outnow-seo-web.jpg?quality=78&hmac=f777b7cce9c796a400e98d5794e72b8f31cb2358e3c9ca32383fff3a275a6ff7"
+      "image": "https://cms.ioi.dk/media/s4pbr4ib/coa_web_seo_1080x1080-web.jpg?quality=78&hmac=5f84b3e2834f7478e27c8f4180e5cb6e0900d755423aa9ec68e343d15eb373f7"
     },
     {
       "id": "301dfe1ea0bf",
