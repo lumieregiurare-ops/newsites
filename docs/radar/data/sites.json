@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T06:00:18.920Z",
+  "updatedAt": "2026-12-11T06:30:15.654Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1491,
+  "total": 1493,
   "regions": {
-    "jp": 1110,
+    "jp": 1112,
     "global": 381
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 166
+      "count": 167
     },
     {
       "id": "anniversary",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 198
+      "count": 199
     },
     {
       "id": "event",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "Inside",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "Inside",
     "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "9aa77ed72ded",
+      "url": "https://lostorder.global/ja/",
+      "host": "lostorder.global",
+      "region": "jp",
+      "title": "LOST ORDER",
+      "headline": "Cygames新作RPG『LOST ORDER』世界観やキャラクターなど詳細が公開！巨大都市を舞台に幼馴染4人組や謎の騎士が紡ぐ物語",
+      "description": "Cygamesによる新作RPG「LOST ORDER ロストオーダー」公式サイトです。事前登録受付中。",
+      "publishedAt": "2026-12-11T06:20:02.000Z",
+      "addedAt": "2026-12-11T06:30:15.654Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192514.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://lostorder.global/ogp_ja.jpg"
+    },
     {
       "id": "d9bad63899a4",
       "url": "https://www.lordsofthefallen.com/",
@@ -470,6 +498,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/11/176001.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113q"
         }
       ],
       "tags": [
@@ -707,6 +739,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612113g"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175995.html"
         }
       ],
       "tags": [
@@ -1013,6 +1049,33 @@
       "platforms": [],
       "points": null,
       "image": "https://cms.ioi.dk/media/amadochm/02_woa_square.jpg?width=1200&quality=78&hmac=75fab5c3c4655709aa9251ae3b654998bf1866a0593cdd7a4547a32d6465dd51"
+    },
+    {
+      "id": "c6e4dc104416",
+      "url": "https://ioi.dk/?panel=/hitman/news/2026/giancarlo-esposito-joins-hitman-woa-in-february",
+      "host": "ioi.dk",
+      "region": "jp",
+      "title": "ヒットマン",
+      "headline": "『ヒットマン』ジャンカルロ・エスポジートとのコラボミッションが発表。『HITMAN World of Assassination』の追加コンテンツとして2027年2月より無料配信",
+      "description": "We",
+      "publishedAt": "2026-12-11T02:41:54.000Z",
+      "addedAt": "2026-12-11T06:30:15.654Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cms.ioi.dk/media/trgnchlr/007fl_seo-get-now.jpg?quality=78&hmac=70c10311fe4863039eabe394136de583aa3c63e9852e22e3a3a0ad3920da8feb"
     },
     {
       "id": "b7a5eb82251a",
