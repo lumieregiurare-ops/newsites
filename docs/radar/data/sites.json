@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-11T04:00:18.618Z",
+  "updatedAt": "2026-12-11T04:30:16.572Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1474,
+  "total": 1480,
   "regions": {
-    "jp": 1098,
-    "global": 376
+    "jp": 1102,
+    "global": 378
   },
   "categories": [
     {
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 261
+      "count": 262
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 467
+      "count": 469
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 157
+      "count": 159
     },
     {
       "id": "media",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 145
+      "count": 148
     }
   ],
   "platforms": [
@@ -82,27 +82,27 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 31
+      "count": 32
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 33
+      "count": 34
     },
     {
       "id": "xbox",
       "label": "Xbox",
-      "count": 6
+      "count": 7
     },
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 137
+      "count": 138
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 669
     },
     {
       "id": "browser",
@@ -123,14 +123,161 @@
   "sources": [
     "4Gamer",
     "電ファミニコゲーマー",
-    "Game*Spark",
     "AppBank",
+    "Game*Spark",
     "Inside",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "aeac5a520e76",
+      "url": "https://www.probablymonsters.com/ja/dawnfire/",
+      "host": "probablymonsters.com",
+      "region": "jp",
+      "title": "Dawnfire",
+      "headline": "ProbablyMonstersの新作アクションアドベンチャーRPG「Dawnfire」が発表に。PC，PS5，XBOX，Switch2で2027年に発売",
+      "description": "ドーンファイアは、1～3人でプレイできる協力型アクションRPG。最後のルーンガードとして目覚め、ルーンを駆使した戦闘を極め、戦利品を求めて冒険しよう。輝きに満ちたファンタジー世界ケイロンを、一人でも仲間と一緒でも探索できる。",
+      "publishedAt": "2026-12-11T04:24:33.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106639/20261211052/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch2",
+        "ps",
+        "xbox",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.probablymonsters.com/brazos/dawnfire_meta.jpg"
+    },
+    {
+      "id": "3f475fd79ced",
+      "url": "https://starwarskotorremake.com/",
+      "host": "starwarskotorremake.com",
+      "region": "global",
+      "title": "Star Wars: Knights of the Old Republic",
+      "headline": "リメイク版『Star Wars: Knights of the Old Republic』最新映像が公開。かつてのBiowareが手がけたRPGがよみがえる",
+      "description": "Rediscover a deeply narrative-driven RPG in STAR WARS: Knights of the Old Republic Remake™ created by Saber Interactive…",
+      "publishedAt": "2026-12-11T04:18:31.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://starwarskotorremake.com/wp-content/uploads/2026/12/featured_image_1200x628.jpg"
+    },
+    {
+      "id": "783472304831",
+      "url": "https://arkrep.com/",
+      "host": "arkrep.com",
+      "region": "global",
+      "title": "C2135",
+      "headline": "存在するはずのない巨大な塔を登り，神を殺せ。垂直型オープンワールドを舞台にしたアクションADV「C2135」が発表",
+      "description": "ArkRep stands for Architects Republic. We’re explorers at heart, diving into the unknown to build immersive worlds.",
+      "publishedAt": "2026-12-11T04:07:49.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106637/20261211050/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://arkrep.com/upload/01-desktop/_1920xAUTO_crop_center-center_94_none/img-01.jpeg"
+    },
+    {
+      "id": "5384716ae936",
+      "url": "https://apps.apple.com/jp/app/id1469855842",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ラストオリジン",
+      "headline": "『ラストオリジン』新スキン追加＆イベント第2部公開！ スキン5種が約20％OFF、冬コミC109情報も先行公開",
+      "description": "GOP Co., Ltd. (Apps)の「ラストオリジン」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ラストオリジン」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-11T04:05:00.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/11/game/3198321.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "event",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/b2/8d/a2b28d3e-fe8b-805b-72a2-fb3d027803c6/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "e44fbd00e23e",
+      "url": "https://crossfire.com/",
+      "host": "crossfire.com",
+      "region": "jp",
+      "title": "クロスファイア",
+      "headline": "20年停滞しているカバーシューターに革新を―『クロスファイア』新作プレゼン＆開発者インタビュー【インタビュー】",
+      "description": "Official website for Crossfire, a AAA single-player tactical action-adventure game",
+      "publishedAt": "2026-12-11T04:00:59.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/176001.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.craft.cloud/019eb71e-6c1e-7031-b931-3e1cc35508ce/assets/Crossfire-Share-image.jpg"
+    },
     {
       "id": "92ad1fea03da",
       "url": "https://hsr.hoyoverse.com/ja-jp/home",
@@ -416,6 +563,34 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "4512ff06f1a1",
+      "url": "https://www.arcsystemworks.jp/product_series/guilty-gear/",
+      "host": "arcsystemworks.jp",
+      "region": "jp",
+      "title": "ギルティギア ストライヴ",
+      "headline": "『ギルティギア ストライヴ』に『ブレイブルー』から「ラグナ=ザ=ブラッドエッジ」参戦。本日より配信開始",
+      "description": "アークシステムワークス株式会社オフィシャルサイト。BLAZBLUE(ブレイブルー)、GUILTY GEAR(ギルティギア)など人気ゲームの新着情報はこちらから！！",
+      "publishedAt": "2026-12-11T03:04:20.000Z",
+      "addedAt": "2026-12-11T04:30:16.572Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612113b"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.arcsystemworks.jp/portal/images/ogp.png"
     },
     {
       "id": "f8780e206cdc",
