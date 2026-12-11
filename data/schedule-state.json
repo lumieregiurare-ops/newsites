@@ -66839,9 +66839,9 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2027年1月15日",
-      "date": "2027-01-15",
-      "sortKey": "2027-01-15",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
       "prereg": true,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
@@ -105223,29 +105223,25 @@
       "sortKey": "2027-04-02",
       "prereg": false,
       "firstSeen": "2026-12-11T05:30:34.108Z"
+    },
+    "crystaladventures:theascent": {
+      "title": "Crystal Adventures: The Ascent",
+      "dateText": "2026年12月14日",
+      "date": "2026-12-14",
+      "sortKey": "2026-12-14",
+      "prereg": false,
+      "firstSeen": "2026-12-11T06:00:42.741Z"
+    },
+    "007firstlight": {
+      "title": "007 First Light",
+      "dateText": "2027年2月",
+      "date": null,
+      "sortKey": "2027-02-32",
+      "prereg": false,
+      "firstSeen": "2026-12-11T06:00:42.741Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-17T03:30:32.864Z",
-      "type": "new",
-      "label": "新規",
-      "title": "EA SPORTS UFC 6",
-      "url": "https://www.ea.com/games/ufc/ufc-6",
-      "image": "https://drop-assets.ea.com/images/4Xl9kq3FdIE6AlqWCJGBP8/f04e6bcd00bd3db2f692286e5a57c3b9/EAS_UFC6-PrideExpansion_ULT_KeyArt_RGB_16-9_3840x2160.jpg?im=AspectCrop=(16,9),xPosition=0.6856770833333333,yPosition=0.4546296296296296",
-      "platforms": [],
-      "to": "2026年12月12日"
-    },
-    {
-      "at": "2026-11-17T06:00:32.658Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Estella",
-      "url": "https://estella.studio/",
-      "image": "https://estella.studio/images/estella-og.jpg",
-      "platforms": [],
-      "to": "2027年1月29日"
-    },
     {
       "at": "2026-11-17T09:00:32.119Z",
       "type": "moved_up",
@@ -110025,6 +110021,29 @@
       "image": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
       "platforms": [],
       "to": "2027年4月2日"
+    },
+    {
+      "at": "2026-12-11T06:00:42.741Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2027年1月15日",
+      "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-11T06:00:42.741Z",
+      "type": "new",
+      "label": "新規",
+      "title": "007 First Light",
+      "url": "https://ioi.dk/ja/007firstlightgame",
+      "image": "https://cms.ioi.dk/media/o3ldyp4t/007_keyart_1x1_clean.jpg?width=1200&quality=78&hmac=c0b4533b7cfaaaea3698b421055749c3274ecdf359b8a3ec28072561bae4b182",
+      "platforms": [],
+      "to": "2027年2月"
     }
   ],
   "initialized": true,
