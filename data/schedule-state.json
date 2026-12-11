@@ -2971,7 +2971,7 @@
       }
     },
     "ポーカーチェイス": {
-      "at": "2026-12-08T03:00:42.059Z",
+      "at": "2026-12-11T03:30:41.322Z",
       "entry": {
         "trackId": "1549646582",
         "title": "ポーカーチェイス‐Poker Chase‐テキサスホールデム",
@@ -66814,9 +66814,9 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2027年1月15日",
-      "date": "2027-01-15",
-      "sortKey": "2027-01-15",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
       "prereg": true,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
@@ -105118,33 +105118,17 @@
       "sortKey": "2026-12-14",
       "prereg": false,
       "firstSeen": "2026-12-11T03:00:32.176Z"
+    },
+    "deadcells": {
+      "title": "Dead Cells",
+      "dateText": "2027年3月4日",
+      "date": "2027-03-04",
+      "sortKey": "2027-03-04",
+      "prereg": false,
+      "firstSeen": "2026-12-11T03:30:39.932Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-16T04:00:31.733Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "LunaReverse",
-      "url": "https://lunareverse.com/",
-      "image": "https://lunareverse.com/ogp_jp.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
-    {
-      "at": "2026-11-16T04:00:31.733Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "PROJECT SIGN：Astraea",
-      "url": "https://sin-of-astraea.com/",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-16T06:30:29.119Z",
       "type": "new",
@@ -109923,6 +109907,29 @@
       ],
       "from": "2027",
       "to": "2027年3月18日"
+    },
+    {
+      "at": "2026-12-11T03:30:39.932Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2027年1月15日",
+      "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-11T03:30:39.932Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Dead Cells",
+      "url": "https://windblown.game/",
+      "image": "https://windblown.cloud/Hg156Vq3U3Tq/img/masterArt.jpg",
+      "platforms": [],
+      "to": "2027年3月4日"
     }
   ],
   "initialized": true,

@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T03:00:17.219Z",
+  "updatedAt": "2026-12-11T03:30:18.736Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1464,
+  "total": 1469,
   "regions": {
-    "jp": 1090,
+    "jp": 1095,
     "global": 374
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 56
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 163
+      "count": 164
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 462
+      "count": 465
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 156
+      "count": 157
     },
     {
       "id": "media",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Game*Spark",
     "4Gamer",
+    "Game*Spark",
     "電ファミニコゲーマー",
     "AppBank",
     "Inside",
@@ -131,6 +131,169 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "d4f184ca94aa",
+      "url": "https://www.cyberpunk.net/ja/",
+      "host": "cyberpunk.net",
+      "region": "jp",
+      "title": "サイバーパンク2077",
+      "headline": "「サイバーパンク2077」の新作アニメ「Cyberpunk: Night City Stories」が発表に。全8話のオムニバス形式で，2027年にNetflixで配信",
+      "description": "ウィッチャーシリーズの開発会社CD PROJEKT REDによる完全新作。光なき近未来世界を生き抜く、大人のためのオープンワールドRPGが登場！",
+      "publishedAt": "2026-12-11T03:28:14.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/189/G018964/20261211043/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.cyberpunk.net/build/images/social-thumbnail-en-ddcf4d23.jpg"
+    },
+    {
+      "id": "1160e1f7ee32",
+      "url": "https://www.monsterhunter.com/wilds-ascendance/ja-jp/obt/",
+      "host": "monsterhunter.com",
+      "region": "jp",
+      "title": "モンハンワイルズ：アセンダンス",
+      "headline": "『モンハンワイルズ：アセンダンス』ベータテスト参加ページ公開！14時からの開始に備えよう",
+      "description": "『モンスターハンターワイルズ：アセンダンス』無料で参加可能な「オープンベータテスト」（OBT）を実施！",
+      "publishedAt": "2026-12-11T03:27:37.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175990.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.monsterhunter.com/wilds-ascendance/assets/images/share.png"
+    },
+    {
+      "id": "a475bdcd82fc",
+      "url": "https://windblown.game/",
+      "host": "windblown.game",
+      "region": "jp",
+      "title": "Dead Cells",
+      "headline": "「Dead Cells」開発元が手掛けるローグライトACT「Windblown」，2027年3月4日に正式リリース決定",
+      "description": "『Windblown』は、『Dead Cells』制作者のMotion Twinが送る電光石火ローグライトアクション。ソロプレイでも、最大3人のオンライン協力プレイでも楽しめる。",
+      "publishedAt": "2026-12-11T03:17:16.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/759/G075956/20261211039/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://windblown.cloud/Hg156Vq3U3Tq/img/masterArt.jpg"
+    },
+    {
+      "id": "ae7c86815083",
+      "url": "https://www.ea.com/ja/games/it-takes-two/it-takes-another-two",
+      "host": "ea.com",
+      "region": "jp",
+      "title": "It Takes Another Two",
+      "headline": "協力型アドベンチャー「It Takes Another Two」が2028年に発売決定。GOTY2021を受賞した「It Takes Two」の続編",
+      "description": "今回はコーディと娘のローズが家の外で心に響くストーリーを展開。外の世界はスリル満点で、至るところに予想外の試練が待ち受けています。",
+      "publishedAt": "2026-12-11T03:15:13.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106629/20261211038/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://drop-assets.ea.com/images/Gh4XGTujZetYKIsfmKyyL/9441fb1980ccc65fbf6c8ed2000bba25/Untitled_design__42_.png?im=AspectCrop=(16,9),xPosition=1,yPosition=1"
+    },
+    {
+      "id": "0332cf3f587f",
+      "url": "https://www.back4blood2.com/",
+      "host": "back4blood2.com",
+      "region": "jp",
+      "title": "Back 4 Blood 2",
+      "headline": "協力型ゾンビFPS『Back 4 Blood 2』発表！2027年5月27日発売へ。前作『Back 4 Blood』の発売から約5年ぶりの新作発表",
+      "description": "協力型ゾンビFPS『Back 4 Blood 2』発表！2027年5月27日発売へ。前作『Back 4 Blood』の発売から約5年ぶりの新作発表",
+      "publishedAt": "2026-12-11T03:10:08.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261211g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "f8780e206cdc",
+      "url": "https://www.residentevil.com/village/jp/",
+      "host": "residentevil.com",
+      "region": "jp",
+      "title": "バイオハザード",
+      "headline": "「バイオハザード」のアニメ作品「RESIDENT EVIL fragments」が2027年に公開。MAPPAやWIT STUDIOなど9つのスタジオが1話ずつ制作",
+      "description": "誰も見たことがないサバイバルホラー『バイオハザード ヴィレッジ』公式サイト",
+      "publishedAt": "2026-12-11T03:01:59.000Z",
+      "addedAt": "2026-12-11T03:30:18.736Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/512/G051243/20261211033/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.residentevil.com/village/assets/images-jp/common/share.png"
+    },
     {
       "id": "25611f637cc3",
       "url": "https://apps.apple.com/jp/app/id6758292278",
@@ -187,6 +350,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/interview/261211s"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175984.html"
         }
       ],
       "tags": [
@@ -214,6 +381,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612113u"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/968/G096863/20261211036/"
         }
       ],
       "tags": [
@@ -42486,7 +42657,7 @@
       "region": "jp",
       "title": "ことば橋 - 言葉で橋をかける",
       "headline": "CURRY CROQUETTE / 単語・パズル · App Store 新着",
-      "description": "無料で遊べるブラウザゲームの「よりみちゲーム」。盤上遊び・トランプ・花札・和の遊び・パズル・学び・ことば・反射・アクション・サイコロ・運・ちょいゲーなど292本。登録不要で、スマホ・タブレット・パソコンからすぐに遊べます。",
+      "description": "無料で遊べるブラウザゲームの「よりみちゲーム」。盤上遊び・トランプ・花札・和の遊び・パズル・学び・ことば・反射・アクション・サイコロ・運・ちょいゲーなど293本。登録不要で、スマホ・タブレット・パソコンからすぐに遊べます。",
       "publishedAt": "2026-10-15T07:00:00.000Z",
       "addedAt": "2026-10-18T05:30:17.892Z",
       "source": "App Store",
@@ -45056,33 +45227,6 @@
       "platforms": [],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "de41686d108d",
-      "url": "https://www.metasla.net/manaalchemy",
-      "host": "metasla.net",
-      "region": "jp",
-      "title": "ヴァンサバ",
-      "headline": "『ヴァンサバ』がオープンワールドになったらどうなる！？魔法を錬金し、自由にビルドを組む『Mana Alchemy』を試遊！開発者にも聞いてみた",
-      "description": "『ヴァンサバ』がオープンワールドになったらどうなる！？魔法を錬金し、自由にビルドを組む『Mana Alchemy』を試遊！開発者にも聞いてみた",
-      "publishedAt": "2026-10-12T03:30:04.000Z",
-      "addedAt": "2026-10-12T03:30:15.179Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/12/173503.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://static.wixstatic.com/media/2477d4_c6237b5838f6487e8f80707cde239553%7Emv2.png/v1/fit/w_2500,h_1330,al_c/2477d4_c6237b5838f6487e8f80707cde239553%7Emv2.png"
     },
     {
       "id": "6821644f264f",
