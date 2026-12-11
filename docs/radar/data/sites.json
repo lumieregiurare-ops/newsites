@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T02:00:28.455Z",
+  "updatedAt": "2026-12-11T02:30:19.172Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1452,
+  "total": 1458,
   "regions": {
-    "jp": 1081,
-    "global": 371
+    "jp": 1085,
+    "global": 373
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 53
+      "count": 54
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 162
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 457
+      "count": 460
     },
     {
       "id": "indie",
@@ -82,7 +82,7 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 30
+      "count": 31
     },
     {
       "id": "ps",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 136
+      "count": 137
     },
     {
       "id": "mobile",
@@ -131,6 +131,172 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "b34330830f33",
+      "url": "https://www.lufona.com/",
+      "host": "lufona.com",
+      "region": "jp",
+      "title": "LUFONA：リオルと夜の城",
+      "headline": "三上真司氏率いるUNBOUNDが新作「LUFONA：リオルと夜の城」を発表。光を操る少女が永遠の夜の城を探索する3Dアクションパズル",
+      "description": "光れば見つかる。だが、光なくして道は開けない。3Dアクションパズルアドベンチャー。ウィッシュリストに追加。",
+      "publishedAt": "2026-12-11T02:27:30.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106621/20261211027/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.lufona.com/assets/images/main/og_main.jpg"
+    },
+    {
+      "id": "0ddf6e5fa7be",
+      "url": "http://vdf.nexon.com/",
+      "host": "vdf.nexon.com",
+      "region": "jp",
+      "title": "Vindictus: Defying Fate",
+      "headline": "「Vindictus: Defying Fate」2027年1月6日にβテスト実施",
+      "description": "「Vindictus: Defying Fate」2027年1月6日にβテスト実施",
+      "publishedAt": "2026-12-11T02:25:53.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/780/G078042/20261211029/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "6412ea7681c9",
+      "url": "https://mundfish.com/en/projects/the-cube",
+      "host": "mundfish.com",
+      "region": "jp",
+      "title": "Atomic Heart",
+      "headline": "「Atomic Heart」の世界を舞台としたマルチプレイRPGシューター「Atomic Heart: The CUBE」，ゲームプレイ映像が初公開",
+      "description": "https://mundfish.com",
+      "publishedAt": "2026-12-11T02:25:20.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/917/G091741/20261211026/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://mundfish.com/fav/apple-touch-icon.png"
+    },
+    {
+      "id": "28653677fc9e",
+      "url": "https://www.tankrat.com/",
+      "host": "tankrat.com",
+      "region": "global",
+      "title": "TankRat",
+      "headline": "戦車と融合できるドローンに宿った意識となって戦う「TankRat」，Steamで体験版を配信開始。ストーリートレイラーも公開",
+      "description": "戦車と融合できるドローンに宿った意識となって戦う「TankRat」，Steamで体験版を配信開始。ストーリートレイラーも公開",
+      "publishedAt": "2026-12-11T02:23:02.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/968/G096847/20261211025/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://static1.squarespace.com/static/690b7c8f7f9fda6c440bea7a/t/69389a2a33a56351e459ac94/1765317162612/tankrat-thumb.png?format=1500w"
+    },
+    {
+      "id": "bca61ecf51b8",
+      "url": "https://www.fromsoftware.jp/duskbloods/index.html",
+      "host": "fromsoftware.jp",
+      "region": "jp",
+      "title": "The Duskbloods",
+      "headline": "フロム・ソフトウェアの新作「The Duskbloods」，発売日が2027年3月18日に決定。The Game Awards 2026で最新映像を公開",
+      "description": "Nintendo Switch 2 向けソフトウェアの『The Duskbloods』は、最大8人のプレイヤー同士の戦い、そしてプレイヤーと敵との戦いが展開されるPvPvEベースのマルチプレイアクションです。",
+      "publishedAt": "2026-12-11T02:10:29.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/897/G089770/20261211024/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch2"
+      ],
+      "points": null,
+      "image": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png"
+    },
+    {
+      "id": "bfded2f1d42b",
+      "url": "https://www.theastronauts.com/",
+      "host": "theastronauts.com",
+      "region": "global",
+      "title": "Witchfire",
+      "headline": "魔女との戦いを描くFPS「Witchfire」が2027年2月16日に正式版をリリース",
+      "description": "魔女との戦いを描くFPS「Witchfire」が2027年2月16日に正式版をリリース",
+      "publishedAt": "2026-12-11T02:03:47.000Z",
+      "addedAt": "2026-12-11T02:30:19.172Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/404/G040418/20261211019/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "a7b4f225a51b",
       "url": "https://www.thewitcher.com/jp/ja/witcher4",
@@ -6653,6 +6819,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/02/175573.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/998/G099882/20261211022/"
         }
       ],
       "tags": [
@@ -24636,7 +24806,7 @@
       "region": "jp",
       "title": "ポケモンZA",
       "headline": "『ポケモンZA』色違いのゼルネアスをもらえる「あいことば」が公開！12月10日には第2弾として「色違いのイベルタル」もプレゼント",
-      "description": "対象の期間中、『Pokémon LEGENDS Z-A』と『ぽこ あ ポケモン』のゲーム内であいことばを入力すると、「ふしぎなおくりもの」をプレゼント！『Pokémon LEGENDS Z-A』では色違いのゼルネアス・イベルタルが、『ぽこ…",
+      "description": "【12月10日（木）第二弾のあいことばを更新しました】対象の期間中、『Pokémon LEGENDS Z-A』と『ぽこ あ ポケモン』のゲーム内であいことばを入力すると、「ふしぎなおくりもの」をプレゼント！『Pokémon LEGENDS…",
       "publishedAt": "2026-11-12T14:18:35.000Z",
       "addedAt": "2026-11-12T14:30:20.760Z",
       "source": "Inside",
@@ -24658,7 +24828,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.pokemon.co.jp/PostImages/76c2f4c55fc41193ed4d641d7c7b5c6d5e2281be.jpg"
+      "image": "https://www.pokemon.co.jp/PostImages/f46cf0bca4d6bb10453a7118a795e440d2b884e8.jpg"
     },
     {
       "id": "fb207041c4bb",
@@ -27250,7 +27420,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/2e/58/522e58c9-4cf0-c056-54e9-5d5937b38c00/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/09/a7/7209a791-6234-bf7b-94ab-cef91869aa69/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "d6908755f776",

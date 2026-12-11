@@ -4902,7 +4902,7 @@
       "entry": null
     },
     "ポーカークイーンズ": {
-      "at": "2026-12-08T02:30:30.242Z",
+      "at": "2026-12-11T02:30:37.465Z",
       "entry": {
         "trackId": "6499253500",
         "title": "ポーカークイーンズ",
@@ -10212,9 +10212,9 @@
     },
     "theduskbloods": {
       "title": "The Duskbloods",
-      "dateText": "2027",
-      "date": null,
-      "sortKey": "2027-13-00",
+      "dateText": "2027年3月18日",
+      "date": "2027-03-18",
+      "sortKey": "2027-03-18",
       "prereg": false,
       "firstSeen": "2026-09-14T08:07:27.954Z"
     },
@@ -66814,9 +66814,9 @@
     },
     "スマスロリコリス・リコイル": {
       "title": "スマスロ リコリス・リコイル",
-      "dateText": "2026年12月15日",
-      "date": "2026-12-15",
-      "sortKey": "2026-12-15",
+      "dateText": "2027年1月15日",
+      "date": "2027-01-15",
+      "sortKey": "2027-01-15",
       "prereg": true,
       "firstSeen": "2026-11-07T04:00:33.959Z"
     },
@@ -105054,46 +105054,33 @@
       "sortKey": "2027-01-15",
       "prereg": false,
       "firstSeen": "2026-12-11T01:30:34.065Z"
+    },
+    "frontiercommand": {
+      "title": "Frontier Command",
+      "dateText": "2026年12月14日",
+      "date": "2026-12-14",
+      "sortKey": "2026-12-14",
+      "prereg": false,
+      "firstSeen": "2026-12-11T02:30:37.115Z"
+    },
+    "spacebourne2-cephe": {
+      "title": "SpaceBourne 2 - Cephe",
+      "dateText": "2026年12月14日",
+      "date": "2026-12-14",
+      "sortKey": "2026-12-14",
+      "prereg": false,
+      "firstSeen": "2026-12-11T02:30:37.115Z"
+    },
+    "witchfire": {
+      "title": "Witchfire",
+      "dateText": "2027年2月16日",
+      "date": "2027-02-16",
+      "sortKey": "2027-02-16",
+      "prereg": false,
+      "firstSeen": "2026-12-11T02:30:37.115Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-15T06:00:30.105Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "VIRTUAL CIRCLE",
-      "url": "https://space.bilibili.com/696791303",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
-    {
-      "at": "2026-11-16T03:30:35.135Z",
-      "type": "date_changed",
-      "label": "発売日変更",
-      "title": "JockeyBox",
-      "url": "https://play.google.com/store/apps/details?id=com.ipsbox.jockeybox",
-      "image": "https://play-lh.googleusercontent.com/q7zKOV2XS6hVBAbSZZQH0xs6KZYUTYQlhMjyJ7b7wumQiix1oFNrB4Qhr4MGJ1elf4MTMD7XL26Goo4aA2ROtg=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年11月7日",
-      "to": "2026年11月"
-    },
-    {
-      "at": "2026-11-16T04:00:31.733Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "枷檻累々―うら黄泉照らす鬼灯夜―",
-      "url": "https://products.voltage.co.jp/kakanruirui/",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-16T04:00:31.733Z",
       "type": "prereg_start",
@@ -109860,6 +109847,42 @@
       ],
       "from": "2027年1月15日",
       "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-11T02:30:37.115Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月15日",
+      "to": "2027年1月15日"
+    },
+    {
+      "at": "2026-12-11T02:30:37.115Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Witchfire",
+      "url": "https://www.theastronauts.com/",
+      "image": "",
+      "platforms": [],
+      "to": "2027年2月16日"
+    },
+    {
+      "at": "2026-12-11T02:30:37.115Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "The Duskbloods",
+      "url": "https://www.fromsoftware.jp/duskbloods/index.html",
+      "image": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png",
+      "platforms": [
+        "switch2"
+      ],
+      "from": "2027",
+      "to": "2027年3月18日"
     }
   ],
   "initialized": true,
