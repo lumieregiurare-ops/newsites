@@ -1,13 +1,58 @@
 {
   "items": [
     {
+      "id": "078e29ddde38",
+      "url": "https://www.gamecity.ne.jp/sangokushi8-re/wpk/",
+      "host": "gamecity.ne.jp",
+      "region": "jp",
+      "title": "三國志",
+      "headline": "「三國志」シリーズ40周年を記念した金箔押しアートの予約受付が開始。純度94.5％の本金箔を使用した，価格44万円の豪華な逸品。40点限定生産",
+      "description": "「三國志」シリーズ初の大規模リメイク作品『三國志8 REMAKE』のパワーアップキット版。シリーズ40周年を記念した作品としてさまざまな要素を追加し、2026年1月29日（木）発売",
+      "article": {
+        "prereg": false,
+        "preregEnded": false,
+        "count": "",
+        "reward": "",
+        "ios": "",
+        "android": ""
+      },
+      "publishedAt": "2026-12-11T15:16:00.000Z",
+      "addedAt": "2026-12-11T15:30:28.356Z",
+      "source": "4Gamer",
+      "sourceKind": "news",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/952/G095211/20261212001/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "phCategories": [],
+      "categories": [
+        "anniversary",
+        "prereg",
+        "release"
+      ],
+      "points": null,
+      "image": "https://www.gamecity.ne.jp/sangokushi8-re/assets/img/og-jp.jpg",
+      "metaAttempts": 1,
+      "checkedAt": "2026-12-11T15:30:28.356Z",
+      "ogFetchedAt": "2026-12-11T15:30:28.356Z",
+      "ogDescription": true,
+      "regionDetected": true,
+      "platforms": []
+    },
+    {
       "id": "090f024a64c0",
       "url": "https://2k.com/ja-JP/games/bioshock/patch-notes/",
       "host": "2k.com",
       "region": "jp",
       "title": "バイオショック",
       "headline": "新作発表の『バイオショック』シリーズ三部作に追加要素到来！レガシー版としてアップデート",
-      "description": "新作発表の『バイオショック』シリーズ三部作に追加要素到来！レガシー版としてアップデート",
+      "description": "『バイオショック：レガシー・コレクション』に収録された3作品すべての最新情報をチェックしよう。",
       "article": {
         "prereg": false,
         "preregEnded": false,
@@ -35,12 +80,14 @@
         "release"
       ],
       "points": null,
-      "image": "",
-      "metaAttempts": 1,
+      "image": "https://assets.2k.com/1a6ngf98576c/53qmjrEpul38Z7ydNggEKf/3a0c25bc84a6fd07390762ab58a7b72a/BIO_AppConfig_Thumbnail_1200x630.jpg",
+      "metaAttempts": 2,
       "linkUrl": "https://2k.com/ja-JP/games/bioshock/patch-notes/#bioshock-one",
-      "checkedAt": "2026-12-11T15:00:21.077Z",
-      "metaError": "HTTP 403",
-      "platforms": []
+      "checkedAt": "2026-12-11T15:30:28.356Z",
+      "platforms": [],
+      "ogFetchedAt": "2026-12-11T15:30:28.356Z",
+      "ogDescription": true,
+      "regionDetected": true
     },
     {
       "id": "9f63be6fc8b5",
@@ -11937,6 +11984,45 @@
       "ogFetchedAt": "2026-12-10T18:30:19.490Z",
       "ogDescription": true,
       "regionDetected": true,
+      "platforms": [
+        "mobile"
+      ]
+    },
+    {
+      "id": "ea6292b901e3",
+      "url": "https://app-bas.com/",
+      "host": "app-bas.com",
+      "region": "global",
+      "title": "Arid Outpost: Sandstorm",
+      "headline": "Viktor Palchey / ストラテジー・カジュアル · App Store 新着",
+      "description": "Viktor Palchey / ストラテジー・カジュアル · App Store 新着",
+      "article": null,
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2026-12-11T15:30:28.356Z",
+      "source": "App Store",
+      "sourceKind": "launch",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6828511663"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "カジュアル"
+      ],
+      "phCategories": [],
+      "categories": [
+        "goods"
+      ],
+      "points": null,
+      "image": "",
+      "metaAttempts": 1,
+      "checkedAt": "2026-12-11T15:30:28.356Z",
+      "metaError": "ETIMEDOUT fetch failed",
       "platforms": [
         "mobile"
       ]
@@ -42260,8 +42346,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-10T15:00:17.008Z",
-      "ogFetchedAt": "2026-12-10T15:00:17.008Z",
+      "checkedAt": "2026-12-11T15:30:28.356Z",
+      "ogFetchedAt": "2026-12-11T15:30:28.356Z",
       "regionDetected": true,
       "platforms": []
     },
