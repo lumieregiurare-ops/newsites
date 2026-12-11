@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:00:41.258Z",
+  "updatedAt": "2026-12-11T07:30:35.687Z",
   "platforms": [
     {
       "id": "switch",
@@ -294,6 +294,26 @@
       "trackId": ""
     },
     {
+      "id": "837539974e84",
+      "title": "ロストオーダー",
+      "url": "https://www.cygames.co.jp/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-11T03:22:56.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "Cygamesの『ロストオーダー』が再始動。3Dの世界を冒険するRPGとなり、最新トレーラーが公開",
+      "description": "Cygamesの『ロストオーダー』が再始動。3Dの世界を冒険するRPGとなり、最新トレーラーが公開",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612112o",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
       "id": "0eb398413494",
       "title": "キックフライト",
       "url": "https://kickflight.grenge.jp/cbt/",
@@ -428,34 +448,21 @@
       "sourceUrl": "https://www.inside-games.jp/article/2026/12/04/192081.html",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "81cdd0b978ca",
-      "title": "KAWAII LAB. リズム研究中！",
-      "url": "https://kawaiilab-rhythm-kenkyuchu.com/",
-      "image": "https://kawaiilab-rhythm-kenkyuchu.com/assets/ogp_image.png",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-11-26T12:00:03.000Z",
-      "releaseText": "2027年3月22日",
-      "releaseSource": "appstore",
-      "count": "事前登録者数が20万人",
-      "reward": "",
-      "headline": "「KAWAII LAB.」初のスマホ向け公式ゲーム『KAWAII LAB. リズム研究中！』事前登録受付開始！ FRUITS ZIPPERら総勢36名が登場、人気楽曲50曲以上を…",
-      "description": "KAWAII LAB.【公式】リズムゲームが登場！＼鳴るほどっ！カワイイの新発見！／カワラボ人気楽曲を【ライブ映像】で多数収録！",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/11/26/191613.html",
-      "appleId": "6809792283",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6809792283",
-        "preorder": true,
-        "releaseDate": "2027-03-22T07:00:00Z"
-      },
-      "trackId": "6809792283"
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-11T07:30:35.687Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ロストオーダー",
+      "url": "https://www.cygames.co.jp/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
     {
       "at": "2026-12-11T07:00:41.258Z",
       "type": "new",
@@ -514,19 +521,6 @@
         "mobile"
       ],
       "to": ""
-    },
-    {
-      "at": "2026-12-11T06:30:37.053Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "スマスロ リコリス・リコイル",
-      "url": "https://apps.apple.com/jp/app/id6818448482",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2027年1月15日"
     }
   ]
 }

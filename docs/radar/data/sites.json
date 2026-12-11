@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T07:00:19.433Z",
+  "updatedAt": "2026-12-11T07:30:18.450Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1494,
+  "total": 1496,
   "regions": {
-    "jp": 1112,
+    "jp": 1114,
     "global": 382
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 58
+      "count": 59
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 167
+      "count": 168
     },
     {
       "id": "anniversary",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 199
+      "count": 200
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 474
+      "count": 475
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 138
+      "count": 139
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 669
     },
     {
       "id": "browser",
@@ -131,6 +131,38 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "b72ef940d9d6",
+      "url": "https://capcom-capkujionline.com/",
+      "host": "capcom-capkujionline.com",
+      "region": "jp",
+      "title": "スト6",
+      "headline": "「ぶいすぽっ！」×『スト6』オンラインくじが発売決定！「甘結もか」「胡桃のあ」ら総勢8名が参加、コラボ衣装の描き下ろしグッズが展開予定",
+      "description": "スマホやPCからいつでも簡単に楽しめるハズレなしのオンラインくじサービスです。カプコンのキャラクターはもちろん、オリジナル商品も続々登場予定です！",
+      "publishedAt": "2026-12-11T07:15:03.000Z",
+      "addedAt": "2026-12-11T07:30:18.450Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192520.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "goods",
+        "campaign"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://capcom-capkujionline.com/img/og.png"
+    },
     {
       "id": "9aa77ed72ded",
       "url": "https://lostorder.global/ja/",
@@ -768,6 +800,35 @@
       "image": ""
     },
     {
+      "id": "837539974e84",
+      "url": "https://www.cygames.co.jp/",
+      "host": "cygames.co.jp",
+      "region": "jp",
+      "title": "ロストオーダー",
+      "headline": "Cygamesの『ロストオーダー』が再始動。3Dの世界を冒険するRPGとなり、最新トレーラーが公開",
+      "description": "Cygamesの『ロストオーダー』が再始動。3Dの世界を冒険するRPGとなり、最新トレーラーが公開",
+      "publishedAt": "2026-12-11T03:22:56.000Z",
+      "addedAt": "2026-12-11T07:30:18.450Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612112o"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg",
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "a475bdcd82fc",
       "url": "https://windblown.game/",
       "host": "windblown.game",
@@ -974,6 +1035,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261211m"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106627/20261211034/"
         }
       ],
       "tags": [

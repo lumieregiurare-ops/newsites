@@ -3798,7 +3798,7 @@
       }
     },
     "雀皇麻雀2": {
-      "at": "2026-12-08T07:30:34.343Z",
+      "at": "2026-12-11T07:30:39.164Z",
       "entry": {
         "trackId": "6814084715",
         "title": "雀皇麻雀2",
@@ -3808,7 +3808,7 @@
           "ボード",
           "カジノ"
         ],
-        "releaseDate": "2027-01-07T08:00:00Z",
+        "releaseDate": "2027-01-21T08:00:00Z",
         "isPreorder": true,
         "storeUrl": "https://apps.apple.com/jp/app/id6814084715",
         "sellerUrl": "https://new.mjking.jp/",
@@ -5091,6 +5091,14 @@
     },
     "LOST ORDER": {
       "at": "2026-12-11T06:30:37.512Z",
+      "entry": null
+    },
+    "スト6": {
+      "at": "2026-12-11T07:30:36.015Z",
+      "entry": null
+    },
+    "ロストオーダー": {
+      "at": "2026-12-11T07:30:37.634Z",
       "entry": null
     }
   },
@@ -105296,21 +105304,22 @@
       "sortKey": "2027-07-33",
       "prereg": false,
       "firstSeen": "2026-12-11T07:00:41.258Z"
+    },
+    "idledemonlordiii:lootmarketdemo": {
+      "title": "Idle Demon Lord III: Loot Market Demo",
+      "dateText": "2026年12月11日",
+      "date": "2026-12-11",
+      "sortKey": "2026-12-11",
+      "prereg": false,
+      "firstSeen": "2026-12-11T07:30:35.687Z"
+    },
+    "ロストオーダー": {
+      "title": "ロストオーダー",
+      "prereg": true,
+      "firstSeen": "2026-12-11T07:30:35.687Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-17T16:00:42.406Z",
-      "type": "new",
-      "label": "新規",
-      "title": "レイマン レジェンド リトールド - エレクトゥーン・ティーンシーコスチューム",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000073205",
-      "image": "https://img-eshop.cdn.nintendo.net/i/8618f0c039aab45f7b9955a0138b28b398b9a49f9907a2b3ca419fcb404fa370.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年12月3日"
-    },
     {
       "at": "2026-11-17T16:00:42.406Z",
       "type": "new",
@@ -110100,6 +110109,18 @@
       "image": "https://gcp-na-images.contentstack.com/v3/assets/blt8a6718d8dc90ea8c/blt83750088f65c484f/6b12ea109a20bc13ed9066f4/Carbon_Logo.webp?format=jpg&quality=85&width=1200",
       "platforms": [],
       "to": "2027年夏"
+    },
+    {
+      "at": "2026-12-11T07:30:35.687Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ロストオーダー",
+      "url": "https://www.cygames.co.jp/",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,
