@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T09:30:19.352Z",
+  "updatedAt": "2026-12-11T10:00:15.437Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1498,
+  "total": 1500,
   "regions": {
-    "jp": 1116,
+    "jp": 1118,
     "global": 382
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 476
+      "count": 475
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 151
+      "count": 154
     }
   ],
   "platforms": [
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "4Gamer",
+    "AppBank",
     "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,60 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "77d2b6e3b0e3",
+      "url": "https://wildbunchproductions.co.jp/",
+      "host": "wildbunchproductions.co.jp",
+      "region": "jp",
+      "title": "ワイルドアームズ",
+      "headline": "「ワイルドアームズ」の精神的続編「ARMED FANTASIA」，開発中止報道を受けて開発元が声明を発表。505 Gamesの撤退を認めるも，開発続行への意思を示す",
+      "description": "「ワイルドアームズ」の精神的続編「ARMED FANTASIA」，開発中止報道を受けて開発元が声明を発表。505 Gamesの撤退を認めるも，開発続行への意思を示す",
+      "publishedAt": "2026-12-11T09:46:44.000Z",
+      "addedAt": "2026-12-11T10:00:15.437Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/651/G065186/20261211084/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://wildbunchproductions.co.jp/wp-content/uploads/2022/09/AFKS_keyvisual_6ver_220726.png"
+    },
+    {
+      "id": "d199c23dcf19",
+      "url": "https://www.asrock.com/Graphics-Card/index.jp.asp",
+      "host": "asrock.com",
+      "region": "jp",
+      "title": "ASRockのPhantom Gamingから34インチ湾曲ウルトラワイド液晶ディスプレイと27インチIPS液晶ディス…",
+      "headline": "ASRockのPhantom Gamingから34インチ湾曲ウルトラワイド液晶ディスプレイと27インチIPS液晶ディスプレイ計3製品が発表に",
+      "description": "ASRockのPhantom Gamingから34インチ湾曲ウルトラワイド液晶ディスプレイと27インチIPS液晶ディスプレイ計3製品が発表に",
+      "publishedAt": "2026-12-11T09:36:44.000Z",
+      "addedAt": "2026-12-11T10:00:15.437Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/416/G041614/20261211083/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "9d2d790b23ff",
       "url": "https://play.google.com/store/apps/details?id=com.linecorp.LGSDK24",
@@ -10779,7 +10833,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/88/dc/3788dc66-348c-fb02-29f1-c574107384a3/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/a7/10/98a71081-c501-391c-87e7-f4441be63206/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3e6619cf2e47",
@@ -14744,7 +14798,7 @@
       "region": "global",
       "title": "STAGE TOUR",
       "headline": "楽器コントローラ対応の新作リズムアクション「STAGE TOUR」，ゲームシステムを紹介する最新映像が公開。全95曲を収録予定",
-      "description": "Stage Tour is a new rhythm-action game featuring 90+ officially licensed songs, guitar, drums, vocals and more. Launchi…",
+      "description": "Stage Tour is out now with 95 officially licensed songs across six decades, 180+ unlockable guitars from Gibson®, Epiph…",
       "publishedAt": "2026-11-26T04:45:10.000Z",
       "addedAt": "2026-11-26T05:00:25.953Z",
       "source": "4Gamer",
@@ -14758,7 +14812,7 @@
         "ゲーム"
       ],
       "categories": [
-        "release"
+        "official"
       ],
       "platforms": [],
       "points": null,
