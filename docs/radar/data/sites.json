@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T07:30:18.450Z",
+  "updatedAt": "2026-12-11T08:00:23.553Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1496,
+  "total": 1498,
   "regions": {
-    "jp": 1114,
+    "jp": 1116,
     "global": 382
   },
   "categories": [
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 200
+      "count": 201
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 262
+      "count": 263
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 475
+      "count": 476
     },
     {
       "id": "indie",
@@ -121,16 +121,71 @@
     }
   ],
   "sources": [
-    "Inside",
     "4Gamer",
-    "AppBank",
     "電ファミニコゲーマー",
+    "Inside",
+    "AppBank",
     "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "f5a5efe52991",
+      "url": "https://bakkalgames.com/",
+      "host": "bakkalgames.com",
+      "region": "global",
+      "title": "Mancycle",
+      "headline": "1人はエンジン，もう1人はハンドル。2人のマッチョが合体して自転車となり，11km先のジムを目指すオンライン協力ゲーム「Mancycle」発表，2026年12月26日に発売予定",
+      "description": "Here you",
+      "publishedAt": "2026-12-11T07:55:00.000Z",
+      "addedAt": "2026-12-11T08:00:23.553Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106669/20261211075/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "2962b0860503",
+      "url": "https://scp-jp.wikidot.com/",
+      "host": "scp-jp.wikidot.com",
+      "region": "jp",
+      "title": "反ミーム部門は存在しない",
+      "headline": "「SCP財団」発のホラーSF小説『反ミーム部門は存在しない』Kindle版が22％オフの“1232円”で購入できるセールが開催中。記憶・記録から自らを消し去る「反ミーム」と対峙し…",
+      "description": "「SCP財団」発のホラーSF小説『反ミーム部門は存在しない』Kindle版が22％オフの“1232円”で購入できるセールが開催中。記憶・記録から自らを消し去る「反ミーム」と対峙し続ける秘密組織を描く",
+      "publishedAt": "2026-12-11T07:39:05.000Z",
+      "addedAt": "2026-12-11T08:00:23.553Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114y"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "b72ef940d9d6",
       "url": "https://capcom-capkujionline.com/",
@@ -787,6 +842,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/11/175995.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192494.html"
         }
       ],
       "tags": [
@@ -12284,7 +12343,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/fc/21/dbfc2127-4958-6202-182c-654595ace2d5/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0d/62/190d62a3-02a6-fde4-6645-2696c716fab8/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "53a9df7108ad",
@@ -32983,7 +33042,7 @@
       "id": "046dced89fb8",
       "url": "https://www.charmgames.com/",
       "host": "charmgames.com",
-      "region": "global",
+      "region": "jp",
       "title": "The Orphaned House",
       "headline": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
       "description": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
@@ -37325,7 +37384,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/2c/c7/342cc7d9-f134-e7d9-cc9f-87607a89d44d/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/04/a8/f504a8a5-40d2-b909-6978-7a3f1c4a90e5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cc089c979195",
