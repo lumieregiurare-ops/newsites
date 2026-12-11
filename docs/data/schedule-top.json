@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:00:46.292Z",
+  "updatedAt": "2026-12-11T05:30:34.108Z",
   "platforms": [
     {
       "id": "switch",
@@ -136,25 +136,6 @@
       "sourceUrl": "https://www.4gamer.net/games/059/G105909/20261117037/"
     },
     {
-      "id": "891da87ca6d1",
-      "title": "スマスロ リコリス・リコイル",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6818448482",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "『スマスロ リコリス・リコイル』アプリの事前登録が開始！ 12月14日配信予定",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/12/08/game/3194047.php",
-      "announcedText": "2026年12月14日",
-      "dateSource": "appstore"
-    },
-    {
       "id": "828912eed2b7",
       "title": "鬼滅の刃",
       "date": "2026-12-15",
@@ -272,6 +253,23 @@
       "headline": "『ツイステ』新作アニメ『エピソード オブ サバナクロー』12月23日よりディズニープラスにて独占配信決定。怪訝な表情で身を構えるハーツラビュル寮生が描かれた最新ビジュアルも解禁",
       "source": "電ファミニコゲーマー",
       "sourceUrl": "https://news.denfaminicogamer.jp/news/261102s"
+    },
+    {
+      "id": "b8c64a628df2",
+      "title": "パズドラ",
+      "date": "2026-12-23",
+      "dateText": "2026年12月23日",
+      "sortKey": "2026-12-23",
+      "priority": 0,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://tad.gungho.jp/",
+      "image": "https://tad.gungho.jp/assets/images/ogp.jpg",
+      "maker": "",
+      "headline": "『パズドラ』シリーズ最新スピンオフ『タスクバー＆ドラゴンズ』がSteamにて12月23日より早期アクセス配信決定。おなじみのモンスターたちがデスクトップの片隅で自動で戦う",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261207y"
     }
   ],
   "prereg": [
@@ -374,7 +372,7 @@
         "mobile"
       ],
       "startedAt": "2026-12-07T21:30:00.000Z",
-      "releaseText": "2026年12月15日",
+      "releaseText": "2027年1月15日",
       "releaseSource": "appstore",
       "count": "",
       "reward": "",
@@ -386,7 +384,7 @@
       "appStore": {
         "url": "https://apps.apple.com/jp/app/id6818448482",
         "preorder": true,
-        "releaseDate": "2026-12-15T08:00:00Z"
+        "releaseDate": "2027-01-15T08:00:00Z"
       },
       "announcedText": "12月14日配信",
       "trackId": "6818448482"
@@ -464,6 +462,29 @@
   ],
   "changes": [
     {
+      "at": "2026-12-11T05:30:34.108Z",
+      "type": "new",
+      "label": "新規",
+      "title": "スパイロ",
+      "url": "https://www.spyrothedragon.com/",
+      "image": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png",
+      "platforms": [],
+      "to": "2027年4月2日"
+    },
+    {
+      "at": "2026-12-11T05:30:34.108Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "スマスロ リコリス・リコイル",
+      "url": "https://apps.apple.com/jp/app/id6818448482",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/f2/93/27f293cd-3a4f-2bfe-9ed9-72cfb3df3105/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月15日",
+      "to": "2027年1月15日"
+    },
+    {
       "at": "2026-12-11T05:00:46.292Z",
       "type": "new",
       "label": "新規",
@@ -510,28 +531,6 @@
         "switch2"
       ],
       "to": "2027年4月2日"
-    },
-    {
-      "at": "2026-12-11T05:00:46.292Z",
-      "type": "new",
-      "label": "新規",
-      "title": "スパイロ™ 遥かなる世界へ - デジタルデラックス版",
-      "url": "https://store-jp.nintendo.com/item/software/D70070000041023",
-      "image": "https://img-eshop.cdn.nintendo.net/i/715bd996290ecc36ce93d2b9ee6786812a95981ef8acbcde5bd3839cab9fa2b5.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年3月30日"
-    },
-    {
-      "at": "2026-12-11T03:30:39.932Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Dead Cells",
-      "url": "https://windblown.game/",
-      "image": "https://windblown.cloud/Hg156Vq3U3Tq/img/masterArt.jpg",
-      "platforms": [],
-      "to": "2027年3月4日"
     }
   ]
 }

@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-11T05:00:18.751Z",
+  "updatedAt": "2026-12-11T05:30:15.870Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1482,
+  "total": 1488,
   "regions": {
-    "jp": 1105,
-    "global": 377
+    "jp": 1108,
+    "global": 380
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 56
+      "count": 57
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 165
+      "count": 166
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 120
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 470
+      "count": 472
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 160
+      "count": 161
     },
     {
       "id": "media",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 148
+      "count": 150
     }
   ],
   "platforms": [
@@ -124,13 +124,40 @@
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "Game*Spark",
     "Inside",
+    "Game*Spark",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "f32e0e17b98e",
+      "url": "https://ovatesofthewheel.com/",
+      "host": "ovatesofthewheel.com",
+      "region": "global",
+      "title": "Ovates of the Wheel",
+      "headline": "Sabotage Studioが新作「Ovates of the Wheel」を発表。四季の魔法を操るローポリ3Dアクションアドベンチャー",
+      "description": "Harness the magic of the four seasons in this low-poly 3D action-adventure from the creators of Sea of Stars and The Me…",
+      "publishedAt": "2026-12-11T05:13:45.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106652/20261211066/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://ovatesofthewheel.com/ootw-og-image.jpg"
+    },
     {
       "id": "102f29973a4a",
       "url": "http://voidinteractive.net/interactive/games/warrants/",
@@ -310,6 +337,37 @@
       "image": "https://starwarskotorremake.com/wp-content/uploads/2026/12/featured_image_1200x628.jpg"
     },
     {
+      "id": "78b08e3dc018",
+      "url": "https://www.ace-attorney.com/ja/",
+      "host": "ace-attorney.com",
+      "region": "jp",
+      "title": "逆転裁判",
+      "headline": "『逆転裁判』シリーズ完全新作が制作決定！お馴染みの「成歩堂龍一」や、戦わない弁護士を名乗る「謎のバーマン」も",
+      "description": "プレイヤーが弁護士となって、無実の罪を着せられた依頼人を救う法廷バトルゲーム「逆転裁判」シリーズサイト",
+      "publishedAt": "2026-12-11T04:17:22.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192502.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612114s"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.ace-attorney.com/assets/images/share_ja.png"
+    },
+    {
       "id": "783472304831",
       "url": "https://arkrep.com/",
       "host": "arkrep.com",
@@ -396,6 +454,35 @@
       "platforms": [],
       "points": null,
       "image": "https://cdn.craft.cloud/019eb71e-6c1e-7031-b931-3e1cc35508ce/assets/Crossfire-Share-image.jpg"
+    },
+    {
+      "id": "4ebb56922a26",
+      "url": "https://persona6.jp/",
+      "host": "persona6.jp",
+      "region": "jp",
+      "title": "ペルソナ6",
+      "headline": "『ペルソナ6』主人公か！？気になる金髪？ショートヘアの少年が30周年記念映像にて公開【TGA2026】",
+      "description": "アトラスが贈る人気RPG『ペルソナ』シリーズナンバリング完全新作・『ペルソナ６』、ついに始動。ティザーPV公開中。",
+      "publishedAt": "2026-12-11T03:49:44.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175997.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://persona6.jp/ogp.jpg"
     },
     {
       "id": "92ad1fea03da",
@@ -684,6 +771,34 @@
       "image": ""
     },
     {
+      "id": "4d8316041b4a",
+      "url": "https://www.spyrothedragon.com/",
+      "host": "spyrothedragon.com",
+      "region": "global",
+      "title": "スパイロ",
+      "headline": "『スパイロ』最新作『スパイロ: 遥かなる世界へ』が2027年4月2日に発売決定。ゲームプレイ映像が公開",
+      "description": "Take flight on a bold new adventure! Wishlist Spyro: A Realm Beyond™ today, available Spring 2027.",
+      "publishedAt": "2026-12-11T03:08:24.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261211x"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.spyrothedragon.com/content/dam/atvi/spyro/sarb/meta/Meta_A-Realm-Beyond.png"
+    },
+    {
       "id": "4512ff06f1a1",
       "url": "https://www.arcsystemworks.jp/product_series/guilty-gear/",
       "host": "arcsystemworks.jp",
@@ -900,6 +1015,33 @@
       "image": "https://assets.exodusgame.com/a5a7aa9dc77c8ea1ad5b4cc21c1fd2edc510c1d0/3cd245c3e54bc43248689004c69dd21fb5667cdc.jpg"
     },
     {
+      "id": "fc3cdcf7b5c7",
+      "url": "https://www.lotr.com/shows/legolasthegame",
+      "host": "lotr.com",
+      "region": "global",
+      "title": "ロード・オブ・ザ・リング",
+      "headline": "「ロード・オブ・ザ・リング」の新作ゲーム「The Lord of the Rings: Legolas」が発表に。「トゥームレイダー」のCrystal Dynamicsが開発",
+      "description": "The untold origin story of Middle-earth’s Elven prince, long before the Fellowship, in a new third-person action-advent…",
+      "publishedAt": "2026-12-11T02:37:59.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999903/20261211028/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.lotr.com/shows/legolasthegame/share-picture"
+    },
+    {
       "id": "b34330830f33",
       "url": "https://www.lufona.com/",
       "host": "lufona.com",
@@ -1091,6 +1233,33 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "9ba8ede04f5d",
+      "url": "https://www.thewitcher.com/gr/ja/witcher4",
+      "host": "thewitcher.com",
+      "region": "jp",
+      "title": "ウィッチャー4",
+      "headline": "ゲラルトも登場！シリが主人公の『ウィッチャー4』新トレイラーが公開、2028年発売【TGA2026】",
+      "description": "CD PROJEKT REDが贈る新作――『ウィッチャー4』は、過酷なダークファンタジーの世界を旅する主人公、シリを操るシングルプレイ専用のオープンワールドRPG。",
+      "publishedAt": "2026-12-11T01:55:02.000Z",
+      "addedAt": "2026-12-11T05:30:15.870Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/11/192476.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://public.cdn.cdpr.app/thewitcher/website/home/og-image/en.png"
     },
     {
       "id": "a7b4f225a51b",
@@ -5542,6 +5711,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/917/G091774/20261203040/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612112l"
         }
       ],
       "tags": [
@@ -33412,6 +33585,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2610292z"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/11/175966.html"
         }
       ],
       "tags": [
@@ -40069,7 +40246,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/8a/6d/7a8a6d06-eab0-899e-d9f9-14a11e9f36a8/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/aa/9f/40aa9ffe-66ed-57b0-c025-f7384762427f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9d77050a3c17",
