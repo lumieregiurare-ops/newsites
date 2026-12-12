@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T13:00:17.086Z",
+  "updatedAt": "2026-12-12T13:30:15.378Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1477,
+  "total": 1476,
   "regions": {
-    "jp": 1097,
+    "jp": 1096,
     "global": 380
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 165
+      "count": 166
     },
     {
       "id": "anniversary",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 254
+      "count": 253
     },
     {
       "id": "release",
@@ -1560,15 +1560,21 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/11/175982.html"
+        },
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/12/game/3199878.php"
         }
       ],
       "tags": [
         "ゲーム",
         "スマホ",
         "iOS",
-        "Android"
+        "Android",
+        "事前登録"
       ],
       "categories": [
+        "prereg",
         "release",
         "goods"
       ],
@@ -23102,7 +23108,7 @@
         "switch2"
       ],
       "points": null,
-      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612111204"
+      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612121251"
     },
     {
       "id": "00e80838bf52",
@@ -45414,33 +45420,6 @@
       "platforms": [],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "d75f319f525d",
-      "url": "https://idolmaster-official.jp/live_event/IUOAFA/",
-      "host": "idolmaster-official.jp",
-      "region": "jp",
-      "title": "アイマス",
-      "headline": "『アイマス』神崎蘭子、春日未来、小宮果穂が新ライブ「IDOL ULTIMATE ONCE AND FOR ALL」に出演！2027年7月24日に開催の第一公演に登場",
-      "description": "765 PRODUCTION × 961 PRODUCTION IDOL ULTIMATE ONCE AND FOR ALLの情報はこちらから！",
-      "publishedAt": "2026-10-13T13:00:22.298Z",
-      "addedAt": "2026-10-13T13:00:22.298Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/?p=1659361"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://idolmaster-official.jp/live_event/IUOAFA/ogp.png"
     },
     {
       "id": "2c60744753a6",
