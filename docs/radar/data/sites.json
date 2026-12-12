@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T09:30:15.033Z",
+  "updatedAt": "2026-12-12T10:00:20.112Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1487,
+  "total": 1484,
   "regions": {
-    "jp": 1107,
+    "jp": 1104,
     "global": 380
   },
   "categories": [
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 199
+      "count": 198
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 257
+      "count": 256
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 469
+      "count": 467
     },
     {
       "id": "indie",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 140
+      "count": 139
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 664
+      "count": 662
     },
     {
       "id": "browser",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Game*Spark",
     "4Gamer",
     "AppBank",
-    "電ファミニコゲーマー",
     "Inside",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "b9e85ddd5396",
+      "url": "https://www.fujiq.jp/special/p30th/",
+      "host": "fujiq.jp",
+      "region": "jp",
+      "title": "ペルソナ",
+      "headline": "『ペルソナ』と富士急ハイランドのコラボで乗れる「モルガナバス」がメメントスまで行きそう。本日から日帰りツアーがスタート",
+      "description": "富士の裾野にあるアミューズメントパークとして“世界一”のアトラクションを多く備え、園内にはテーマパーク「トーマスランド」と「リサとガスパール タウン」も併設し、老若男女を問わずお楽しみいただける遊園地「富士急ハイランド」",
+      "publishedAt": "2026-12-12T09:45:51.000Z",
+      "addedAt": "2026-12-12T10:00:20.112Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261212i"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.fujiq.jp/igflrr000000003t-img/ogimage.png"
+    },
     {
       "id": "bf3b0995a675",
       "url": "https://pathofexile2.com/jp/fullrelease",
@@ -11054,7 +11081,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/e5/a7/7de5a7af-94da-f36c-559f-02a9b924affc/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/69/d8/3369d8f4-e1f0-201d-2e8b-a3c1d7f3cb22/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "46b8a3384608",
@@ -45562,130 +45589,6 @@
       "platforms": [],
       "points": null,
       "image": "https://novelgame.jp/files/picture/14384/m_0_1791650966_38bfc850b021855fe0ca82c68ec1e953_fes.png"
-    },
-    {
-      "id": "76f872975d8b",
-      "url": "https://zakuzaku-game.com/rd/",
-      "host": "zakuzaku-game.com",
-      "region": "jp",
-      "title": "かまいたちの夜",
-      "headline": "『かまいたちの夜』我孫子武丸氏が完全監修するミステリーゲーム『RDの遠隔推理』体験版が11月にSteamで配信決定",
-      "description": "『かまいたちの夜』我孫子武丸氏が完全監修するミステリーゲーム『RDの遠隔推理』体験版が11月にSteamで配信決定",
-      "publishedAt": "2026-10-13T10:00:04.000Z",
-      "addedAt": "2026-10-13T10:00:19.150Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610132u"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "4fb6cb871819",
-      "url": "https://dmps.takaratomy.co.jp/",
-      "host": "dmps.takaratomy.co.jp",
-      "region": "jp",
-      "title": "デュエプレ",
-      "headline": "「デュエプレ」，「にじさんじ」とのコラボ第7弾を10月22日より開催。リゼ・ヘルエスタさん，鈴原るるさんらが登場",
-      "description": "DUEL MASTERS PLAY",
-      "publishedAt": "2026-10-13T09:47:38.000Z",
-      "addedAt": "2026-10-13T10:00:19.150Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/518/G051896/20261013038/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://dmps.takaratomy.co.jp/common/img/og_image.png"
-    },
-    {
-      "id": "7cc49f2eca93",
-      "url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemonsleep",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "Pokémon Sleep",
-      "headline": "カビゴンと眠りを見直そう！『Pokémon Sleep』コラボの睡眠啓発動画をエーザイが公開",
-      "description": "スマホを使って、睡眠を計測・記録・分析するゲームアプリ！睡眠リズムを整えて、ポケモンのいろいろな寝顔を見つけよう！",
-      "publishedAt": "2026-10-13T09:40:00.000Z",
-      "addedAt": "2026-10-13T10:00:19.150Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/13/game/3130209.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/tg-BeEJO7UDjvfxWXWJ1u-PMLa-45twu0YhJkZfQu-PEjRJU_2l9Sb9xMR3YBha3mtLzdzU-016ZpWN5IUwrFwU=s0-br30"
-    },
-    {
-      "id": "ecb8f041a9ba",
-      "url": "https://www.pocoapokemon.jp/ja/pokemon/251113_02/",
-      "host": "pocoapokemon.jp",
-      "region": "jp",
-      "title": "うすチュウ",
-      "headline": "ポケモン公式、話題になった「うすチュウ」の開発資料を公開ー「尻尾を引きずって歩く」「すべてのパーツの色が薄い」など、見れば見るほど儚くて可愛い",
-      "description": "『ぽこ あ ポケモン』公式サイト。ポケモン初のスローライフ・サンドボックスゲーム！ 2026年3月5日（木）世界同時発売！",
-      "publishedAt": "2026-10-13T09:05:02.000Z",
-      "addedAt": "2026-10-13T09:30:17.769Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/13/189197.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/13/173553.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.pocoapokemon.jp/assets/og/pokemon/og_251113_02.jpg"
     },
     {
       "id": "3fd841df8e29",
