@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:30:40.329Z",
+  "updatedAt": "2026-12-12T15:00:30.529Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,36 +39,6 @@
     }
   ],
   "releases": [
-    {
-      "id": "a92ba8fa56b4",
-      "title": "EA SPORTS UFC 6",
-      "date": "2026-12-12",
-      "dateText": "2026年12月12日",
-      "sortKey": "2026-12-12",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://www.ea.com/games/ufc/ufc-6",
-      "image": "https://drop-assets.ea.com/images/4Xl9kq3FdIE6AlqWCJGBP8/f04e6bcd00bd3db2f692286e5a57c3b9/EAS_UFC6-PrideExpansion_ULT_KeyArt_RGB_16-9_3840x2160.jpg?im=AspectCrop=(16,9),xPosition=0.6856770833333333,yPosition=0.4546296296296296",
-      "maker": "",
-      "headline": "「EA SPORTS UFC 6」，拡張パック「PRIDE FC」を12月12日に配信。桜庭，ミルコ，ヒョードルらが登場するトレイラーも公開に",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/023/G102323/20261117007/"
-    },
-    {
-      "id": "d05be386affa",
-      "title": "FF14",
-      "date": "2026-12-12",
-      "dateText": "2026年12月12日",
-      "sortKey": "2026-12-12",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://www.roland.com/jp/products/bridge_cast_final_fantasy_xiv_edition/",
-      "image": "https://static.roland.com/assets/images/products/main/bridge_cast_final_fantasy_xiv_edition_top_main.jpg",
-      "maker": "",
-      "headline": "「シャキ音」や「F.A.T.E.」突入時のサウンドが収録！配信に便利な『FF14』コラボのゲーミング・オーディオミキサーが12月12日発売",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/10/21/189586.html"
-    },
     {
       "id": "dad35b5bbef7",
       "title": "イナズマイレブン 英雄たちのヴィクトリーロード",
@@ -273,6 +243,38 @@
       "headline": "「Aeruta（アルタ）」，PS5＆Switch向けパッケージ版の発売を延期。新たな発売日は12月24日",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/029/G102919/20261102014/"
+    },
+    {
+      "id": "fae197dd988b",
+      "title": "Mancycle",
+      "date": "2026-12-26",
+      "dateText": "2026年12月26日",
+      "sortKey": "2026-12-26",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://bakkalgames.com/",
+      "image": "",
+      "maker": "",
+      "headline": "1人はエンジン，もう1人はハンドル。2人のマッチョが合体して自転車となり，11km先のジムを目指すオンライン協力ゲーム「Mancycle」発表，2026年12月26日に発売予定",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/066/G106669/20261211075/"
+    },
+    {
+      "id": "17c1c2528645",
+      "title": "ハイローラーペニー",
+      "date": "2027-01-12",
+      "dateText": "2027年1月12日",
+      "sortKey": "2027-01-12",
+      "priority": 0,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://kniv.studio/high-roller-penny/",
+      "image": "https://kniv.studio/assets/images/high-roller-penny/capsule.jpg",
+      "maker": "",
+      "headline": "パチンコ風ローグライク「ハイローラーペニー」，発売日が2027年1月12日に決定。バニーガールに誘拐された借金持ちが，デスゲームに挑む",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/046/G104653/20261117002/"
     }
   ],
   "prereg": [
@@ -455,6 +457,17 @@
   ],
   "changes": [
     {
+      "at": "2026-12-12T15:00:30.529Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "FF14",
+      "url": "https://jp.finalfantasyxiv.com/lodestone/",
+      "image": "https://lds-img.finalfantasyxiv.com/h/B/y8FVep6qdB_JEGEpnUDEbYnMgM.png",
+      "platforms": [],
+      "from": "2026年12月12日",
+      "to": "2027年2月23日"
+    },
+    {
       "at": "2026-12-12T04:00:45.690Z",
       "type": "new",
       "label": "新規",
@@ -509,18 +522,6 @@
       "image": "https://gcp-na-images.contentstack.com/v3/assets/blt8a6718d8dc90ea8c/blt83750088f65c484f/6b12ea109a20bc13ed9066f4/Carbon_Logo.webp?format=jpg&quality=85&width=1200",
       "platforms": [],
       "to": "2027年夏"
-    },
-    {
-      "at": "2026-12-11T07:00:41.258Z",
-      "type": "new",
-      "label": "新規",
-      "title": "The Duskbloods デジタルデラックスエディション",
-      "url": "https://store-jp.nintendo.com/item/software/D70070000043089",
-      "image": "https://img-eshop.cdn.nintendo.net/i/f43bc35dcd6a36a723127169a56172ed21604a7bf918b8026e9d6c1e5f904e5b.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2027年3月18日"
     }
   ]
 }
