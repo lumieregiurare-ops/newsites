@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:30:16.990Z",
+  "updatedAt": "2026-12-13T13:00:20.197Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -15,7 +15,7 @@
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 458
+      "count": 459
     },
     {
       "id": "indie",
@@ -121,16 +121,43 @@
     }
   ],
   "sources": [
+    "Inside",
     "AppBank",
     "電ファミニコゲーマー",
     "Game*Spark",
     "4Gamer",
-    "Inside",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "1d29a21fed5c",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/miffy-shining-days",
+      "host": "uniqlo.com",
+      "region": "jp",
+      "title": "ミッフィー",
+      "headline": "ユニクロから「ミッフィー」の新作UTが発売！上品でモダンなデザインの全4種",
+      "description": "ユニクロから「ミッフィー」の新作UTが発売！上品でモダンなデザインの全4種",
+      "publishedAt": "2026-12-13T13:00:03.000Z",
+      "addedAt": "2026-12-13T13:00:20.197Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/13/192617.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "078283fe0fdd",
       "url": "https://play.google.com/store/apps/details?id=com.dcompany.prismpop",
@@ -44850,33 +44877,6 @@
       "platforms": [],
       "points": null,
       "image": "https://sunnylabgames.com/wp-content/uploads/2026/11/TitleScreen_Day.png"
-    },
-    {
-      "id": "84949abbe142",
-      "url": "https://www.kyoraku.co.jp/product_site/2026/l_umamusume/",
-      "host": "kyoraku.co.jp",
-      "region": "jp",
-      "title": "ぱちスロ ウマ娘 プリティーダービー",
-      "headline": "『ぱちスロ ウマ娘 プリティーダービー』発表！本家同様ウマ娘を育てて遊戯をより有利に―ステータスマックス状態では継続率95％超",
-      "description": "〈ぱちスロ ウマ娘 プリティーダービー〉ティザーサイト公開!!",
-      "publishedAt": "2026-10-14T12:16:55.000Z",
-      "addedAt": "2026-10-14T12:30:22.120Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/14/173599.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "teaser"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.kyoraku.co.jp/product_site/2026/l_umamusume/images/ogp.png"
     },
     {
       "id": "a52710eb103c",
