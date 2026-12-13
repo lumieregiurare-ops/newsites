@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T03:30:14.519Z",
+  "updatedAt": "2026-12-13T04:00:21.580Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1471,
+  "total": 1466,
   "regions": {
-    "jp": 1091,
+    "jp": 1086,
     "global": 380
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 197
+      "count": 196
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 465
+      "count": 461
     },
     {
       "id": "indie",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 57
+      "count": 56
     },
     {
       "id": "goods",
@@ -77,12 +77,12 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 31
+      "count": 30
     },
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 31
+      "count": 30
     },
     {
       "id": "ps",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 137
+      "count": 136
     },
     {
       "id": "mobile",
@@ -131,6 +131,39 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "fc0578220b79",
+      "url": "https://play.google.com/store/apps/details?id=com.sega.d2megaten",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "Ｄ×２ 真・女神転生 リベレーション",
+      "headline": "『Ｄ×２ 真・女神転生 リベレーション』9周年直前の公式生放送が12月14日20時より配信！",
+      "description": "原作:アトラス、開発:セガが贈る新たな“メガテン” 。悪魔召喚・交渉・悪魔合体などの醍醐味を踏襲しつつ、スマホに最適化された戦略バトルRPG！",
+      "publishedAt": "2026-12-13T03:40:00.000Z",
+      "addedAt": "2026-12-13T04:00:21.580Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/13/game/3200523.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/pgRWMFhMKOf71pZV-pa5k3UPTze-781bs2jfGX9oUBpYKnzotxuiH9BAScIP09BtbTD9FImi68xMK9nMgk9I=s0-br30"
+    },
     {
       "id": "894bb7921cc9",
       "url": "https://play.google.com/store/apps/details?id=com.haoplay.game.and.exilium",
@@ -45121,189 +45154,6 @@
       "platforms": [],
       "points": null,
       "image": "https://assets3.razerzone.com/5MDJpsG2HvqLheKw7GzfIrhxeRE=/1500x1000/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh43%2Fhae%2F10470326599710%2Fkraken-v4-x-sylveon-500x500.png"
-    },
-    {
-      "id": "3b80c6ded1c3",
-      "url": "https://ggame.jp/ggame40th/",
-      "host": "ggame.jp",
-      "region": "jp",
-      "title": "ガンダムゲーム40周年記念生配信",
-      "headline": "「ガンダムゲーム40周年記念生配信」が10月28日20時より放送決定！",
-      "description": "ガンダムゲーム40周年を記念した特設サイト。歴代ガンダムゲームの40年間の歩みや記念企画をお届けします。",
-      "publishedAt": "2026-10-14T03:41:13.000Z",
-      "addedAt": "2026-10-14T04:00:17.155Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261014z"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://ggame.jp/ggame40th/assets/img/ogp.jpg"
-    },
-    {
-      "id": "e7ddfe58b356",
-      "url": "https://gtmf.jp/",
-      "host": "gtmf.jp",
-      "region": "jp",
-      "title": "GTMF 2026",
-      "headline": "ゲーム開発者向け展示会・セミナーイベント「GTMF 2026」 出展社第2弾を発表。主要ゲームメディア、イベントがメディアパートナーとして参画",
-      "description": "ゲーム開発を加速させるツールとサービスが一堂に会する年に一度のフォーラム。大阪と東京の2会場で開催します。",
-      "publishedAt": "2026-10-14T03:30:03.000Z",
-      "addedAt": "2026-10-14T03:30:16.355Z",
-      "source": "GameBusiness.jp",
-      "sources": [
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/14/28314.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/14/173579.html"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999110/20261112055/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://gtmf.jp/og2.jpg"
-    },
-    {
-      "id": "34d3bc62a46d",
-      "url": "https://sgo.columbia-games.jp/",
-      "host": "sgo.columbia-games.jp",
-      "region": "jp",
-      "title": "すみっコぐらし ぽかぽか温泉にようこそ",
-      "headline": "『すみっコぐらし ぽかぽか温泉にようこそ』公式サイトとPVが公開！ スイッチ2向け最新作、すみっコたちと人気の温泉旅館を目指す",
-      "description": "すみっコたちと温泉旅館をおてつだい！みんなが集まるステキな旅館にしよう！！ Nintendo Switch 2『すみっコぐらし ぽかぽか温泉にようこそ』2026年11月19日（木）発売。",
-      "publishedAt": "2026-10-14T03:10:03.000Z",
-      "addedAt": "2026-10-14T03:30:16.355Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/14/189228.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2"
-      ],
-      "points": null,
-      "image": "https://sgo.columbia-games.jp/img/ogp.jpg"
-    },
-    {
-      "id": "28062177d21b",
-      "url": "https://play.google.com/store/apps/details?id=jp.snaplace.kyotorule",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "京都ルール",
-      "headline": "京都の本音と建前を365日生き抜く！ アドベンチャー『京都ルール』が配信開始",
-      "description": "本音と建前サバイバル・全365日",
-      "publishedAt": "2026-10-14T03:08:00.000Z",
-      "addedAt": "2026-10-14T03:30:16.355Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/14/game/3131794.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/hOabwnTDVG2WRRKs2TpNRvxSNbv5Afvkrc7uIc-ALny6P0OHAzR2JIiGtz3pCWbd7qkN74usEiMGe7UDF49Y=s0-br30"
-    },
-    {
-      "id": "78b5ccbbb4a0",
-      "url": "https://info.gmodecorp.com/gmodearchives/bandainamco/lostsavior/",
-      "host": "info.gmodecorp.com",
-      "region": "jp",
-      "title": "ロストセイヴァー",
-      "headline": "幻のファンタジーRPG『ロストセイヴァー』が「G-MODEアーカイブス+」にて配信決定。Nintendo Switchで10月15日に、Steamで10月28日に配信開始",
-      "description": "ロストセイヴァーとは、バンダイナムコエンターテインメントより配信された、『ロストクロニクル』の流れを汲むフィーチャーフォンアプリオリジナルのファンタジーRPGです",
-      "publishedAt": "2026-10-14T03:00:17.000Z",
-      "addedAt": "2026-10-14T03:30:16.355Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261014c"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch",
-        "pc"
-      ],
-      "points": null,
-      "image": "https://info.gmodecorp.com/gmodearchives/img/twitter_GMODEArchives_plus_84.jpg"
-    },
-    {
-      "id": "803b497dfc78",
-      "url": "https://www.sega.jp/game/detail/shogun2ce/",
-      "host": "sega.jp",
-      "region": "jp",
-      "title": "Total War: SHOGUN 2",
-      "headline": "合戦では丘を奪い、内政ではコメを守る。戦国ストラテジーの名作『Total War: SHOGUN 2』の決定版『トータルウォー：ショーグン２ コンプリートエディション』プレイレポ…",
-      "description": "合戦では丘を奪い、内政ではコメを守る。戦国ストラテジーの名作『Total War: SHOGUN 2』の決定版『トータルウォー：ショーグン２ コンプリートエディション』プレイレポ。シリーズ初の日本語フルボイス、源平合戦から戊辰戦争まで全DLC収録",
-      "publishedAt": "2026-10-14T03:00:13.000Z",
-      "addedAt": "2026-10-14T03:30:16.355Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/kikakuthetower/261014s"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "aa357205abbe",
