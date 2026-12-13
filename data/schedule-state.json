@@ -75503,7 +75503,7 @@
     },
     "シャングリラ・フロンティア～七つの最強種～（シャンナナ）": {
       "title": "シャングリラ・フロンティア ～七つの最強種～（シャンナナ）",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-11-13T06:30:35.512Z"
     },
     "文明融合": {
@@ -75572,7 +75572,7 @@
     },
     "シャングリラ・フロンティア～七つの最強種～": {
       "title": "シャングリラ・フロンティア～七つの最強種～",
-      "prereg": true,
+      "prereg": false,
       "firstSeen": "2026-11-13T07:00:37.109Z"
     },
     "mizino!-hobbytime": {
@@ -106753,16 +106753,6 @@
   },
   "changeLog": [
     {
-      "at": "2026-11-17T22:30:33.545Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Phasmophobia",
-      "url": "https://www.kineticgames.co.uk/",
-      "image": "",
-      "platforms": [],
-      "to": "2026年11月24日"
-    },
-    {
       "at": "2026-11-18T02:00:47.010Z",
       "type": "delayed",
       "label": "発売延期",
@@ -111550,6 +111540,18 @@
       "platforms": [],
       "from": "2026年12月12日",
       "to": "2027年2月23日"
+    },
+    {
+      "at": "2026-12-13T00:00:36.642Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "シャングリラ・フロンティア ～七つの最強種～（シャンナナ）",
+      "url": "https://x.com/ShanFro_nana/",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/d5/f6/2ad5f6fd-c335-2f99-205d-a8bf82295881/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
     }
   ],
   "initialized": true,
