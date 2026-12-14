@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T04:00:21.340Z",
+  "updatedAt": "2026-12-14T04:30:15.700Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1450,
+  "total": 1451,
   "regions": {
-    "jp": 1076,
+    "jp": 1077,
     "global": 374
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 456
+      "count": 457
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 653
+      "count": 654
     },
     {
       "id": "browser",
@@ -121,16 +121,48 @@
     }
   ],
   "sources": [
+    "AppBank",
     "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
-    "AppBank",
     "Inside",
     "Appliv Games",
     "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "c53f73f3c12c",
+      "url": "https://play.google.com/store/apps/details?id=com.twinkiiproject.twinkiipuzzle",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "トゥインキィーのパズルプリプリチェイス",
+      "headline": "『トゥインキィーのパズルプリプリチェイス』遊び方アニメが12月14日公開！ 26秒で操作を紹介",
+      "description": "追われるトゥインキィーを助けよう！現在は初期リリース版として公開中。食べ物を消してプリプリ攻撃！",
+      "publishedAt": "2026-12-14T04:15:00.000Z",
+      "addedAt": "2026-12-14T04:30:15.700Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/14/game/3201876.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "iOS"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/wdGxw6_EOS2Mdc72nDkZotAjTFlp5KQUp5buWHiXm7j5MRvV3lF0-S_izI9XzqA1JdFTnfe9JAeLg7VaX3Q6Gg=s0-br30"
+    },
     {
       "id": "f9b81efe2b0d",
       "url": "https://caen.games/",
