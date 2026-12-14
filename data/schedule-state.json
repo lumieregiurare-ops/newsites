@@ -78107,9 +78107,9 @@
     },
     "聖痕のアルテミスト": {
       "title": "聖痕のアルテミスト",
-      "dateText": "2026年12月22日",
-      "date": "2026-12-22",
-      "sortKey": "2026-12-22",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
       "prereg": true,
       "firstSeen": "2026-11-16T11:30:38.924Z"
     },
@@ -108358,22 +108358,17 @@
       "sortKey": "2026-12-16",
       "prereg": false,
       "firstSeen": "2026-12-14T21:00:34.336Z"
+    },
+    "スーパーアラビアン": {
+      "title": "スーパーアラビアン",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-14T21:30:33.913Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "Find the Needle",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000143109",
-      "image": "https://img-eshop.cdn.nintendo.net/i/21abf1115add67078fe710b5ef4537070f38c054d70a457482dde574481a8e72.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "from": "2026年11月6日",
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "new",
@@ -113158,6 +113153,19 @@
       ],
       "from": "2026年12月15日",
       "to": "2026年12月22日"
+    },
+    {
+      "at": "2026-12-14T21:30:33.913Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "聖痕のアルテミスト",
+      "url": "https://apps.apple.com/jp/app/id6743342428",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月22日",
+      "to": "2026年12月15日"
     }
   ],
   "initialized": true,
