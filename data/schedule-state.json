@@ -36536,9 +36536,9 @@
     },
     "追加コンテンツ第2弾「追加の仲間」「特別な衣装」": {
       "title": "追加コンテンツ第2弾「追加の仲間」「特別な衣装」",
-      "dateText": "2026年12月31日",
-      "date": "2026-12-31",
-      "sortKey": "2026-12-31",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
       "prereg": false,
       "firstSeen": "2026-10-15T02:00:29.090Z"
     },
@@ -106949,35 +106949,25 @@
       "sortKey": "2026-12-14",
       "prereg": false,
       "firstSeen": "2026-12-14T01:30:35.973Z"
+    },
+    "cardsouls:thedreamingabyss": {
+      "title": "CARD SOULS: THE DREAMING ABYSS",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
+      "prereg": false,
+      "firstSeen": "2026-12-14T02:00:32.982Z"
+    },
+    "mofusand": {
+      "title": "mofusand",
+      "dateText": "2027年4月",
+      "date": null,
+      "sortKey": "2027-04-32",
+      "prereg": false,
+      "firstSeen": "2026-12-14T02:00:32.982Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T02:30:32.079Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "ヤンキーサバイバー 転生したら平成ヤンキーだった件",
-      "url": "https://apps.apple.com/jp/app/id6778303469",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/94/31/37943146-6808-1b15-dcbf-975513801efe/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年11月25日",
-      "to": "2026年11月19日"
-    },
-    {
-      "at": "2026-11-18T04:00:32.765Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "ヤンキーサバイバー 転生したら平成ヤンキーだった件",
-      "url": "https://apps.apple.com/jp/app/id6778303469",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/94/31/37943146-6808-1b15-dcbf-975513801efe/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年11月19日",
-      "to": "2026年11月25日"
-    },
     {
       "at": "2026-11-18T04:30:35.230Z",
       "type": "prereg_start",
@@ -111749,6 +111739,29 @@
         "switch2"
       ],
       "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-14T02:00:32.982Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "追加コンテンツ第2弾「追加の仲間」「特別な衣装」",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000079241",
+      "image": "https://img-eshop.cdn.nintendo.net/i/92675bf910540f159a0c0e44e35e45e634f79339ad45e00db0ab9019daddb9ed.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "from": "2026年12月31日",
+      "to": "2026年12月16日"
+    },
+    {
+      "at": "2026-12-14T02:00:32.982Z",
+      "type": "new",
+      "label": "新規",
+      "title": "mofusand",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/mofusand-merci-strawberry",
+      "image": "",
+      "platforms": [],
+      "to": "2027年4月"
     }
   ],
   "initialized": true,
