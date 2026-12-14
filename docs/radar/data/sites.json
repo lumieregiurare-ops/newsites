@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T15:00:23.860Z",
+  "updatedAt": "2026-12-14T15:30:17.392Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1437,
+  "total": 1438,
   "regions": {
-    "jp": 1065,
+    "jp": 1066,
     "global": 372
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 446
+      "count": 447
     },
     {
       "id": "indie",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 130
+      "count": 131
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "Inside",
     "4Gamer",
+    "Inside",
     "電ファミニコゲーマー",
     "App Store",
     "AppBank",
@@ -131,6 +131,35 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "67e1ad078649",
+      "url": "https://satori-chu2.com/",
+      "host": "satori-chu2.com",
+      "region": "jp",
+      "title": "さとり中二病相談室 -第二現実の翻訳者-",
+      "headline": "「さとり中二病相談室 -第二現実の翻訳者-」，正式版がSteamで本日リリース。中二病の来訪者の本音を読み解く心理ミステリーADVが完結",
+      "description": "「第二現実」を翻訳せよ。君の前に現れる、理解不能な「来訪者」たち。対話・読心・翻訳で隠された真意を読み解く。――その先に待つ「救い」とは。「笑い話」で終わらせない、中二病の本音に触れる共感型心理ミステリーADV。",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "addedAt": "2026-12-14T15:30:17.392Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/982/G098251/20261214034/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://satori-chu2.com/assets/ogp.jpg"
+    },
     {
       "id": "1e9d1afaddf7",
       "url": "https://gundam-official.com/seed/freedom/",
@@ -6596,6 +6625,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/968/G096855/20261208038/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/15/176129.html"
         }
       ],
       "tags": [
