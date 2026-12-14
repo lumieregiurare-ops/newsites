@@ -674,7 +674,7 @@
       "entry": null
     },
     "セガNET麻雀 MJ": {
-      "at": "2026-12-11T11:00:35.358Z",
+      "at": "2026-12-14T11:00:39.593Z",
       "entry": {
         "trackId": "666206963",
         "title": "セガNET麻雀 MJ",
@@ -107342,21 +107342,33 @@
       "sortKey": "2026-12-15",
       "prereg": false,
       "firstSeen": "2026-12-14T10:30:36.118Z"
+    },
+    "ラッキーミルクティー": {
+      "title": "ラッキーミルクティー",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
+      "prereg": false,
+      "firstSeen": "2026-12-14T11:00:39.261Z"
+    },
+    "決戦海域": {
+      "title": "決戦海域",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-14T11:00:39.261Z"
+    },
+    "everythingiscrab": {
+      "title": "Everything is Crab",
+      "dateText": "2027年1月26日",
+      "date": "2027-01-26",
+      "sortKey": "2027-01-26",
+      "prereg": false,
+      "firstSeen": "2026-12-14T11:00:39.261Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T11:30:31.707Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "オトメイト コネクト",
-      "url": "https://www.otomate-p.jp/",
-      "image": "https://www.otomate-p.jp/wordpress/wp-content/themes/otomate/assets/images/common/ogp_2.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "new",
@@ -112140,6 +112152,18 @@
         "mobile"
       ],
       "to": "12月17日配信"
+    },
+    {
+      "at": "2026-12-14T11:00:39.261Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Everything is Crab",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000134762",
+      "image": "https://img-eshop.cdn.nintendo.net/i/f5ca8357d0a2c95a2d1212ae126ca2f384ad964001f2b32cb2063c822d36a335.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月26日"
     }
   ],
   "initialized": true,
