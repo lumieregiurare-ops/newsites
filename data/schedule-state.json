@@ -2342,7 +2342,7 @@
       "entry": null
     },
     "アッシュアームズ": {
-      "at": "2026-12-11T20:00:39.333Z",
+      "at": "2026-12-14T20:30:33.587Z",
       "entry": {
         "trackId": "1458301782",
         "title": "アッシュアームズ‐灰燼戦線‐",
@@ -78107,9 +78107,9 @@
     },
     "聖痕のアルテミスト": {
       "title": "聖痕のアルテミスト",
-      "dateText": "2026年12月15日",
-      "date": "2026-12-15",
-      "sortKey": "2026-12-15",
+      "dateText": "2026年12月22日",
+      "date": "2026-12-22",
+      "sortKey": "2026-12-22",
       "prereg": true,
       "firstSeen": "2026-11-16T11:30:38.924Z"
     },
@@ -108326,21 +108326,25 @@
       "sortKey": "2026-12-17",
       "prereg": false,
       "firstSeen": "2026-12-14T20:00:32.139Z"
+    },
+    "islandry": {
+      "title": "Islandry",
+      "dateText": "2026年12月17日",
+      "date": "2026-12-17",
+      "sortKey": "2026-12-17",
+      "prereg": false,
+      "firstSeen": "2026-12-14T20:30:33.337Z"
+    },
+    "summit'swrong": {
+      "title": "Summit's Wrong",
+      "dateText": "2026年12月24日",
+      "date": "2026-12-24",
+      "sortKey": "2026-12-24",
+      "prereg": false,
+      "firstSeen": "2026-12-14T20:30:33.337Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Calculus of Rot",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000138651",
-      "image": "https://img-eshop.cdn.nintendo.net/i/81612d77224b32a5baefd4634d4470f599b7202d481f81b549320e744f7f9d8c.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "delayed",
@@ -113125,6 +113129,19 @@
       ],
       "from": "2026年12月22日",
       "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-14T20:30:33.337Z",
+      "type": "delayed",
+      "label": "発売延期",
+      "title": "聖痕のアルテミスト",
+      "url": "https://apps.apple.com/jp/app/id6743342428",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月15日",
+      "to": "2026年12月22日"
     }
   ],
   "initialized": true,
