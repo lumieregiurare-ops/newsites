@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-14T07:00:16.048Z",
+  "updatedAt": "2026-12-14T07:30:19.427Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1447,
+  "total": 1445,
   "regions": {
-    "jp": 1074,
+    "jp": 1072,
     "global": 373
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 162
+      "count": 161
     },
     {
       "id": "anniversary",
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 193
+      "count": 191
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 245
+      "count": 246
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 455
+      "count": 454
     },
     {
       "id": "indie",
@@ -60,7 +60,7 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 55
+      "count": 56
     },
     {
       "id": "goods",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 134
+      "count": 133
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 654
+      "count": 653
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
-    "4Gamer",
     "Game*Spark",
     "Inside",
     "Appliv Games",
@@ -131,6 +131,33 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "69557f895baf",
+      "url": "https://qureate.co.jp/bunnygarden/",
+      "host": "qureate.co.jp",
+      "region": "jp",
+      "title": "バニーガーデン",
+      "headline": "「バニーガーデン」の緊急生放送を12月17日20：00に配信。花奈役の星谷美緒さん，英梨紗役の首藤志奈さんが出演し，新情報を発表",
+      "description": "お紳士の憩いの場「バニーガーデン」に通い、お店で働くキャストと恋愛を育む恋愛アドベンチャーゲームです。",
+      "publishedAt": "2026-12-14T07:25:23.000Z",
+      "addedAt": "2026-12-14T07:30:19.427Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/767/G076707/20261214019/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://qureate.co.jp/bunnygarden/wp-content/themes/bunnygarden-theme/images/mv2.jpg"
+    },
     {
       "id": "c53f73f3c12c",
       "url": "https://play.google.com/store/apps/details?id=com.twinkiiproject.twinkiipuzzle",
@@ -3071,38 +3098,6 @@
       ],
       "points": null,
       "image": "https://www.nhn-playart.com/assets/img/common/ogp.png"
-    },
-    {
-      "id": "bc59f976ca04",
-      "url": "https://profile.yoshimoto.co.jp/talent/detail?id=2710",
-      "host": "profile.yoshimoto.co.jp",
-      "region": "jp",
-      "title": "デビル メイ クライ 5",
-      "headline": "A.I.M.$（エイムズ）【ニュース】：『デビル メイ クライ 5』とのコラボ決定！12月13日（日）の公式番組にて詳細発表!!",
-      "description": "吉本興業に所属する芸人をはじめ、文化人、俳優、タレント、スポーツ選手、アーティスト、アイドルなどのプロフィールを検索",
-      "publishedAt": "2026-12-10T05:28:10.000Z",
-      "addedAt": "2026-12-10T05:30:16.471Z",
-      "source": "Appliv Games",
-      "sources": [
-        {
-          "name": "Appliv Games",
-          "url": "https://games.app-liv.jp/archives/477665/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "0eb398413494",
@@ -22480,6 +22475,40 @@
       "image": ""
     },
     {
+      "id": "3b9a51a33bd2",
+      "url": "https://nakiusa.net/",
+      "host": "nakiusa.net",
+      "region": "jp",
+      "title": "フック道場 - クレーンゲーム練習シミュレーター",
+      "headline": "shuya fukai / カジュアル・シミュレーション · App Store 新着",
+      "description": "クレーンゲームの練習シミュレーター「フック道場」ほか、iOS アプリと Web サイト。",
+      "publishedAt": "2026-11-18T08:00:00.000Z",
+      "addedAt": "2026-12-14T07:30:19.427Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835847825"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "6efa6cdac0e5",
       "url": "https://sonic.sega.jp/SonicRacingCrossWorlds/",
       "host": "sonic.sega.jp",
@@ -25705,6 +25734,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2611132t"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/14/192656.html"
         }
       ],
       "tags": [
@@ -44448,36 +44481,6 @@
       "image": "https://storage.googleapis.com/content-creatorscamp-production/game/image/49972147_0?1792582608649"
     },
     {
-      "id": "1ae8c9d519c1",
-      "url": "https://www.kensington.com/ja-jp/c/%E8%A3%BD%E5%93%81/%E3%82%AD%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%BC%E5%95%86%E5%93%81/%E6%98%9F%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3/?srt=relevance",
-      "host": "kensington.com",
-      "region": "jp",
-      "title": "星のカービィ",
-      "headline": "『星のカービィ』のマウスが可愛い…！コラボPC周辺機器が予約受付開始ーキーボードには駆け回るカービィ&ワドルディも",
-      "description": "『星のカービィ』のマウスが可愛い…！コラボPC周辺機器が予約受付開始ーキーボードには駆け回るカービィ&ワドルディも",
-      "publishedAt": "2026-10-15T07:15:03.000Z",
-      "addedAt": "2026-10-15T07:30:17.839Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/15/189302.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg",
-        "campaign"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
       "id": "2bc134fe90b5",
       "url": "https://apps.apple.com/jp/app/id6809193095",
       "host": "apps.apple.com",
@@ -44646,33 +44649,6 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/7f/88/3a7f8836-d3cf-c685-a64b-d82609398ebd/Placeholder.mill/1200x630wa.jpg"
     },
     {
-      "id": "f1535f2b1856",
-      "url": "https://freestylefootball2.com/ja",
-      "host": "freestylefootball2.com",
-      "region": "jp",
-      "title": "FreeStyle Football 2",
-      "headline": "オンラインサッカーゲーム「FreeStyle Football 2」，12月3日に発売決定。プレオーダーもスタート",
-      "description": "Freestyle Football 2 delivers dynamic 5v5 sports action with unique, colorful characters and thrilling gameplay. Launch…",
-      "publishedAt": "2026-10-15T06:56:20.000Z",
-      "addedAt": "2026-10-15T07:00:18.207Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/988/G098878/20261015025/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://webservice-cf.joycityglobal.com/web/fsf2/resources/images/seo.jpg?v=3.0"
-    },
-    {
       "id": "a52710eb103c",
       "url": "https://keel-lab.com/",
       "host": "keel-lab.com",
@@ -44804,39 +44780,6 @@
       ],
       "points": null,
       "image": "https://namyunwoo.github.io/saltpilgrim/img/sp/moment05.png"
-    },
-    {
-      "id": "5a8d3565b734",
-      "url": "https://apps.apple.com/jp/app/id6815691344",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "YukiGuni",
-      "headline": "SEVEN DOT / シミュレーション・カジュアル · App Store 新着",
-      "description": "SEVEN DOTの「YukiGuni - スキー場をつくる経営ゲーム」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「YukiGuni - スキー場をつくる経営ゲーム」に似たゲームを…",
-      "publishedAt": "2026-10-09T07:00:00.000Z",
-      "addedAt": "2026-10-15T07:00:18.207Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6815691344"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "シミュレーション",
-        "カジュアル"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/1d/47/581d474d-10a9-6da2-ff86-441a8fa598a9/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "79d559bd596f",
