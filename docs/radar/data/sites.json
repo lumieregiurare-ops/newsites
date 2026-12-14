@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-14T10:00:18.280Z",
+  "updatedAt": "2026-12-14T10:30:17.666Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1445,
+  "total": 1447,
   "regions": {
-    "jp": 1073,
-    "global": 372
+    "jp": 1074,
+    "global": 373
   },
   "categories": [
     {
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 191
+      "count": 192
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 246
+      "count": 247
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 453
+      "count": 454
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 499
+      "count": 500
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 653
+      "count": 654
     },
     {
       "id": "browser",
@@ -121,16 +121,45 @@
     }
   ],
   "sources": [
+    "Inside",
     "4Gamer",
     "電ファミニコゲーマー",
+    "App Store",
     "AppBank",
     "Game*Spark",
-    "Inside",
     "Appliv Games",
-    "App Store",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "34fc0a233297",
+      "url": "https://www.gundam-base.net/products/details.php?path=01_7555",
+      "host": "gundam-base.net",
+      "region": "jp",
+      "title": "MG ガンダムヴィダール",
+      "headline": "「MG ガンダムヴィダール 」がクリアカラーに！ ガンダムベース限定で発売決定",
+      "description": "(株)BANDAI SPIRITS ホビー事業部運営の「ガンプラ」を主体とした総合施設”ガンダムベース（THE GUNDAM BASE）”の公式ホームページです。ガンダムベース関連の施設情報や更新情報、新商品情報、イベント、キャンペーンな…",
+      "publishedAt": "2026-12-14T10:20:03.000Z",
+      "addedAt": "2026-12-14T10:30:17.666Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/14/192676.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.gundam-base.net/images/production/common/img_ogp.png"
+    },
     {
       "id": "ce916eb57277",
       "url": "https://g123.jp/game/nouka?lang=ja",
@@ -189,6 +218,39 @@
       "platforms": [],
       "points": null,
       "image": "https://klockworx-v.com/bkp2/img/ogp.jpg"
+    },
+    {
+      "id": "35692695e9a1",
+      "url": "https://www.com2us.com/",
+      "host": "com2us.com",
+      "region": "global",
+      "title": "桃源暗鬼 Crimson Inferno",
+      "headline": "Com2uS Corp. / ストラテジー・ロールプレイング · App Store 新着",
+      "description": "게임에서 문화를, 문화에서 미래를 만들어나가는 기업, 컴투스를 소개합니다.",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "addedAt": "2026-12-14T10:30:17.666Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6476490037"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "69557f895baf",
@@ -4514,7 +4576,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/36/5f/52365ff4-925c-eb2c-428e-5bb795253a3e/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/cc/f5/e1ccf5f1-8389-e6a4-a6f2-fd6f12f5ad77/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "15484e8dbd56",
@@ -25243,7 +25305,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/0e/fa/150efa37-f013-965f-0e10-7dab2342d3de/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/7e/ae/e67eaea7-5189-542a-3106-25689bde6b36/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "5cfdba1a13ab",
