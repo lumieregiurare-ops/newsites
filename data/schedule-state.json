@@ -3878,7 +3878,7 @@
       "entry": null
     },
     "イケ勘": {
-      "at": "2026-12-01T05:00:32.831Z",
+      "at": "2026-12-15T05:00:58.119Z",
       "entry": null
     },
     "テイペンウォーズ": {
@@ -78111,9 +78111,9 @@
     },
     "聖痕のアルテミスト": {
       "title": "聖痕のアルテミスト",
-      "dateText": "2026年12月22日",
-      "date": "2026-12-22",
-      "sortKey": "2026-12-22",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
       "prereg": true,
       "firstSeen": "2026-11-16T11:30:38.924Z"
     },
@@ -108578,21 +108578,49 @@
       "sortKey": "2027-01-21",
       "prereg": false,
       "firstSeen": "2026-12-15T04:00:31.332Z"
+    },
+    "homeless1999": {
+      "title": "HOMELESS 1999",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T05:00:57.815Z"
+    },
+    "motorparkarchitect": {
+      "title": "Motor Park Architect",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T05:00:57.815Z"
+    },
+    "streetsahead:citybuilder": {
+      "title": "Streets Ahead: City Builder",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T05:00:57.815Z"
+    },
+    "迴轉勇者：進化への道": {
+      "title": "迴轉勇者：進化への道",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T05:00:57.815Z"
+    },
+    "ballisticng-neurodrome": {
+      "title": "BallisticNG - Neurodrome",
+      "dateText": "2026年12月17日",
+      "date": "2026-12-17",
+      "sortKey": "2026-12-17",
+      "prereg": false,
+      "firstSeen": "2026-12-15T05:00:57.815Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "サンリオキャラクターズ ミラクルマッチ マジカルおにごっこ",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000135657",
-      "image": "https://img-eshop.cdn.nintendo.net/i/1592857bda81300db0e9a694eb45f124ea42ade5208a4e98a5be414462cd9149.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "new",
@@ -113384,6 +113412,19 @@
       ],
       "from": "2026年12月15日",
       "to": "2026年12月22日"
+    },
+    {
+      "at": "2026-12-15T05:00:57.815Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "聖痕のアルテミスト",
+      "url": "https://apps.apple.com/jp/app/id6743342428",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月22日",
+      "to": "2026年12月15日"
     }
   ],
   "initialized": true,
