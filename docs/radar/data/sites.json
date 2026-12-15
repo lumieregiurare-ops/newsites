@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-15T05:30:19.078Z",
+  "updatedAt": "2026-12-15T06:00:17.197Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1434,
+  "total": 1432,
   "regions": {
-    "jp": 1062,
-    "global": 372
+    "jp": 1059,
+    "global": 373
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 159
     },
     {
       "id": "anniversary",
@@ -35,7 +35,7 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 244
+      "count": 243
     },
     {
       "id": "release",
@@ -50,7 +50,7 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 37
+      "count": 36
     },
     {
       "id": "company",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 498
+      "count": 497
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 148
+      "count": 147
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 129
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 652
+      "count": 650
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
-    "4Gamer",
     "Inside",
     "App Store",
     "AppBank",
@@ -131,6 +131,60 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "3991efd866e9",
+      "url": "http://www.cyberfront.co.jp/title/hl2goty/",
+      "host": "cyberfront.co.jp",
+      "region": "jp",
+      "title": "Half-Life",
+      "headline": "20年以上絶版となっていた「Half-Life」シリーズの開発資料集「Half-Life 2: Raising the Bar」が2027年6月15日に増補改訂版として再販決定",
+      "description": "20年以上絶版となっていた「Half-Life」シリーズの開発資料集「Half-Life 2: Raising the Bar」が2027年6月15日に増補改訂版として再販決定",
+      "publishedAt": "2026-12-15T05:54:15.000Z",
+      "addedAt": "2026-12-15T06:00:17.197Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/008/G000811/20261215018/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "a1c80380f4bf",
+      "url": "https://frostpunk2.com/",
+      "host": "frostpunk2.com",
+      "region": "jp",
+      "title": "Frostpunk 2",
+      "headline": "人類はついに猛吹雪をエネルギー源に。都市サバイバル「Frostpunk 2」の最後の大型DLC「サージ」が配信開始",
+      "description": "人類はついに猛吹雪をエネルギー源に。都市サバイバル「Frostpunk 2」の最後の大型DLC「サージ」が配信開始",
+      "publishedAt": "2026-12-15T05:34:35.000Z",
+      "addedAt": "2026-12-15T06:00:17.197Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/589/G058901/20261215016/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "a2a92d4effc8",
       "url": "https://brainmixer.net/Erase/index.html",
@@ -23431,10 +23485,10 @@
       "id": "7deafbe07bbd",
       "url": "https://thegameawards.com/",
       "host": "thegameawards.com",
-      "region": "jp",
+      "region": "global",
       "title": "GTA6",
       "headline": "「The Game Awards 2026」今年のノミネート作品が発表！ 『GTA6』『バイオハザード レクイエム』『時のオカリナ』リメイクなどそうそうたるメンツ",
-      "description": "「The Game Awards 2026」今年のノミネート作品が発表！ 『GTA6』『バイオハザード レクイエム』『時のオカリナ』リメイクなどそうそうたるメンツ",
+      "description": "The global celebration of video games. Streams live on all platforms.",
       "publishedAt": "2026-11-17T17:09:39.000Z",
       "addedAt": "2026-11-17T17:30:17.116Z",
       "source": "電ファミニコゲーマー",
@@ -23457,7 +23511,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": ""
+      "image": "https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp"
     },
     {
       "id": "dc8861895d78",
@@ -31110,7 +31164,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://static1.squarespace.com/static/6141a54efd5bc4204a2a8407/t/624ae58e608aec27ed762a4d/1766494098747/logoheader.png?format=1500w"
+      "image": "https://rodd.games/assets/og-image.png"
     },
     {
       "id": "d7feb765a95b",
@@ -43997,128 +44051,6 @@
       "platforms": [],
       "points": null,
       "image": "https://geekshop.infolens.com/cdn/shop/files/logo-2000x1000_ee701e17-c218-4889-9853-ed927b293685.png?crop=center&height=1200&v=1780988511&width=1200"
-    },
-    {
-      "id": "37ce1f4d5ec6",
-      "url": "https://kuukiyomi-korea.com/",
-      "host": "kuukiyomi-korea.com",
-      "region": "jp",
-      "title": "みんなで空気読み。ワールド 韓国Ver.",
-      "headline": "「みんなで空気読み。ワールド 韓国Ver.」，10月20日開幕のSteam Nextフェスで体験版をリリース。韓国の日常で空気を読もう",
-      "description": "『みんなで空気読み。ワールド』の新作は、韓国が舞台! 韓国人の「何気ない日常の“あるある”」シチュエーションで 「空気読めてる度」を診断!!",
-      "publishedAt": "2026-10-16T05:51:04.000Z",
-      "addedAt": "2026-10-16T06:00:15.266Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/031/G103121/20261016019/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "event",
-        "browser"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://kuukiyomi-korea.com/wp-content/uploads/2026/07/Logo_KUUKIYOMI-WORLD-KoreaVer_260722_WebTOPver_1920x850.png"
-    },
-    {
-      "id": "4a90b9c9769f",
-      "url": "https://www.tesla.com/ja_jp/roadster",
-      "host": "tesla.com",
-      "region": "jp",
-      "title": "空飛ぶ車",
-      "headline": "【！？】テスラ「空飛ぶ車」を発表、本当に飛ぶ。圧縮空気を噴射してジャンプできる機能、上下逆さまの状態から空中で姿勢を安定させて降りる機能を公開",
-      "description": "【！？】テスラ「空飛ぶ車」を発表、本当に飛ぶ。圧縮空気を噴射してジャンプできる機能、上下逆さまの状態から空中で姿勢を安定させて降りる機能を公開",
-      "publishedAt": "2026-10-16T05:45:10.000Z",
-      "addedAt": "2026-10-16T06:00:15.266Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261016v"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "13e3872175a2",
-      "url": "https://apps.apple.com/jp/app/id6476490037",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "桃源暗鬼 Crimson Inferno",
-      "headline": "『桃源暗鬼 Crimson Inferno』事前登録が10月15日スタート！ 最新キャラクター映像も公開",
-      "description": "Com2uS Corp.の「桃源暗鬼 Crimson Inferno」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「桃源暗鬼 Crimson Inferno」に似たゲームを見ることな…",
-      "publishedAt": "2026-10-16T05:45:00.000Z",
-      "addedAt": "2026-10-16T06:00:15.266Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/16/game/3134000.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "事前登録",
-        "Android"
-      ],
-      "categories": [
-        "prereg",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/47/97/a747971f-84bc-c5f3-e3d6-7187c0674930/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "181ba962306b",
-      "url": "https://yurucamp-game.enish.com/",
-      "host": "yurucamp-game.enish.com",
-      "region": "jp",
-      "title": "ゆるキャン△ つなげるみんなのオールインワン!! ちるタイム",
-      "headline": "PC（Steam）版「ゆるキャン△ つなげるみんなのオールインワン!! ちるタイム」，価格が1300円に決定",
-      "description": "TVアニメ『ゆるキャン△』のリンやなでしこたちのキャンプを眺めながら、仕事や勉強に集中できるアプリ。ポモドーロタイマー、1000種類以上のギアと着せかえ、焚き火や雨の環境音で、ひとりの作業時間がみんなと過ごす時間に。iOS／Android…",
-      "publishedAt": "2026-10-16T05:33:00.000Z",
-      "addedAt": "2026-10-16T06:00:15.266Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/705/G070580/20261016018/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://yurucamp-game.enish.com/img/jp/og.jpg?202610011057"
     },
     {
       "id": "80dc29f1a4a2",
