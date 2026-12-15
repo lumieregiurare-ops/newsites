@@ -78111,9 +78111,9 @@
     },
     "聖痕のアルテミスト": {
       "title": "聖痕のアルテミスト",
-      "dateText": "2026年12月22日",
-      "date": "2026-12-22",
-      "sortKey": "2026-12-22",
+      "dateText": "2026年12月15日",
+      "date": "2026-12-15",
+      "sortKey": "2026-12-15",
       "prereg": true,
       "firstSeen": "2026-11-16T11:30:38.924Z"
     },
@@ -108554,33 +108554,33 @@
       "sortKey": "2026-12-18",
       "prereg": false,
       "firstSeen": "2026-12-15T03:30:36.856Z"
+    },
+    "greedrill": {
+      "title": "GreeDrill",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T04:00:31.332Z"
+    },
+    "outspindemo": {
+      "title": "OutSpin Demo",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T04:00:31.332Z"
+    },
+    "ドタバタホテル": {
+      "title": "ドタバタホテル",
+      "dateText": "2027年1月21日",
+      "date": "2027-01-21",
+      "sortKey": "2027-01-21",
+      "prereg": false,
+      "firstSeen": "2026-12-15T04:00:31.332Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "TANK Z（タンク・ゼット）",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140292",
-      "image": "https://img-eshop.cdn.nintendo.net/i/9b579abb86b2b79de68e22cce24ca1c108b418c74c0eb3d142f0ef1e5a383661.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月26日"
-    },
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Tiny Pizza",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000141155",
-      "image": "https://img-eshop.cdn.nintendo.net/i/d972deeef0d57083f65881734ffd4a56fb6648ff454d2cf77b0cb2efda941ba2.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "new",
@@ -113358,6 +113358,31 @@
       ],
       "from": "2026年12月15日",
       "to": "2026年12月22日"
+    },
+    {
+      "at": "2026-12-15T04:00:31.332Z",
+      "type": "moved_up",
+      "label": "発売日前倒し",
+      "title": "聖痕のアルテミスト",
+      "url": "https://apps.apple.com/jp/app/id6743342428",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "from": "2026年12月22日",
+      "to": "2026年12月15日"
+    },
+    {
+      "at": "2026-12-15T04:00:31.332Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ドタバタホテル",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000136847",
+      "image": "https://img-eshop.cdn.nintendo.net/i/ffe251ca63a96c4db16527e9e3307595902d9bb441294af7b046233dc351010e.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月21日"
     }
   ],
   "initialized": true,

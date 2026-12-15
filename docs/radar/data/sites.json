@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T03:30:17.776Z",
+  "updatedAt": "2026-12-15T04:00:16.260Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1437,
+  "total": 1438,
   "regions": {
-    "jp": 1066,
+    "jp": 1067,
     "global": 371
   },
   "categories": [
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 146
+      "count": 147
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 652
+      "count": 653
     },
     {
       "id": "browser",
@@ -332,6 +332,35 @@
       "image": "https://klockworx-v.com/bkp2/img/ogp.jpg"
     },
     {
+      "id": "5d5207786e8a",
+      "url": "https://2k.com/ja-JP/games/bioshock/",
+      "host": "2k.com",
+      "region": "jp",
+      "title": "BioShock",
+      "headline": "リメイク版「BioShock」では20年前にできなかった要素もすべて実現。シリーズの今後について語るメッセージ動画が公開に",
+      "description": "リメイク版「BioShock」では20年前にできなかった要素もすべて実現。シリーズの今後について語るメッセージ動画が公開に",
+      "publishedAt": "2026-12-14T08:06:42.000Z",
+      "addedAt": "2026-12-15T04:00:16.260Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/067/G106715/20261214021/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "35692695e9a1",
       "url": "https://www.com2us.com/",
       "host": "com2us.com",
@@ -502,6 +531,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/916/G091614/20261214002/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612152c"
         }
       ],
       "tags": [
