@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:30:29.062Z",
+  "updatedAt": "2026-12-15T11:00:23.459Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 113
+      "count": 112
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 443
+      "count": 444
     },
     {
       "id": "indie",
@@ -55,12 +55,12 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 157
+      "count": 158
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 53
+      "count": 52
     },
     {
       "id": "goods",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 28
+      "count": 29
     },
     {
       "id": "switch2",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 12
+      "count": 13
     },
     {
       "id": "vr",
@@ -131,6 +131,44 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "f1f523a0d609",
+      "url": "https://game.kimetsu.com/app/",
+      "host": "game.kimetsu.com",
+      "region": "jp",
+      "title": "鬼滅の刃 血風剣戟モバイル",
+      "headline": "鬼殺隊と鬼に分かれて戦う「鬼滅の刃 血風剣戟モバイル」，2027年春に配信。ゲームの概要や事前登録など最新情報も公開に",
+      "description": "アニメ「鬼滅の刃」初のスマートフォン向けオリジナルアプリゲーム、２０２７年春配信決定！",
+      "publishedAt": "2026-12-15T10:45:00.000Z",
+      "addedAt": "2026-12-15T11:00:23.459Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/067/G106732/20261215034/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612153f"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://game.kimetsu.com/app/assets/img/common/og-ja.jpg"
+    },
     {
       "id": "dade1e30ed4b",
       "url": "https://www.crypton.co.jp/games/mikucolle/",
@@ -1865,6 +1903,10 @@
         {
           "name": "GameBusiness.jp",
           "url": "https://www.gamebusiness.jp/article/2026/12/12/29124.html"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999901/20261211055/"
         }
       ],
       "tags": [
@@ -3211,6 +3253,37 @@
       "platforms": [],
       "points": null,
       "image": "https://www-static.warframe.com/images/landing/warframe-metacard.png"
+    },
+    {
+      "id": "c900063a81c4",
+      "url": "https://pixel-co.com/xf/",
+      "host": "pixel-co.com",
+      "region": "jp",
+      "title": "ゼランフォースAE",
+      "headline": "1990年代のアーケードゲームを思わせる新作STG「ゼランフォースAE」，Switch版が2027年4月8日に発売決定。天神英貴氏によるキービジュアルも公開",
+      "description": "縦スクロールシューティング【ゼランフォースAE（XELAN FORCE AE）】公式サイト | 株式会社ピクセル",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "addedAt": "2026-12-15T11:00:23.459Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/066/G106672/20261211086/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "company"
+      ],
+      "platforms": [
+        "switch",
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://pixel-co.com/xf/img/thumb.png"
     },
     {
       "id": "304a92d19f86",
@@ -12224,7 +12297,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/d3/68/0cd36864-f223-49e1-8642-eb37bbd7c92b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/33/a7/1633a791-df93-61ce-7f1c-737be8856431/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "46b8a3384608",
@@ -43776,69 +43849,6 @@
       ],
       "points": null,
       "image": "https://umamusume.jp/assets/images/ogp.jpg"
-    },
-    {
-      "id": "a194e704154b",
-      "url": "https://grisaia-s100.com/",
-      "host": "grisaia-s100.com",
-      "region": "jp",
-      "title": "グリザイア 集結の百果",
-      "headline": "「グリザイア 集結の百果」の事前登録受付がApp StoreとGoogle Playで開始。「グリザイア」シリーズの15周年を記念したタイトル",
-      "description": "『グリザイア』シリーズ新作コンテンツ『グリザイア 集結の百果』は2026年リリース予定。事前登録受付中！",
-      "publishedAt": "2026-10-16T10:48:51.000Z",
-      "addedAt": "2026-10-16T11:00:17.496Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/037/G103778/20261016050/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年",
-        "事前登録",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "anniversary",
-        "prereg",
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://grisaia-s100.com/asset/pc/pjgs_ogp.png"
-    },
-    {
-      "id": "46831af05769",
-      "url": "https://www.footballmanager.com/ja",
-      "host": "footballmanager.com",
-      "region": "jp",
-      "title": "FM27",
-      "headline": "「FM27」，監督作成ツールや生成選手を紹介する機能解説ブログを公開",
-      "description": "『Football Manager 27』では、戦術ボードからタッチラインまでシームレスにつながる体験を実現。進化したシステムで、よりスマートなナビゲーションと高い操作性を実現します。",
-      "publishedAt": "2026-10-16T10:37:41.000Z",
-      "addedAt": "2026-10-16T11:00:17.496Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/037/G103744/20261016054/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://footballmanager.sega.com/assets/images/ogp.jpg"
     },
     {
       "id": "15d08353af9a",
