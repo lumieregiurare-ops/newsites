@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T07:30:18.324Z",
+  "updatedAt": "2026-12-15T08:00:17.557Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1429,
+  "total": 1428,
   "regions": {
-    "jp": 1057,
+    "jp": 1056,
     "global": 372
   },
   "categories": [
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 443
+      "count": 441
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 146
+      "count": 147
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 129
+      "count": 128
     },
     {
       "id": "mobile",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "Game*Spark",
     "AppBank",
     "Inside",
@@ -131,6 +131,33 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "53be53533be0",
+      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
+      "host": "p.eagate.573.jp",
+      "region": "jp",
+      "title": "jubeat",
+      "headline": "『jubeat』シリーズ最新作『jubeat U’nit』が2026年12月15日より順次稼働を開始！初めてでも遊びやすい新筐体「jubeat LIGHT CUBE MODEL」…",
+      "description": "もういちど、つながるmusic。最新作『jubeat U",
+      "publishedAt": "2026-12-15T07:45:26.000Z",
+      "addedAt": "2026-12-15T08:00:17.557Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612152w"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg"
+    },
     {
       "id": "a1c80380f4bf",
       "url": "https://frostpunk2.com/",
@@ -43777,62 +43804,6 @@
       "platforms": [],
       "points": null,
       "image": "https://wilddog.jp/images/japaneseramensimulator/key-visual.webp?v=20260918"
-    },
-    {
-      "id": "6b1cfdfa1b22",
-      "url": "https://cygames-edge.com/ja/where_the_seeds_fall/",
-      "host": "cygames-edge.com",
-      "region": "jp",
-      "title": "崩落の国",
-      "headline": "Cygamesの新作ゲーム『崩落の国』Steam向け体験版が配信開始、最新映像も公開。崩落をはじめた世界樹から地上を目指して降りていく",
-      "description": "CygamesEdgeは、小〜中規模開発に特化したCygamesの新たなサブブランドです。少数精鋭の機動力と独創的なアイデアで、まだ見ぬゲーム体験を世界へ届けます。",
-      "publishedAt": "2026-10-16T08:00:52.000Z",
-      "addedAt": "2026-10-16T08:00:17.287Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610162f"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://cygames-edge.com/ogp.png"
-    },
-    {
-      "id": "6cace8f0d38d",
-      "url": "https://www.sun-star-st.jp/items/bonbon_chiikawa/",
-      "host": "sun-star-st.jp",
-      "region": "jp",
-      "title": "ボンボンドロップシール",
-      "headline": "「ボンボンドロップシール」ちいかわの新作が10月下旬より順次発売！待望の「ミニ」デザイン全8種",
-      "description": "サンスター文具から【ちいかわ】が登場！",
-      "publishedAt": "2026-10-16T08:00:03.000Z",
-      "addedAt": "2026-10-16T08:00:17.287Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/16/189372.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "c3870bd03a87",

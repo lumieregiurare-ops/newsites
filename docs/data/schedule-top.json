@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:30:31.628Z",
+  "updatedAt": "2026-12-15T08:00:34.236Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,6 +39,21 @@
     }
   ],
   "releases": [
+    {
+      "id": "9b4e14f817ab",
+      "title": "jubeat",
+      "date": "2026-12-15",
+      "dateText": "2026年12月15日",
+      "sortKey": "2026-12-15",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
+      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg",
+      "maker": "",
+      "headline": "『jubeat』シリーズ最新作『jubeat U’nit』が2026年12月15日より順次稼働を開始！初めてでも遊びやすい新筐体「jubeat LIGHT CUBE MODEL」…",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612152w"
+    },
     {
       "id": "57d0b0fac0da",
       "title": "コマンドス オリジンズ デラックスエディション",
@@ -259,23 +274,6 @@
       "headline": "『ドルフロ2』コミケ109特設サイト公開！ 公式コスプレイヤー6人が登場、限定ノベルティも配布 12月29日から",
       "source": "AppBank",
       "sourceUrl": "https://www.appbank.net/2026/12/13/game/3200641.php"
-    },
-    {
-      "id": "17c1c2528645",
-      "title": "ハイローラーペニー",
-      "date": "2027-01-12",
-      "dateText": "2027年1月12日",
-      "sortKey": "2027-01-12",
-      "priority": 0,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://kniv.studio/high-roller-penny/",
-      "image": "https://kniv.studio/assets/images/high-roller-penny/capsule.jpg",
-      "maker": "",
-      "headline": "パチンコ風ローグライク「ハイローラーペニー」，発売日が2027年1月12日に決定。バニーガールに誘拐された借金持ちが，デスゲームに挑む",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/046/G104653/20261117002/"
     }
   ],
   "prereg": [
@@ -457,6 +455,16 @@
   ],
   "changes": [
     {
+      "at": "2026-12-15T08:00:34.236Z",
+      "type": "new",
+      "label": "新規",
+      "title": "jubeat",
+      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
+      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg",
+      "platforms": [],
+      "to": "2026年12月15日"
+    },
+    {
       "at": "2026-12-15T05:00:57.815Z",
       "type": "moved_up",
       "label": "発売日前倒し",
@@ -519,19 +527,6 @@
       ],
       "from": "2026年12月15日",
       "to": "2026年12月22日"
-    },
-    {
-      "at": "2026-12-15T03:00:30.933Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
     }
   ]
 }
