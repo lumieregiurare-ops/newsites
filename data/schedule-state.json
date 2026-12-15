@@ -4183,7 +4183,7 @@
       }
     },
     "ブロスタ": {
-      "at": "2026-12-12T12:00:43.602Z",
+      "at": "2026-12-15T12:30:42.500Z",
       "entry": {
         "trackId": "1229016807",
         "title": "ブロスタ",
@@ -38251,9 +38251,9 @@
     },
     "スヌーピー": {
       "title": "スヌーピー",
-      "dateText": "2026年12月",
-      "date": null,
-      "sortKey": "2026-12-32",
+      "dateText": "2026年12月18日",
+      "date": "2026-12-18",
+      "sortKey": "2026-12-18",
       "prereg": false,
       "firstSeen": "2026-10-16T05:00:37.680Z"
     },
@@ -108998,21 +108998,25 @@
       "sortKey": "2026-12-17",
       "prereg": false,
       "firstSeen": "2026-12-15T12:00:42.281Z"
+    },
+    "mostgamesflop": {
+      "title": "Most Games Flop",
+      "dateText": "2026年12月16日",
+      "date": "2026-12-16",
+      "sortKey": "2026-12-16",
+      "prereg": false,
+      "firstSeen": "2026-12-15T12:30:42.051Z"
+    },
+    "f-2missions:caseone": {
+      "title": "F-2 MISSIONS: CASE ONE",
+      "dateText": "2026年12月23日",
+      "date": "2026-12-23",
+      "sortKey": "2026-12-23",
+      "prereg": false,
+      "firstSeen": "2026-12-15T12:30:42.051Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-18T16:00:43.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "死ぬほどうまい！？ 謎解き毒殺ミステリー",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140250",
-      "image": "https://img-eshop.cdn.nintendo.net/i/a44c7bd1e251f77e94e70e43e7c7b2b9bea6868cb022a8db7754372a6235729d.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年11月26日"
-    },
     {
       "at": "2026-11-18T16:00:43.498Z",
       "type": "new",
@@ -113804,6 +113808,17 @@
         "mobile"
       ],
       "to": ""
+    },
+    {
+      "at": "2026-12-15T12:30:42.051Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "スヌーピー",
+      "url": "https://gelatopique.com/Form/Product/ProductList.aspx?shop=0&pgi=GP261214PEANUTSALL&plan=GP261214PEANU",
+      "image": "https://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718",
+      "platforms": [],
+      "from": "2026年12月",
+      "to": "2026年12月18日"
     }
   ],
   "initialized": true,

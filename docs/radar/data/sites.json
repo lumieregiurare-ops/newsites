@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-15T12:00:25.531Z",
+  "updatedAt": "2026-12-15T12:30:22.487Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1426,
+  "total": 1427,
   "regions": {
     "jp": 1050,
-    "global": 376
+    "global": 377
   },
   "categories": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 186
+      "count": 187
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 445
+      "count": 446
     },
     {
       "id": "indie",
@@ -121,16 +121,44 @@
     }
   ],
   "sources": [
+    "Inside",
     "4Gamer",
     "AppBank",
     "電ファミニコゲーマー",
     "Game*Spark",
-    "Inside",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "6ca743dfc033",
+      "url": "https://gelatopique.com/Form/Product/ProductList.aspx?shop=0&pgi=GP261214PEANUTSALL&plan=GP261214PEANU",
+      "host": "gelatopique.com",
+      "region": "global",
+      "title": "スヌーピー",
+      "headline": "ジェラピケより「スヌーピー」コラボ第2弾が12月18日発売！スヌーピーやオラフたち6兄弟のルームウェア、ブランケットなど",
+      "description": "Explore Gelato Pique&#39;s extensive collection of premium loungewear and sleepwear, featuring pajamas, cardigans, hood…",
+      "publishedAt": "2026-12-15T12:15:02.000Z",
+      "addedAt": "2026-12-15T12:30:22.487Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/15/192756.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://gelatopique.us/cdn/shop/files/logo_gelatopique_01_copy_f53f0090-0b3c-434e-839f-0c1492d89d9f_1200x628_pad_fff.png?v=1672357718"
+    },
     {
       "id": "f1f523a0d609",
       "url": "https://game.kimetsu.com/app/",
@@ -1426,7 +1454,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/62/a8/6e62a89d-413e-db7f-c16e-698badd876a0/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/7b/30/8e7b30c1-2517-7c19-8e8f-0c0062e25d34/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "77d2b6e3b0e3",
