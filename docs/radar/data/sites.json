@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T09:30:23.392Z",
+  "updatedAt": "2026-12-15T10:00:20.391Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1424,
+  "total": 1425,
   "regions": {
-    "jp": 1049,
+    "jp": 1050,
     "global": 375
   },
   "categories": [
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 158
     },
     {
       "id": "anniversary",
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 189
+      "count": 187
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 440
+      "count": 442
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 156
+      "count": 157
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 495
+      "count": 497
     },
     {
       "id": "official",
@@ -87,7 +87,7 @@
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "xbox",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 127
+      "count": 128
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 648
+      "count": 649
     },
     {
       "id": "browser",
@@ -121,16 +121,114 @@
     }
   ],
   "sources": [
-    "Inside",
-    "4Gamer",
+    "AppBank",
     "電ファミニコゲーマー",
     "Game*Spark",
-    "AppBank",
+    "Inside",
+    "4Gamer",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "19992103a592",
+      "url": "https://apps.apple.com/jp/app/id6843293705",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "HAMSAW:Z",
+      "headline": "ハムスターがチェンソーでゾンビ退治！ 『HAMSAW:Z』iPhone版が12月15日配信開始",
+      "description": "FlatbitStudioの「HAMSAW:Z ハムスターのゾンビ退治」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「HAMSAW:Z ハムスターのゾンビ退治」に似たゲームを見ること…",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "addedAt": "2026-12-15T10:00:20.391Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/15/game/3203262.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/b0/487ab0fa-3115-f69f-46ea-1f5b6f723130/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "f559df53c104",
+      "url": "https://apps.apple.com/jp/app/id6756639889",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
+      "headline": "「初音ミク」新作スマホ向けゲーム『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』本日12月15日より基本プレイ無料で配信開始",
+      "description": "Crypton Future Media, Inc. Appsの「初音ミク ぐらふぃコレクション」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「初音ミク ぐらふぃコレクション」に似た…",
+      "publishedAt": "2026-12-15T09:52:07.000Z",
+      "addedAt": "2026-12-15T10:00:20.391Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612153b"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/dc/ee/dedcee38-aa68-ad78-e5cd-65008e4e15b1/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "0c264c90964b",
+      "url": "https://oboromuramasakaikitan.marv.jp/",
+      "host": "oboromuramasakaikitan.marv.jp",
+      "region": "jp",
+      "title": "朧村正怪奇譚",
+      "headline": "ヴァニラウェア手掛ける和風アクションRPG『朧村正怪奇譚』4日連続の実機プレイ映像第1弾「百姫伝編」公開！奥義の自由な付け替えなど刷新された剣戟アクションを披露",
+      "description": "ヴァニラウェア×マーベラスが贈る絢爛絵巻和風アクションRPG『朧村正怪奇譚』公式サイト。Nintendo Switch™ 2 / Nintendo Switch™ / PlayStation®5 / Steam®向けに2027年2月4日（…",
+      "publishedAt": "2026-12-15T09:42:50.000Z",
+      "addedAt": "2026-12-15T10:00:20.391Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/15/176160.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "switch",
+        "ps",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://oboromuramasakaikitan.marv.jp/assets/img/ogp.jpg?09"
+    },
     {
       "id": "ea53b287b6be",
       "url": "https://gundam-official.com/",
@@ -27422,7 +27520,7 @@
       "region": "jp",
       "title": "桃源暗鬼 Crimson Inferno",
       "headline": "「桃源暗鬼 Crimson Inferno」，DMM GAMESとGoogle Play Gamesで事前登録の受付を開始。登録者数は30万人を突破",
-      "description": "事前登録者数の条件を満たすとプレゼントが増えていきます。今すぐ登録して豪華プレゼントを手に入れましょう。",
+      "description": "TVアニメ『桃源暗鬼』公式ゲーム 『鬼と桃太郎の現代バトルRPG』",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "addedAt": "2026-12-14T10:00:18.280Z",
       "source": "4Gamer",
@@ -27440,14 +27538,13 @@
         "スマホ"
       ],
       "categories": [
-        "prereg",
-        "campaign"
+        "prereg"
       ],
       "platforms": [
         "mobile"
       ],
       "points": null,
-      "image": "https://event-fn.qpyou.cn/event/event/tougenanki/tougenanki_key_no_logo.png"
+      "image": "https://event-fn.qpyou.cn/event/event/tougenanki/tougenanki_open_og.jpg"
     },
     {
       "id": "5334c8d6e058",
@@ -43732,68 +43829,6 @@
       "platforms": [],
       "points": null,
       "image": "https://www.xreal.com/og-home.png"
-    },
-    {
-      "id": "bc82a1364fe1",
-      "url": "https://play.google.com/store/apps/details?id=jp.co.beeworks.nameko.tei",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "冒険宿 なめこ亭",
-      "headline": "『冒険宿 なめこ亭』×マルコメ「料亭の味」コラボ！ 「#なめコメ」投稿でカップみそ汁30個セットが当たる、10月15日から",
-      "description": "一皿の料理から始まる冒険。なめこたちが集う\"冒険宿\"を育てよう！",
-      "publishedAt": "2026-10-16T10:00:00.000Z",
-      "addedAt": "2026-10-16T10:00:16.833Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/16/game/3134094.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "campaign"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/4TwuxFt37IzaUwL-InmDmfk3dyzlHldRm05h7IJwANdtSEnXxMh4HIcKeG7CfVViMhpHl8-gVLV5mSfAVNz2=s0-br30"
-    },
-    {
-      "id": "4185997be97c",
-      "url": "http://www.j-t.co.jp/soft/3ds/el2/",
-      "host": "j-t.co.jp",
-      "region": "jp",
-      "title": "エルミナージュII",
-      "headline": "『エルミナージュII』Switch版の新情報が11月に公開へ。12種族×16職業の“自分だけのパーティー”が組める3DダンジョンRPG",
-      "description": "『エルミナージュII』Switch版の新情報が11月に公開へ。12種族×16職業の“自分だけのパーティー”が組める3DダンジョンRPG",
-      "publishedAt": "2026-10-16T09:31:46.000Z",
-      "addedAt": "2026-10-16T10:00:16.833Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610162l"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [
-        "switch"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "15d08353af9a",
