@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-15T05:00:33.157Z",
+  "updatedAt": "2026-12-15T05:30:19.078Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1433,
+  "total": 1434,
   "regions": {
     "jp": 1062,
-    "global": 371
+    "global": 372
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 130
+      "count": 131
     },
     {
       "id": "mobile",
@@ -11488,10 +11488,10 @@
       "id": "5ce3c516c79f",
       "url": "https://thegameawards.com/brackets/players-voice",
       "host": "thegameawards.com",
-      "region": "jp",
+      "region": "global",
       "title": "TGA2026",
       "headline": "「TGA2026」ファン投票で1位を決める「Players' Voice」受付開始！30本の候補作が一挙公開",
-      "description": "「TGA2026」ファン投票で1位を決める「Players' Voice」受付開始！30本の候補作が一挙公開",
+      "description": "The global celebration of video games. Streams live on all platforms.",
       "publishedAt": "2026-11-30T21:00:03.000Z",
       "addedAt": "2026-11-30T21:00:28.849Z",
       "source": "Game*Spark",
@@ -11509,7 +11509,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": ""
+      "image": "https://assets.thegameawards.com/2026/08/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp"
     },
     {
       "id": "7d39fb703a78",
@@ -20731,7 +20731,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://img.itch.zone/aW1nLzMwMTk4OTI2LnBuZw==/508x254%23b/r4hjQa.png"
+      "image": "https://img.itch.zone/aW1nLzMxNzI3MDkwLnBuZw==/508x254%23b/4deOM3.png"
     },
     {
       "id": "7d4de71cb3f8",
@@ -44119,6 +44119,36 @@
       ],
       "points": null,
       "image": "https://yurucamp-game.enish.com/img/jp/og.jpg?202610011057"
+    },
+    {
+      "id": "80dc29f1a4a2",
+      "url": "https://lineageclassic.ncsoft.jp/",
+      "host": "lineageclassic.ncsoft.jp",
+      "region": "jp",
+      "title": "リネージュ クラシック",
+      "headline": "PC向けMMORPG「リネージュ クラシック」が12月2日にプレオープン決定。装備や序盤に役立つアイテムなどが入手できる事前登録の受付も本日スタート",
+      "description": "『リネージュ クラシック』は、2000年代初期の『リネージュ』を原点に、当時の世界・戦い・つながりを現代に蘇らせるPC向けMMORPG。懐かしくも新しい冒険の世界へ",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "addedAt": "2026-12-15T05:30:19.078Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/579/G057943/20261016040/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://st.ncjapan.co.jp/ncjapan/ncsoft/lc/official/ogImg.jpg"
     },
     {
       "id": "2bc134fe90b5",
