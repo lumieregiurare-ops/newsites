@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:00:17.197Z",
+  "updatedAt": "2026-12-15T06:30:18.834Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 443
+      "count": 444
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 497
+      "count": 498
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 147
+      "count": 146
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 650
+      "count": 651
     },
     {
       "id": "browser",
@@ -124,40 +124,13 @@
     "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
+    "AppBank",
     "Inside",
     "App Store",
-    "AppBank",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
-    {
-      "id": "3991efd866e9",
-      "url": "http://www.cyberfront.co.jp/title/hl2goty/",
-      "host": "cyberfront.co.jp",
-      "region": "jp",
-      "title": "Half-Life",
-      "headline": "20年以上絶版となっていた「Half-Life」シリーズの開発資料集「Half-Life 2: Raising the Bar」が2027年6月15日に増補改訂版として再販決定",
-      "description": "20年以上絶版となっていた「Half-Life」シリーズの開発資料集「Half-Life 2: Raising the Bar」が2027年6月15日に増補改訂版として再販決定",
-      "publishedAt": "2026-12-15T05:54:15.000Z",
-      "addedAt": "2026-12-15T06:00:17.197Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/008/G000811/20261215018/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
     {
       "id": "a1c80380f4bf",
       "url": "https://frostpunk2.com/",
@@ -269,6 +242,41 @@
       ],
       "points": null,
       "image": "https://satori-chu2.com/assets/ogp.jpg"
+    },
+    {
+      "id": "13e3872175a2",
+      "url": "https://apps.apple.com/jp/app/id6476490037",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "桃源暗鬼 Crimson Inferno",
+      "headline": "『桃源暗鬼 Crimson Inferno』が12月14日から事前ダウンロード開始！ 12月15日リリース",
+      "description": "Com2uS Corp.の「桃源暗鬼 Crimson Inferno」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「桃源暗鬼 Crimson Inferno」に似たゲームを見ることな…",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "addedAt": "2026-12-15T06:30:18.834Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/14/game/3202136.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "事前登録",
+        "Android"
+      ],
+      "categories": [
+        "prereg",
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/47/97/a747971f-84bc-c5f3-e3d6-7187c0674930/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "1e9d1afaddf7",
@@ -38114,7 +38122,7 @@
         "pc"
       ],
       "points": null,
-      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261214060030"
+      "image": "https://game.shochiku.co.jp/wp-content/themes/game-shochiku_renewal/assets/images/common/ogp.png?20261215063034"
     },
     {
       "id": "2f282a7a4a54",
@@ -39427,7 +39435,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/76/56/9b76560e-443a-e13f-474e-58d02057d859/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/14/f2/4514f25f-1906-545b-e81f-c13ea3eb80d6/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "c1ad5ec6990a",
