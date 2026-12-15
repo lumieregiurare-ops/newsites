@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:00:38.143Z",
+  "updatedAt": "2026-12-15T11:30:41.884Z",
   "platforms": [
     {
       "id": "switch",
@@ -463,6 +463,18 @@
   ],
   "changes": [
     {
+      "at": "2026-12-15T11:30:41.884Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "グリザイア 集結の百果",
+      "url": "https://grisaia-s100.com/",
+      "image": "https://grisaia-s100.com/asset/pc/pjgs_ogp.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
       "at": "2026-12-15T11:00:38.143Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -522,16 +534,6 @@
         "switch2"
       ],
       "to": "2026年12月17日"
-    },
-    {
-      "at": "2026-12-15T08:00:34.236Z",
-      "type": "new",
-      "label": "新規",
-      "title": "jubeat",
-      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
-      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg",
-      "platforms": [],
-      "to": "2026年12月15日"
     }
   ]
 }
