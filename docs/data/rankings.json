@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T12:30:24.533Z",
+  "updatedAt": "2026-12-16T02:57:18.416Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/14 比）",
+      "note": "Steam の同時接続数ランキング（12/15 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -13,7 +13,7 @@
           "title": "Counter-Strike 2",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1789251637",
           "url": "https://store.steampowered.com/app/730/",
-          "metric": "同時接続 1,166,082人",
+          "metric": "同時接続 1,150,279人",
           "delta": {
             "kind": "same",
             "label": "–",
@@ -26,11 +26,11 @@
           "title": "PUBG: BATTLEGROUNDS",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1786493086",
           "url": "https://store.steampowered.com/app/578080/",
-          "metric": "同時接続 857,456人",
+          "metric": "同時接続 838,100人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -39,11 +39,11 @@
           "title": "Dota 2",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1769535998",
           "url": "https://store.steampowered.com/app/570/",
-          "metric": "同時接続 840,802人",
+          "metric": "同時接続 815,837人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -52,7 +52,7 @@
           "title": "Path of Exile 2",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/4de5b38ea6defe96eb537cc99c001075aefd94a3/header.jpg?t=1797031047",
           "url": "https://store.steampowered.com/app/2694490/",
-          "metric": "同時接続 589,935人",
+          "metric": "同時接続 569,104人",
           "delta": {
             "kind": "same",
             "label": "–",
@@ -65,7 +65,7 @@
           "title": "ROB RUN",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1793811654",
           "url": "https://store.steampowered.com/app/4262460/",
-          "metric": "同時接続 405,248人",
+          "metric": "同時接続 395,980人",
           "delta": {
             "kind": "same",
             "label": "–",
@@ -78,7 +78,7 @@
           "title": "Bongo Cat",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3419430/2e6c93c020fe13d09d8120bb9164ed7cb58f00c5/header.jpg?t=1790066913",
           "url": "https://store.steampowered.com/app/3419430/",
-          "metric": "同時接続 218,263人",
+          "metric": "同時接続 215,867人",
           "delta": {
             "kind": "same",
             "label": "–",
@@ -91,11 +91,11 @@
           "title": "エーペックスレジェンズ",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/6cf04767652d703b6050da84b82cfb1194258d7d/header.jpg?t=1786031871",
           "url": "https://store.steampowered.com/app/1172470/",
-          "metric": "同時接続 195,170人",
+          "metric": "同時接続 190,236人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -104,11 +104,11 @@
           "title": "Deadlock",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
           "url": "https://store.steampowered.com/app/1422450/",
-          "metric": "同時接続 189,980人",
+          "metric": "同時接続 187,724人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -117,11 +117,11 @@
           "title": "Team Fortress 2",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
           "url": "https://store.steampowered.com/app/440/",
-          "metric": "同時接続 124,723人",
+          "metric": "同時接続 124,945人",
           "delta": {
-            "kind": "up",
-            "label": "+3",
-            "value": 3
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -130,7 +130,7 @@
           "title": "Slay the Spire 2",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
           "url": "https://store.steampowered.com/app/2868840/",
-          "metric": "同時接続 110,632人",
+          "metric": "同時接続 110,357人",
           "delta": {
             "kind": "same",
             "label": "–",
@@ -145,7 +145,7 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/14 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/15 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
@@ -189,27 +189,27 @@
         },
         {
           "rank": 4,
-          "title": "Meowdoku!",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/cc/29/4acc29b5-307e-78e9-39e1-c08a2d176aa5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
-          "metric": "Oakever Games",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 5,
           "title": "桃源暗鬼 Crimson Inferno",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/6e/08/8d6e08a0-a3de-7a4b-6e0d-a8969d435663/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037",
           "metric": "Com2uS Corp.",
           "delta": {
             "kind": "up",
-            "label": "+40",
-            "value": 40
+            "label": "+1",
+            "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 5,
+          "title": "Meowdoku!",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/cc/29/4acc29b5-307e-78e9-39e1-c08a2d176aa5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
+          "metric": "Oakever Games",
+          "delta": {
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
@@ -228,10 +228,10 @@
         },
         {
           "rank": 7,
-          "title": "Block Out! - Color Sort Puzzle",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/85/2f/a5852f29-81e0-a655-fff6-8bfa5a83cc0f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/block-out-color-sort-puzzle/id6752672568",
-          "metric": "Grand Games A.Ş.",
+          "title": "麻雀ブラスト (Mahjong Blast)",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/df/aa/f8dfaa3b-e91e-523a-e1b1-89d4bcad44b1/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
+          "metric": "Nebula Studio",
           "delta": {
             "kind": "up",
             "label": "+1",
@@ -241,14 +241,14 @@
         },
         {
           "rank": 8,
-          "title": "麻雀ブラスト (Mahjong Blast)",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/f3/99/47f399c9-ce08-a902-b0fd-102167d563c2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
-          "metric": "Nebula Studio",
+          "title": "Block Out! - Color Sort Puzzle",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/85/2f/a5852f29-81e0-a655-fff6-8bfa5a83cc0f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/block-out-color-sort-puzzle/id6752672568",
+          "metric": "Grand Games A.Ş.",
           "delta": {
             "kind": "down",
-            "label": "-3",
-            "value": -3
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
@@ -259,9 +259,9 @@
           "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297",
           "metric": "Lumi Games",
           "delta": {
-            "kind": "down",
-            "label": "-2",
-            "value": -2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -272,9 +272,9 @@
           "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB/id6741567125",
           "metric": "Farlight Games",
           "delta": {
-            "kind": "up",
-            "label": "+3",
-            "value": 3
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         }

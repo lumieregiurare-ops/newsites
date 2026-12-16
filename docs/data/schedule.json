@@ -1,27 +1,31 @@
 {
-  "updatedAt": "2026-12-15T12:30:42.051Z",
+  "updatedAt": "2026-12-16T02:57:38.376Z",
   "daysAhead": 120,
   "stats": {
     "sec": {
       "feeds": 0,
-      "appstoreSearch": 0.4,
-      "appstoreLookup": 0.6
+      "appstoreSearch": 39.5,
+      "appstoreLookup": 0.9
     },
-    "nintendo": 237,
+    "nintendo": 238,
     "steam": 300,
-    "news": 188,
+    "news": 189,
     "appstore": {
-      "searched": 264,
-      "matched": 154,
+      "searched": 266,
+      "matched": 155,
       "preorder": 3,
       "fromLists": 1,
       "unverified": 4,
-      "lookedUp": 31
+      "lookedUp": 32
     },
     "prereg": 35,
     "preregDropped": [
       {
         "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
+        "reason": "released on App Store"
+      },
+      {
+        "title": "白銀の城",
         "reason": "released on App Store"
       },
       {
@@ -112,1857 +116,12 @@
   },
   "releases": [
     {
-      "id": "959a4ab890d1",
-      "title": "9.8",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.053,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4247050/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4247050/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "93136ff27260",
-      "title": "Act Normal",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.002,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4929280/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "087352aacf75",
-      "title": "Alien Exterminators Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.192,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5129300/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129300/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "fdbcdd8a510b",
-      "title": "American Truck Simulator - Road Trip: RAM & Dodge",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.022,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3793190/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3793190/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "dbfc9077486f",
-      "title": "Astral Domination",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.16,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5579270/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579270/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "9561b0fc4d21",
-      "title": "Bakery Simulator Online",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.031,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4826100/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826100/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3661014cbc90",
-      "title": "BLOOD KESTREL",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.112,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5572020/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5572020/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3dc0112cba56",
-      "title": "Bluefall: Dive Together",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.102,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5650720/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650720/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3307a3f66257",
-      "title": "Boom and Bust: A Minister's Dilemma",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.043,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5783200/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3a4c4e46f3bc",
-      "title": "Bullet Factory",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.149,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5374140/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374140/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "12bf5ca93407",
-      "title": "Candy Factory",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.161,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5435360/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5435360/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "50b0c225b902",
-      "title": "Chess: Apex",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.057,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5145520/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5145520/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "5837c690a1d4",
-      "title": "Christmas Inc",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.096,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4916730/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4916730/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "639c75f86e75",
-      "title": "Christmas Toys Restoration",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.097,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5532730/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532730/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "bfdb74f2bcb1",
-      "title": "Christmasing Around",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.11,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5433450/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433450/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "b79f69cba277",
-      "title": "Cinder Scav: 2381",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.183,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5542290/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542290/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "ace0c17b6053",
-      "title": "Clawuuudy Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.138,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4698910/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4698910/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "59b07939da73",
-      "title": "Cobra Boulevard Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.184,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5261010/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261010/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "6028a8132a56",
-      "title": "Cosmo Leap",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.101,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4271470/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4271470/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "5ded180421ba",
-      "title": "Death Draft Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.164,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5582430/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582430/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "68069b0695d0",
-      "title": "Defilade",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5246700/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "51071de65edb",
-      "title": "Dokimon Frontier",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.017,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5589330/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589330/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "93f7bc5b5caa",
-      "title": "Dokimon Frontier - Maids and Bunny Girls",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.178,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5822170/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822170/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "2f2adce98a96",
-      "title": "Domino Tinkerer Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.155,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5440570/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5440570/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "c58ba6abe3d1",
-      "title": "Doomsday: M.A.D.",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.074,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5464230/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464230/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "9e0a8412c149",
-      "title": "DriftyLands",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.125,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5195430/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5195430/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "b789529861c1",
-      "title": "DURMIENTES del Río Negro",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.15,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5515820/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5515820/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "0ec94c4b2f8d",
-      "title": "Fallen Heroes: The Last Light of a Fallen Crown",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.195,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5665380/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5665380/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "8d3e1fd691b3",
-      "title": "Flash The Floppy Fish Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.181,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5296560/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5296560/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "5013bee7fdb8",
-      "title": "Forged in Formation",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.148,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5622490/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622490/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "8fdf18924f2a",
-      "title": "FPS Performance Lab - コーチ",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.152,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5791730/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791730/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "eaf9eb744037",
-      "title": "Freeway Fever",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.086,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5303410/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303410/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "2041102337a5",
-      "title": "HAMSAW:Z",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6843293705",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/b0/487ab0fa-3115-f69f-46ea-1f5b6f723130/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "ハムスターがチェンソーでゾンビ退治！ 『HAMSAW:Z』iPhone版が12月15日配信開始",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/12/15/game/3203262.php"
-    },
-    {
-      "id": "732a45dc43b7",
-      "title": "Hay in a Needlestack",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.061,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5511320/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511320/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "1cc53b45c2a2",
-      "title": "Hay in a Needlestack Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.156,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5552670/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552670/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "282082f2cca7",
-      "title": "Hellobnb Simulator",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.063,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5463350/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5463350/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "a84219362ffb",
-      "title": "HexaWorld",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.129,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5656710/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656710/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7b30c98422ca",
-      "title": "I Have Bingo But Cannot Scream",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.09,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5061160/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5061160/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "0239537d946d",
-      "title": "Island Miner",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.06,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4806510/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4806510/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "9b4e14f817ab",
-      "title": "jubeat",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
-      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg",
-      "maker": "",
-      "headline": "『jubeat』シリーズ最新作『jubeat U’nit』が2026年12月15日より順次稼働を開始！初めてでも遊びやすい新筐体「jubeat LIGHT CUBE MODEL」…",
-      "source": "電ファミニコゲーマー",
-      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612152w"
-    },
-    {
-      "id": "d77e87fff11d",
-      "title": "Junkyard Builder - Magnet Fishing DLC",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.091,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5370350/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370350/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "e62461790c0d",
-      "title": "KEYCERTO",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.1,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5469410/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5469410/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "f47e636c380e",
-      "title": "Keystrike",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.174,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5097660/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5097660/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "1b639df60a90",
-      "title": "Kins",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.077,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4884550/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4884550/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "6bf0e1889246",
-      "title": "Landlord Empire Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.21,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5603580/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603580/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "a6c1ca850244",
-      "title": "Linked Wheels",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.141,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5037940/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037940/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "f4eef069d98c",
-      "title": "Main Street Operator",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.127,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5070740/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070740/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7abbd48d1331",
-      "title": "Meander",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.107,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4714860/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4714860/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7896d40593ee",
-      "title": "miniopolis Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.175,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5347080/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5347080/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "86635c942e18",
-      "title": "Multi Purpose Wheel Incremental",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.099,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5208040/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5208040/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "455d9fee6255",
-      "title": "My Type of Goblin: A Climbing ASDFenture",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.142,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4321950/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4321950/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7219d3578760",
-      "title": "My Type of Goblin: A Climbing ASDFenture - Supporter Package",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.151,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5786100/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786100/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "105a2edb2dca",
-      "title": "Necropolis",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.193,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5649750/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649750/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "e7128efc8164",
-      "title": "NEOVERSE 2: Companion Star",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.075,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5219010/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219010/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "aebf3293992c",
-      "title": "NULL.REF EXODUS Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.146,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5687480/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5687480/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "96ba3b9625e8",
-      "title": "Nut Clicker Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.165,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5791590/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5791590/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "64b70d1ae5e5",
-      "title": "Orson, P.I.: Midnight at the Grand Hotel",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.118,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3401150/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3401150/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "11c619db4512",
-      "title": "Panic at the Pole",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.153,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5317130/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317130/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "e5a9f2f573ad",
-      "title": "Paper Wings Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.166,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5789480/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789480/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "1f99bd25cab1",
-      "title": "Pave The Universe",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.087,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5551820/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5551820/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "96628b63e4a1",
-      "title": "Paws vs Power Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.136,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5688500/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5688500/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7b6e61b84cc6",
-      "title": "Pizza Vs. Skeletons",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.115,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5034570/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5034570/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3a454468e6e4",
-      "title": "Planetarium",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.158,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5790190/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790190/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "52749e6457af",
-      "title": "REANIMAL: Red Flags",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "platforms": [
-        "switch2"
-      ],
-      "url": "https://store-jp.nintendo.com/item/software/D70050000067553",
-      "image": "https://img-eshop.cdn.nintendo.net/i/ee7a13ef164bf414cf12d00c351a5b3f1667b40cd9eaea6056e02b298dee9596.jpg",
-      "maker": "THQ Nordic ジャパン",
-      "genre": [],
-      "price": 1430,
-      "status": "",
-      "priority": 2,
-      "source": "Nintendo",
-      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
-    },
-    {
-      "id": "4f5877ddc8e8",
-      "title": "Relic Guardian - Embers of Empyrean",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.185,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5567820/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567820/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3a8b9cd2d7c8",
-      "title": "Relocate Motorhomes Simulator",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.048,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5174850/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174850/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "c9ab79158205",
-      "title": "Rudravati: Curse of Bhankilla",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.187,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4201310/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4201310/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "d38352699a71",
-      "title": "Runes & Revenue",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.143,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3359700/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3359700/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "6438a03a5fc2",
-      "title": "Rush Your Band",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.095,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3453430/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3453430/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "07a43abb7589",
-      "title": "Ryze Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.145,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4137850/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4137850/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "52e77750066b",
-      "title": "S-Ranker",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.147,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4616970/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4616970/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "833b701e60be",
-      "title": "Sandcastle（サンドキャッスル）",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.001,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3216520/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "a5ea2aa72044",
-      "title": "Sanitarium Enhanced",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.012,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4980620/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980620/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "275642b394b1",
-      "title": "ShuriSeek",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.159,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5773240/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773240/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "4240d63e08be",
-      "title": "Snowed In",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.036,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5049110/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049110/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "c3344d1e74f9",
-      "title": "Sort It Out Santa",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.128,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5651360/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5651360/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "6cec3f44bbd3",
-      "title": "Sort The Plushie Store",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.072,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5441030/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5441030/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "c49a12c8aa98",
-      "title": "SplitFire AI",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.14,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4277710/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4277710/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "3873b05d74fe",
-      "title": "Starfall Samurai",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.079,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4967630/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4967630/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "f7aacf0952f3",
-      "title": "Super SteamPuff: Double Reload",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.197,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3373610/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3373610/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "93d57e7b4d4d",
-      "title": "SZKELETAL: エストロゲン・ドラキュラのポテト飢餓",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.085,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4754300/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754300/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "decf14daa675",
-      "title": "SZKELETAL: ポテト・サウンドトラック",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.18,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5275600/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275600/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "bc2fdfc44173",
-      "title": "Talebinder",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.189,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5450550/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450550/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "05defd53f7b6",
-      "title": "TCG Football Card Shop Simulator",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.059,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4702140/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702140/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "10ecd1876b2b",
-      "title": "The Endgame is ME",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.137,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5629950/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629950/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "d2d7af6e99e3",
-      "title": "The House Doesn't End",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.117,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5458520/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458520/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "999d834801e6",
-      "title": "The Park Keeper - First Days",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.089,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5484380/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484380/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "e8b3918e976f",
-      "title": "The Secret Beneath Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.179,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5585920/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5585920/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "22c76c869378",
-      "title": "This Game Is Not For You: It's For AI",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.054,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5542380/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5542380/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "c221b4a1faab",
-      "title": "Thousands Will Fall",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.092,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5530830/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530830/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "13a6fe706657",
-      "title": "Time Defense Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.144,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/2249680/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2249680/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "b772c9744a38",
-      "title": "TongTongTongTong",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.135,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5762110/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762110/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "637cfafad5a2",
-      "title": "Treasury of Lies",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.134,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5486910/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5486910/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "713a581173aa",
-      "title": "Tutsak",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.108,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4414800/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4414800/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "b73c64b4e34a",
-      "title": "Typoet",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.13,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4387530/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387530/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "78ae61991d53",
-      "title": "Tyrants Must Fall",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.109,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4464400/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4464400/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "29c31a6f01fc",
-      "title": "Very Busy Business Owner",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.121,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5516830/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5516830/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "590a2d5b658f",
-      "title": "Wish In One Hand",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.176,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5168500/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5168500/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "0f66fadbeed0",
-      "title": "World Trails: Hiking Simulator",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.105,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5590280/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590280/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "2e86d71f01df",
-      "title": "XENOBLASTERS",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.133,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5622400/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622400/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "ba00e5a6b9a2",
-      "title": "You're Nuts! — ユー・アー・ナッツ！",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.056,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3854950/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3854950/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "d95f672762b8",
-      "title": "You're Nuts! Soundtrack",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.157,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5562980/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562980/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "a06bc75e48d4",
-      "title": "Zup! C",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.067,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5530020/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530020/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "7b165e12a34f",
-      "title": "おひさまのゴロゴロ体験版",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.123,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5464490/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464490/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "57d0b0fac0da",
-      "title": "コマンドス オリジンズ デラックスエディション",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "switch2"
-      ],
-      "url": "https://kalypsomedia.co.jp/commandos-origins/",
-      "image": "",
-      "maker": "",
-      "headline": "「コマンドス オリジンズ デラックスエディション」，Switch2向けに12月15日配信決定。Joy-Con 2のマウス操作や2人協力プレイに対応",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/059/G105909/20261117037/"
-    },
-    {
-      "id": "2d11388e5cbe",
-      "title": "ニャンタムジャンプ Demo",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.122,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5356360/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356360/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "0a60bf96b26b",
-      "title": "ブラックホール解体社",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.171,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5496770/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5496770/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "8d1cb5293909",
-      "title": "ライアーゲーム：キャンバス",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.19,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5444870/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5444870/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "91732ea0ad33",
-      "title": "ラッキーミルクティー",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.111,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4382360/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4382360/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "828912eed2b7",
-      "title": "鬼滅の刃",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://kimetsu.com/",
-      "image": "https://kimetsu.com/assets/ogp.png",
-      "maker": "",
-      "headline": "『鬼滅の刃』アプリゲームの最新情報を届ける「鬼殺隊報 特別版」が12月15日より配信決定。竈門禰豆子役・鬼頭明里さんが出演",
-      "source": "電ファミニコゲーマー",
-      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612082y"
-    },
-    {
-      "id": "879ad91feec7",
-      "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6756639889",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/dc/ee/dedcee38-aa68-ad78-e5cd-65008e4e15b1/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "「初音ミク」新作スマホ向けゲーム『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』本日12月15日より基本プレイ無料で配信開始",
-      "source": "電ファミニコゲーマー",
-      "sourceUrl": "https://news.denfaminicogamer.jp/news/2612153b"
-    },
-    {
-      "id": "9a6ddc71eab8",
-      "title": "少年の学校からの脱出",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.064,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3760470/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3760470/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "840e044dd556",
-      "title": "聖痕のアルテミスト",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "maker": "",
-      "headline": "ローグライトTD RPG『聖痕のアルテミスト』が12月15日配信決定！ 事前登録開始、鈴代紗弓・本多真梨子ら声優陣も発表",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/11/16/game/3168035.php"
-    },
-    {
-      "id": "a24d4fd95a7f",
-      "title": "電卓 - Desktop Mate Widgets GUMI DLC",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.188,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5615670/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615670/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
-      "id": "139b2e76acf7",
-      "title": "疯狂邻居",
-      "date": "2026-12-15",
-      "dateText": "2026年12月15日",
-      "sortKey": "2026-12-15",
-      "priority": 3.206,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5704040/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704040/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
       "id": "c219e4accc88",
       "title": "100パーセントラブペット",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.2439999999999998,
+      "priority": 3.141,
       "platforms": [
         "pc"
       ],
@@ -1978,7 +137,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.006,
+      "priority": 3.003,
       "platforms": [
         "pc"
       ],
@@ -1994,7 +153,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.035,
+      "priority": 3.028,
       "platforms": [
         "pc"
       ],
@@ -2010,7 +169,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.202,
+      "priority": 3.102,
       "platforms": [
         "pc"
       ],
@@ -2021,12 +180,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "990a751bc8ad",
+      "title": "BIDTOWN: The Tycoon Board Game",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.204,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5642040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642040/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "cb77a24eb8bb",
       "title": "Blockstein Demo",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.235,
+      "priority": 3.132,
       "platforms": [
         "pc"
       ],
@@ -2042,7 +217,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.268,
+      "priority": 3.17,
       "platforms": [
         "pc"
       ],
@@ -2058,7 +233,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.2720000000000002,
+      "priority": 3.174,
       "platforms": [
         "pc"
       ],
@@ -2074,7 +249,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.231,
+      "priority": 3.1310000000000002,
       "platforms": [
         "pc"
       ],
@@ -2090,7 +265,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.233,
+      "priority": 3.13,
       "platforms": [
         "pc"
       ],
@@ -2106,7 +281,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.082,
+      "priority": 3.053,
       "platforms": [
         "pc"
       ],
@@ -2117,12 +292,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "6c81320ccf2d",
+      "title": "Cozy Holiday 2",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.096,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5574450/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574450/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "dd892d2d4b21",
       "title": "Crack & Stack Demo",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.213,
+      "priority": 3.114,
       "platforms": [
         "pc"
       ],
@@ -2138,7 +329,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.269,
+      "priority": 3.171,
       "platforms": [
         "pc"
       ],
@@ -2154,7 +345,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.008,
+      "priority": 3.006,
       "platforms": [
         "pc"
       ],
@@ -2170,7 +361,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.028,
+      "priority": 3.022,
       "platforms": [
         "pc"
       ],
@@ -2186,7 +377,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.248,
+      "priority": 3.145,
       "platforms": [
         "pc"
       ],
@@ -2202,7 +393,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.224,
+      "priority": 3.123,
       "platforms": [
         "pc"
       ],
@@ -2218,7 +409,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.212,
+      "priority": 3.112,
       "platforms": [
         "pc"
       ],
@@ -2234,7 +425,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.069,
+      "priority": 3.047,
       "platforms": [
         "pc"
       ],
@@ -2250,7 +441,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.291,
+      "priority": 3.194,
       "platforms": [
         "pc"
       ],
@@ -2261,12 +452,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "5584ce3c489a",
+      "title": "Emerald Space Courier Soundtrack",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.21,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5546390/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546390/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "71230e876e22",
       "title": "Fakutori",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.038,
+      "priority": 3.03,
       "platforms": [
         "pc"
       ],
@@ -2282,7 +489,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.209,
+      "priority": 3.105,
       "platforms": [
         "pc"
       ],
@@ -2298,7 +505,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.292,
+      "priority": 3.19,
       "platforms": [
         "pc"
       ],
@@ -2314,7 +521,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.245,
+      "priority": 3.143,
       "platforms": [
         "pc"
       ],
@@ -2330,7 +537,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.265,
+      "priority": 3.162,
       "platforms": [
         "pc"
       ],
@@ -2346,7 +553,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.2560000000000002,
+      "priority": 3.153,
       "platforms": [
         "pc"
       ],
@@ -2362,7 +569,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.162,
+      "priority": 3.074,
       "platforms": [
         "pc"
       ],
@@ -2378,7 +585,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.267,
+      "priority": 3.169,
       "platforms": [
         "pc"
       ],
@@ -2394,7 +601,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.201,
+      "priority": 3.104,
       "platforms": [
         "pc"
       ],
@@ -2410,7 +617,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.009,
+      "priority": 3.004,
       "platforms": [
         "pc"
       ],
@@ -2426,7 +633,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.22,
+      "priority": 3.1189999999999998,
       "platforms": [
         "pc"
       ],
@@ -2437,28 +644,12 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "b3dc864e101a",
-      "title": "Haul Yeah!",
-      "date": "2026-12-16",
-      "dateText": "2026年12月16日",
-      "sortKey": "2026-12-16",
-      "priority": 3.037,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/3091040/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3091040/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
       "id": "3e981198edeb",
       "title": "Hexwell",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.243,
+      "priority": 3.142,
       "platforms": [
         "pc"
       ],
@@ -2469,28 +660,12 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "239a4b10442c",
-      "title": "Hodl Hustle",
-      "date": "2026-12-16",
-      "dateText": "2026年12月16日",
-      "sortKey": "2026-12-16",
-      "priority": 3.216,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/5710880/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5710880/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
       "id": "82ca5a2b4e49",
       "title": "HOMELESS 1999",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.262,
+      "priority": 3.16,
       "platforms": [
         "pc"
       ],
@@ -2506,7 +681,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.026,
+      "priority": 3.02,
       "platforms": [
         "pc"
       ],
@@ -2522,7 +697,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.199,
+      "priority": 3.1,
       "platforms": [
         "pc"
       ],
@@ -2538,7 +713,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.211,
+      "priority": 3.106,
       "platforms": [
         "pc"
       ],
@@ -2554,7 +729,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.215,
+      "priority": 3.116,
       "platforms": [
         "pc"
       ],
@@ -2570,7 +745,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.263,
+      "priority": 3.158,
       "platforms": [
         "pc"
       ],
@@ -2586,7 +761,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.1390000000000002,
+      "priority": 3.072,
       "platforms": [
         "pc"
       ],
@@ -2602,7 +777,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.021,
+      "priority": 3.015,
       "platforms": [
         "pc"
       ],
@@ -2618,7 +793,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.172,
+      "priority": 3.078,
       "platforms": [
         "pc"
       ],
@@ -2634,7 +809,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.298,
+      "priority": 3.202,
       "platforms": [
         "pc"
       ],
@@ -2650,7 +825,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.258,
+      "priority": 3.135,
       "platforms": [
         "pc"
       ],
@@ -2666,7 +841,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.025,
+      "priority": 3.017,
       "platforms": [
         "pc"
       ],
@@ -2682,7 +857,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.237,
+      "priority": 3.133,
       "platforms": [
         "pc"
       ],
@@ -2698,7 +873,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.124,
+      "priority": 3.069,
       "platforms": [
         "pc"
       ],
@@ -2714,7 +889,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.205,
+      "priority": 3.108,
       "platforms": [
         "pc"
       ],
@@ -2730,7 +905,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.173,
+      "priority": 3.083,
       "platforms": [
         "pc"
       ],
@@ -2746,7 +921,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.169,
+      "priority": 3.084,
       "platforms": [
         "pc"
       ],
@@ -2757,12 +932,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "447e2dbc03b4",
+      "title": "ONI-WARDEN Demo",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.196,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/3686220/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3686220/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "c6360d4777b4",
       "title": "Our Light Affliction: Spider's Covenant",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.052,
+      "priority": 3.04,
       "platforms": [
         "pc"
       ],
@@ -2778,7 +969,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.257,
+      "priority": 3.154,
       "platforms": [
         "pc"
       ],
@@ -2794,7 +985,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.191,
+      "priority": 3.089,
       "platforms": [
         "pc"
       ],
@@ -2810,7 +1001,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.251,
+      "priority": 3.149,
       "platforms": [
         "pc"
       ],
@@ -2826,7 +1017,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.249,
+      "priority": 3.147,
       "platforms": [
         "pc"
       ],
@@ -2842,7 +1033,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.204,
+      "priority": 3.103,
       "platforms": [
         "pc"
       ],
@@ -2858,7 +1049,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.247,
+      "priority": 3.144,
       "platforms": [
         "pc"
       ],
@@ -2874,7 +1065,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.106,
+      "priority": 3.062,
       "platforms": [
         "pc"
       ],
@@ -2890,7 +1081,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.113,
+      "priority": 3.064,
       "platforms": [
         "pc"
       ],
@@ -2906,7 +1097,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.286,
+      "priority": 3.185,
       "platforms": [
         "pc"
       ],
@@ -2922,7 +1113,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.208,
+      "priority": 3.099,
       "platforms": [
         "pc"
       ],
@@ -2938,7 +1129,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.241,
+      "priority": 3.138,
       "platforms": [
         "pc"
       ],
@@ -2954,7 +1145,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.23,
+      "priority": 3.126,
       "platforms": [
         "pc"
       ],
@@ -2970,7 +1161,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.01,
+      "priority": 3.008,
       "platforms": [
         "pc"
       ],
@@ -2986,7 +1177,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.276,
+      "priority": 3.18,
       "platforms": [
         "pc"
       ],
@@ -3002,7 +1193,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.221,
+      "priority": 3.118,
       "platforms": [
         "pc"
       ],
@@ -3018,7 +1209,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.12,
+      "priority": 3.068,
       "platforms": [
         "pc"
       ],
@@ -3034,7 +1225,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.218,
+      "priority": 3.117,
       "platforms": [
         "pc"
       ],
@@ -3050,7 +1241,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.198,
+      "priority": 3.101,
       "platforms": [
         "pc"
       ],
@@ -3061,17 +1252,17 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "3d8f6e4b6294",
-      "title": "Spare Parts: Episode 3",
+      "id": "4705ffd87683",
+      "title": "Space Inflation",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.226,
+      "priority": 3.172,
       "platforms": [
         "pc"
       ],
-      "url": "https://store.steampowered.com/app/5615030/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615030/header.jpg",
+      "url": "https://store.steampowered.com/app/4017420/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017420/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -3082,7 +1273,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.25,
+      "priority": 3.146,
       "platforms": [
         "pc"
       ],
@@ -3098,7 +1289,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.2640000000000002,
+      "priority": 3.161,
       "platforms": [
         "pc"
       ],
@@ -3114,7 +1305,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.167,
+      "priority": 3.07,
       "platforms": [
         "pc"
       ],
@@ -3130,7 +1321,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.259,
+      "priority": 3.155,
       "platforms": [
         "pc"
       ],
@@ -3146,7 +1337,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.293,
+      "priority": 3.195,
       "platforms": [
         "pc"
       ],
@@ -3162,7 +1353,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.214,
+      "priority": 3.115,
       "platforms": [
         "pc"
       ],
@@ -3178,7 +1369,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.275,
+      "priority": 3.181,
       "platforms": [
         "pc"
       ],
@@ -3194,7 +1385,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.207,
+      "priority": 3.109,
       "platforms": [
         "pc"
       ],
@@ -3210,7 +1401,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.239,
+      "priority": 3.134,
       "platforms": [
         "pc"
       ],
@@ -3226,7 +1417,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.255,
+      "priority": 3.151,
       "platforms": [
         "pc"
       ],
@@ -3242,7 +1433,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.242,
+      "priority": 3.1390000000000002,
       "platforms": [
         "pc"
       ],
@@ -3253,12 +1444,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "6536f45cce9b",
+      "title": "Tiny Airline",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.159,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5337690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337690/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "a6122603eb6f",
       "title": "Tontics: Gallery Heist",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.044,
+      "priority": 3.018,
       "platforms": [
         "pc"
       ],
@@ -3274,7 +1481,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.018,
+      "priority": 3.013,
       "platforms": [
         "pc"
       ],
@@ -3290,7 +1497,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.277,
+      "priority": 3.183,
       "platforms": [
         "pc"
       ],
@@ -3306,7 +1513,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.252,
+      "priority": 3.148,
       "platforms": [
         "pc"
       ],
@@ -3322,7 +1529,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.266,
+      "priority": 3.168,
       "platforms": [
         "pc"
       ],
@@ -3338,7 +1545,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.274,
+      "priority": 3.177,
       "platforms": [
         "pc"
       ],
@@ -3354,7 +1561,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.273,
+      "priority": 3.176,
       "platforms": [
         "pc"
       ],
@@ -3370,7 +1577,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.24,
+      "priority": 3.136,
       "platforms": [
         "pc"
       ],
@@ -3381,35 +1588,12 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "bc2bdeaf115f",
-      "title": "You're Nuts! — ユー・アー・ナッツ！",
-      "date": "2026-12-16",
-      "dateText": "2026年12月16日",
-      "sortKey": "2026-12-16",
-      "platforms": [
-        "switch"
-      ],
-      "url": "https://store-jp.nintendo.com/item/software/D70010000122180",
-      "image": "https://img-eshop.cdn.nintendo.net/i/7a34e73727c67e509471c06f839a7a6aacc6bfc8a88c650af58c6ef06d9af839.jpg",
-      "maker": "EP Games",
-      "genre": [
-        "パズル",
-        "パーティー",
-        "ストラテジー"
-      ],
-      "price": 1350,
-      "status": "予約受付中",
-      "priority": 1,
-      "source": "Nintendo",
-      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
-    },
-    {
       "id": "86cf4ba40be9",
       "title": "アトランチスの謎",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.232,
+      "priority": 3.127,
       "platforms": [
         "pc"
       ],
@@ -3425,7 +1609,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.228,
+      "priority": 3.124,
       "platforms": [
         "pc"
       ],
@@ -3436,12 +1620,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "b02e0b685bcf",
+      "title": "サム・ブク・ペル",
+      "date": "2026-12-16",
+      "dateText": "2026年12月16日",
+      "sortKey": "2026-12-16",
+      "priority": 3.211,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5450980/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450980/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "a62833a018b3",
       "title": "スーパーアラビアン",
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.234,
+      "priority": 3.129,
       "platforms": [
         "pc"
       ],
@@ -3457,7 +1657,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.163,
+      "priority": 3.067,
       "platforms": [
         "pc"
       ],
@@ -3473,7 +1673,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.2800000000000002,
+      "priority": 3.165,
       "platforms": [
         "pc"
       ],
@@ -3489,7 +1689,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.278,
+      "priority": 3.166,
       "platforms": [
         "pc"
       ],
@@ -3505,7 +1705,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.284,
+      "priority": 3.163,
       "platforms": [
         "pc"
       ],
@@ -3521,7 +1721,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.281,
+      "priority": 3.175,
       "platforms": [
         "pc"
       ],
@@ -3537,7 +1737,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.225,
+      "priority": 3.121,
       "platforms": [
         "pc"
       ],
@@ -3553,7 +1753,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.004,
+      "priority": 3.001,
       "platforms": [
         "pc"
       ],
@@ -3569,7 +1769,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.104,
+      "priority": 3.061,
       "platforms": [
         "pc"
       ],
@@ -3585,7 +1785,7 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.253,
+      "priority": 3.15,
       "platforms": [
         "pc"
       ],
@@ -3620,12 +1820,28 @@
       "date": "2026-12-16",
       "dateText": "2026年12月16日",
       "sortKey": "2026-12-16",
-      "priority": 3.26,
+      "priority": 3.157,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5007320/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5007320/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "0633d286a22f",
+      "title": "Adventure Reznara",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.26,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5049520/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049520/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -3653,12 +1869,44 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "10900357b836",
+      "title": "Anabasis - The Long March",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.227,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5483290/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5483290/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "73704c7b9d3f",
+      "title": "Ants 2D",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.274,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5650080/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650080/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "e6b2c3146f23",
       "title": "Aqua Factory Simulator",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.078,
+      "priority": 3.05,
       "platforms": [
         "pc"
       ],
@@ -3669,12 +1917,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "4adcf7c2714c",
+      "title": "Arcane Caravan",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.273,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5652040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652040/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "330f36f7b913",
       "title": "ARCHIVIST: Tidy Up & Sort",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.045,
+      "priority": 3.035,
       "platforms": [
         "pc"
       ],
@@ -3685,12 +1949,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "33f9eb557d29",
+      "title": "AudioRim - Music Visualizer Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.286,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517790/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "55ce30986dc1",
       "title": "BallisticNG - Neurodrome",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.261,
+      "priority": 3.152,
       "platforms": [
         "pc"
       ],
@@ -3747,12 +2027,28 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "13327a2b4c66",
+      "title": "BLOOD IRON",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.298,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5465170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5465170/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "1f31d51d743b",
       "title": "Car Rental Simulator: Prologue - Early Days",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.03,
+      "priority": 3.025,
       "platforms": [
         "pc"
       ],
@@ -3763,12 +2059,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "4d78faba0b8d",
+      "title": "Charon's Corner",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.205,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5405790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5405790/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "2e715801b962",
       "title": "Chill with You : Lo-Fi Story - Room & Cozy Activities Expansion",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.132,
+      "priority": 3.077,
       "platforms": [
         "pc"
       ],
@@ -3784,7 +2096,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.27,
+      "priority": 3.156,
       "platforms": [
         "pc"
       ],
@@ -3795,17 +2107,97 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "320681d5de98",
+      "title": "Click to Medieval Roguelite",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.248,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4386570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4386570/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "6563c82f7d4b",
       "title": "Collectible Cars Shop Simulator",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.285,
+      "priority": 3.188,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/4075210/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075210/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "76bbc6cd75f2",
+      "title": "Cooking Simulator – Classic Porcelain: Collection Pack",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.247,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5595890/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595890/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "27139ab8864f",
+      "title": "Cooking Simulator – Classic Porcelain: Starter Pack",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.245,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5595880/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595880/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "806c0fa60ed9",
+      "title": "Couch Potato",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.208,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5581820/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581820/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "abdaa7c0d2f0",
+      "title": "Cyber Maze",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.294,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5327910/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5327910/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -3834,6 +2226,22 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "4f18ee273ad7",
+      "title": "Delivery Inc",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.255,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5657380/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657380/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "e9f3aae13abd",
       "title": "Dice Gambit",
       "date": "2026-12-17",
@@ -3854,6 +2262,22 @@
       "priority": 2,
       "source": "Nintendo",
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "4f574edf1d8b",
+      "title": "Dirty Derby",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.232,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5116420/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5116420/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
       "id": "e2ef30bbe482",
@@ -3894,33 +2318,33 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
-      "id": "45cbb593e512",
-      "title": "DULL ACHE",
+      "id": "15f053530c80",
+      "title": "Doombell Dungeon",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.296,
+      "priority": 3.243,
       "platforms": [
         "pc"
       ],
-      "url": "https://store.steampowered.com/app/5403540/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403540/header.jpg",
+      "url": "https://store.steampowered.com/app/5623770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623770/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
-      "id": "6118f3e588b9",
-      "title": "DYNASTY: Silk & Blood",
+      "id": "45cbb593e512",
+      "title": "DULL ACHE",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.103,
+      "priority": 3.2,
       "platforms": [
         "pc"
       ],
-      "url": "https://store.steampowered.com/app/5578780/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578780/header.jpg",
+      "url": "https://store.steampowered.com/app/5403540/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403540/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -3969,17 +2393,193 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "1b89af99a461",
+      "title": "Epoch Vault: Archive No. 02 — Titanic",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.27,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5767600/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767600/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "6870e4c67636",
+      "title": "ERLIK - Kam Bitig: Digital Lore Book",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.219,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5558690/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5558690/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "904cb91dd02a",
+      "title": "Fable of: Hero's Army",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.296,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5537500/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537500/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "fc13b12640f8",
+      "title": "Farmer's Life - Time to Celebrate DLC",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.214,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5384810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384810/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "e5f2a05369fa",
+      "title": "Federal Reserve Simulator - European Central Bank",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2800000000000002,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5656120/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656120/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "628a562733e9",
+      "title": "Firebase Zero",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.269,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5503120/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503120/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "81dd65a5719b",
+      "title": "FlashBoss - Arabic Core",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.223,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5776740/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776740/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "936ac2c655c1",
+      "title": "GamerCounter - Mouse & Keyboard Stats Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.283,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517760/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517760/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "0e6c939fccbd",
       "title": "GLIDE",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.2,
+      "priority": 3.09,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/3369440/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3369440/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "82a1958a1203",
+      "title": "Gnome Cottage Cleanup!",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.224,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5395860/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5395860/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "128e9fe686e9",
+      "title": "Grand Theft Atom Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.292,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5603910/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603910/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "3f2a2231a42a",
+      "title": "Greed, the dice game",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.242,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5577680/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577680/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4004,12 +2604,108 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "d3d5dc9b2ef3",
+      "title": "HUEMBLEM",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.215,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5093990/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093990/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "ba6254d367ed",
+      "title": "Icy Tower (Original Game Soundtrack)",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.221,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5555380/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5555380/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "9d5dc13231eb",
+      "title": "Idler Coin Pusher",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.216,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5198810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5198810/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "85c7c22443a4",
+      "title": "Idler Coin Pusher - Roulette Infinity",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.241,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5262060/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262060/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "697fc920a46c",
+      "title": "Idler Coin Pusher - Slots Infinity",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.24,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5262050/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262050/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "bf57e4c1d35c",
+      "title": "Idler Coin Pusher - Third Feeder Pack",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.237,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5262040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262040/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "32dae2af4a6f",
       "title": "In Falsus - HARDCORE TANO*C Collaboration Song Pack",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.289,
+      "priority": 3.191,
       "platforms": [
         "pc"
       ],
@@ -4020,17 +2716,81 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "eb7a6532fd20",
+      "title": "Iron Dogs Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.267,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5330300/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5330300/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "6b4e4ce537df",
       "title": "Islandry",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.227,
+      "priority": 3.12,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5166370/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166370/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "67400383dcfa",
+      "title": "KN Tower - Television",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.235,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5423810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5423810/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "a86aa14375f5",
+      "title": "La Revolution Simulator Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.259,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5664800/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664800/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "6bf0e1889246",
+      "title": "Landlord Empire",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.293,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5603580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5603580/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4059,12 +2819,28 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "e19fd7f11dc0",
+      "title": "Legendary Mouse Forge - Cursor Effects Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.29,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5543780/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543780/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "cb2a5f4c40d4",
       "title": "Little Hamster: Find and Organize",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.05,
+      "priority": 3.039,
       "platforms": [
         "pc"
       ],
@@ -4080,12 +2856,60 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.011,
+      "priority": 3.007,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5456650/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456650/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "6726a47a60fa",
+      "title": "MAD: Mission Asteroid Destruction Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.234,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5732550/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732550/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "96727f087528",
+      "title": "Master of None: A Keagan Side Story",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.251,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5200250/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5200250/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "30593bbb4051",
+      "title": "Melon-Gustard",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.249,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5659190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659190/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4114,12 +2938,60 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "e2551c53ab5a",
+      "title": "Moonripple Lake Original Soundtrack I",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.262,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5523180/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5523180/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "9d4c8bda602a",
+      "title": "MOTHERLODE",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2439999999999998,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5244330/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5244330/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "90f3c08a1007",
+      "title": "Mutoid 2",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.231,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5590990/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590990/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "c31fe6aaf57e",
       "title": "My Unicorn Ranch",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.294,
+      "priority": 3.197,
       "platforms": [
         "pc"
       ],
@@ -4158,7 +3030,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.08,
+      "priority": 3.055,
       "platforms": [
         "pc"
       ],
@@ -4192,17 +3064,65 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "c5cf45f102ea",
+      "title": "One Mote",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.263,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5480410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480410/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "b07dad6ae954",
+      "title": "ONSIGHT",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.265,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5044050/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044050/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "66b87da3abf7",
       "title": "OpenFront - Deluxe Edition",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.288,
+      "priority": 3.189,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5037540/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5037540/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "619a37768fa9",
+      "title": "Orbital Battlefront Eclipse",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.297,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5420270/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420270/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4236,12 +3156,28 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.065,
+      "priority": 3.044,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/4522670/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522670/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "a0b6e203b514",
+      "title": "Phantom Shapes",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2720000000000002,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5581730/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581730/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4269,12 +3205,44 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "319fceed8288",
+      "title": "Ping & Prowl 声东迹西",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.225,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5219410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219410/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "bf08868dc34c",
+      "title": "PlotWeb - Mind Map & Flowchart Planner Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.287,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517800/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517800/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "33299c14f4fd",
       "title": "Pocket Cultivation",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.203,
+      "priority": 3.092,
       "platforms": [
         "pc"
       ],
@@ -4308,6 +3276,70 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "05bd280b9598",
+      "title": "Pull the Weeds",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.261,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5614600/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614600/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "d22ec367f026",
+      "title": "Red Timewarp: Beyond Reality",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.213,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4977470/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4977470/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "08b761be7f0b",
+      "title": "Revasion",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.25,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/1749050/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1749050/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "2dbf0579f258",
+      "title": "Robokitties: MEGASTRUCTURE",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.246,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5070060/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070060/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "8d83f8dfd3a5",
       "title": "Rocky Castle",
       "date": "2026-12-17",
@@ -4336,7 +3368,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.295,
+      "priority": 3.199,
       "platforms": [
         "pc"
       ],
@@ -4352,7 +3384,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.032,
+      "priority": 3.024,
       "platforms": [
         "pc"
       ],
@@ -4368,7 +3400,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.098,
+      "priority": 3.063,
       "platforms": [
         "pc"
       ],
@@ -4379,12 +3411,44 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "c368aef3bb81",
+      "title": "ScreenMod - Desktop Filters Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.285,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517780/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517780/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "363ee0d799da",
+      "title": "Seaside Treasures",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2359999999999998,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5608140/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608140/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "95a849928d03",
       "title": "Ship Graveyard Simulator 2 - Carriers DLC",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.154,
+      "priority": 3.08,
       "platforms": [
         "pc"
       ],
@@ -4400,7 +3464,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.223,
+      "priority": 3.122,
       "platforms": [
         "pc"
       ],
@@ -4411,12 +3475,60 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "31dce8bbe968",
+      "title": "Slender Island",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.268,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5265330/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5265330/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "fd7409d5c871",
+      "title": "SlideOrbs - Desktop Organizer Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.289,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5543550/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5543550/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "420211694aa9",
+      "title": "So... Another Shift?",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.295,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5521190/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521190/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "e2ef1dc4946a",
       "title": "Solo Chudding",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.027,
+      "priority": 3.021,
       "platforms": [
         "pc"
       ],
@@ -4432,12 +3544,44 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.287,
+      "priority": 3.186,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5300110/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300110/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "9cf6e15a291e",
+      "title": "Sorting Waifu Figures!",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.209,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5622200/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622200/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "f2680291e355",
+      "title": "SoundClamp - Volume Limiter & Leveler Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.288,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517810/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4471,12 +3615,28 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.194,
+      "priority": 3.094,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5190820/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190820/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "02b27c7f8baf",
+      "title": "Suitcase Stories - Supporter Pack",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.252,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5702560/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5702560/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4488,7 +3648,8 @@
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
       "platforms": [
-        "switch"
+        "switch",
+        "pc"
       ],
       "url": "https://store-jp.nintendo.com/item/software/D70010000136581",
       "image": "https://img-eshop.cdn.nintendo.net/i/25f4cb44f0666edeb1b6fb10d61d4af1a13d659d9272033843783bafab9d2e2d.jpg",
@@ -4510,7 +3671,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.219,
+      "priority": 3.113,
       "platforms": [
         "pc"
       ],
@@ -4521,12 +3682,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "e0c93208c315",
+      "title": "Taskbarmancer Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.258,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5592900/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592900/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "8c85f7c9f130",
       "title": "Tasty Business",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.283,
+      "priority": 3.182,
       "platforms": [
         "pc"
       ],
@@ -4542,7 +3719,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.07,
+      "priority": 3.045,
       "platforms": [
         "pc"
       ],
@@ -4553,12 +3730,44 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "dfc648eec78a",
+      "title": "The Absolute Destroyer Soundtrack",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.257,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5823790/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5823790/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "d5074d5ba3b2",
+      "title": "The Array",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.207,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5663270/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663270/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "d61f425592fe",
       "title": "The Artisan of Glimmith - Lunar Lights",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.17,
+      "priority": 3.073,
       "platforms": [
         "pc"
       ],
@@ -4593,6 +3802,38 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "79313b03de67",
+      "title": "The Cloister of Illunes",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.212,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5660770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660770/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "b66a330ef91d",
+      "title": "The End of Magic",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.217,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5448020/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5448020/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "74b42e008c0e",
       "title": "THE FIRST ZOMBIE",
       "date": "2026-12-17",
@@ -4620,7 +3861,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.271,
+      "priority": 3.173,
       "platforms": [
         "pc"
       ],
@@ -4631,12 +3872,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "49c80cffb9fa",
+      "title": "The Magical Lending Library",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2560000000000002,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5519180/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519180/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "d99860f0ed3f",
       "title": "The Misprint: One in a Million Words",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.055,
+      "priority": 3.037,
       "platforms": [
         "pc"
       ],
@@ -4647,12 +3904,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "2d0c2390d442",
+      "title": "THREADMILL",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.206,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5276760/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276760/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "c0b84a132924",
       "title": "TinkerTale: Diorama Maker",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.29,
+      "priority": 3.192,
       "platforms": [
         "pc"
       ],
@@ -4668,7 +3941,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.282,
+      "priority": 3.184,
       "platforms": [
         "pc"
       ],
@@ -4679,17 +3952,161 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "1d984b9f3ed7",
+      "title": "Tree-mendous Xmas",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.271,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5657450/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657450/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "b8c456fe98a8",
+      "title": "Velstraven",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.277,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5718210/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5718210/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "38a284c924f8",
       "title": "Victoria Kopernik: Mother",
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.246,
+      "priority": 3.137,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/4069600/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4069600/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "f568c4e07303",
+      "title": "Vile Engine - Interactive Fiction Creator Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.291,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5605610/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605610/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "551a1f0bf706",
+      "title": "VoiceBind - Hotkeys & Macros Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.284,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5517770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5517770/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "c4be5d57a9a9",
+      "title": "Voxel Zoo Tycoon",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.226,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5649460/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649460/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "88f8657a23c1",
+      "title": "Wesley Smith's Repair Game",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.239,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/2480840/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2480840/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "61ec1f72b30a",
+      "title": "Whenster",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.275,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4849900/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849900/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "e536f13d30f1",
+      "title": "windowcat",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.254,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5560320/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5560320/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "e2785c18065a",
+      "title": "Winion Virus Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.299,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4037170/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4037170/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -4737,6 +4154,22 @@
       "priority": 1,
       "source": "Nintendo",
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "b84b1f1842b2",
+      "title": "Zynthronauts",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.278,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5223110/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223110/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
       "id": "f18792fec9de",
@@ -4879,7 +4312,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.297,
+      "priority": 3.201,
       "platforms": [
         "pc"
       ],
@@ -4950,6 +4383,54 @@
       "priority": 1,
       "source": "Nintendo",
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "ec442de1d8b4",
+      "title": "ちゅきちゅきおおかみさんとうしさん ORIGINAL SOUNDTRACK",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.2640000000000002,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5695550/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695550/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "8ef734bdebb0",
+      "title": "ディーゼルパンク・バルカン 精鋭戦闘契約",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.229,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5777330/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777330/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "36644a149564",
+      "title": "ディーゼルパンク・マスタング 精鋭戦闘契約",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.23,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5777340/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5777340/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
       "id": "bd267b8742c5",
@@ -5163,6 +4644,22 @@
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
+      "id": "6e8be0c6ed51",
+      "title": "我爱你",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.282,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5151290/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5151290/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "baaf6dabcda1",
       "title": "骸ノ螺旋",
       "date": "2026-12-17",
@@ -5258,7 +4755,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.126,
+      "priority": 3.071,
       "platforms": [
         "pc"
       ],
@@ -5297,7 +4794,7 @@
       "date": "2026-12-17",
       "dateText": "2026年12月17日",
       "sortKey": "2026-12-17",
-      "priority": 3.029,
+      "priority": 3.023,
       "platforms": [
         "pc"
       ],
@@ -5308,12 +4805,44 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "b22e90c575b6",
+      "title": "命运牌局 Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.266,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5219250/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219250/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "8fd83ef866aa",
+      "title": "挂机三国志 Demo",
+      "date": "2026-12-17",
+      "dateText": "2026年12月17日",
+      "sortKey": "2026-12-17",
+      "priority": 3.276,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5797610/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5797610/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "562278cd03aa",
       "title": "Ant Mill Inc",
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.005,
+      "priority": 3.002,
       "platforms": [
         "pc"
       ],
@@ -5329,7 +4858,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.02,
+      "priority": 3.014,
       "platforms": [
         "pc"
       ],
@@ -5385,7 +4914,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.042,
+      "priority": 3.033,
       "platforms": [
         "pc"
       ],
@@ -5401,7 +4930,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.039,
+      "priority": 3.032,
       "platforms": [
         "pc"
       ],
@@ -5417,7 +4946,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.003,
+      "priority": 3,
       "platforms": [
         "pc"
       ],
@@ -5433,12 +4962,28 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.254,
+      "priority": 3.128,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/5049920/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5049920/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "e207e873d678",
+      "title": "Is This the Way",
+      "date": "2026-12-18",
+      "dateText": "2026年12月18日",
+      "sortKey": "2026-12-18",
+      "priority": 3.203,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4433460/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4433460/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -5470,7 +5015,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.083,
+      "priority": 3.058,
       "platforms": [
         "pc"
       ],
@@ -5486,7 +5031,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.049,
+      "priority": 3.034,
       "platforms": [
         "pc"
       ],
@@ -5497,12 +5042,60 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "5d92c84b5593",
+      "title": "MioAquaria",
+      "date": "2026-12-18",
+      "dateText": "2026年12月18日",
+      "sortKey": "2026-12-18",
+      "priority": 3.281,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4134160/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134160/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "15f858479213",
+      "title": "Noir Tycoon",
+      "date": "2026-12-18",
+      "dateText": "2026年12月18日",
+      "sortKey": "2026-12-18",
+      "priority": 3.238,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4041410/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4041410/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "76c0eeb48450",
+      "title": "Selbstversorger",
+      "date": "2026-12-18",
+      "dateText": "2026年12月18日",
+      "sortKey": "2026-12-18",
+      "priority": 3.228,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5442120/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442120/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "47b1efe55b72",
       "title": "Sort In Silence",
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.168,
+      "priority": 3.082,
       "platforms": [
         "pc"
       ],
@@ -5518,7 +5111,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.019,
+      "priority": 3.012,
       "platforms": [
         "pc"
       ],
@@ -5534,7 +5127,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.014,
+      "priority": 3.011,
       "platforms": [
         "pc"
       ],
@@ -5565,7 +5158,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.229,
+      "priority": 3.125,
       "platforms": [
         "pc"
       ],
@@ -5581,12 +5174,28 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.177,
+      "priority": 3.075,
       "platforms": [
         "pc"
       ],
       "url": "https://store.steampowered.com/app/3155670/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3155670/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
+      "id": "b84fdf763bf9",
+      "title": "黄昏幻形者",
+      "date": "2026-12-18",
+      "dateText": "2026年12月18日",
+      "sortKey": "2026-12-18",
+      "priority": 3.193,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5241040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5241040/header.jpg",
       "maker": "",
       "source": "Steam",
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
@@ -5612,7 +5221,7 @@
       "date": "2026-12-18",
       "dateText": "2026年12月18日",
       "sortKey": "2026-12-18",
-      "priority": 3.1189999999999998,
+      "priority": 3.066,
       "platforms": [
         "pc"
       ],
@@ -5623,12 +5232,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "1220d0622318",
+      "title": "Simulacre",
+      "date": "2026-12-20",
+      "dateText": "2026年12月20日",
+      "sortKey": "2026-12-20",
+      "priority": 3.222,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/4733080/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733080/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "068f02b42dfc",
       "title": "アリスのデスクトップアドベンチャー",
       "date": "2026-12-20",
       "dateText": "2026年12月20日",
       "sortKey": "2026-12-20",
-      "priority": 3.033,
+      "priority": 3.026,
       "platforms": [
         "pc"
       ],
@@ -5644,7 +5269,7 @@
       "date": "2026-12-21",
       "dateText": "2026年12月21日",
       "sortKey": "2026-12-21",
-      "priority": 3.062,
+      "priority": 3.041,
       "platforms": [
         "pc"
       ],
@@ -5655,12 +5280,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "a30917dbe7db",
+      "title": "JUST SHOVEL IT!",
+      "date": "2026-12-21",
+      "dateText": "2026年12月21日",
+      "sortKey": "2026-12-21",
+      "priority": 3.187,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5128700/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128700/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "b0a3c26746a3",
       "title": "Leaf Sorter Revolution",
       "date": "2026-12-21",
       "dateText": "2026年12月21日",
       "sortKey": "2026-12-21",
-      "priority": 3.2359999999999998,
+      "priority": 3.11,
       "platforms": [
         "pc"
       ],
@@ -5676,7 +5317,7 @@
       "date": "2026-12-21",
       "dateText": "2026年12月21日",
       "sortKey": "2026-12-21",
-      "priority": 3.047,
+      "priority": 3.036,
       "platforms": [
         "pc"
       ],
@@ -5687,12 +5328,28 @@
       "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
+      "id": "ca8a6bb0cd99",
+      "title": "灰燼之歌",
+      "date": "2026-12-21",
+      "dateText": "2026年12月21日",
+      "sortKey": "2026-12-21",
+      "priority": 3.22,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/5522040/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522040/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
+    },
+    {
       "id": "48a29bf89e0a",
       "title": "OneShot: The Pancake Episode",
       "date": "2026-12-22",
       "dateText": "2026年12月22日",
       "sortKey": "2026-12-22",
-      "priority": 3.015,
+      "priority": 3.009,
       "platforms": [
         "pc"
       ],
@@ -5731,7 +5388,7 @@
       "date": "2026-12-22",
       "dateText": "2026年12月22日",
       "sortKey": "2026-12-22",
-      "priority": 3.073,
+      "priority": 3.048,
       "platforms": [
         "pc"
       ],
@@ -5747,7 +5404,7 @@
       "date": "2026-12-22",
       "dateText": "2026年12月22日",
       "sortKey": "2026-12-22",
-      "priority": 3.041,
+      "priority": 3.031,
       "platforms": [
         "pc"
       ],
@@ -5763,7 +5420,7 @@
       "date": "2026-12-22",
       "dateText": "2026年12月22日",
       "sortKey": "2026-12-22",
-      "priority": 3.1310000000000002,
+      "priority": 3.076,
       "platforms": [
         "pc"
       ],
@@ -5779,7 +5436,7 @@
       "date": "2026-12-23",
       "dateText": "2026年12月23日",
       "sortKey": "2026-12-23",
-      "priority": 3.034,
+      "priority": 3.027,
       "platforms": [
         "pc"
       ],
@@ -5795,7 +5452,7 @@
       "date": "2026-12-23",
       "dateText": "2026年12月23日",
       "sortKey": "2026-12-23",
-      "priority": 3.299,
+      "priority": 3.179,
       "platforms": [
         "pc"
       ],
@@ -5811,7 +5468,7 @@
       "date": "2026-12-23",
       "dateText": "2026年12月23日",
       "sortKey": "2026-12-23",
-      "priority": 3.114,
+      "priority": 3.065,
       "platforms": [
         "pc"
       ],
@@ -5900,7 +5557,7 @@
       "date": "2026-12-24",
       "dateText": "2026年12月24日",
       "sortKey": "2026-12-24",
-      "priority": 3.217,
+      "priority": 3.085,
       "platforms": [
         "pc"
       ],
@@ -6003,7 +5660,7 @@
       "date": "2026-12-24",
       "dateText": "2026年12月24日",
       "sortKey": "2026-12-24",
-      "priority": 3.066,
+      "priority": 3.046,
       "platforms": [
         "pc"
       ],
@@ -6042,7 +5699,7 @@
       "date": "2026-12-24",
       "dateText": "2026年12月24日",
       "sortKey": "2026-12-24",
-      "priority": 3.182,
+      "priority": 3.056,
       "platforms": [
         "pc"
       ],
@@ -6375,7 +6032,7 @@
       "date": "2026-12-25",
       "dateText": "2026年12月25日",
       "sortKey": "2026-12-25",
-      "priority": 3.04,
+      "priority": 3.029,
       "platforms": [
         "pc"
       ],
@@ -6454,6 +6111,22 @@
       "priority": 2,
       "source": "Nintendo",
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "e865db3b22a7",
+      "title": "Lone City",
+      "date": "2026-12-31",
+      "dateText": "2026年12月31日",
+      "sortKey": "2026-12-31",
+      "priority": 3.167,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://store.steampowered.com/app/3764180/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764180/header.jpg",
+      "maker": "",
+      "source": "Steam",
+      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
     },
     {
       "id": "2981609b6009",
@@ -6557,28 +6230,12 @@
       "sourceUrl": "https://www.appbank.net/2026/11/28/game/3181129.php"
     },
     {
-      "id": "cd9cc9be11b5",
-      "title": "Dear Passengers",
-      "date": null,
-      "dateText": "2026年",
-      "sortKey": "2026-13-00",
-      "priority": 3.016,
-      "platforms": [
-        "pc"
-      ],
-      "url": "https://store.steampowered.com/app/4534960/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/header.jpg",
-      "maker": "",
-      "source": "Steam",
-      "sourceUrl": "https://store.steampowered.com/explore/upcoming/"
-    },
-    {
       "id": "b9baf0c46783",
       "title": "The New Year's School",
       "date": null,
       "dateText": "2026年",
       "sortKey": "2026-13-00",
-      "priority": 3.088,
+      "priority": 3.054,
       "platforms": [
         "pc"
       ],
@@ -6816,7 +6473,7 @@
       "date": "2027-01-13",
       "dateText": "2027年1月13日",
       "sortKey": "2027-01-13",
-      "priority": 3.023,
+      "priority": 3.016,
       "platforms": [
         "pc"
       ],
@@ -6868,6 +6525,69 @@
       "price": 1500,
       "status": "予約受付中",
       "priority": 1,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "f550b3f82880",
+      "title": "Tiny Harbor",
+      "date": "2027-01-14",
+      "dateText": "2027年1月14日",
+      "sortKey": "2027-01-14",
+      "platforms": [
+        "switch"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70010000134492",
+      "image": "https://img-eshop.cdn.nintendo.net/i/0b31a9c12e589023d759353b7cd02f1ae61117b8c42adc63a7a7ba89027ed1ce.jpg",
+      "maker": "EdCorp",
+      "genre": [
+        "ストラテジー",
+        "シミュレーション"
+      ],
+      "price": 845,
+      "status": "",
+      "priority": 2,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "16bea7ab588b",
+      "title": "Tiny Harbor Nintendo Switch 2 Edition",
+      "date": "2027-01-14",
+      "dateText": "2027年1月14日",
+      "sortKey": "2027-01-14",
+      "platforms": [
+        "switch2"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70010000146193",
+      "image": "https://img-eshop.cdn.nintendo.net/i/d9cb518d4912ddd05d4ad526a70d35bad04cdaeed691a6ac7706c023e10288d8.jpg",
+      "maker": "EdCorp",
+      "genre": [
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "price": 845,
+      "status": "",
+      "priority": 2,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "5f2f0e3684d6",
+      "title": "Tiny Harbor Nintendo Switch 2 Edition アップグレードパス",
+      "date": "2027-01-14",
+      "dateText": "2027年1月14日",
+      "sortKey": "2027-01-14",
+      "platforms": [
+        "switch2"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70050000086557",
+      "image": "https://img-eshop.cdn.nintendo.net/i/1b2e7233595f4510c8a2f7ffab02e6a8491aebb17295ac856af1c7125ace32ed.jpg",
+      "maker": "EdCorp",
+      "genre": [],
+      "price": 100,
+      "status": "",
+      "priority": 2,
       "source": "Nintendo",
       "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
@@ -7094,7 +6814,7 @@
       "date": "2027-01-14",
       "dateText": "2027年1月14日",
       "sortKey": "2027-01-14",
-      "priority": 3.007,
+      "priority": 3.005,
       "platforms": [
         "pc"
       ],
@@ -7157,7 +6877,7 @@
       "date": "2027-01-15",
       "dateText": "2027年1月15日",
       "sortKey": "2027-01-15",
-      "priority": 3.013,
+      "priority": 3.01,
       "platforms": [
         "pc"
       ],
@@ -8213,7 +7933,7 @@
       "date": "2027-02-04",
       "dateText": "2027年2月4日",
       "sortKey": "2027-02-04",
-      "priority": 3.024,
+      "priority": 3.019,
       "platforms": [
         "pc"
       ],
@@ -8364,7 +8084,7 @@
       "date": "2027-02-12",
       "dateText": "2027年2月12日",
       "sortKey": "2027-02-12",
-      "priority": 3.068,
+      "priority": 3.051,
       "platforms": [
         "pc"
       ],
@@ -9155,7 +8875,7 @@
       "date": null,
       "dateText": "2027年第1四半期",
       "sortKey": "2027-03-31",
-      "priority": 3.238,
+      "priority": 3.178,
       "platforms": [
         "pc"
       ],
@@ -9239,7 +8959,7 @@
       "date": "2027-04-02",
       "dateText": "2027年4月2日",
       "sortKey": "2027-04-02",
-      "priority": 3.076,
+      "priority": 3.059,
       "platforms": [
         "pc"
       ],
@@ -9330,7 +9050,7 @@
       "date": "2027-04-07",
       "dateText": "2027年4月7日",
       "sortKey": "2027-04-07",
-      "priority": 3.046,
+      "priority": 3.042,
       "platforms": [
         "pc"
       ],
@@ -9505,6 +9225,25 @@
       "url": "https://store-jp.nintendo.com/item/software/D70050000076109",
       "image": "https://img-eshop.cdn.nintendo.net/i/718e9e8c874a52603e3857853ea20a975d71f8780f0e685043d093888a9b5d99.jpg",
       "maker": "スクウェア・エニックス",
+      "genre": [],
+      "price": null,
+      "status": "",
+      "priority": 2,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "0767de148572",
+      "title": "HOT WHEELS™ Infinite Rush - Ferrari Legends Pack",
+      "date": "2027-04-15",
+      "dateText": "2027年4月15日",
+      "sortKey": "2027-04-15",
+      "platforms": [
+        "switch2"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70050000077635",
+      "image": "https://img-eshop.cdn.nintendo.net/i/705a6d0ca399ca7d23e1f773269cd198ebfe479751696df8bb313aa23eeee3af.jpg",
+      "maker": "マイルストーン",
       "genre": [],
       "price": null,
       "status": "",
@@ -9779,6 +9518,28 @@
       "genre": [
         "アドベンチャー",
         "アクション"
+      ],
+      "price": null,
+      "status": "",
+      "priority": 2,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
+    },
+    {
+      "id": "757f5f625ffd",
+      "title": "BIOHAZARD RE:Veronica",
+      "date": null,
+      "dateText": "2027",
+      "sortKey": "2027-13-00",
+      "platforms": [
+        "switch2"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70010000130419",
+      "image": "https://img-eshop.cdn.nintendo.net/i/3d2adcda2423b6f28219db9e213903c9cce873c64747783e31356e5e2f274be3.jpg",
+      "maker": "カプコン",
+      "genre": [
+        "アクション",
+        "アドベンチャー"
       ],
       "price": null,
       "status": "",
@@ -10702,6 +10463,54 @@
   ],
   "changes": [
     {
+      "at": "2026-12-16T02:57:38.376Z",
+      "type": "new",
+      "label": "新規",
+      "title": "HOT WHEELS™ Infinite Rush - Ferrari Legends Pack",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000077635",
+      "image": "https://img-eshop.cdn.nintendo.net/i/705a6d0ca399ca7d23e1f773269cd198ebfe479751696df8bb313aa23eeee3af.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年4月15日"
+    },
+    {
+      "at": "2026-12-16T02:57:38.376Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Tiny Harbor Nintendo Switch 2 Edition アップグレードパス",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000086557",
+      "image": "https://img-eshop.cdn.nintendo.net/i/1b2e7233595f4510c8a2f7ffab02e6a8491aebb17295ac856af1c7125ace32ed.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年1月14日"
+    },
+    {
+      "at": "2026-12-16T02:57:38.376Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Tiny Harbor Nintendo Switch 2 Edition",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000146193",
+      "image": "https://img-eshop.cdn.nintendo.net/i/d9cb518d4912ddd05d4ad526a70d35bad04cdaeed691a6ac7706c023e10288d8.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年1月14日"
+    },
+    {
+      "at": "2026-12-16T02:57:38.376Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Tiny Harbor",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000134492",
+      "image": "https://img-eshop.cdn.nintendo.net/i/0b31a9c12e589023d759353b7cd02f1ae61117b8c42adc63a7a7ba89027ed1ce.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月14日"
+    },
+    {
       "at": "2026-12-15T12:30:42.051Z",
       "type": "date_fixed",
       "label": "発売日決定",
@@ -10750,30 +10559,6 @@
       "to": "2027年4月8日"
     },
     {
-      "at": "2026-12-15T10:00:36.693Z",
-      "type": "new",
-      "label": "新規",
-      "title": "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
-      "url": "https://apps.apple.com/jp/app/id6756639889",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/dc/ee/dedcee38-aa68-ad78-e5cd-65008e4e15b1/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-15T10:00:36.693Z",
-      "type": "new",
-      "label": "新規",
-      "title": "HAMSAW:Z",
-      "url": "https://apps.apple.com/jp/app/id6843293705",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/7a/b0/487ab0fa-3115-f69f-46ea-1f5b6f723130/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2026年12月15日"
-    },
-    {
       "at": "2026-12-15T09:00:40.607Z",
       "type": "new",
       "label": "新規",
@@ -10786,42 +10571,6 @@
       "to": "2026年12月17日"
     },
     {
-      "at": "2026-12-15T08:00:34.236Z",
-      "type": "new",
-      "label": "新規",
-      "title": "jubeat",
-      "url": "https://p.eagate.573.jp/game/jubeat/unit/",
-      "image": "https://p.eagate.573.jp/game/jubeat/unit/img/share.jpg",
-      "platforms": [],
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-15T05:00:57.815Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-15T04:30:47.192Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
-    },
-    {
       "at": "2026-12-15T04:00:31.332Z",
       "type": "new",
       "label": "新規",
@@ -10832,136 +10581,6 @@
         "switch"
       ],
       "to": "2027年1月21日"
-    },
-    {
-      "at": "2026-12-15T04:00:31.332Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-15T03:30:36.856Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
-    },
-    {
-      "at": "2026-12-15T03:00:30.933Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-15T00:00:30.285Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
-    },
-    {
-      "at": "2026-12-14T22:30:42.126Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-14T22:00:41.297Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
-    },
-    {
-      "at": "2026-12-14T21:30:33.913Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-14T20:30:33.337Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
-    },
-    {
-      "at": "2026-12-14T15:30:36.898Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月22日",
-      "to": "2026年12月15日"
-    },
-    {
-      "at": "2026-12-14T15:00:40.636Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "聖痕のアルテミスト",
-      "url": "https://apps.apple.com/jp/app/id6743342428",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/19/ab/fb19ab00-21ab-fe72-1fe7-c94f37151099/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "from": "2026年12月15日",
-      "to": "2026年12月22日"
     },
     {
       "at": "2026-12-14T14:00:39.552Z",
@@ -11035,18 +10654,6 @@
       ],
       "from": "2026年12月31日",
       "to": "2026年12月16日"
-    },
-    {
-      "at": "2026-12-13T15:00:38.302Z",
-      "type": "new",
-      "label": "新規",
-      "title": "REANIMAL: Red Flags",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000067553",
-      "image": "https://img-eshop.cdn.nintendo.net/i/ee7a13ef164bf414cf12d00c351a5b3f1667b40cd9eaea6056e02b298dee9596.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "to": "2026年12月15日"
     },
     {
       "at": "2026-12-13T02:00:33.113Z",
@@ -11427,6 +11034,150 @@
         "switch"
       ],
       "to": "2027年2月4日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Biomech Hell",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000142008",
+      "image": "https://img-eshop.cdn.nintendo.net/i/aae3016f74ea10412ccc3beb9141d7f8ae7fba721282270697e4f98ab2355ef9.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月15日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "目覚めの時",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000140435",
+      "image": "https://img-eshop.cdn.nintendo.net/i/ad420bf7ef2a991116b0c4e12bdc753f9e2794d505b1621451ffa6d7551267f6.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月7日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "カブ山 Turnip Mountain",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000144658",
+      "image": "https://img-eshop.cdn.nintendo.net/i/499da3a47993300b85780f0bd697fc8de237c56c978ee8febfdc5c1555d1e129.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月24日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "DISCOPUP",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000140196",
+      "image": "https://img-eshop.cdn.nintendo.net/i/17c37ce9a16cd6a1e96cc9803bbc33826c680acf395ae129fc8f67ab6267bca0.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月24日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Brainrot : Card Match 4",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000145324",
+      "image": "https://img-eshop.cdn.nintendo.net/i/8efb1b82c8b45340369b1bb6b261c06e3833f3d1ef06a406a452520ca5311f5b.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月24日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Castle Roguelike",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000133954",
+      "image": "https://img-eshop.cdn.nintendo.net/i/6ac40949f98707e6be066bb54c6c07f895292fb951917f9a3543aebedda441cb.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月18日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "骸ノ螺旋",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000128192",
+      "image": "https://img-eshop.cdn.nintendo.net/i/5bbb498e5add03f0c36db627eaf6a5633a585c22b22de1e1d04def451bf0a4dd.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ホールイェー",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000139789",
+      "image": "https://img-eshop.cdn.nintendo.net/i/207c7237c9a3dc0bbbefb387b5acd913b1a00a55cbb95dac2374cd08d2ce0fad.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "お姉さんを独り占め！？バニーガール美女のくるくるパズル",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000143296",
+      "image": "https://img-eshop.cdn.nintendo.net/i/41fb252ef3b8ef59573abc9155b93e68984a43f25118d0e457270714c80a7d50.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Odyssey Garden Simulator",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000136376",
+      "image": "https://img-eshop.cdn.nintendo.net/i/f0fc2f6b52d63e906b91dc8bc4d1f7e7662389c07fc94df235cdb6fa06f2fd43.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-09T17:00:40.601Z",
+      "type": "new",
+      "label": "新規",
+      "title": "MoewDoku DX",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000137208",
+      "image": "https://img-eshop.cdn.nintendo.net/i/d2ff0e8405e0de462115c37cb99718c2ce42bb12e85b2d44afb8fad0526c8d48.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2026年12月17日"
+    },
+    {
+      "at": "2026-12-09T16:00:38.469Z",
+      "type": "new",
+      "label": "新規",
+      "title": "追加ミッションパック2「Visions of Malice」",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000085227",
+      "image": "https://img-eshop.cdn.nintendo.net/i/c0f8aec53198750dbc60abda8bac1ea4b80a8383eff3c1a719601b8d94cbf106.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年3月25日"
     }
   ],
   "platforms": [
