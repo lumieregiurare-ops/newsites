@@ -121,9 +121,9 @@
       ],
       "points": null,
       "image": "",
-      "metaAttempts": 1,
-      "checkedAt": "2026-12-17T15:32:12.377Z",
-      "metaError": "fetch failed",
+      "metaAttempts": 2,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "metaError": "HTTP 403",
       "platforms": []
     },
     {
@@ -1637,6 +1637,47 @@
       ]
     },
     {
+      "id": "86d0986cb08d",
+      "url": "https://www.minecraft.net/dungeons",
+      "host": "minecraft.net",
+      "region": "jp",
+      "title": "Minecraft Dungeons",
+      "headline": "Mojang / アドベンチャー・アクション · App Store 新着",
+      "description": "ロールプレイング アドベンチャー ゲーム、Minecraft Dungeons についてさらに詳しく。このクロスプラットフォーム ゲームで新たな世界を探検し、冒険に出かけましょう。",
+      "article": null,
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sourceKind": "launch",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6841177668"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "phCategories": [],
+      "categories": [
+        "goods"
+      ],
+      "points": null,
+      "image": "https://www.minecraft.net/content/dam/minecraftnet/franchise/logos/minecraft-creeper-face.jpg",
+      "metaAttempts": 1,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
+      "ogDescription": true,
+      "regionDetected": true,
+      "platforms": [
+        "mobile"
+      ]
+    },
+    {
       "id": "5d2b31dd3714",
       "url": "https://www.splitgate.com/",
       "host": "splitgate.com",
@@ -2432,6 +2473,45 @@
       "platforms": []
     },
     {
+      "id": "bde568fb639a",
+      "url": "https://apps.apple.com/jp/app/id6847426938",
+      "host": "apps.apple.com",
+      "region": "global",
+      "title": "PLAYFIELD - 7競技のスポーツゲーム",
+      "headline": "IBUKI YOSHIDA / アクション・スポーツ · App Store 新着",
+      "description": "IBUKI YOSHIDA / アクション・スポーツ · App Store 新着",
+      "article": null,
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sourceKind": "launch",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6847426938"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "スポーツ"
+      ],
+      "phCategories": [],
+      "categories": [
+        "goods"
+      ],
+      "points": null,
+      "image": "",
+      "metaAttempts": 1,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "metaError": "ETIMEDOUT fetch failed",
+      "platforms": [
+        "mobile"
+      ]
+    },
+    {
       "id": "53be53533be0",
       "url": "https://p.eagate.573.jp/game/jubeat/unit/",
       "host": "p.eagate.573.jp",
@@ -3074,8 +3154,8 @@
       "points": null,
       "image": "https://blazecrown-game.com/assets/ogp2.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -3515,8 +3595,8 @@
       "points": null,
       "image": "https://sausagesmash.com/ui/og.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -3869,8 +3949,8 @@
       "points": null,
       "image": "https://www.gamecity.ne.jp/sangokushi8-re/assets/img/og-jp.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -3913,12 +3993,11 @@
       "image": "https://assets.2k.com/1a6ngf98576c/53qmjrEpul38Z7ydNggEKf/3a0c25bc84a6fd07390762ab58a7b72a/BIO_AppConfig_Thumbnail_1200x630.jpg",
       "metaAttempts": 2,
       "linkUrl": "https://2k.com/ja-JP/games/bioshock/patch-notes/#bioshock-one",
-      "checkedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "platforms": [],
-      "ogFetchedAt": "2026-12-11T15:30:28.356Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
-      "regionDetected": true,
-      "metaError": "HTTP 403"
+      "regionDetected": true
     },
     {
       "id": "9f63be6fc8b5",
@@ -7079,8 +7158,8 @@
       "points": null,
       "image": "https://www.pokemon.co.jp/ex/legends_z-a/assets/og/ja/og.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -8405,8 +8484,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -9854,6 +9933,47 @@
       ]
     },
     {
+      "id": "8be1b0c10633",
+      "url": "https://nelqis.com/",
+      "host": "nelqis.com",
+      "region": "global",
+      "title": "Slice Out: Cut & Drop",
+      "headline": "Deniz Sevincli / シミュレーション・パズル · App Store 新着",
+      "description": "Nelqis information and support.",
+      "article": null,
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sourceKind": "launch",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837265736"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "パズル"
+      ],
+      "phCategories": [],
+      "categories": [
+        "goods"
+      ],
+      "points": null,
+      "image": "",
+      "metaAttempts": 1,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
+      "ogDescription": true,
+      "regionDetected": true,
+      "platforms": [
+        "mobile"
+      ]
+    },
+    {
       "id": "4254bf88cba6",
       "url": "https://www.capcom-games.com/megaman/exe/ja-jp/",
       "host": "capcom-games.com",
@@ -10718,10 +10838,10 @@
         "goods"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/e0/a8/90e0a897-f2ef-91ac-7a8a-7841743e1ee8/Placeholder.mill/1200x630wa.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/72/bb/b472bb5e-9467-80f7-0f1e-6cfcd1f2d764/Placeholder.mill/1200x630wa.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -11731,8 +11851,8 @@
       "points": null,
       "image": "https://play-lh.googleusercontent.com/6wh7RzLfYk-wxvnPLYPKYb1wnNJpOv9jvHP7aa8gtRYhX2DpGFzzvYeUJVtGJE6LvJ9Vayos9DZyUoXLUoD4LA=s0-br30",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -11775,12 +11895,11 @@
       "points": null,
       "image": "https://p.eagate.573.jp/game/mfg/1/images/common/ogp.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-13T17:00:17.629Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
-      "platforms": [],
-      "metaError": "HTTP 503"
+      "platforms": []
     },
     {
       "id": "90b6b4dc2c67",
@@ -11816,10 +11935,10 @@
         "official"
       ],
       "points": null,
-      "image": "https://genshin-cafe.jp/ico/og.jpg?v122614",
+      "image": "https://genshin-cafe.jp/ico/og.jpg?v122617",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -13288,8 +13407,8 @@
       "points": null,
       "image": "https://starblazers-yamato.net/img/3199_ch7_v2.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -13330,8 +13449,8 @@
       "points": null,
       "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6DU8EIVG5OBgn452ljNwC9/0b5d28fe607737b64cbcae0bcbfefd4b/UBS_Boxart_341x450.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -13586,8 +13705,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "regionDetected": true,
       "platforms": [
         "mobile"
@@ -14492,8 +14611,8 @@
       "points": null,
       "image": "https://d2-megaten-l.sega.jp/facebook.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -14537,8 +14656,8 @@
       "points": null,
       "image": "https://static.nexon.co.jp/talesweaver_4th/common/ogpcard.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -16167,13 +16286,14 @@
       "points": null,
       "image": "https://images.unsplash.com/photo-1678690832311-bb6e361989ca?q=85&w=340&h=340&fit=crop",
       "metaAttempts": 2,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "platforms": [
         "mobile"
       ],
       "ogFetchedAt": "2026-12-14T17:00:21.261Z",
       "ogDescription": true,
-      "regionDetected": true
+      "regionDetected": true,
+      "metaError": "ETIMEDOUT fetch failed"
     },
     {
       "id": "28668d866cbc",
@@ -17282,8 +17402,8 @@
       "points": null,
       "image": "https://killuminate-official.com/assets/og/ogp_jp.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -18346,8 +18466,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -19586,8 +19706,8 @@
       "points": null,
       "image": "https://www.cs.furyu.jp/anomalith/wp/wp-content/themes/anomalith_v1/assets/images/common/ogp_release.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -19632,8 +19752,8 @@
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/63/3a/ab633ab7-e6cd-885d-5d8c-bdf6071053b0/Placeholder.mill/1200x630wa.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -21006,8 +21126,8 @@
       "image": "https://www.aikatsu.net/portal/img/og.jpg?v=20231115",
       "metaAttempts": 1,
       "linkUrl": "https://www.aikatsu.net/portal/topics/topics.php?id=29379",
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -23611,8 +23731,8 @@
       "points": null,
       "image": "https://hanoura-maze.com/wp-content/themes/original/images/top.webp",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T17:00:21.261Z",
-      "ogFetchedAt": "2026-12-14T17:00:21.261Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -34980,8 +35100,8 @@
       "points": null,
       "image": "https://www.bluey.tv/wp-content/uploads/2026/03/BMC_26046_NintendoAmericaStorefront_eShopBanner_A_01_LS_1920x1080.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -35266,8 +35386,8 @@
       "points": null,
       "image": "https://sonic.sega.jp/SonicRacingCrossWorlds/assets/images/jp/facebook260319.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -36368,11 +36488,12 @@
       "points": null,
       "image": "https://www.gameworkers.co.uk/wp-content/uploads/2021/06/IWGB_GW_Logo_Horizontal_BlueBG.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "ogFetchedAt": "2026-12-14T16:00:17.183Z",
       "ogDescription": true,
       "regionDetected": true,
-      "platforms": []
+      "platforms": [],
+      "metaError": "This operation was aborted"
     },
     {
       "id": "bee31dc90ffe",
@@ -36494,8 +36615,8 @@
       "points": null,
       "image": "https://play-lh.googleusercontent.com/WXvGRRfLZFdf5PxTOXqjA0GIzoUibNWm-o9t-md3Zlmm_MYErRvQFcruFgDsw7AYQl3y7UQr57rPwUwhfw8sE_U=s0-br30",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -36539,12 +36660,13 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "ogFetchedAt": "2026-12-14T16:00:17.183Z",
       "regionDetected": true,
       "platforms": [
         "ps"
-      ]
+      ],
+      "metaError": "This operation was aborted"
     },
     {
       "id": "32b10ab64788",
@@ -37655,8 +37777,8 @@
       "points": null,
       "image": "https://dgjam.com/knightdragonss/wp-content/uploads/sites/7/2026/10/ogp.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -37818,8 +37940,8 @@
       ],
       "points": null,
       "image": "",
-      "metaAttempts": 32,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
+      "metaAttempts": 33,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "metaError": "HTTP 412",
       "platforms": []
     },
@@ -40815,8 +40937,8 @@
       "points": null,
       "image": "https://www.hitonodenwaten.com/assets/img/ogp.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -40858,8 +40980,8 @@
       "points": null,
       "image": "https://www.eurotrucksimulator2.com/images/fb_image.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -42618,8 +42740,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "regionDetected": true,
       "platforms": []
     },
@@ -45717,8 +45839,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "platforms": []
     },
@@ -45758,8 +45880,8 @@
       "points": null,
       "image": "https://www.cthulhukeeper.com/og-image.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []
@@ -45799,8 +45921,8 @@
       ],
       "points": null,
       "image": "",
-      "metaAttempts": 38,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
+      "metaAttempts": 39,
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "metaError": "HTTP 403",
       "platforms": []
     },
@@ -46740,8 +46862,8 @@
       "points": null,
       "image": "https://play-lh.googleusercontent.com/gVm2tQDDOr7fNrpw1bhY6nJiEaXQ9-wmEO2KqUS4QsTlF0JHzo_EMNXR6pz8SMf5Kl4oBxQbdIUK0ikM-hq9Rw=s0-br30",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -47006,8 +47128,8 @@
       "points": null,
       "image": "",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:30:19.708Z",
-      "ogFetchedAt": "2026-12-14T16:30:19.708Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "regionDetected": true,
       "platforms": []
     },
@@ -54582,11 +54704,12 @@
       "points": null,
       "image": "https://brokewizards.com/assets/og-image.png",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
       "ogFetchedAt": "2026-12-14T16:00:17.183Z",
       "ogDescription": true,
       "regionDetected": true,
-      "platforms": []
+      "platforms": [],
+      "metaError": "ETIMEDOUT fetch failed"
     },
     {
       "id": "ec49a7e5410e",
@@ -56881,8 +57004,8 @@
       "points": null,
       "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZDqYp4I9VbHLBND5eaEFcwKaSKIgoc1dPstbjnrZ8seUXv5-vg_xYfJOJgxa6jrQLmpg7TcpDiQTYwplp4ErGsQkLi=s0-br30",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": [
@@ -59847,8 +59970,8 @@
       "points": null,
       "image": "https://www.exterminauts.com/images/share.jpg",
       "metaAttempts": 1,
-      "checkedAt": "2026-12-14T16:00:17.183Z",
-      "ogFetchedAt": "2026-12-14T16:00:17.183Z",
+      "checkedAt": "2026-12-17T19:56:34.064Z",
+      "ogFetchedAt": "2026-12-17T19:56:34.064Z",
       "ogDescription": true,
       "regionDetected": true,
       "platforms": []

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-17T15:32:12.377Z",
+  "updatedAt": "2026-12-17T19:56:34.064Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1464,
+  "total": 1467,
   "regions": {
-    "jp": 1079,
-    "global": 385
+    "jp": 1080,
+    "global": 387
   },
   "categories": [
     {
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 508
+      "count": 511
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 662
+      "count": 665
     },
     {
       "id": "browser",
@@ -1245,6 +1245,39 @@
       "image": "https://playism.com/wp-content/uploads/2022/09/Marfusha_EN.jpg"
     },
     {
+      "id": "86d0986cb08d",
+      "url": "https://www.minecraft.net/dungeons",
+      "host": "minecraft.net",
+      "region": "jp",
+      "title": "Minecraft Dungeons",
+      "headline": "Mojang / アドベンチャー・アクション · App Store 新着",
+      "description": "ロールプレイング アドベンチャー ゲーム、Minecraft Dungeons についてさらに詳しく。このクロスプラットフォーム ゲームで新たな世界を探検し、冒険に出かけましょう。",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6841177668"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アドベンチャー",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.minecraft.net/content/dam/minecraftnet/franchise/logos/minecraft-creeper-face.jpg"
+    },
+    {
       "id": "5d2b31dd3714",
       "url": "https://www.splitgate.com/",
       "host": "splitgate.com",
@@ -1784,6 +1817,39 @@
       "platforms": [],
       "points": null,
       "image": "https://cdn.forza.net/strapi-uploads/assets/Forza_Horizon_6_3840x2160_Hori_Final_ac7b0063ff.jpg"
+    },
+    {
+      "id": "bde568fb639a",
+      "url": "https://apps.apple.com/jp/app/id6847426938",
+      "host": "apps.apple.com",
+      "region": "global",
+      "title": "PLAYFIELD - 7競技のスポーツゲーム",
+      "headline": "IBUKI YOSHIDA / アクション・スポーツ · App Store 新着",
+      "description": "IBUKI YOSHIDA / アクション・スポーツ · App Store 新着",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6847426938"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "スポーツ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "53be53533be0",
@@ -6695,6 +6761,39 @@
       "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZZsdtwOFA7a4kgbLTGlnEZxk9mcoipcDthROTFO3g-Ye1sl-Tt3v97wdZUZHsej5_NVvKH_N4vzZZzJPUC2upjsk2Arg=s0-br30"
     },
     {
+      "id": "8be1b0c10633",
+      "url": "https://nelqis.com/",
+      "host": "nelqis.com",
+      "region": "global",
+      "title": "Slice Out: Cut & Drop",
+      "headline": "Deniz Sevincli / シミュレーション・パズル · App Store 新着",
+      "description": "Nelqis information and support.",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "addedAt": "2026-12-17T19:56:34.064Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837265736"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "4254bf88cba6",
       "url": "https://www.capcom-games.com/megaman/exe/ja-jp/",
       "host": "capcom-games.com",
@@ -7301,7 +7400,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/e0/a8/90e0a897-f2ef-91ac-7a8a-7841743e1ee8/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/72/bb/b472bb5e-9467-80f7-0f1e-6cfcd1f2d764/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "108d28730bd9",
@@ -8055,7 +8154,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://genshin-cafe.jp/ico/og.jpg?v122614"
+      "image": "https://genshin-cafe.jp/ico/og.jpg?v122617"
     },
     {
       "id": "1f37baca276a",
