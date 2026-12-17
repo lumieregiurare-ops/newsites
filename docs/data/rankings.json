@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T08:50:34.166Z",
+  "updatedAt": "2026-12-17T15:32:14.166Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/16 比）",
+      "note": "Steam の同時接続数ランキング（12/17 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -145,13 +145,13 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/16 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/17 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
           "rank": 1,
           "title": "お部屋片付け！",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/79/43/26794367-1567-e316-b643-0ae8206f236b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ec/4c/7cec4c98-1754-db72-4d9c-b0221e093956/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E3%81%8A%E9%83%A8%E5%B1%8B%E7%89%87%E4%BB%98%E3%81%91/id6831317859",
           "metric": "Circle Games",
           "delta": {
@@ -202,27 +202,27 @@
         },
         {
           "rank": 5,
-          "title": "Meowdoku!",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/cc/29/4acc29b5-307e-78e9-39e1-c08a2d176aa5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
-          "metric": "Oakever Games",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 6,
           "title": "雨のちハレ女",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/13/e1/3d13e168-c8b5-e16f-6981-e3386922e352/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E9%9B%A8%E3%81%AE%E3%81%A1%E3%83%8F%E3%83%AC%E5%A5%B3/id6760698900",
           "metric": "GAME FREAK Inc.",
           "delta": {
             "kind": "up",
-            "label": "+25",
-            "value": 25
+            "label": "+1",
+            "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 6,
+          "title": "Meowdoku!",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/cc/29/4acc29b5-307e-78e9-39e1-c08a2d176aa5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
+          "metric": "Oakever Games",
+          "delta": {
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
@@ -233,14 +233,27 @@
           "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927",
           "metric": "Nebula Studio",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 8,
+          "title": "麻雀ブラスト (Mahjong Blast)",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/df/aa/f8dfaa3b-e91e-523a-e1b1-89d4bcad44b1/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
+          "metric": "Nebula Studio",
+          "delta": {
+            "kind": "up",
+            "label": "+4",
+            "value": 4
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 9,
           "title": "プチプラネット",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/f6/31/09f63116-76ce-de1a-aa94-d251a327adc8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E3%83%97%E3%83%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88/id6776621908",
@@ -253,28 +266,15 @@
           "deltaNote": "前日比"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "title": "Block Out! - Color Sort Puzzle",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/85/2f/a5852f29-81e0-a655-fff6-8bfa5a83cc0f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/block-out-color-sort-puzzle/id6752672568",
           "metric": "Grand Games A.Ş.",
           "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 10,
-          "title": "Bus Fever Party! バス渋滞脱出",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/01/be/8e01befa-7ade-27b9-4ca8-c2c90ee90910/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297",
-          "metric": "Lumi Games",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         }
