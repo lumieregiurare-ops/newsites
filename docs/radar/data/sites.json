@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-16T22:13:54.009Z",
+  "updatedAt": "2026-12-17T02:32:52.399Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1449,
+  "total": 1450,
   "regions": {
-    "jp": 1068,
+    "jp": 1069,
     "global": 381
   },
   "categories": [
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 158
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 114
+      "count": 115
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 247
+      "count": 248
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 456
+      "count": 458
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 657
+      "count": 656
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
-    "AppBank",
-    "Game*Spark",
     "電ファミニコゲーマー",
+    "Game*Spark",
+    "AppBank",
     "4Gamer",
     "Inside",
     "App Store",
@@ -131,6 +131,61 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "27a535554205",
+      "url": "https://touhou-project.news/shanghai-alice-reprise/",
+      "host": "touhou-project.news",
+      "region": "jp",
+      "title": "東方紅魔郷：New Classic",
+      "headline": "ZUN氏とトビー・フォックス氏のインタビューが公開。『東方紅魔郷：New Classic』の「U.N.オーエンは彼女なのか？」は「ほぼ完璧なアレンジ」と語る",
+      "description": "東方Projectの『東方紅魔郷』が装い新たに登場。霊夢と魔理沙が異変解決に挑む縦スクロール弾幕シューティング、好評発売中。",
+      "publishedAt": "2026-12-17T01:57:53.000Z",
+      "addedAt": "2026-12-17T02:32:52.399Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261217m"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://touhou-project.news/shanghai-alice-reprise/ogp_ja.jpg"
+    },
+    {
+      "id": "ed3f0c2a5c1f",
+      "url": "https://www.capcom-games.com/megaman/do/ja-jp/prediction/",
+      "host": "capcom-games.com",
+      "region": "jp",
+      "title": "ロックマン3",
+      "headline": "『ロックマン3』のマグネットマンが復活！シリーズ新作『ロックマン: デュアル オーバーライド』2027年4月23日発売へ―約4億分の1で当たる歴代ボス予想企画も",
+      "description": "本作には8体の復活ボスが登場するが存在を明かされているのは2体のみ。残り6体の復活ボスを予想するSNS企画を開催！",
+      "publishedAt": "2026-12-17T01:13:09.000Z",
+      "addedAt": "2026-12-17T02:32:52.399Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/17/176229.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.capcom-games.com/megaman/do/assets/images/prediction/share_ja-jp.png"
+    },
     {
       "id": "01c2c1f55c2d",
       "url": "https://apps.apple.com/jp/app/id1481949790",
@@ -4315,6 +4370,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/452/G045222/20261210057/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261217b"
         }
       ],
       "tags": [
@@ -4326,7 +4385,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://s1.playblackdesert.com/dokev/contents/img/og_img.jpg"
+      "image": "https://s1.playblackdesert.com/dokev/contents/img/meta/og_en.jpg?v=639330261283497133"
     },
     {
       "id": "7f9ed60c38be",
@@ -23683,9 +23742,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
+        "anniversary",
         "release"
       ],
       "platforms": [],
@@ -25264,7 +25325,7 @@
         "switch2"
       ],
       "points": null,
-      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612141343"
+      "image": "https://www.konami.com/games/momotetsu/2/s/img/common/share.jpg?202612170230"
     },
     {
       "id": "00e80838bf52",
@@ -45196,39 +45257,6 @@
       ],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "0c23af7b7495",
-      "url": "https://sophiechat-ai.go-spiral.ai/",
-      "host": "sophiechat-ai.go-spiral.ai",
-      "region": "jp",
-      "title": "SophieChat:AI",
-      "headline": "「SophieChat:AI」の開発が発表に。「ソフィーのアトリエ2」の世界を舞台に，話すだけで旅，調合，戦闘を楽しめるフリーシナリオ型のAIチャット形式RPG［TGS2026］",
-      "description": "『ソフィーのアトリエ』公式ライセンスのAIチャットアプリ「SophieChat:AI」。話しかけるだけで、採取・調合・冒険……物語が進む。近日配信予定。事前登録受付中。",
-      "publishedAt": "2026-09-18T00:00:00.000Z",
-      "addedAt": "2026-11-17T14:30:18.468Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/044/G104406/20260918036/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://sophiechat-ai.go-spiral.ai/assets/ogp/ogp_1200x630.jpg"
     }
   ]
 }
