@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T23:32:20.210Z",
+  "updatedAt": "2026-12-18T02:41:30.509Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1467,
+  "total": 1470,
   "regions": {
-    "jp": 1081,
+    "jp": 1084,
     "global": 386
   },
   "categories": [
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 115
+      "count": 116
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 249
+      "count": 250
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 461
+      "count": 462
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 164
+      "count": 165
     },
     {
       "id": "media",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 511
+      "count": 513
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 665
+      "count": 667
     },
     {
       "id": "browser",
@@ -121,16 +121,113 @@
     }
   ],
   "sources": [
+    "AppBank",
+    "Inside",
     "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
-    "AppBank",
-    "Inside",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "b96c84c368fb",
+      "url": "https://apps.apple.com/jp/app/id6692611665",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "SDガンダム ジージェネレーション エターナル",
+      "headline": "『SDガンダム ジージェネレーション エターナル』ロードマップ発表生配信が12月22日20時から！ 追加作品や新イベント「制圧戦」を紹介予定",
+      "description": "Bandai Namco Entertainment Inc.の「SDガンダム ジージェネレーション エターナル」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「SDガンダム ジージェ…",
+      "publishedAt": "2026-12-18T02:30:00.000Z",
+      "addedAt": "2026-12-18T02:41:30.509Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/18/game/3207132.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "event",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/b0/43/73b043bd-1ab3-8a46-c3e5-76349a2e3af8/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "f2452486a908",
+      "url": "https://apps.apple.com/jp/app/id6776575982",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ヴェンデッタ2",
+      "headline": "新作MMORPG『ヴェンデッタ2』の事前登録が開始！ App StoreとGoogle Playで受付中",
+      "description": "Com2uS Holdingsの「ヴェンデッタ2」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ヴェンデッタ2」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-18T02:25:00.000Z",
+      "addedAt": "2026-12-18T02:41:30.509Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/18/game/3207121.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "事前登録",
+        "Android"
+      ],
+      "categories": [
+        "prereg",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/f8/89/c2f88948-840b-e5a4-add1-e929145ad1ca/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "6af5bc19ce0d",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/shueisha-100th-27ss",
+      "host": "uniqlo.com",
+      "region": "jp",
+      "title": "集英社100周年UT",
+      "headline": "ユニクロの「集英社100周年UT」2027年 第1弾が2月下旬より順次発売！「カグラバチ」「ハイキュー!!」など8作品",
+      "description": "ユニクロの「集英社100周年UT」2027年 第1弾が2月下旬より順次発売！「カグラバチ」「ハイキュー!!」など8作品",
+      "publishedAt": "2026-12-18T01:45:03.000Z",
+      "addedAt": "2026-12-18T02:41:30.509Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192905.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "c17e9d9af8ac",
       "url": "http://astroneer.space/",
@@ -7706,7 +7803,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/d1/c0/0cd1c0af-f161-ab25-6a9d-da421cebe3cb/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/fc/1a/bcfc1adc-ab96-1c10-6ee4-91c53e21ad1c/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "6964e1d57769",
@@ -8398,7 +8495,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/8e/3d/848e3d36-b84e-0d41-cb55-9490285c9381/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/46/7a/b7467a57-e6b4-e703-5df7-a83595843758/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e2e39a1fa933",
@@ -9009,7 +9106,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeKAuzOLuakul0zSql8xoFCsez9B-ePK0fJyhYSwgjw4PwM9B8mmLdoXE8VdW1dMks2n64bDPmu9Ya89owlLmqhZJsW_9rsUloBzlF8mYEDsjmZVNDTyMZA2aqWC_HEdRJqRGiwMnUmHZwHy7SqHc5hZpePU4dygicw03lBGiTi0oV9XjCibnoLxv5a20E=w16383"
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcdiF0PxDySbMbbMRdJ8roHRnCFsg92_bEi983QnD-XkCrdOK3jHFaakJhV9NmNjOZ8S7iUxOzGiK7Su4pmHqaptNuNRcJyuTtcDMV2qFgnYjcrYkVRVGwPzLhEnd1w0WPw6VIE74k8ssWhKU1CO8k_Bt7Rsg9_UCFTSSWW7IpMmYiA1kzf1Ja3lwAxZJQ=w16383"
     },
     {
       "id": "58d79eb8c028",
@@ -16678,7 +16775,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/6b/21/a86b21a2-a0b0-7e1c-b443-735f70cf5eaa/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/e4/2e/1de42eca-b6b1-a8f7-db96-5a091fbce56c/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "7cf9adc9684c",
@@ -26364,7 +26461,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/b4/9d/11b49da1-5d3d-acee-6f03-24502e5a4df6/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/9e/98/729e98da-a5fc-0df0-4c70-29114811a0ac/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "1071eb471159",
@@ -29766,7 +29863,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://segafcchampions.sega.com/assets/official/img/ja/ogp.jpg?ver07"
+      "image": "https://segafcchampions.sega.com/assets/official/img/ja/ogp.jpg?ver08"
     },
     {
       "id": "22c2b84c06b6",

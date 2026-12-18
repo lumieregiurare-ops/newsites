@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:32:37.296Z",
+  "updatedAt": "2026-12-18T02:41:46.932Z",
   "platforms": [
     {
       "id": "switch",
@@ -265,6 +265,31 @@
   ],
   "prereg": [
     {
+      "id": "f2452486a908",
+      "title": "ヴェンデッタ2",
+      "url": "https://apps.apple.com/jp/app/id6776575982",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/f8/89/c2f88948-840b-e5a4-add1-e929145ad1ca/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-18T02:25:00.000Z",
+      "releaseText": "2027年2月26日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "と対応言語 事前登録に参加した人には、リリース後に「スキン召喚券",
+      "headline": "新作MMORPG『ヴェンデッタ2』の事前登録が開始！ App StoreとGoogle Playで受付中",
+      "description": "Com2uS Holdingsの「ヴェンデッタ2」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ヴェンデッタ2」に似たゲームを見ることなどができます。",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/18/game/3207121.php",
+      "appleId": "6776575982",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6776575982",
+        "preorder": true,
+        "releaseDate": "2027-02-26T08:00:00Z"
+      },
+      "trackId": "6776575982"
+    },
+    {
       "id": "f1f523a0d609",
       "title": "鬼滅の刃 血風剣戟モバイル",
       "url": "https://game.kimetsu.com/app/",
@@ -423,29 +448,31 @@
         "releaseDate": "2027-01-15T08:00:00Z"
       },
       "trackId": "6818448482"
-    },
-    {
-      "id": "b19c265b91ea",
-      "title": "雀魂",
-      "url": "https://mahjongsoul.com/Jproject/",
-      "image": "",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-04T06:00:03.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "事前登録者数が3,000万人",
-      "reward": "",
-      "headline": "麻雀を通じて“しなやかな心”を育む！『雀魂』にて「雀育プロジェクト」始動、親子で楽しめる体験イベントや教育的な取り組みを展開",
-      "description": "麻雀で育む、次世代のしなやかな心。雀育プロジェクトのイベントや活動をご紹介します。",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/12/04/192081.html",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-18T02:41:46.932Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "ヴェンデッタ2",
+      "url": "https://apps.apple.com/jp/app/id6776575982",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/f8/89/c2f88948-840b-e5a4-add1-e929145ad1ca/Placeholder.mill/1200x630wa.jpg",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "App Store 2027年2月26日"
+    },
+    {
+      "at": "2026-12-18T02:41:46.932Z",
+      "type": "new",
+      "label": "新規",
+      "title": "集英社100周年UT",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/shueisha-100th-27ss",
+      "image": "",
+      "platforms": [],
+      "to": "2027年2月"
+    },
     {
       "at": "2026-12-17T19:56:54.219Z",
       "type": "new",
@@ -494,30 +521,6 @@
         "switch"
       ],
       "to": "2027年4月16日"
-    },
-    {
-      "at": "2026-12-16T22:14:10.281Z",
-      "type": "new",
-      "label": "新規",
-      "title": "金継ぎ - The Golden Seam",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000143602",
-      "image": "https://img-eshop.cdn.nintendo.net/i/0b804981b7bb17b1b5981a9a8c34171d44440fd480b35041df3cff9fd3140ac1.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2027年3月10日"
-    },
-    {
-      "at": "2026-12-16T22:14:10.281Z",
-      "type": "new",
-      "label": "新規",
-      "title": "Lancealot",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000145015",
-      "image": "https://img-eshop.cdn.nintendo.net/i/599a7f8d3bd8c62fcf4284fe9126cab15f04dc25d4e539fa14a4d54653dd6a00.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2027年2月11日"
     }
   ]
 }
