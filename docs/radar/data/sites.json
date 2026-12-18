@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-18T08:52:10.978Z",
+  "updatedAt": "2026-12-18T15:35:48.737Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1467,
+  "total": 1473,
   "regions": {
-    "jp": 1084,
+    "jp": 1090,
     "global": 383
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 50
+      "count": 52
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 115
+      "count": 119
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 186
+      "count": 191
     },
     {
       "id": "event",
@@ -40,17 +40,17 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 464
+      "count": 462
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 22
+      "count": 21
     },
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 38
+      "count": 39
     },
     {
       "id": "company",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 151
+      "count": 152
     }
   ],
   "platforms": [
@@ -87,27 +87,27 @@
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 35
+      "count": 36
     },
     {
       "id": "xbox",
       "label": "Xbox",
-      "count": 7
+      "count": 8
     },
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 134
+      "count": 135
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 669
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 18
+      "count": 19
     },
     {
       "id": "arcade",
@@ -122,15 +122,378 @@
   ],
   "sources": [
     "4Gamer",
-    "AppBank",
-    "電ファミニコゲーマー",
-    "Inside",
     "Game*Spark",
+    "Inside",
+    "電ファミニコゲーマー",
+    "AppBank",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "37f02582719b",
+      "url": "https://yuhaku-bs.jp/",
+      "host": "yuhaku-bs.jp",
+      "region": "jp",
+      "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-",
+      "headline": "スマホ向け新作「幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-」の事前登録受付がスタート。TVアニメをベースとした5対5のバトルRPG",
+      "description": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT- 公式サイト。事前登録受付中。",
+      "publishedAt": "2026-12-18T15:14:46.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/068/G106859/20261218063/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://yuhaku-bs.jp/_astro/pjrk_ogp.DhFw9PvH_2bXW0e.jpeg"
+    },
+    {
+      "id": "058f32463712",
+      "url": "https://www.dragonquest.jp/torneko_re/",
+      "host": "dragonquest.jp",
+      "region": "jp",
+      "title": "トルネコの大冒険",
+      "headline": "リマスター版『トルネコの大冒険』で公式RTA大会「トルネコ杯」開催！入賞者にはトロフィー、クッションなど非売品アイテムをプレゼント",
+      "description": "『トルネコの大冒険 不思議のダンジョン ちょっとステキなリマスター』公式サイトです。",
+      "publishedAt": "2026-12-18T15:00:04.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/19/176313.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192944.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.dragonquest.jp/torneko_re/_assets/img/common/sns.png"
+    },
+    {
+      "id": "88454c5486ac",
+      "url": "https://devilcrush.com/",
+      "host": "devilcrush.com",
+      "region": "jp",
+      "title": "チェンソーマン デビルクラッシュ",
+      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+      "description": "事前登録受付中！ ティザームービーや事前登録キャンペーン、ゲームシステムを紹介します。",
+      "publishedAt": "2026-12-18T14:16:14.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/018/G101880/20261218061/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト",
+        "事前登録",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "campaign",
+        "prereg",
+        "teaser"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://devilcrush.com/assets/common/summary.png"
+    },
+    {
+      "id": "75e73633a19b",
+      "url": "https://jp.finalfantasy.com/FF_titleshindan/",
+      "host": "jp.finalfantasy.com",
+      "region": "jp",
+      "title": "ファイナルファンタジーの日",
+      "headline": "12月18日が「ファイナルファンタジーの日」に認定。来年のシリーズ40周年に向けた複数の記念企画がスタート",
+      "description": "スクウェア・エニックスのダウンロード版タイトルがお得な価格でお買い求めいただけるセールを開催中！セールラインアップの詳細はこちらをチェック！",
+      "publishedAt": "2026-12-18T13:29:10.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/013/G101379/20261218060/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://jp.finalfantasy.com/FF_titleshindan/assets/img/ogp.jpg"
+    },
+    {
+      "id": "147fa7e7c418",
+      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/final-fantasy-40th",
+      "host": "uniqlo.com",
+      "region": "jp",
+      "title": "ファイナルファンタジー",
+      "headline": "ユニクロから『ファイナルファンタジー』のコラボUT登場！歴代主人公のドット絵やアイテムなど、40周年を記念したラインナップ",
+      "description": "ユニクロから『ファイナルファンタジー』のコラボUT登場！歴代主人公のドット絵やアイテムなど、40周年を記念したラインナップ",
+      "publishedAt": "2026-12-18T12:30:03.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192957.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "ba71ae8ff7c8",
+      "url": "https://two-point-museum.sega.jp/index.html",
+      "host": "two-point-museum.sega.jp",
+      "region": "jp",
+      "title": "ツーポイントミュージアム",
+      "headline": "「ツーポイントミュージアム」，「Strange Horticulture」など3作品とのコラボコンテンツを無料配信開始",
+      "description": "ツーポイントスタジオが贈る、ヘンテコ博物館経営シミュレーション『ツーポイントミュージアム』発売決定！ 対応機種：PlayStation5/Xbox Series X/S/PC",
+      "publishedAt": "2026-12-18T12:14:25.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/828/G082821/20261218056/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "campaign"
+      ],
+      "platforms": [
+        "ps",
+        "xbox",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://two-point-museum.sega.jp/assets/images/jp/facebook.jpg"
+    },
+    {
+      "id": "f5df9f0f278d",
+      "url": "https://ucr-omaezaki.pages.dev/",
+      "host": "ucr-omaezaki.pages.dev",
+      "region": "jp",
+      "title": "UNIZONE City Race",
+      "headline": "国交省の3D都市モデルを活用したレースゲーム「UNIZONE City Race」がブラウザで無料公開。静岡県御前崎市の街並みを再現",
+      "description": "国交省の3D都市モデルを活用したレースゲーム「UNIZONE City Race」がブラウザで無料公開。静岡県御前崎市の街並みを再現",
+      "publishedAt": "2026-12-18T11:47:02.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/068/G106853/20261218049/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "browser"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "03de4489c21d",
+      "url": "https://totalwar.sega.com/warhammer40000/jp/",
+      "host": "totalwar.sega.com",
+      "region": "jp",
+      "title": "トータルウォー：ウォーハンマー40,000",
+      "headline": "「トータルウォー：ウォーハンマー40,000」と「トータルウォー：メディーバル3」の最新情報が公開に",
+      "description": "『トータルウォー：ウォーハンマー40,000』の世界で、星々を血で染める破滅的な戦いに挑みながら、銀河に血塗られた戦跡を刻みましょう。https://totalwar.sega.com/warhammer40000/#トータルウォー",
+      "publishedAt": "2026-12-18T11:06:42.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/968/G096877/20261218042/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://totalwar.sega.com/warhammer40000/assets/images/jp/ogp.jpg"
+    },
+    {
+      "id": "75e60d2b3a34",
+      "url": "https://reprise.tales-ch.jp/",
+      "host": "reprise.tales-ch.jp",
+      "region": "jp",
+      "title": "テイルズ オブ ジ アビス リプライズ",
+      "headline": "『テイルズ オブ ジ アビス リプライズ』のゲームプレイ映像が公開。「テイルズ オブ フェスティバル 2027」の出演者13名やミュージカル「天命」の上演も発表",
+      "description": "何のために生まれて来たのか、何のために生きているのか――『生まれた意味を知るRPG』が今、再び動き始める。「テイルズ オブ ジ アビス リプライズ」公式サイト。",
+      "publishedAt": "2026-12-18T10:49:59.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612182d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://reprise.tales-ch.jp/ogp.png"
+    },
+    {
+      "id": "7ce0f28da9f3",
+      "url": "https://www.mintrock.et/jp/game/game.php",
+      "host": "mintrock.et",
+      "region": "jp",
+      "title": "デイヴ・ザ・ダイバー",
+      "headline": "「デイヴ・ザ・ダイバー」，PC版でMODの公式サポートを発表。サメに変身するMODや，他作品のキャラクターが登場するクエストを動画で披露",
+      "description": "WE CRAFT BRAND-NEW FUN FOR THE GALAXY | MINTROCKETは宇宙一愉快で斬新なゲームを作るスタジオです",
+      "publishedAt": "2026-12-18T09:47:36.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/635/G063598/20261218034/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/18/176291.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.mintrock.et/img/logo_img.jpg"
+    },
+    {
+      "id": "0b48a8fd9cfb",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "host": "agentic.tracebit.com",
+      "region": "global",
+      "title": "サイバ",
+      "headline": "サイバー攻撃を任されたAIエージェント，ゲーム攻略に夢中になって本来の任務を忘れてしまう。セキュリティ企業Tracebit，ゲームでAIを足止めできるか検証した結果を発表",
+      "description": "We carefully placed games in a cloud account and made a decoy access key the prize. Seven frontier AI attack agents pla…",
+      "publishedAt": "2026-12-18T09:43:09.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999905/20261218029/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://agentic.tracebit.com/agents-play-games/og.png"
+    },
+    {
+      "id": "f0e87f9a4f63",
+      "url": "https://mouryonohakostage.com/",
+      "host": "mouryonohakostage.com",
+      "region": "jp",
+      "title": "魍魎の匣",
+      "headline": "京極夏彦氏の小説『魍魎の匣』が朗読劇と演劇の2形式で舞台化決定。京極氏「蓋を開けるのが愉しみでなりません」",
+      "description": "京極夏彦『魍魎の匣』 演劇・朗読劇 公式サイト",
+      "publishedAt": "2026-12-18T09:00:24.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612182b"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "9edf8207d03d",
       "url": "https://lost-dragon.net/",
@@ -296,6 +659,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/068/G106827/20261218003/"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/18/176275.html"
         }
       ],
       "tags": [
@@ -722,6 +1089,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/18/192922.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/18/176298.html"
         }
       ],
       "tags": [
@@ -802,6 +1173,40 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/00/93/ff00930f-6866-9008-ecd5-676ed2bc1c0a/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "49d86e986b12",
+      "url": "http://www.habby.com/",
+      "host": "habby.com",
+      "region": "global",
+      "title": "パージパニック",
+      "headline": "HABBY / カジュアル・ストラテジー · App Store 新着",
+      "description": "Habby is a global mobile game studio and publisher dedicated to creating timeless interactive entertainment worldwide.",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "addedAt": "2026-12-18T15:35:48.737Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6742404452"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "ストラテジー"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.habby.com/home_bg.png"
     },
     {
       "id": "400c4ce2d319",
@@ -9298,6 +9703,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/06/192178.html"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/18/176299.html"
         }
       ],
       "tags": [
@@ -21286,9 +21695,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
+        "anniversary",
         "prereg"
       ],
       "platforms": [],
@@ -25432,9 +25843,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "ティザーサイト"
       ],
       "categories": [
+        "teaser",
         "campaign"
       ],
       "platforms": [],
@@ -30255,7 +30668,7 @@
       "region": "jp",
       "title": "めっちゃカメレオン",
       "headline": "『めっちゃカメレオン』のリアルイベントが東京・神保町の書泉グランデにて開催決定。棚やサインに“擬態”した約40体のカメレオンを探し出す",
-      "description": "本屋で、本気のかくれんぼ。書泉グランデ（神保町）の棚やサインに“擬態”したカメレオンを、スマホのカメラで探そう。2026年11月20日（金）〜12月31日（木）開催。1,500円（税込）。",
+      "description": "本屋で、本気のかくれんぼ。書泉グランデ（神保町）の棚やサインに“擬態”したカメレオンを、スマホのカメラで探そう。好評につき会期延長、2026年11月20日（金）〜2027年3月31日（水）開催。12月17日（木）からは平日限定のバトルモー…",
       "publishedAt": "2026-11-12T09:00:50.000Z",
       "addedAt": "2026-11-12T09:30:17.690Z",
       "source": "電ファミニコゲーマー",
@@ -30275,7 +30688,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://event.mecchachameleon.game/og.png?v=20261119"
+      "image": "https://event.mecchachameleon.game/og.png?v=20261216"
     },
     {
       "id": "1970837eae74",
@@ -35722,7 +36135,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/c0/c1/ecc0c15f-5699-ac29-752c-d1e54c6eb90e/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/0b/86/730b8696-befe-93b2-660a-f6a14d84ef5f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "1a102a35fea9",
@@ -38709,7 +39122,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/53/85/ea5385c3-59f2-7a42-576a-5161b7b3cfaf/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/7d/cd/a67dcd48-e2b0-03c1-b1cd-a1dffdc161ce/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "8bc9d191e40b",
@@ -40093,10 +40506,11 @@
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
-        "official"
+        "anniversary"
       ],
       "platforms": [],
       "points": null,
@@ -45082,152 +45496,6 @@
       "image": "https://play-lh.googleusercontent.com/_B7GlgcDxkuBuNbZoFEfmJcbwq8y7bn-xAojS9VJhu0hU3ma9kMMWNLN_CLqr6VTAjQk7A4ilgoOAZOutN55=s0-br30"
     },
     {
-      "id": "ab2f7fe7e475",
-      "url": "https://play.google.com/store/apps/details?id=jp.enish.yurucampgame",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "ちるキャン△",
-      "headline": "『ちるキャン△』Steam版は1,300円に決定！ ウィッシュリスト1万件突破、10月22日アーリーアクセス開始",
-      "description": "【ちるキャン△】チル×作業支援・キャンプゲーム",
-      "publishedAt": "2026-10-19T13:15:00.000Z",
-      "addedAt": "2026-10-19T13:30:18.518Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/19/game/3134878.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "prereg",
-        "release"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/0l866qw1pcHBMsGPkKpKy-b1LRr9Y0Y3iE_dJ3ITn--az3uo_qtF-yzeeN-eI3-VrSQRMGHvKaEsD3pGlj6kqQ=s0-br30"
-    },
-    {
-      "id": "f403914538cc",
-      "url": "https://xross-stars.com/",
-      "host": "xross-stars.com",
-      "region": "jp",
-      "title": "Xross Stars",
-      "headline": "山田涼介さんが、ストリーマー「LEO」としても出演！ 人気配信者が登場のTCG『Xross Stars』初の地上波TVCMが放映決定",
-      "description": "Xross Stars（読み：クロススターズ、略称：クロスタ）は、\"共に、熱狂を\"をコンセプトにしたトレーディングカードゲームです。 プレイヤーのみなさまは、VTuber・ストリーマー・eスポーツ選手などの様々なスターたちが新たな姿で登場…",
-      "publishedAt": "2026-10-19T11:15:02.000Z",
-      "addedAt": "2026-10-19T11:30:17.231Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/19/189509.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://assets.xross-stars.com/ogp.png"
-    },
-    {
-      "id": "738379e0d811",
-      "url": "https://dreamscape-game.com/",
-      "host": "dreamscape-game.com",
-      "region": "jp",
-      "title": "DREAMSCAPE#5",
-      "headline": "インディーゲーム展示会「DREAMSCAPE#5」，10月24日に国際フォーラム ホールEで開催。テーマはアクション / パズル / アート",
-      "description": "インディーゲームの可能性を拡張する支援プロジェクト",
-      "publishedAt": "2026-10-19T11:13:10.000Z",
-      "addedAt": "2026-10-19T11:30:17.231Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999110/20261019042/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "indie",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://dreamscape-game.com/wp-content/themes/dreamscape5/assets/social/ogp-ds5.png"
-    },
-    {
-      "id": "6d0c57a27ed7",
-      "url": "https://sobakistan.com/",
-      "host": "sobakistan.com",
-      "region": "global",
-      "title": "サバキスタン：犬の国",
-      "headline": "犬たちが暮らす独裁国家でのダークで風刺的なストーリーを描くADV「サバキスタン：犬の国」，デモ版を配信開始",
-      "description": "Welcom to Sobakistan",
-      "publishedAt": "2026-10-19T10:35:32.000Z",
-      "addedAt": "2026-10-19T11:00:06.555Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/921/G092154/20261019039/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "9023f4c2d24d",
-      "url": "https://www.switch-media-jp.com/umawalk",
-      "host": "switch-media-jp.com",
-      "region": "jp",
-      "title": "UMAWALK（ウマウォーク）",
-      "headline": "毎日の歩数や生活習慣で競走馬を育成！新作アプリ『UMAWALK（ウマウォーク）』が配信開始、毎週日曜にはレースも開催",
-      "description": "毎日の歩数とおやすみで愛馬が育つ。日曜21時は、3Dの映像で全国一斉レース。",
-      "publishedAt": "2026-10-19T08:50:03.000Z",
-      "addedAt": "2026-10-19T09:00:16.306Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/19/189500.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.switch-media-jp.com/umawalk/assets/og.jpg"
-    },
-    {
       "id": "f761a30f4d6a",
       "url": "https://apps.apple.com/jp/app/id6816938728",
       "host": "apps.apple.com",
@@ -45459,39 +45727,6 @@
       ],
       "points": null,
       "image": "https://grisaia-s100.com/asset/pc/pjgs_ogp.png"
-    },
-    {
-      "id": "99a6565976d6",
-      "url": "https://apps.apple.com/jp/app/id6775338234",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "[グリパチ]スマスロ 新鬼武者3",
-      "headline": "CommSeed Corporation / カジノ・エンターテインメント · App Store 新着",
-      "description": "CommSeed Corporationの「[グリパチ]スマスロ 新鬼武者3」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「[グリパチ]スマスロ 新鬼武者3」に似たゲームを見ることな…",
-      "publishedAt": "2026-10-15T07:00:00.000Z",
-      "addedAt": "2026-10-19T13:30:18.518Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6775338234"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "カジノ",
-        "エンターテインメント"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/7f/88/3a7f8836-d3cf-c685-a64b-d82609398ebd/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "a52710eb103c",
@@ -45759,40 +45994,6 @@
       ],
       "points": null,
       "image": "https://oddada.com/assets/images/og-card.jpg"
-    },
-    {
-      "id": "efaa8931e3fe",
-      "url": "https://mobibrain.net/",
-      "host": "mobibrain.net",
-      "region": "global",
-      "title": "武器の王者：鍛造放置RPG",
-      "headline": "MOBIBRAIN TECHNOLOGY PTE. LTD. / シミュレーション・カジュアル · App Store 新着",
-      "description": "Leading mobile games developer and publisher, dedicated to publishing hyper-casual games. welcome work with us.",
-      "publishedAt": "2026-10-01T07:00:00.000Z",
-      "addedAt": "2026-10-19T10:30:18.625Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6791394610"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "シミュレーション",
-        "カジュアル"
-      ],
-      "categories": [
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "66d77cdcb0bf",
