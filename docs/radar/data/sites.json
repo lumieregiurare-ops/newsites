@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-18T02:41:30.509Z",
+  "updatedAt": "2026-12-18T08:52:10.978Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1470,
+  "total": 1467,
   "regions": {
     "jp": 1084,
-    "global": 386
+    "global": 383
   },
   "categories": [
     {
@@ -20,27 +20,27 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 159
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 116
+      "count": 115
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 187
+      "count": 186
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 250
+      "count": 248
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 462
+      "count": 464
     },
     {
       "id": "indie",
@@ -55,12 +55,12 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 165
+      "count": 164
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 52
+      "count": 49
     },
     {
       "id": "goods",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 152
+      "count": 151
     }
   ],
   "platforms": [
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 667
+      "count": 668
     },
     {
       "id": "browser",
@@ -121,16 +121,294 @@
     }
   ],
   "sources": [
-    "AppBank",
-    "Inside",
     "4Gamer",
+    "AppBank",
     "電ファミニコゲーマー",
+    "Inside",
     "Game*Spark",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "9edf8207d03d",
+      "url": "https://lost-dragon.net/",
+      "host": "lost-dragon.net",
+      "region": "jp",
+      "title": "Lost Dragon: Jade Spirits",
+      "headline": "スーパーファミコン，メガドライブ，NEOGEO用の新作2D格闘ゲーム「Lost Dragon: Jade Spirits」がクラウドファンディング中",
+      "description": "Lost Dragon: Jade Spirits, a new fighting game for Super Nintendo, Mega Drive and Neo Geo. Press kit.",
+      "publishedAt": "2026-12-18T08:38:43.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999903/20261218028/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "c29b8eb43a68",
+      "url": "https://play.google.com/store/apps/details?id=de.BRG.OKU",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "OKU",
+      "headline": "俳句アドベンチャー『OKU』がGoogle Playでも配信決定！ 2027年にSteamと同時発売",
+      "description": "消えゆく世界を探検し、詩を書き、忘れ去られた道を蘇らせよう。",
+      "publishedAt": "2026-12-18T08:20:00.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/18/game/3207688.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZ4Rg96tS_08hbQhlTvYQsbfTohFitoCqWuBhuqCX-EpA5hsytSyJO25SKe0kH7cOn61_7v3HEZCt7JPnw_qWOGMKvI0A=s0-br30"
+    },
+    {
+      "id": "7b847b795e2f",
+      "url": "https://finalfantasy.com/",
+      "host": "finalfantasy.com",
+      "region": "jp",
+      "title": "ファイナルファンタジー",
+      "headline": "12月18日が「ファイナルファンタジーの日」に認定。初代『ファイナルファンタジー』の発売日で、シリーズは本日2026年12月18日から40周年イヤーを迎える",
+      "description": "12月18日が「ファイナルファンタジーの日」に認定。初代『ファイナルファンタジー』の発売日で、シリーズは本日2026年12月18日から40周年イヤーを迎える",
+      "publishedAt": "2026-12-18T05:33:13.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261218r"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "bd335a231477",
+      "url": "https://apps.apple.com/jp/app/id6834803944",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "にゃんカート",
+      "headline": "ねこがロボット掃除機でドリフト！ 3Dカートレース『にゃんカート』iPhone・iPad版が配信開始",
+      "description": "necopoppoの「にゃんカート - ねこたちの全力カートレース！」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「にゃんカート - ねこたちの全力カートレース！」に似たゲームを見る…",
+      "publishedAt": "2026-12-18T04:30:00.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/18/game/3207318.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/46/f2/e346f235-f82f-2686-4264-f4676010e862/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d3cf121fa3f4",
+      "url": "https://key.visualarts.gr.jp/summer_ss/",
+      "host": "key.visualarts.gr.jp",
+      "region": "jp",
+      "title": "Summer Pockets Sunnyside Stories",
+      "headline": "Keyの新作ノベルゲーム「Summer Pockets Sunnyside Stories」，PC向けに本日発売。「Summer Pockets」の公式短編をフルボイスで収録",
+      "description": "あの夏の小さな輝きたち PC用ゲーム『Summer Pockets Sunnyside Stories -サマーポケッツ サニーサイドストーリーズ-』オフィシャルサイト",
+      "publishedAt": "2026-12-18T04:17:59.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/045/G104569/20261218009/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://key.visualarts.gr.jp/summer_ss/common/image/og.webp"
+    },
+    {
+      "id": "2ce779e63227",
+      "url": "https://www.tetrapod.company/ja-jp",
+      "host": "tetrapod.company",
+      "region": "jp",
+      "title": "Staffer",
+      "headline": "超能力推理ADV「Staffer」シリーズ，最終章に向けた新プロジェクト「STAFFER ENDROLL」を発表。第1作「改竄」は2027年に無料でリリース",
+      "description": "Discover the world of Team Tetrapod, where detective stories and supernatural phenomena blend in immersive mystery game…",
+      "publishedAt": "2026-12-18T03:30:00.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/068/G106827/20261218003/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://static1.squarespace.com/static/684ef91a3ef6cc183fc31aa4/t/6a4f4c5891c18e00f9c9cd21/1783581784826/%ED%9A%8C%EC%82%AC%EB%A1%9C%EA%B3%A0_FHD.jpg?format=1500w"
+    },
+    {
+      "id": "87abe46e71fa",
+      "url": "https://qureate.co.jp/all-night-mahjong-bunnygarden/",
+      "host": "qureate.co.jp",
+      "region": "jp",
+      "title": "バニーガーデン",
+      "headline": "『バニーガーデン』最新作は“牌”じゃなくて別の“パイ”が透けて見える「スーパーアンリアル麻雀」!? 衝撃的なPV公開や、初のリアルライブイベも発表【生放送まとめ】",
+      "description": "卓上がカオス！？ 予測不能な麻雀大会がここに開幕！",
+      "publishedAt": "2026-12-18T03:10:03.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192913.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://qureate.co.jp/all-night-mahjong-bunnygarden/wp-content/themes/all-night-mahjong-bunnygarden1-theme/images/mv1.jpg"
+    },
+    {
+      "id": "20e40d29db9f",
+      "url": "https://www.nestopi.co.jp/chillwithyou/",
+      "host": "nestopi.co.jp",
+      "region": "jp",
+      "title": "Chill with You : Lo-Fi Story",
+      "headline": "文学少女と“作業通話”する作業用ゲーム『Chill with You : Lo-Fi Story』初DLCが本日2026年12月18日にリリース。新ステータスやロケーション、約2…",
+      "description": "『Chill with You Lo-Fi Story』は小説を書くのが好きな妄想豊かな少女（サトネ）と一緒にデスクワークする作業用ADVです。 Lofi音楽や環境音、風景をカスタマイズして作業に集中しよう！作業をするほどに信頼関係が深ま…",
+      "publishedAt": "2026-12-18T03:00:04.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612182z"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.nestopi.co.jp/chillwithyou/assets/img/ogp.png"
+    },
+    {
+      "id": "44606bbc605d",
+      "url": "https://konosuba-machisuba.com/",
+      "host": "konosuba-machisuba.com",
+      "region": "jp",
+      "title": "このすば",
+      "headline": "「このすば」新作ゲーム「この素晴らしい世界に祝福を！〜この愛すべき街に繁栄を！〜」のリリース日が2027年2月18日に決定",
+      "description": "暁なつめ製作監修、三嶋くろね制作協力 オリジナルストーリーの公式新作ゲーム",
+      "publishedAt": "2026-12-18T03:00:00.000Z",
+      "addedAt": "2026-12-18T08:52:10.978Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/027/G102768/20261217055/"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192916.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612182k"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://konosuba-machisuba.com/ogp.png"
+    },
     {
       "id": "b96c84c368fb",
       "url": "https://apps.apple.com/jp/app/id6692611665",
@@ -440,6 +718,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612172k"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/18/192922.html"
         }
       ],
       "tags": [
@@ -6267,6 +6549,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/09/192366.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261218p"
         }
       ],
       "tags": [
@@ -22171,6 +22457,10 @@
         {
           "name": "GameBusiness.jp",
           "url": "https://www.gamebusiness.jp/article/2026/11/21/28813.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/kikakuthetower/261218m"
         }
       ],
       "tags": [
@@ -44938,61 +45228,6 @@
       "image": "https://www.switch-media-jp.com/umawalk/assets/og.jpg"
     },
     {
-      "id": "7207a8994ef1",
-      "url": "https://hori.jp/products/nsx/nsx-261/",
-      "host": "hori.jp",
-      "region": "jp",
-      "title": "ゼルダの伝説 時のオカリナ",
-      "headline": "『ゼルダの伝説 時のオカリナ』で使える「電子オカリナ」Amazonでも予約受付開始！ 「オート演奏モード」などの機能も必見",
-      "description": "株式会社ホリのホームページです。ホリはゲームをもっと楽しくする、安心・安全な製品を提供するゲーム周辺機器メーカーです。",
-      "publishedAt": "2026-10-19T08:00:10.000Z",
-      "addedAt": "2026-10-19T08:30:16.716Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/19/189496.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://hori.jp/image/2026/09/32a973986fe2436e54356d44842b217a.jpg"
-    },
-    {
-      "id": "75f866fcc5eb",
-      "url": "https://nightcoop.net/",
-      "host": "nightcoop.net",
-      "region": "global",
-      "title": "サイバーパンク2077",
-      "headline": "『サイバーパンク2077』協力プレイMod「NightCoop」のオープンベータが近日スタート！",
-      "description": "The Cyberpunk 2077 story — together, up to 8 players. Co-op and PvP, a RED4ext mod. Open beta — 23 October.",
-      "publishedAt": "2026-10-19T07:45:25.000Z",
-      "addedAt": "2026-10-19T08:00:16.438Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/19/173787.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://nightcoop.net/media/poster-beta-1280.jpg"
-    },
-    {
       "id": "f761a30f4d6a",
       "url": "https://apps.apple.com/jp/app/id6816938728",
       "host": "apps.apple.com",
@@ -45125,274 +45360,6 @@
       ],
       "points": null,
       "image": "https://www.veroplay.com/og/og-1200x630.v1.png"
-    },
-    {
-      "id": "7c0f2787f1d7",
-      "url": "https://unitetokyo.com/",
-      "host": "unitetokyo.com",
-      "region": "jp",
-      "title": "Unite Tokyo 2026",
-      "headline": "Unity本社チームが来日、基調講演・ロードマップに登壇―「Unite Tokyo 2026」講演情報公開",
-      "description": "一人ひとりの創造力が、Unityに集う。日本最大級のUnity開発者カンファレンス「Unite Tokyo 2026」、11月17日(火)開催決定。最新技術セッション、業界のプロによる講演、コミュニティとの交流を通じて、あなたの創造力を次…",
-      "publishedAt": "2026-10-19T05:51:33.000Z",
-      "addedAt": "2026-10-19T06:00:18.281Z",
-      "source": "GameBusiness.jp",
-      "sources": [
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/19/28371.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "media",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://unitetokyo.com/assets/images/ogp.png"
-    },
-    {
-      "id": "c0f98d92b184",
-      "url": "https://dmg.umamusume.jp/",
-      "host": "dmg.umamusume.jp",
-      "region": "jp",
-      "title": "ウマ娘",
-      "headline": "「ウマ娘」，ロサンゼルスでのイベントの開催可否を10月20日に発表。半年以上前から準備を進めるも，現時点でビザの承認が下りず",
-      "description": "ゲーム『ウマ娘 プリティーダービー』DMM GAMES版が出走中！PCの大画面で迫力満点のライブ・レースシーンを楽しもう！スマートフォン版とデータ連携して遊べる！",
-      "publishedAt": "2026-10-19T05:47:49.000Z",
-      "addedAt": "2026-10-19T06:00:18.281Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/554/G055489/20261019013/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://images.microcms-assets.io/assets/456ffc56fa9c4232a126a70c4621d09f/6d107196a01145609bddd690e8dcbc69/ogp_dmm_2026.jpg"
-    },
-    {
-      "id": "0da3ee893f24",
-      "url": "https://fultonjapan.com/products/toewatch",
-      "host": "fultonjapan.com",
-      "region": "jp",
-      "title": "テイルズ オブ エターニア リマスター",
-      "headline": "『テイルズ オブ エターニア リマスター』腕時計が発売決定！ 限定2,000点、裏蓋にはインフェリアとセレスティアのマップが刻印",
-      "description": "予約受付期間を終了しました。「テイルズ オブ エターニア リマスター」の発売を記念した、特別なクロノグラフ腕時計。 インフェリアとセレスティア、二つの世界を隔てる「オルバース界面」をデザイン。ラシュアンに広がる光をイメージしたサンレイ加工…",
-      "publishedAt": "2026-10-19T05:45:03.000Z",
-      "addedAt": "2026-10-19T06:00:18.281Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/19/189489.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/19/173798.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "prereg",
-        "anniversary"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://fultonjapan.com/cdn/shop/files/toewatch_product1_c69d97d1-14b3-45a6-8d84-4c6d5e8ce18d.jpg?v=1791446371"
-    },
-    {
-      "id": "17b5ee324670",
-      "url": "https://zentsuru.com/",
-      "host": "zentsuru.com",
-      "region": "jp",
-      "title": "海の魚、ぜんぶ釣る",
-      "headline": "1億匹の魚を釣り切れ。インクリメンタル釣りACT「海の魚、ぜんぶ釣る」，体験版をSteamで本日配信",
-      "description": "2026年12月8日（火）Steamで発売。無料体験版も配信中で、釣って稼いでスキルを強化する楽しさを30〜40分程度で体験。Windows / macOS・Steam Deck対応、全14言語。",
-      "publishedAt": "2026-10-19T04:51:36.000Z",
-      "addedAt": "2026-10-19T05:00:17.348Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/038/G103834/20261019012/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://zentsuru.com/ogp.png"
-    },
-    {
-      "id": "0d82b043e161",
-      "url": "https://shueisha-games.com/games/hoshinengi/",
-      "host": "shueisha-games.com",
-      "region": "jp",
-      "title": "封神演義",
-      "headline": "マンガ『封神演義』の新作ゲーム『封神演義 逆命承天』が「ジャンプフェスタ2027」で初試遊出展。原作完結後の世界を舞台に、原作者描き下ろしの新主人公・桃辰を操作し脅威に立ち向かう",
-      "description": "封神演義の新たな物語——漫画『封神演義』30周年記念プロジェクト始動！原作者・藤崎竜先生描き下ろしの新主人公を操り、漫画のその後を駆け抜ける、完全新作ローグライトアクションゲームが発売決定！挑むたび姿を変えるダンジョンで、相棒の霊獣と共に…",
-      "publishedAt": "2026-10-19T04:44:49.000Z",
-      "addedAt": "2026-10-19T05:00:17.348Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261019t"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/041/G104118/20261102013/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "anniversary",
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://shueisha-games.com/wp-content/uploads/2026/07/b30e9a4866726485bc5e64048c8f09e3-1200x675.png"
-    },
-    {
-      "id": "9f3f5022848c",
-      "url": "https://newblood.games/tenebrissomnia",
-      "host": "newblood.games",
-      "region": "global",
-      "title": "Tenebris Somnia",
-      "headline": "アルゼンチンの映像作家が手掛ける「Tenebris Somnia」がリリース。レトロ調の2Dピクセルアートと本格実写映像を組み合わせたサバイバルホラーADV",
-      "description": "WHAT IF THEY AREN",
-      "publishedAt": "2026-10-19T03:58:18.000Z",
-      "addedAt": "2026-10-19T04:00:17.768Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/010/G101061/20261019009/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://static1.squarespace.com/static/530463d9e4b0bf3b719c614b/t/6a9aca0adba5d1597a41b3f6/1788529162544/TS-Square-Hero-Banner.jpg?format=1500w"
-    },
-    {
-      "id": "6b508e6991ae",
-      "url": "https://astralshiftpro.com/home",
-      "host": "astralshiftpro.com",
-      "region": "jp",
-      "title": "神曲",
-      "headline": "ダンテ「神曲」の結末後を描くデッキ構築型ローグライト「Hell Maiden」，新たな辺獄の詩人「ルカヌス」を発表。新ステージ「第3圏 大食」の詳細も明らかに",
-      "description": "This is a website for AstralShift, a game company focused on storytelling adventures. Welcome!",
-      "publishedAt": "2026-10-19T03:56:46.000Z",
-      "addedAt": "2026-10-19T04:00:17.768Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/020/G102061/20261019008/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "a95905cdc3b0",
-      "url": "https://priconne-redive.jp/",
-      "host": "priconne-redive.jp",
-      "region": "jp",
-      "title": "プリンセスコネクト！Re:Dive",
-      "headline": "「プリンセスコネクト！Re:Dive」，10月31日から開催される「ウマ娘 プリティーダービー」とのコラボの情報を公開",
-      "description": "「プリンセスコネクト！Re:Dive (プリコネR)」公式サイトです。最新情報をお届けします",
-      "publishedAt": "2026-10-19T03:21:53.000Z",
-      "addedAt": "2026-10-19T03:30:18.407Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/387/G038749/20261019001/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "campaign",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://priconne-redive.jp/ogp.jpg"
-    },
-    {
-      "id": "afbeda7f8537",
-      "url": "https://www.balancingmonkeygames.com/games/beyond-these-stars",
-      "host": "balancingmonkeygames.com",
-      "region": "jp",
-      "title": "Beyond These Stars",
-      "headline": "巨大な宇宙クジラの背中に街を築くSFシティビルダー「Beyond These Stars」配信開始。生態系と産業の両立を目指す",
-      "description": "Create a new civilisation on a space whale in Beyond These Stars, Balancing Monkey Games’ second title. Help your Peeps…",
-      "publishedAt": "2026-10-19T02:30:34.000Z",
-      "addedAt": "2026-10-19T03:00:17.271Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/686/G068686/20261019003/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://cdn.prod.website-files.com/63c7286d6a19d2431c1b3955/666907a1e61d1fbba8aee8e4_kewa1080p.png"
     },
     {
       "id": "15d08353af9a",
@@ -45871,38 +45838,6 @@
       ],
       "categories": [
         "prereg"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "537004263614",
-      "url": "https://www.centurygames.com/",
-      "host": "centurygames.com",
-      "region": "global",
-      "title": "Top Force: Commander",
-      "headline": "Century Games Innovation Pte. Ltd. / ストラテジー · App Store 新着",
-      "description": "Experience gaming like never before with Century Games, a global leader in delivering exceptional gaming experiences. J…",
-      "publishedAt": "2026-09-19T07:00:00.000Z",
-      "addedAt": "2026-10-26T10:30:16.382Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6761893238"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "ストラテジー"
-      ],
-      "categories": [
-        "goods"
       ],
       "platforms": [
         "mobile"
