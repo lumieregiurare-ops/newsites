@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-19T02:44:00.660Z",
+  "updatedAt": "2026-12-19T08:41:26.469Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1471,
+  "total": 1465,
   "regions": {
-    "jp": 1087,
-    "global": 384
+    "jp": 1082,
+    "global": 383
   },
   "categories": [
     {
@@ -20,27 +20,27 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 160
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 119
+      "count": 118
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 189
+      "count": 187
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 245
+      "count": 243
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 461
+      "count": 456
     },
     {
       "id": "indie",
@@ -50,27 +50,27 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 39
+      "count": 38
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 165
+      "count": 162
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 49
+      "count": 47
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 511
+      "count": 510
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 153
+      "count": 156
     }
   ],
   "platforms": [
@@ -97,7 +97,7 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 135
+      "count": 132
     },
     {
       "id": "mobile",
@@ -121,16 +121,154 @@
     }
   ],
   "sources": [
-    "4Gamer",
-    "AppBank",
     "電ファミニコゲーマー",
-    "Game*Spark",
+    "4Gamer",
     "Inside",
+    "AppBank",
+    "Game*Spark",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "57bc4b072e7b",
+      "url": "https://naruto-official.com/",
+      "host": "naruto-official.com",
+      "region": "jp",
+      "title": "NARUTO-ナルト-",
+      "headline": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
+      "description": "『NARUTO-ナルト-』『BORUTO-ボルト-』のオフィシャルサイトです。最新ニュースやスペシャルコンテンツが満載！著：岸本斉史、池本幹雄",
+      "publishedAt": "2026-12-19T08:23:04.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612192c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://naruto-official.com/common/ogp/NTOS_OG-main.png"
+    },
+    {
+      "id": "95c0834aa1d5",
+      "url": "https://yumekairo.ai-ent.klab.com/",
+      "host": "yumekairo.ai-ent.klab.com",
+      "region": "jp",
+      "title": "AI VTuber“ゆめみなな”を支える技術を大公開",
+      "headline": "AI VTuber“ゆめみなな”を支える技術を大公開。ゆめかいろプロダクションの裏側が語られたメディア向け発表会レポート",
+      "description": "ゆめかいろは人とAIが寄り添いながら「夢の回路」でつながるVTuberプロダクションです。",
+      "publishedAt": "2026-12-19T05:23:58.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/983/G098383/20261219004/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://yumekairo.ai-ent.klab.com/assets/images/ogp2.png"
+    },
+    {
+      "id": "868b68320a14",
+      "url": "https://myriasands.nyotagames.com/ja/",
+      "host": "myriasands.nyotagames.com",
+      "region": "jp",
+      "title": "ミリアサンズ",
+      "headline": "3人編成×ローグライク探索のファンタジーデッキ構築RPG『ミリアサンズ』発表！2027年2月開催のCBT「起筆テスト」参加者募集がスタート",
+      "description": "『ミリアサンズ』は、西洋ファンタジーの世界を舞台にしたローグライク・デッキ構築RPGです。シルヴァン諸島の王となる魔法使いは、種族を越えて集う仲間たちとともに、戦火に包まれた大陸で、王や神々だけのものではない歴史を紡ぎます。砂が語る、無数…",
+      "publishedAt": "2026-12-19T05:20:02.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/19/192994.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://myriasands.nyotagames.com/og/og-ja.jpg"
+    },
+    {
+      "id": "13aef88ef20d",
+      "url": "https://naruto-mobilegame.bn-ent.net/",
+      "host": "naruto-mobilegame.bn-ent.net",
+      "region": "jp",
+      "title": "ナルト",
+      "headline": "『ナルト』新作モバイル向けゲーム『NARUTO 忍者デュエル』2027年に配信へ。少年編から疾風伝まで多くのキャラが参戦し自分だけの“スリーマンセル”を編成",
+      "description": "『NARUTO-ナルト-』新作スマホゲーム『NARUTO 忍者デュエル』の公式サイトです。2027年全世界配信予定！最新情報は公式SNSでお届けします。",
+      "publishedAt": "2026-12-19T03:43:05.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261219k"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://naruto-mobilegame.bn-ent.net/image/ogp_jp.png"
+    },
+    {
+      "id": "eda064a67f6e",
+      "url": "https://myriasands.s.gy/",
+      "host": "myriasands.s.gy",
+      "region": "jp",
+      "title": "ミリアサンズ",
+      "headline": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
+      "description": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
+      "publishedAt": "2026-12-19T03:00:00.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/067/G106788/20261216054/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "bc61a3a596a0",
       "url": "https://worldofwarcraft.blizzard.com/en-us/",
@@ -14850,6 +14988,40 @@
       "image": ""
     },
     {
+      "id": "66d77cdcb0bf",
+      "url": "https://planet.hoyoverse.com/ja-jp/home",
+      "host": "planet.hoyoverse.com",
+      "region": "global",
+      "title": "プチプラネット",
+      "headline": "COGNOSPHERE PTE. LTD. / シミュレーション・カジュアル · App Store 新着",
+      "description": "Weave Your Dreams Beneath the Stars! Pre-register now for HoYoverse",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "addedAt": "2026-12-19T08:41:26.469Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6776621908"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "categories": [
+        "prereg",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "eafe524725b6",
       "url": "https://campaign.gindaco.com/gindaco_2026_12/",
       "host": "campaign.gindaco.com",
@@ -22973,7 +23145,7 @@
         "ps"
       ],
       "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQfkIOZXxZfd_mSK27168ciQwK-K3o_aUDNdyZXJbkqXBe7ExNdV1MaHShbMi9apttIbt5X0lqJpcRZokNGuEXWIw6T8A4aAVKRgxj99SB_rVmUyAMu6Pb0FWiM1Va3ofZeYNftiRfvBDzhrdKSawzuT2pNYYEb4bcTz3_PTGmXkIi3VTDFQSzg38FP3=w16383"
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdVE435ryn6dYiCeS5bJy1cetEPtUnJHKq-zlAXT7kltZcnCoB3YqtGBNeF0RfXftYxrGvOVP8Tq-goaoTQWBZBuiO8McemspzLayavseWKEmaEDO9zYY21TDmY1RtlIcKXsFlb2mTUZtJ8y9u2qXnLPCuNxb7KwzsfgcLUnuF4cUrAtKthw_acqhJP=w16383"
     },
     {
       "id": "08fade7d2b1f",
@@ -26275,7 +26447,7 @@
         "ps"
       ],
       "points": null,
-      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT"
+      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz"
     },
     {
       "id": "6c5ef77fcda3",
@@ -38770,7 +38942,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/0f/80/fb0f8067-1518-d4dd-7c0d-f2be4c673d98/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/48/57/ae4857fb-e1c4-09de-0db9-6966530bb470/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "316945d54035",
@@ -40783,7 +40955,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/5d/55/2f5d5537-6149-dc73-05a5-caa71f048873/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/ec/42/c5ec4290-3436-11ea-72ee-53d3bbc2bd40/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "adc0f0b5d710",
@@ -45067,73 +45239,6 @@
       "image": ""
     },
     {
-      "id": "c79f85aa3043",
-      "url": "https://www.tendence.jp/pickup/ffx/",
-      "host": "tendence.jp",
-      "region": "jp",
-      "title": "FF10",
-      "headline": "『FF10』25周年記念の腕時計がカッコいい！グラデーションが美しいティーダとユウナモデルが登場",
-      "description": "テンデンス公式サイトへようこそ。2007年スイスのルガーノで「もっとユニークで遊び心を持つ、かつてない時計を」としてテンデンスは誕生しました。大きな文字盤と浮かび上がるような3D のインデックスは、テンデンスのブランドアイコンとして広く知…",
-      "publishedAt": "2026-10-20T08:00:03.000Z",
-      "addedAt": "2026-10-20T08:00:19.941Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/20/189562.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/20/173852.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "0e943c9a5c68",
-      "url": "https://kalypsomedia.co.jp/tropico7/",
-      "host": "kalypsomedia.co.jp",
-      "region": "jp",
-      "title": "トロピコ7",
-      "headline": "日本語版「トロピコ7」，グローバル版と同じく2027年1月28日に発売。プレイアブルデモやストーリートレイラーも公開に",
-      "description": "Tropico 7公式サイト。シリーズ最新作で、自分だけの島国を築き、発展させ、統治しよう。",
-      "publishedAt": "2026-10-20T08:00:00.000Z",
-      "addedAt": "2026-10-20T08:30:17.581Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/939/G093900/20261020025/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610202l"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/20/175108.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
       "id": "0ef2ec544957",
       "url": "https://koumane-game.com/",
       "host": "koumane-game.com",
@@ -45166,314 +45271,6 @@
       ],
       "points": null,
       "image": "https://koumane-game.com/og2.jpg"
-    },
-    {
-      "id": "0794a58fb6a2",
-      "url": "https://www.fwinc.co.jp/guestbook/",
-      "host": "fwinc.co.jp",
-      "region": "jp",
-      "title": "異界ノ宿帳",
-      "headline": "昼は付喪神をもてなし，夜は怪異から生き延びる。「異界ノ宿帳」，Steam Nextフェスに参加。体験版も配信中",
-      "description": "忘れられたモノが流れ着く異界の温泉宿を舞台にした温泉ホラーシミュレーション。あなたの選択が、付喪神の癒しと宿の運命を変えていく。",
-      "publishedAt": "2026-10-20T06:47:23.000Z",
-      "addedAt": "2026-10-20T07:00:18.524Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/051/G105159/20261020023/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://www.fwinc.co.jp/guestbook/images/ogp.jpg"
-    },
-    {
-      "id": "941ffbb9950d",
-      "url": "https://gamepavilion.jp/meetup/",
-      "host": "gamepavilion.jp",
-      "region": "jp",
-      "title": "ゲームパビリオンjp2027春",
-      "headline": "大阪・梅田で開催の「ゲームパビリオンjp2027春」出展者募集開始―安価な「ターンキーブース」も新設",
-      "description": "ゲームパビリオンjpでは、ゲーム開発者同志の交流を目的に定期的に交流会を開催しています。 会場はその時々で変わりますがゲーム会社の会議室などをお借りして開催しています。 At Game Pavilion JP, we r...",
-      "publishedAt": "2026-10-20T06:23:38.000Z",
-      "addedAt": "2026-10-20T06:30:19.520Z",
-      "source": "GameBusiness.jp",
-      "sources": [
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/20/28390.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "company",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://gamepavilion.jp/wp-content/uploads/2025/12/72ea58f3ccebb1dee0ebbe46790c9817-1024x576.png"
-    },
-    {
-      "id": "c4b91ee2cb44",
-      "url": "https://www.gu-global.com/jp/ja/feature/contents/collaboration/honda",
-      "host": "gu-global.com",
-      "region": "jp",
-      "title": "Honda",
-      "headline": "GUが「Honda」とコラボ！80～90年代モトクロスレーサーのユニフォームやCRシリーズをモチーフにしたコレクション",
-      "description": "GUが「Honda」とコラボ！80～90年代モトクロスレーサーのユニフォームやCRシリーズをモチーフにしたコレクション",
-      "publishedAt": "2026-10-20T06:00:04.000Z",
-      "addedAt": "2026-10-20T06:00:14.906Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/20/189555.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "7186897f52ec",
-      "url": "https://archeagechronicles.xlgames.com/en/",
-      "host": "archeagechronicles.xlgames.com",
-      "region": "global",
-      "title": "ArcheAge Chronicles",
-      "headline": "オープンワールドアクションMMORPG「ArcheAge Chronicles」のデモがSteam Next Festで公開に",
-      "description": "Explore Auroria, a vast and vibrant world brimming with rich lore and thrilling action",
-      "publishedAt": "2026-10-20T05:24:49.000Z",
-      "addedAt": "2026-10-20T05:30:16.581Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/528/G052880/20261020018/"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/28/174163.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261028c"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://archeagechronicles.xlgames.com/assets/common/og-image.jpg"
-    },
-    {
-      "id": "ebd2aaf0746e",
-      "url": "https://ahwoo.com/brutal",
-      "host": "ahwoo.com",
-      "region": "global",
-      "title": "DayZ",
-      "headline": "「DayZ」開発者らのゲーム開発フレームワーク「BRUTAL」がオープンソースで公開。商用利用もロイヤリティ不要，「RimWorld」の独自エンジンにも採用",
-      "description": "「DayZ」開発者らのゲーム開発フレームワーク「BRUTAL」がオープンソースで公開。商用利用もロイヤリティ不要，「RimWorld」の独自エンジンにも採用",
-      "publishedAt": "2026-10-20T04:51:57.000Z",
-      "addedAt": "2026-10-20T05:00:17.658Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999101/20261020016/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "company",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "2bd838aa9266",
-      "url": "https://killsec.net/",
-      "host": "killsec.net",
-      "region": "jp",
-      "title": "KILLSEC",
-      "headline": "剣撃や銃弾，レーザーを跳ね返して敵を倒し，脱出への道を切り開く。見下ろし型アクションローグライト「KILLSEC」，体験版配信中",
-      "description": "剣撃や銃弾，レーザーを跳ね返して敵を倒し，脱出への道を切り開く。見下ろし型アクションローグライト「KILLSEC」，体験版配信中",
-      "publishedAt": "2026-10-20T04:25:52.000Z",
-      "addedAt": "2026-10-20T04:30:14.986Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/051/G105148/20261020015/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "080a0225ecc2",
-      "url": "https://www.gundam-base.net/",
-      "host": "gundam-base.net",
-      "region": "jp",
-      "title": "ガンダムベース渋谷店",
-      "headline": "「ガンダムベース渋谷店」11月20日に渋谷PARCOにオープン決定。15種類のガンプラが毎月入れ替わるコレクションショップエリアが展開",
-      "description": "(株)BANDAI SPIRITS ホビー事業部運営の「ガンプラ」を主体とした総合施設”ガンダムベース（THE GUNDAM BASE）”の公式ホームページです。ガンダムベース関連の施設情報や更新情報、新商品情報、イベント、キャンペーンな…",
-      "publishedAt": "2026-10-20T04:06:36.000Z",
-      "addedAt": "2026-10-20T04:30:14.986Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261020o"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event",
-        "goods"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.gundam-base.net/images/production/common/img_ogp.png"
-    },
-    {
-      "id": "4c35e36ffd5d",
-      "url": "https://shueisha-games.com/games/booksandkeys/",
-      "host": "shueisha-games.com",
-      "region": "jp",
-      "title": "本と鍵の季節",
-      "headline": "米澤穂信氏原作「本と鍵の季節」，体験版をSteamで配信開始。第1章「913」をまるごと収録し，プレイヤー自身が謎解きに挑戦",
-      "description": "書き下ろしエピソードを加えた青春ミステリーをドラマのように五感で楽しむ放課後の図書室に持ち込まれるのは、一見すると他愛のない、けれど誰かの「秘密」や「嘘」が隠された苦い謎。図書委員の男子高校生コンビが挑む謎を目で触れ、耳で聴き、自らの指で…",
-      "publishedAt": "2026-10-20T03:58:26.000Z",
-      "addedAt": "2026-10-20T04:00:18.339Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/029/G102927/20261020012/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610202i"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://shueisha-games.com/wp-content/uploads/2026/07/7725d3bc646a1f041d315716b8539164-1200x675.jpg"
-    },
-    {
-      "id": "bf8866771cb6",
-      "url": "https://play.google.com/store/apps/details?id=jp.snaplace.umeshiwa",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "うめしわ",
-      "headline": "しゃべる梅干しおにぎり『うめしわ』が初のゲーム化！ 会社員の365日を遊ぶ『うめしわ 〜定時で帰りたい365日〜』配信開始",
-      "description": "126円のおにぎりが相棒。ドット絵の街を歩いて、会社の一日を切り抜ける。ミニゲーム100種類、物語は365日ぶん。",
-      "publishedAt": "2026-10-20T03:10:00.000Z",
-      "addedAt": "2026-10-20T03:30:14.771Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/20/game/3138166.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "browser"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/5sH8jnuniDF5CYFfKvMv2UCtNq1fX5auqyQ9_2U2EdfBFGMDwIhE6YayyUiKFFQlJzhL2DX7r-VhLllB1xWU=s0-br30"
-    },
-    {
-      "id": "f761a30f4d6a",
-      "url": "https://apps.apple.com/jp/app/id6816938728",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "7RL少女歌劇 レヴュースタァライト -The SLOT-",
-      "headline": "Sammy Networks Co., Ltd. / カジノ・エンターテインメント · App Store 新着",
-      "description": "Sammy Networks Co., Ltd.の「7RL少女歌劇 レヴュースタァライト -The SLOT-」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「7RL少女歌劇 レヴュー…",
-      "publishedAt": "2026-10-19T07:00:00.000Z",
-      "addedAt": "2026-10-20T07:30:18.499Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6816938728"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "カジノ",
-        "エンターテインメント"
-      ],
-      "categories": [
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/ca/9a/e9ca9a87-3fbc-3474-704b-188140033cb8/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "4da4c4ba3db3",
