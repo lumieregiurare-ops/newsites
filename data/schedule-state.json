@@ -42747,7 +42747,7 @@
       "dateText": "2027年1月27日",
       "date": "2027-01-27",
       "sortKey": "2027-01-27",
-      "prereg": false,
+      "prereg": true,
       "firstSeen": "2026-10-20T10:30:37.463Z"
     },
     "dealer'schoice": {
@@ -113904,21 +113904,17 @@
       "sortKey": "2026-12-23",
       "prereg": false,
       "firstSeen": "2026-12-19T14:43:56.063Z"
+    },
+    "arcanecommander:overdrivedemo": {
+      "title": "Arcane Commander: Overdrive Demo",
+      "dateText": "2026年12月21日",
+      "date": "2026-12-21",
+      "sortKey": "2026-12-21",
+      "prereg": false,
+      "firstSeen": "2026-12-19T18:55:08.050Z"
     }
   },
   "changeLog": [
-    {
-      "at": "2026-11-25T16:00:33.495Z",
-      "type": "new",
-      "label": "新規",
-      "title": "A Night Duty",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000140929",
-      "image": "https://img-eshop.cdn.nintendo.net/i/f0e83d385ac10dd59078d318a5a1a80217e48b197e781cca482dbd509ca52f9a.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2026年12月3日"
-    },
     {
       "at": "2026-11-25T16:00:33.495Z",
       "type": "new",
@@ -118705,6 +118701,18 @@
       ],
       "from": "2027年3月21日",
       "to": "2026年12月21日"
+    },
+    {
+      "at": "2026-12-19T18:55:08.050Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リラックマ ごゆるりパズル",
+      "url": "https://jp.rilakkuma-puzzle.com/",
+      "image": "https://jp.rilakkuma-puzzle.com/img/ogp.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2027年1月27日"
     }
   ],
   "initialized": true,

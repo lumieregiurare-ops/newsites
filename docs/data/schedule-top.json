@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:43:56.063Z",
+  "updatedAt": "2026-12-19T18:55:08.050Z",
   "platforms": [
     {
       "id": "switch",
@@ -248,24 +248,52 @@
       "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/"
     },
     {
-      "id": "d986d6073e2f",
-      "title": "Caladrius2/Dark Element",
-      "date": "2027-01-28",
-      "dateText": "2027年1月28日",
-      "sortKey": "2027-01-28",
+      "id": "95dbbca2a251",
+      "title": "リラックマ ごゆるりパズル",
+      "date": "2027-01-27",
+      "dateText": "2027年1月27日",
+      "sortKey": "2027-01-27",
       "priority": 0,
       "platforms": [
-        "ps"
+        "mobile"
       ],
-      "url": "https://caladrius.mossjp.co.jp/caladrius2/",
-      "image": "https://caladrius.mossjp.co.jp/caladrius2/assets/img/ogp_1210.jpg",
+      "url": "https://jp.rilakkuma-puzzle.com/",
+      "image": "https://jp.rilakkuma-puzzle.com/img/ogp.png",
       "maker": "",
-      "headline": "2D弾幕STG「Caladrius2/Dark Element」，発売日を2027年1月28日に延期。PS5版は「羞恥ブレイク」のグラフィックスなど一部仕様を変更",
+      "headline": "「リラックマ ごゆるりパズル」，2027年初頭のリリースに向けて事前登録の受付を開始。着せ替えや部屋の模様替えも楽しめる3マッチパズル",
       "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/030/G103085/20261120017/"
+      "sourceUrl": "https://www.4gamer.net/games/051/G105170/20261020034/",
+      "announcedText": "2027年初頭",
+      "dateSource": "appstore"
     }
   ],
   "prereg": [
+    {
+      "id": "2a930fc15839",
+      "title": "このすば",
+      "url": "https://play.google.com/store/apps/details?id=jp.kadokawa.gb.machisuba",
+      "image": "https://play-lh.googleusercontent.com/dSMGTO-dDCDVdvzDzI3J7QMdJrAEGdHtl9aQS49frB0keiKWCiwIp2uh0MaeKV86yp0mVvd429ieqcXNmDZoPw=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-19T11:10:00.000Z",
+      "releaseText": "2027年2月18日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "『このすば』新作ゲーム『まちすば』が2027年2月18日リリース決定！ 事前登録受付中",
+      "description": "事前登録受付中！ サービスまで今しばらくお待ちください",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/19/game/3209785.php",
+      "appleId": "6783591351",
+      "trackId": "6783591351",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6783591351",
+        "preorder": true,
+        "releaseDate": "2027-02-18T08:00:00Z"
+      },
+      "announcedText": "2027年2月18日リリース"
+    },
     {
       "id": "37f02582719b",
       "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-",
@@ -310,32 +338,6 @@
         "releaseDate": "2027-07-13T07:00:00Z"
       },
       "trackId": "6819987305"
-    },
-    {
-      "id": "2a930fc15839",
-      "title": "このすば",
-      "url": "https://konosuba-machisuba.com/",
-      "image": "https://play-lh.googleusercontent.com/dSMGTO-dDCDVdvzDzI3J7QMdJrAEGdHtl9aQS49frB0keiKWCiwIp2uh0MaeKV86yp0mVvd429ieqcXNmDZoPw=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-18T03:00:00.000Z",
-      "releaseText": "2027年2月18日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "『このすば』新作ゲーム『まちすば』が2027年2月18日リリース決定！ 事前登録受付中",
-      "description": "事前登録受付中！ サービスまで今しばらくお待ちください",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/12/19/game/3209785.php",
-      "appleId": "6783591351",
-      "trackId": "6783591351",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6783591351",
-        "preorder": true,
-        "releaseDate": "2027-02-18T08:00:00Z"
-      },
-      "announcedText": "2027年2月18日リリース"
     },
     {
       "id": "f2452486a908",
@@ -451,6 +453,18 @@
   ],
   "changes": [
     {
+      "at": "2026-12-19T18:55:08.050Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "リラックマ ごゆるりパズル",
+      "url": "https://jp.rilakkuma-puzzle.com/",
+      "image": "https://jp.rilakkuma-puzzle.com/img/ogp.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "App Store 2027年1月27日"
+    },
+    {
       "at": "2026-12-18T20:06:38.126Z",
       "type": "moved_up",
       "label": "発売日前倒し",
@@ -511,17 +525,6 @@
         "switch"
       ],
       "to": "2027年1月14日"
-    },
-    {
-      "at": "2026-12-18T15:36:07.287Z",
-      "type": "date_changed",
-      "label": "発売日変更",
-      "title": "スヌーピー",
-      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/peanuts-heartwarming",
-      "image": "",
-      "platforms": [],
-      "from": "2026年12月18日",
-      "to": "2026年12月"
     }
   ]
 }

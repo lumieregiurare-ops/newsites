@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:43:41.902Z",
+  "updatedAt": "2026-12-19T18:54:52.757Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1453,
   "regions": {
-    "jp": 1070,
-    "global": 383
+    "jp": 1071,
+    "global": 382
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 160
     },
     {
       "id": "anniversary",
@@ -50,7 +50,7 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 37
+      "count": 36
     },
     {
       "id": "company",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 156
+      "count": 157
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 130
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 660
+      "count": 661
     },
     {
       "id": "browser",
@@ -16140,7 +16140,7 @@
       "region": "global",
       "title": "bottoms",
       "headline": "Christen Xie / カード・ファミリー · App Store 新着",
-      "description": "Christen Xie / カード・ファミリー · App Store 新着",
+      "description": "Quick card games for the friends you",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "addedAt": "2026-11-29T19:00:21.824Z",
       "source": "App Store",
@@ -16164,7 +16164,7 @@
         "mobile"
       ],
       "points": null,
-      "image": ""
+      "image": "https://playbottoms.app/og-home.png"
     },
     {
       "id": "240563e6e634",
@@ -25128,10 +25128,10 @@
       "id": "8ef4b29a5827",
       "url": "https://brawlstars.com/ja/",
       "host": "brawlstars.com",
-      "region": "global",
+      "region": "jp",
       "title": "ブロスタ 世界一決定戦 2026",
       "headline": "「ブロスタ 世界一決定戦 2026」が11月20日に東京体育館で開幕。前回王者Crazy Raccoonや強豪ZETA DIVISIONなど12チームが出場",
-      "description": "Fast-paced 3v3 multiplayer and battle royale made for mobile! Play with friends or solo across a variety of game modes …",
+      "description": "白熱の3対3マルチプレイ＆サバイバルを楽しめるモバイルゲーム！3分間で展開するさまざまなゲームモードで、友達と共闘するもよし、一人で戦うもよし。",
       "publishedAt": "2026-11-19T14:43:25.000Z",
       "addedAt": "2026-11-19T15:00:19.023Z",
       "source": "4Gamer",
@@ -25147,7 +25147,7 @@
         "スマホ"
       ],
       "categories": [
-        "browser"
+        "official"
       ],
       "platforms": [
         "mobile"
@@ -44830,37 +44830,6 @@
       "image": ""
     },
     {
-      "id": "c2c8611c0df3",
-      "url": "https://www.ratalaikagames.com/games.php?id=vixen357",
-      "host": "ratalaikagames.com",
-      "region": "jp",
-      "title": "ヴィクセン357",
-      "headline": "往年のロボットSRPG『ヴィクセン357』移植版がPC/コンソール向けに10月23日リリース！",
-      "description": "往年のロボットSRPG『ヴィクセン357』移植版がPC/コンソール向けに10月23日リリース！",
-      "publishedAt": "2026-10-20T15:20:09.000Z",
-      "addedAt": "2026-10-20T15:30:17.929Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/21/173865.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
       "id": "0ef2ec544957",
       "url": "https://koumane-game.com/",
       "host": "koumane-game.com",
@@ -44893,6 +44862,74 @@
       ],
       "points": null,
       "image": "https://koumane-game.com/og2.jpg"
+    },
+    {
+      "id": "4c96c1d1eb2a",
+      "url": "https://jp.rilakkuma-puzzle.com/",
+      "host": "jp.rilakkuma-puzzle.com",
+      "region": "jp",
+      "title": "リラックマ ごゆるりパズル",
+      "headline": "「リラックマ ごゆるりパズル」，2027年初頭のリリースに向けて事前登録の受付を開始。着せ替えや部屋の模様替えも楽しめる3マッチパズル",
+      "description": "リラックマたちとのんびり遊ぶ3マッチパズル。事前登録受付中。",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "addedAt": "2026-12-19T18:54:52.757Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/051/G105170/20261020034/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://jp.rilakkuma-puzzle.com/img/ogp.png"
+    },
+    {
+      "id": "067c26a4a876",
+      "url": "https://haikyu-allchallengers.jp/",
+      "host": "haikyu-allchallengers.jp",
+      "region": "jp",
+      "title": "ハイキュー!! ALL Challengers",
+      "headline": "「ハイキュー!! ALL Challengers」，事前登録の受付をApp StoreとGoogle Playで開始。メインビジュアルとPVも公開に",
+      "description": "スマートフォン向けゲーム『ハイキュー!! ALL Challengers』の公式サイトです。",
+      "publishedAt": "2026-10-20T00:00:00.000Z",
+      "addedAt": "2026-12-19T18:54:52.757Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/992/G099243/20261020009/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://haikyu-allchallengers.jp/wp-content/uploads/2026/10/OGP.jpg"
     },
     {
       "id": "4da4c4ba3db3",
@@ -44993,39 +45030,6 @@
       ],
       "points": null,
       "image": "https://www.veroplay.com/og/og-1200x630.v1.png"
-    },
-    {
-      "id": "15d08353af9a",
-      "url": "https://apps.apple.com/jp/app/id6823197281",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "ワンライフ：80億分の1の人生",
-      "headline": "matsuo konan / シミュレーション・ストラテジー · App Store 新着",
-      "description": "matsuo konanの「ワンライフ：80億分の1の人生」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ワンライフ：80億分の1の人生」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-16T07:00:00.000Z",
-      "addedAt": "2026-10-20T16:30:20.760Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6823197281"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "シミュレーション",
-        "ストラテジー"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/36/cc/5636ccff-717c-8523-6cee-8c2f71031de3/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "80dc29f1a4a2",
