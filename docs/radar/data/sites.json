@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:43:10.008Z",
+  "updatedAt": "2026-12-19T02:44:00.660Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,24 +8,24 @@
   },
   "total": 1471,
   "regions": {
-    "jp": 1088,
-    "global": 383
+    "jp": 1087,
+    "global": 384
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 52
+      "count": 53
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 158
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 119
     },
     {
       "id": "campaign",
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 246
+      "count": 245
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 462
+      "count": 461
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 164
+      "count": 165
     },
     {
       "id": "media",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 512
+      "count": 511
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 152
+      "count": 153
     }
   ],
   "platforms": [
@@ -122,15 +122,104 @@
   ],
   "sources": [
     "4Gamer",
+    "AppBank",
+    "電ファミニコゲーマー",
     "Game*Spark",
     "Inside",
-    "電ファミニコゲーマー",
-    "AppBank",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "bc61a3a596a0",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/",
+      "host": "worldofwarcraft.blizzard.com",
+      "region": "global",
+      "title": "Warcraft",
+      "headline": "「Warcraft」のTVシリーズ企画が始動。ドラマ「フォールアウト」を手掛けたジョナサン・ノーラン氏ら3人が制作に参加",
+      "description": "Join thousands of mighty heroes in Azeroth, a world of magic and limitless adventure.",
+      "publishedAt": "2026-12-19T02:35:31.000Z",
+      "addedAt": "2026-12-19T02:44:00.660Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/006/G000612/20261219006/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://blz-contentstack-images.akamaized.net/v3/assets/blt9c12f249ac15c7ec/bltb5a24e5ab1e2cfb0/6a88e3589b942efdb6f74110/wow-thumbnail-homepage.jpg"
+    },
+    {
+      "id": "bbb7ddaa5a68",
+      "url": "https://apps.apple.com/jp/app/id6742139144",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ネコぱら ラブプロジェクト",
+      "headline": "『ネコぱら ラブプロジェクト』全4作が30％OFF！ 12周年記念セールが12月18日開始",
+      "description": "GOOD SMILE COMPANY, INC.の「ネコぱら ラブプロジェクト Vol.1」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ネコぱら ラブプロジェクト Vol.1」に似…",
+      "publishedAt": "2026-12-19T01:35:00.000Z",
+      "addedAt": "2026-12-19T02:44:00.660Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/19/game/3208989.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "周年",
+        "Android"
+      ],
+      "categories": [
+        "anniversary",
+        "campaign",
+        "company"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5c/86/4d/5c864d7d-7853-2e9a-7574-d3d1eb9c4699/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "19ea6fed4fa5",
+      "url": "https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced",
+      "host": "ioi.dk",
+      "region": "jp",
+      "title": "007 ファーストライト",
+      "headline": "『007 ファーストライト』続編の開発が発表！映画的なストーリーやアクション、ガジェットなどの要素をさらに広げる作品に",
+      "description": "We",
+      "publishedAt": "2026-12-19T01:10:04.000Z",
+      "addedAt": "2026-12-19T02:44:00.660Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261219c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cms.ioi.dk/media/trgnchlr/007fl_seo-get-now.jpg?quality=78&hmac=70c10311fe4863039eabe394136de583aa3c63e9852e22e3a3a0ad3920da8feb"
+    },
     {
       "id": "37f02582719b",
       "url": "https://yuhaku-bs.jp/",
@@ -40065,7 +40154,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/e6/f0/ace6f0ed-7f58-bc41-9b0b-c7331bad13b1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/72/d2/9672d2e1-87da-cec4-9d8e-14ba1e0a1c0a/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "148a7094afb6",
@@ -45353,74 +45442,6 @@
       "image": "https://play-lh.googleusercontent.com/5sH8jnuniDF5CYFfKvMv2UCtNq1fX5auqyQ9_2U2EdfBFGMDwIhE6YayyUiKFFQlJzhL2DX7r-VhLllB1xWU=s0-br30"
     },
     {
-      "id": "db90e7ef64c9",
-      "url": "http://u2u.rpgmakerofficial.com/",
-      "host": "u2u.rpgmakerofficial.com",
-      "region": "jp",
-      "title": "RPGツクールU2U",
-      "headline": "「RPGツクールU2U」，マップ制作をいち早く試せるP2Dマップエディタ体験版が登場。本日から11月16日までの期間限定公開",
-      "description": "直感でツクる、 奥行きある世界。",
-      "publishedAt": "2026-10-20T01:30:00.000Z",
-      "addedAt": "2026-10-20T02:00:13.997Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/993/G099342/20261019045/"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/17/174961.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611172a"
-        },
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/11/18/28729.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://u2u.rpgmakerofficial.com/images/ogp.ja.png"
-    },
-    {
-      "id": "895ca74efca0",
-      "url": "https://www.misterdonut.jp/",
-      "host": "misterdonut.jp",
-      "region": "jp",
-      "title": "ポケモン×ミスタ",
-      "headline": "ポケモン×ミスタードーナツのコラボが今年も開催。ネットオーダーの先行予約は10月27日より、店頭販売は11月4日より開始",
-      "description": "ミスタードーナツの公式サイトです。新商品、ミスドクラブ、ドーナツ&ドリンクメニュー、飲茶メニュー、ショップ検索、TVCMなど、様々な最新情報をご覧いただけます。",
-      "publishedAt": "2026-10-20T01:29:16.000Z",
-      "addedAt": "2026-10-20T01:30:15.734Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261020i"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event",
-        "goods"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.misterdonut.jp/top/images/og_top.jpg"
-    },
-    {
       "id": "f761a30f4d6a",
       "url": "https://apps.apple.com/jp/app/id6816938728",
       "host": "apps.apple.com",
@@ -45919,57 +45940,6 @@
       ],
       "points": null,
       "image": "https://oddada.com/assets/images/og-card.jpg"
-    },
-    {
-      "id": "66d77cdcb0bf",
-      "url": "https://planet.hoyoverse.com/ja-jp/home",
-      "host": "planet.hoyoverse.com",
-      "region": "jp",
-      "title": "プチプラネット",
-      "headline": "HoYoverseのスローライフゲーム「プチプラネット」，ファイナルβテストを開始。公式まったり番組「ぷらっとぷらねっと」第3回を9月25日20：00に配信",
-      "description": "Weave Your Dreams Beneath the Stars! Pre-register now for HoYoverse",
-      "publishedAt": "2026-09-20T00:00:00.000Z",
-      "addedAt": "2026-11-19T09:30:21.452Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/948/G094822/20260920015/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261201q"
-        },
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6776621908"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/12/04/192066.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/12/04/175673.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録",
-        "iOS",
-        "Android",
-        "スマホ",
-        "シミュレーション",
-        "カジュアル"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     }
   ]
 }
