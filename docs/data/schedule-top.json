@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:21:39.498Z",
+  "updatedAt": "2026-12-20T16:16:27.576Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,23 +39,6 @@
     }
   ],
   "releases": [
-    {
-      "id": "2550017ed3a5",
-      "title": "StarBlock Tactics",
-      "date": "2026-12-20",
-      "dateText": "2026年12月20日",
-      "sortKey": "2026-12-20",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://play.google.com/store/apps/details?id=com.semicolons.blockformation",
-      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphab8r9OtusjYykYsUd6rezjv9OCfExudHUN8wDm-P8fCKhN1bs_ETR9vl-dxY8DCj9nOYHmoNfdA-PFf-z5-Rqs2njEcA=s0-br30",
-      "maker": "",
-      "headline": "狙って跳ね返すSFターン制ストラテジー『StarBlock Tactics』が日本語対応で12月20日配信開始",
-      "source": "AppBank",
-      "sourceUrl": "https://www.appbank.net/2026/12/20/game/3211830.php"
-    },
     {
       "id": "2931fc969026",
       "title": "虹彩都市",
@@ -265,6 +248,21 @@
       "headline": "行動をプログラムしたゴーレムでダンジョンを攻略するRPG「Algolemeth」，発売日が2027年1月26日に決定。戦闘も探索も全自動",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/724/G072455/20261112028/"
+    },
+    {
+      "id": "a7a85f8c6264",
+      "title": "ODIN Q: VALKYRIE’S CALL",
+      "date": "2027-01-26",
+      "dateText": "2027年1月26日",
+      "sortKey": "2027-01-26",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://odinq.kakaogames.com/",
+      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
+      "maker": "",
+      "headline": "「ODIN Q: VALKYRIE’S CALL」，2027年1月26日に日本，韓国，台湾でサービス開始。「オーディン：ヴァルハラ・ライジング」の世界観を継承する新作MMORPG",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/"
     }
   ],
   "prereg": [
@@ -453,6 +451,30 @@
   ],
   "changes": [
     {
+      "at": "2026-12-20T16:16:27.576Z",
+      "type": "new",
+      "label": "新規",
+      "title": "Soulburst Survivors: Slayer of the Demons",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000146916",
+      "image": "https://img-eshop.cdn.nintendo.net/i/b91a714e7fddc2a8b7a2a5fc553740c43b9193a6627ace34ef9c6174b4a62f59.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月15日"
+    },
+    {
+      "at": "2026-12-20T16:16:27.576Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ねこねこ釣り日記",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000120221",
+      "image": "https://img-eshop.cdn.nintendo.net/i/0f2275832e35b34584bf6617a377d33bffedda565d29d1cb65aeb0b5c0983c5c.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月14日"
+    },
+    {
       "at": "2026-12-20T11:21:39.498Z",
       "type": "new",
       "label": "新規",
@@ -463,18 +485,6 @@
         "pc"
       ],
       "to": "2027年1月11日"
-    },
-    {
-      "at": "2026-12-20T11:21:39.498Z",
-      "type": "new",
-      "label": "新規",
-      "title": "StarBlock Tactics",
-      "url": "https://play.google.com/store/apps/details?id=com.semicolons.blockformation",
-      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphab8r9OtusjYykYsUd6rezjv9OCfExudHUN8wDm-P8fCKhN1bs_ETR9vl-dxY8DCj9nOYHmoNfdA-PFf-z5-Rqs2njEcA=s0-br30",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2026年12月20日"
     },
     {
       "at": "2026-12-20T05:47:43.184Z",
@@ -500,30 +510,16 @@
       "to": "App Store 2027年1月27日"
     },
     {
-      "at": "2026-12-18T20:06:38.126Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "『ベイブレードエックス エボバトル』デジタルベイブースター VOL.9",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000075630",
-      "image": "https://img-eshop.cdn.nintendo.net/i/2353544c235565e8df95f9d4781a8d6b64325418b5124c51f328c51a8bbe7442.jpg",
+      "at": "2026-12-18T15:36:07.287Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "チェンソーマン デビルクラッシュ",
+      "url": "https://devilcrush.com/",
+      "image": "https://devilcrush.com/assets/common/summary.png",
       "platforms": [
-        "switch"
+        "mobile"
       ],
-      "from": "2027年3月21日",
-      "to": "2026年12月21日"
-    },
-    {
-      "at": "2026-12-18T20:06:38.126Z",
-      "type": "moved_up",
-      "label": "発売日前倒し",
-      "title": "『ベイブレードエックス エボバトル』デジタルベイブースター VOL.10",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000075631",
-      "image": "https://img-eshop.cdn.nintendo.net/i/06d023f55833dac35e612193f614a2083ee15fe4d77d4ce57cf9b79b75ca6c40.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "from": "2027年3月21日",
-      "to": "2026年12月21日"
+      "to": "App Store 2027年7月13日"
     }
   ]
 }

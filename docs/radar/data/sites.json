@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T11:21:19.948Z",
+  "updatedAt": "2026-12-20T16:16:07.999Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1445,
+  "total": 1444,
   "regions": {
-    "jp": 1065,
+    "jp": 1064,
     "global": 380
   },
   "categories": [
@@ -25,7 +25,7 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 115
+      "count": 116
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 442
+      "count": 441
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 162
+      "count": 161
     }
   ],
   "platforms": [
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 28
+      "count": 27
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 36
+      "count": 35
     },
     {
       "id": "xbox",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 662
+      "count": 663
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
-    "AppBank",
     "4Gamer",
+    "AppBank",
+    "電ファミニコゲーマー",
     "Inside",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,65 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "1d8cf7fb813f",
+      "url": "http://www.fantasy-earth.com/",
+      "host": "fantasy-earth.com",
+      "region": "jp",
+      "title": "ファンタジーアース ゼロ",
+      "headline": "FEZでネカマして告られてゴメンなさい(^_^;)――「ファンタジーアース ゼロ」20周年に，あの日の真夜中のビターな修羅場を，あなたへ",
+      "description": "FEZでネカマして告られてゴメンなさい(^_^;)――「ファンタジーアース ゼロ」20周年に，あの日の真夜中のビターな修羅場を，あなたへ",
+      "publishedAt": "2026-12-20T15:00:00.000Z",
+      "addedAt": "2026-12-20T16:16:07.999Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/017/G001785/20261217036/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "46e4631bcc34",
+      "url": "https://play.google.com/store/apps/details?id=com.mjcreate.isekaikitchen",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "異世界キッチン",
+      "headline": "『異世界キッチン』の世界が協力クッキングに！『ごちそうギルド』12月15日配信開始",
+      "description": "仲間と力を合わせて料理を作ろう！異世界の食堂で腕をふるう協力クッキングアクション",
+      "publishedAt": "2026-12-20T13:45:00.000Z",
+      "addedAt": "2026-12-20T16:16:07.999Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/20/game/3211340.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphadHw7Gkc-0Feb5bwupp6aCNXwCk-mav6PPmtWWgo9HMjHM5bf9ykBi5SBitofZbSjxqINPG1M6m45v4yc5KlSX70gk6w4=s0-br30"
+    },
     {
       "id": "1544e73ad7e4",
       "url": "https://talepot.co.jp/",
@@ -8547,7 +8606,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2a/42/402a423d-1e81-12d0-4eab-05e9577c5ec4/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/bd/e8/31bde8ec-9b8b-b591-2b7f-ebbb800cac33/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "aacd8a759dc6",
@@ -40438,7 +40497,7 @@
       "region": "jp",
       "title": "ColdCall: Telesales Sim",
       "headline": "資産運用商品を売り込むため，電話営業に挑むシミュレーション「ColdCall: Telesales Sim」，体験版配信開始。弾幕となった相手の発言を見極めながら，契約を成立させろ",
-      "description": "A dark-comedy telemarketing sim. Step into a cold caller's shoes, fight a bullet-hell tug-of-war on every call, and cli…",
+      "description": "Cold-call strangers and sell them investments in this dark comedy. Their words fly at you. Dodge insults, catch a yes a…",
       "publishedAt": "2026-10-28T09:09:54.000Z",
       "addedAt": "2026-10-28T09:30:17.878Z",
       "source": "4Gamer",
@@ -44463,102 +44522,6 @@
       ],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "89d9cd8d0ff1",
-      "url": "https://www.cs.furyu.jp/crymelight/",
-      "host": "cs.furyu.jp",
-      "region": "jp",
-      "title": "クライムライト／CRYMELIGHT",
-      "headline": "「クライムライト／CRYMELIGHT」，体験版をSwitch2/PS5向けに本日配信。第1章をまるごと収録，想定プレイ時間は1.5〜3時間以上",
-      "description": "「罪に意味を 与えてみせる」懺悔するほど強くなる、罪と向き合うローグライクアクション。好評発売中！",
-      "publishedAt": "2026-10-21T15:00:00.000Z",
-      "addedAt": "2026-10-21T15:30:17.542Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/002/G100207/20261021043/"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/22/173912.html"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/11/01/190206.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611052r"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2",
-        "ps"
-      ],
-      "points": null,
-      "image": "https://www.cs.furyu.jp/crymelight/assets/images/common/ogp.jpg"
-    },
-    {
-      "id": "3b045fa2dd02",
-      "url": "https://www.marvelrivals.com/",
-      "host": "marvelrivals.com",
-      "region": "jp",
-      "title": "マーベル・ライバルズ",
-      "headline": "「マーベル・ライバルズ」，50人のヒーローがサノスと戦う大規模PvEモード“Path to Doomsday - Avengers: Endgame”のトレイラーを公開",
-      "description": "Play for free Now! Get ready to Ignite the Battle with Marvel Rivals!",
-      "publishedAt": "2026-10-21T12:07:18.000Z",
-      "addedAt": "2026-10-21T12:30:16.168Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/786/G078621/20261021054/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.marvelrivals.com/pc/gw/20240301101352/data/share.jpg"
-    },
-    {
-      "id": "54ebc1b54a13",
-      "url": "https://www.mycopunkgame.com/",
-      "host": "mycopunkgame.com",
-      "region": "jp",
-      "title": "Mycopunk: 俺たちキノコバスターズ",
-      "headline": "おんぼろロボットたちがキノコ災害に挑む4人協力型アクションFPS「Mycopunk: 俺たちキノコバスターズ」，本日正式リリース",
-      "description": "Join the New Atlas Hazard Crew, a squad of odd robots with unique gadgets, and rid the galaxy of a deadly fungal menace…",
-      "publishedAt": "2026-10-21T11:03:12.000Z",
-      "addedAt": "2026-10-21T11:30:18.958Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/928/G092823/20261021040/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://mycopunkgame.com/images/keyart-mycopunk.png"
     },
     {
       "id": "d3d37ced47f1",
