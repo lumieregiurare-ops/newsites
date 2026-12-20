@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-20T00:49:40.232Z",
+  "updatedAt": "2026-12-20T05:47:28.200Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1453,
+  "total": 1450,
   "regions": {
-    "jp": 1071,
-    "global": 382
+    "jp": 1070,
+    "global": 380
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 55
+      "count": 54
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 159
+      "count": 157
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 450
+      "count": 445
     },
     {
       "id": "indie",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 509
+      "count": 511
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 157
+      "count": 160
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 130
+      "count": 128
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 663
+      "count": 664
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "AppBank",
     "電ファミニコゲーマー",
+    "AppBank",
     "4Gamer",
     "Inside",
     "Game*Spark",
@@ -131,6 +131,213 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "5a1223238bc1",
+      "url": "https://p5x.jp/",
+      "host": "p5x.jp",
+      "region": "jp",
+      "title": "P5X",
+      "headline": "『P5X』に『P3R』「エリザベス」（CV：沢城みゆき）が12月24日に参戦決定。エリザベスが「マサカド」を召喚する、コラボイベントのOPアニメーションムービーも公開",
+      "description": "『ペルソナ５: The Phantom X』のキャラクター情報やイベント情報、運営レターなど、ゲームの最新情報をお届けします。",
+      "publishedAt": "2026-12-20T04:48:43.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261220h"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://p5x.jp/assets/images/ogp/ogp03.jpg"
+    },
+    {
+      "id": "023c0770c97e",
+      "url": "https://apps.apple.com/jp/app/id6759962259",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "デイヴ・ザ・ダイバー",
+      "headline": "『デイヴ・ザ・ダイバー』が公式MOD対応へ！ 『サブノーティカ 2』コラボDLCや新作2本の最新情報も公開",
+      "description": "Mintrocketの「デイヴ・ザ・ダイバー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「デイヴ・ザ・ダイバー」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-20T04:05:00.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/20/game/3210593.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "campaign",
+        "release",
+        "media"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/10/d9/a710d91d-7b86-ac8b-0d45-5f4204d7f028/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "b3e82e89950e",
+      "url": "https://apps.apple.com/jp/app/id6847489503",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "TOFU FIGHT!",
+      "headline": "豆腐を切って動物は見送る！ 反射神経ゲーム『TOFU FIGHT!』がiPhone・iPadで配信開始",
+      "description": "FlatbitStudioの「TOFU FIGHT! - 豆腐を切る反射神経ゲーム」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「TOFU FIGHT! - 豆腐を切る反射神経ゲーム…",
+      "publishedAt": "2026-12-20T03:40:00.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/20/game/3210527.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/9f/f5/f19ff530-7563-b709-5538-da653cb38d31/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "874e6b3f3149",
+      "url": "https://myriasands.s.gy/prtimes",
+      "host": "myriasands.s.gy",
+      "region": "jp",
+      "title": "ミリアサンズ",
+      "headline": "新作アニメRPG『ミリアサンズ』初の実機プレイ映像が公開。“パイレーツ風”のお姉さんが美人すぎる",
+      "description": "MyriaSands is an epic fantasy deck-building RPG. As a mage of legend destined to become Sovereign of the Silvergull Isl…",
+      "publishedAt": "2026-12-20T03:00:11.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261220y"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://myriasands.nyotagames.com/og/og-en.jpg"
+    },
+    {
+      "id": "9f9971e319e5",
+      "url": "https://haikyu.jp/",
+      "host": "haikyu.jp",
+      "region": "jp",
+      "title": "ハイキュー!! バケモノたちの行くところ",
+      "headline": "『ハイキュー!! バケモノたちの行くところ』の新規PVが公開、2027年に公開を予定している“もう一つの準々決勝”を描くスペシャルアニメ。「桐生八」役は落合福嗣さん、「臼利満」役…",
+      "description": "『ハイキュー!! バケモノたちの行くところ』の新規PVが公開、2027年に公開を予定している“もう一つの準々決勝”を描くスペシャルアニメ。「桐生八」役は落合福嗣さん、「臼利満」役は内田雄馬さんに",
+      "publishedAt": "2026-12-20T02:56:57.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261220c"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "dbe06be01070",
+      "url": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.Tornekoj",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "トルネコの大冒険 不思議のダンジョン ちょっとステキなリマスター",
+      "headline": "『トルネコの大冒険 不思議のダンジョン ちょっとステキなリマスター』公式RTA大会「トルネコ杯」開催！ 応募は2027年1月12日正午まで",
+      "description": "ちょっとステキなリマスター",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/20/game/3209680.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "iOS"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/y2Dj6445XRMjdtuuCM_mPi6Qo30UcbqkPrqeQKkkKjIZVb3LMMAwuw1yhCivSGT53BGDsl2MKFvXQ9R2Hth98Q=s0-br30"
+    },
+    {
+      "id": "0121dc99709f",
+      "url": "https://www.tv-asahi.co.jp/RED/mesiagalade/",
+      "host": "tv-asahi.co.jp",
+      "region": "jp",
+      "title": "鉄火ノ超理人 メシアガレイド",
+      "headline": "東映の新作特撮『鉄火ノ超理人 メシアガレイド』登場ヒーローなどの詳細解禁！メイン脚本は『コードギアス 反逆のルルーシュ』『機動戦士ガンダム 水星の魔女』などを手がけてきた大河内一…",
+      "description": "東映の新作特撮『鉄火ノ超理人 メシアガレイド』登場ヒーローなどの詳細解禁！メイン脚本は『コードギアス 反逆のルルーシュ』『機動戦士ガンダム 水星の魔女』などを手がけてきた大河内一楼氏",
+      "publishedAt": "2026-12-20T01:53:52.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261220a"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "ecbc9ce4176b",
       "url": "https://apps.apple.com/jp/app/id6827227883",
@@ -243,6 +450,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612192f"
+        },
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/905/G090534/20261217053/"
         }
       ],
       "tags": [
@@ -1558,6 +1769,40 @@
       ],
       "points": null,
       "image": "https://www.habby.com/home_bg.png"
+    },
+    {
+      "id": "24b782318c45",
+      "url": "https://apps.apple.com/jp/app/id6844795908",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "huntnow(ハントナウ) - リアル鬼ごっこ",
+      "headline": "Paratelic Inc. / エンターテインメント・アクション · App Store 新着",
+      "description": "Paratelic Inc.の「huntnow(ハントナウ) - リアル鬼ごっこ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「huntnow(ハントナウ) - リアル鬼ごっこ」に似…",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "addedAt": "2026-12-20T05:47:28.200Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6844795908"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "アクション"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/52/ca/a752ca01-785a-2b01-df15-2048bba62b5b/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "400c4ce2d319",
@@ -3734,7 +3979,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://play-lh.googleusercontent.com/pgRWMFhMKOf71pZV-pa5k3UPTze-781bs2jfGX9oUBpYKnzotxuiH9BAScIP09BtbTD9FImi68xMK9nMgk9I=s0-br30"
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphY75HuHUZJHmF6rExAu75It2s0Nk5FiZ3s5wemsihYT94oJwa2lNol7-BqYe7cyvvMwBQEE_YkS5FPmdL_sz_8-7u2E2Q=s0-br30"
     },
     {
       "id": "894bb7921cc9",
@@ -5751,7 +5996,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/9f/38/799f3894-5d07-c4a8-91da-c99a6980d153/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/8a/c6/f18ac67e-7c82-4fae-6fd4-2ad12ebd648a/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cb357fdb34ac",
@@ -6817,7 +7062,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://s1.playblackdesert.com/dokev/contents/img/og_img.jpg"
+      "image": "https://s1.playblackdesert.com/dokev/contents/img/meta/og_en.jpg?v=639330261283497133"
     },
     {
       "id": "8f1db1ada592",
@@ -44509,329 +44754,6 @@
       ],
       "points": null,
       "image": "https://d39zum0jwvcigt.cloudfront.net/_next/static/images/default-475d770302527dbab7708dca2af05afd.jpg"
-    },
-    {
-      "id": "5f60cdbe7e54",
-      "url": "https://www.enigmaequation.com/",
-      "host": "enigmaequation.com",
-      "region": "jp",
-      "title": "SteamNEXTフェス 10月エディション",
-      "headline": "次に遊びたいゲームがここにあるかも！ 約70本の体験版を遊んで厳選した「SteamNEXTフェス 10月エディション」注目作品まとめ",
-      "description": "Lore Play as Operatives, secret agents who oversee a world governed by machine ideology. Destroy enemies opposing your …",
-      "publishedAt": "2026-10-21T05:14:44.000Z",
-      "addedAt": "2026-10-21T05:30:17.542Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/038/G003821/20261021009/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQes2IwNnZfnBrnpvoCyyL_iv-1zCUVuGcjFxzCsO_BcryZmX1KIcioyefH95ZeYsRut8MejwWPZG1JVo3X9Bq8IhdtMgRfSxbSkwk-n-aQkXs3Ngahld3bV7HRqAQBs09eyAArrTG8ANAPX9zLmDpfPVPUzP_8SdBpxxTp_nOIiV2t96l7h5LKX_7KQHVU=w16383"
-    },
-    {
-      "id": "41b1b683c8f0",
-      "url": "https://sinenstudio.co.jp/games/noah/",
-      "host": "sinenstudio.co.jp",
-      "region": "jp",
-      "title": "PROTOCOL: NOAH",
-      "headline": "5日間を繰り返すビジュアルノベル「PROTOCOL: NOAH」，11月の発売に向けてティザーサイトを公開。13本のエンディングのうち9本は「デスエンド」",
-      "description": "シンエンスタジオのSteam向けビジュアルノベルADV。繰り返す死（絶望）の先にあるものは、誰が為の希望か――2026年12月発売予定。",
-      "publishedAt": "2026-10-21T05:10:19.000Z",
-      "addedAt": "2026-10-21T05:30:17.542Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/051/G105188/20261021016/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "ティザーサイト"
-      ],
-      "categories": [
-        "teaser",
-        "release"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://sinenstudio.co.jp/games/noah/assets/ogp.jpg?v=13"
-    },
-    {
-      "id": "39ca9eee7fdf",
-      "url": "https://cerebralvalley.ai/e/built-with-claude-japan2026",
-      "host": "cerebralvalley.ai",
-      "region": "jp",
-      "title": "Claude",
-      "headline": "「Claude」Anthropic、日本向け初のオンラインハッカソン開催！眠っていたアイデアを「Claude Code」で形に、未経験者も参加可能",
-      "description": "Monday, Nov 2, 2026 · Remote: Anthropic’s first nationwide online hackathon in Japan will challenge 250 selected partic…",
-      "publishedAt": "2026-10-21T04:13:51.000Z",
-      "addedAt": "2026-10-21T04:30:16.426Z",
-      "source": "GameBusiness.jp",
-      "sources": [
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/21/28404.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://cerebralvalley.ai/api/e/og/built-with-claude-japan2026?v=1794400365446"
-    },
-    {
-      "id": "1a653bf2bf0a",
-      "url": "https://graytail.concode.co/",
-      "host": "graytail.concode.co",
-      "region": "jp",
-      "title": "Among Us",
-      "headline": "「Among Us」開発元のファンドが出資する「Graytail」，発売時期が2027年末に決定。女性パイロットの行方を追うミステリーアクションADV",
-      "description": "A rogue-like dungeon crawler",
-      "publishedAt": "2026-10-21T03:25:41.000Z",
-      "addedAt": "2026-10-21T03:30:17.152Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/051/G105178/20261021006/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "348afe40f8a8",
-      "url": "http://fallout4.com/",
-      "host": "fallout4.com",
-      "region": "global",
-      "title": "Fallout Shelter",
-      "headline": "「Fallout Shelter」に赤ちゃんデスクローが登場。「Fallout 4」は脱出ゲーム風ダンジョンや海底コズミックホラーなど3つの新Creationsを発表",
-      "description": "Bethesda Game Studios, welcomes you to Fallout. Find your next adventure and never leave the wasteland.",
-      "publishedAt": "2026-10-21T03:14:41.000Z",
-      "addedAt": "2026-10-21T03:30:17.152Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/304/G030407/20261021007/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "company"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "90c1227157de",
-      "url": "https://www.roland.com/jp/products/bridge_cast_final_fantasy_xiv_edition/",
-      "host": "roland.com",
-      "region": "jp",
-      "title": "FF14",
-      "headline": "「シャキ音」や「F.A.T.E.」突入時のサウンドが収録！配信に便利な『FF14』コラボのゲーミング・オーディオミキサーが12月12日発売",
-      "description": "BRIDGE CAST FINAL FANTASY XIV Edition: Dual Bus Gaming Mixer - ファイナルファンタジーXIVファンに捧げるゲーミング・オーディオ・ミキサー",
-      "publishedAt": "2026-10-21T03:10:03.000Z",
-      "addedAt": "2026-10-21T03:30:17.152Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/21/189586.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/21/173902.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://static.roland.com/assets/images/products/main/bridge_cast_final_fantasy_xiv_edition_top_main.jpg"
-    },
-    {
-      "id": "17fa02077477",
-      "url": "https://play.google.com/store/apps/details?id=com.herodna.oversea",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "デュエットナイトアビス",
-      "headline": "『デュエットナイトアビス』新バージョン「暁を歩む」配信開始！ 雷属性「リズム・焔を纏う者」が登場",
-      "description": "『デュエットナイトアイビス』公式コミュニティ",
-      "publishedAt": "2026-10-21T03:10:00.000Z",
-      "addedAt": "2026-10-21T03:30:17.152Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/21/game/3138423.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "media"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/NOwVVddZzd-yW6bavQZquPU1cvmg_-e64jLMn_polk6dfRARInLq5dvabw1NrPHnopztvB6b11PoWfwRZREa2w=s0-br30"
-    },
-    {
-      "id": "cf2c0d8da51f",
-      "url": "http://ordinaryoddness.com/",
-      "host": "ordinaryoddness.com",
-      "region": "jp",
-      "title": "人間奇想計画",
-      "headline": "新たな“怪異都市”オープンワールドRPG『人間奇想計画』の世界が奇妙でおもしろすぎる…！「不穏」も爆盛りで考察が止まらない22分の映像が公開",
-      "description": "新たな“怪異都市”オープンワールドRPG『人間奇想計画』の世界が奇妙でおもしろすぎる…！「不穏」も爆盛りで考察が止まらない22分の映像が公開",
-      "publishedAt": "2026-10-21T03:00:43.000Z",
-      "addedAt": "2026-10-21T03:30:17.152Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/kikakuthetower/2610212b"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "58159dbe365d",
-      "url": "https://farmer.ateo.ch/",
-      "host": "farmer.ateo.ch",
-      "region": "global",
-      "title": "農家は Replace() されました",
-      "headline": "プログラミングで農場を自動化するゲーム『農家は Replace() されました』モバイル版が11月2日にリリース決定。Steam版は「圧倒的に好評」",
-      "description": "Program a drone. Automate a farm. Watch your code do the work. On iOS and Android.",
-      "publishedAt": "2026-10-21T02:39:03.000Z",
-      "addedAt": "2026-10-21T03:00:16.599Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261021n"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://farmer.ateo.ch/img/og_image_v2.jpg"
-    },
-    {
-      "id": "800abc6e688b",
-      "url": "https://wain99online.com/collections/cat-ip",
-      "host": "wain99online.com",
-      "region": "jp",
-      "title": "活俠傳",
-      "headline": "『活俠傳』虞小梅の梅酒と郁竹のコーラシロップが登場！コラボ商品が予約受付中―両キャラルートを追加した大型アプデもゲーム本編にて配信済み",
-      "description": "VTuber・作品・クリエイターとのコラボ商品です。",
-      "publishedAt": "2026-10-21T01:17:46.000Z",
-      "addedAt": "2026-10-21T01:30:16.523Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/21/173875.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg",
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "ef69823300dc",
-      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/peanuts-heartwarming",
-      "host": "uniqlo.com",
-      "region": "jp",
-      "title": "スヌーピー",
-      "headline": "ユニクロから「スヌーピー」の新作UTが12月中旬発売！仲間たちとの心温まるシーンをデザインした全6種",
-      "description": "ユニクロから「スヌーピー」の新作UTが12月中旬発売！仲間たちとの心温まるシーンをデザインした全6種",
-      "publishedAt": "2026-10-21T01:15:03.000Z",
-      "addedAt": "2026-10-21T01:30:16.523Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/21/189580.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "0ef2ec544957",
