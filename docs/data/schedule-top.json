@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:47:43.184Z",
+  "updatedAt": "2026-12-20T11:21:39.498Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,6 +39,23 @@
     }
   ],
   "releases": [
+    {
+      "id": "2550017ed3a5",
+      "title": "StarBlock Tactics",
+      "date": "2026-12-20",
+      "dateText": "2026年12月20日",
+      "sortKey": "2026-12-20",
+      "priority": 0,
+      "platforms": [
+        "mobile"
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.semicolons.blockformation",
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphab8r9OtusjYykYsUd6rezjv9OCfExudHUN8wDm-P8fCKhN1bs_ETR9vl-dxY8DCj9nOYHmoNfdA-PFf-z5-Rqs2njEcA=s0-br30",
+      "maker": "",
+      "headline": "狙って跳ね返すSFターン制ストラテジー『StarBlock Tactics』が日本語対応で12月20日配信開始",
+      "source": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/20/game/3211830.php"
+    },
     {
       "id": "2931fc969026",
       "title": "虹彩都市",
@@ -139,6 +156,23 @@
       "sourceUrl": "https://www.appbank.net/2026/12/13/game/3200641.php"
     },
     {
+      "id": "ca6009b16292",
+      "title": "義妹生活",
+      "date": "2027-01-11",
+      "dateText": "2027年1月11日",
+      "sortKey": "2027-01-11",
+      "priority": 0,
+      "platforms": [
+        "pc"
+      ],
+      "url": "https://talepot.co.jp/",
+      "image": "https://talepot.co.jp/wp-content/uploads/2025/07/%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%BB%E5%83%8F.png",
+      "maker": "",
+      "headline": "小説『義妹生活』のPC作業用ゲーム『義妹生活 Days with My Lo-Fi Sister』が2027年1月11日にSteamにて発売決定。綾瀬沙季（CV.中島由貴）と作業…",
+      "source": "電ファミニコゲーマー",
+      "sourceUrl": "https://news.denfaminicogamer.jp/news/261220w"
+    },
+    {
       "id": "17c1c2528645",
       "title": "ハイローラーペニー",
       "date": "2027-01-12",
@@ -231,40 +265,6 @@
       "headline": "行動をプログラムしたゴーレムでダンジョンを攻略するRPG「Algolemeth」，発売日が2027年1月26日に決定。戦闘も探索も全自動",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/724/G072455/20261112028/"
-    },
-    {
-      "id": "a7a85f8c6264",
-      "title": "ODIN Q: VALKYRIE’S CALL",
-      "date": "2027-01-26",
-      "dateText": "2027年1月26日",
-      "sortKey": "2027-01-26",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://odinq.kakaogames.com/",
-      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
-      "maker": "",
-      "headline": "「ODIN Q: VALKYRIE’S CALL」，2027年1月26日に日本，韓国，台湾でサービス開始。「オーディン：ヴァルハラ・ライジング」の世界観を継承する新作MMORPG",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/"
-    },
-    {
-      "id": "95dbbca2a251",
-      "title": "リラックマ ごゆるりパズル",
-      "date": "2027-01-27",
-      "dateText": "2027年1月27日",
-      "sortKey": "2027-01-27",
-      "priority": 0,
-      "platforms": [
-        "mobile"
-      ],
-      "url": "https://jp.rilakkuma-puzzle.com/",
-      "image": "https://jp.rilakkuma-puzzle.com/img/ogp.png",
-      "maker": "",
-      "headline": "「リラックマ ごゆるりパズル」，2027年初頭のリリースに向けて事前登録の受付を開始。着せ替えや部屋の模様替えも楽しめる3マッチパズル",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/051/G105170/20261020034/",
-      "announcedText": "2027年初頭",
-      "dateSource": "appstore"
     }
   ],
   "prereg": [
@@ -453,6 +453,30 @@
   ],
   "changes": [
     {
+      "at": "2026-12-20T11:21:39.498Z",
+      "type": "new",
+      "label": "新規",
+      "title": "義妹生活",
+      "url": "https://talepot.co.jp/",
+      "image": "https://talepot.co.jp/wp-content/uploads/2025/07/%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%BB%E5%83%8F.png",
+      "platforms": [
+        "pc"
+      ],
+      "to": "2027年1月11日"
+    },
+    {
+      "at": "2026-12-20T11:21:39.498Z",
+      "type": "new",
+      "label": "新規",
+      "title": "StarBlock Tactics",
+      "url": "https://play.google.com/store/apps/details?id=com.semicolons.blockformation",
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphab8r9OtusjYykYsUd6rezjv9OCfExudHUN8wDm-P8fCKhN1bs_ETR9vl-dxY8DCj9nOYHmoNfdA-PFf-z5-Rqs2njEcA=s0-br30",
+      "platforms": [
+        "mobile"
+      ],
+      "to": "2026年12月20日"
+    },
+    {
       "at": "2026-12-20T05:47:43.184Z",
       "type": "date_changed",
       "label": "発売日変更",
@@ -500,30 +524,6 @@
       ],
       "from": "2027年3月21日",
       "to": "2026年12月21日"
-    },
-    {
-      "at": "2026-12-18T15:36:07.287Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "チェンソーマン デビルクラッシュ",
-      "url": "https://devilcrush.com/",
-      "image": "https://devilcrush.com/assets/common/summary.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "App Store 2027年7月13日"
-    },
-    {
-      "at": "2026-12-18T15:36:07.287Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-",
-      "url": "https://yuhaku-bs.jp/",
-      "image": "https://yuhaku-bs.jp/_astro/pjrk_ogp.DhFw9PvH_2bXW0e.jpeg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
     }
   ]
 }
