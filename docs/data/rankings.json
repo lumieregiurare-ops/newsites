@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T09:46:05.995Z",
+  "updatedAt": "2026-12-21T19:36:37.856Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/20 比）",
+      "note": "Steam の同時接続数ランキング（12/21 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -93,9 +93,9 @@
           "url": "https://store.steampowered.com/app/1422450/",
           "metric": "同時接続 207,412人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -106,9 +106,9 @@
           "url": "https://store.steampowered.com/app/1172470/",
           "metric": "同時接続 205,683人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -132,9 +132,9 @@
           "url": "https://store.steampowered.com/app/440/",
           "metric": "同時接続 125,203人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         }
@@ -145,7 +145,7 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/20 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/21 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
@@ -176,10 +176,10 @@
         },
         {
           "rank": 3,
-          "title": "Light Wars AR: Laser Tag Party",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/b5/07/a9b50796-4422-cc50-4cd7-6d8607db0fe0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6508168951",
-          "metric": "Sunbird Creative Labs LLC",
+          "title": "Meowdoku!",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
+          "metric": "Oakever Games",
           "delta": {
             "kind": "up",
             "label": "+1",
@@ -189,14 +189,14 @@
         },
         {
           "rank": 4,
-          "title": "Meowdoku!",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
-          "metric": "Oakever Games",
+          "title": "桃源暗鬼 Crimson Inferno",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/ae/31/92ae3174-7b54-a89e-90f9-0be0ecc96d1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037",
+          "metric": "Com2uS Corp.",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "up",
+            "label": "+2",
+            "value": 2
           },
           "deltaNote": "前日比"
         },
@@ -207,27 +207,14 @@
           "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
           "metric": "Voodoo",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 6,
-          "title": "桃源暗鬼 Crimson Inferno",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/ae/31/92ae3174-7b54-a89e-90f9-0be0ecc96d1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037",
-          "metric": "Com2uS Corp.",
-          "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 7,
           "title": "白銀の城",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278",
@@ -240,33 +227,33 @@
           "deltaNote": "前日比"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "麻雀ブラスト (Mahjong Blast)",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/26/c7/3e26c724-891b-b2c5-cc4a-569fb74a49a2/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
           "metric": "Nebula Studio",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "up",
+            "label": "+1",
+            "value": 1
           },
           "deltaNote": "前日比"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "リング回転 (Rotate Rings)",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/95/fe/9b95fe7e-0f85-0e1d-9fe9-0c88a70ce014/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927",
           "metric": "Nebula Studio",
           "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
+            "kind": "up",
+            "label": "+1",
+            "value": 1
           },
           "deltaNote": "前日比"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Bus Fever Party! バス渋滞脱出",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/09/67/1b096730-8c59-87b0-4a93-cdfa573f962c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297",
@@ -275,6 +262,19 @@
             "kind": "up",
             "label": "+1",
             "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 10,
+          "title": "まちかどマート | コンビニ経営ゲーム",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/b2/e3/f6b2e328-77c5-fd24-7d14-2ac31fce8e28/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E3%81%BE%E3%81%A1%E3%81%8B%E3%81%A9%E3%83%9E%E3%83%BC%E3%83%88-%E3%82%B3%E3%83%B3%E3%83%93%E3%83%8B%E7%B5%8C%E5%96%B6%E3%82%B2%E3%83%BC%E3%83%A0/id6832955562",
+          "metric": "Ferris Inc.",
+          "delta": {
+            "kind": "up",
+            "label": "+7",
+            "value": 7
           },
           "deltaNote": "前日比"
         }
