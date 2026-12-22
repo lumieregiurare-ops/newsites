@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T01:53:18.905Z",
+  "updatedAt": "2026-12-22T08:32:25.505Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1435,
+  "total": 1437,
   "regions": {
-    "jp": 1062,
-    "global": 373
+    "jp": 1058,
+    "global": 379
   },
   "categories": [
     {
@@ -30,47 +30,47 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 179
+      "count": 176
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 232
+      "count": 233
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 440
+      "count": 434
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 21
+      "count": 22
     },
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 35
+      "count": 36
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 159
+      "count": 160
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 50
+      "count": 51
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 505
+      "count": 506
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 158
+      "count": 160
     }
   ],
   "platforms": [
@@ -92,12 +92,12 @@
     {
       "id": "xbox",
       "label": "Xbox",
-      "count": 8
+      "count": 9
     },
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 129
+      "count": 131
     },
     {
       "id": "mobile",
@@ -121,16 +121,333 @@
     }
   ],
   "sources": [
-    "Inside",
     "電ファミニコゲーマー",
     "4Gamer",
     "Game*Spark",
+    "Inside",
     "AppBank",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "3ae914d50d97",
+      "url": "https://trailsfirstchapter.com/",
+      "host": "trailsfirstchapter.com",
+      "region": "global",
+      "title": "空の軌跡 the 1st",
+      "headline": "【8800円→4400円】『空の軌跡 the 1st』の50%オフセールが開催、『the 2nd』も20%オフセール中。累計1000万本を突破したストーリーRPG『軌跡』シリーズ…",
+      "description": "Brace Yourself For Adventure!",
+      "publishedAt": "2026-12-22T07:54:41.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612222e"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://trailsfirstchapter.com/wp-content/themes/trailsfirstchapter/assets/images/meta/og.png"
+    },
+    {
+      "id": "f11b38121163",
+      "url": "https://apps.apple.com/jp/app/id6831212598",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "リ・ストーリー: 思い出修理屋",
+      "headline": "「リ・ストーリー: 思い出修理屋」のモバイル版が配信開始。2000年代半ばの東京で，お客さんの思い出の品を修理しよう",
+      "description": "tinyBuild LLCの「ReStory: Chill Repair Shop™」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ReStory: Chill Repair Sho…",
+      "publishedAt": "2026-12-22T07:35:38.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/069/G106918/20261222023/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "goods",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/9e/f3/839ef30a-6723-810b-d299-c3646dbecb89/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "16a3feba74f2",
+      "url": "https://sfwj.jp/",
+      "host": "sfwj.jp",
+      "region": "jp",
+      "title": "超かぐや姫！",
+      "headline": "『超かぐや姫！』が「第47回日本SF大賞」最終候補作の一つに。過去には『宝石の国』や『シン・ゴジラ』『ガンダム ジークアクス』などが受賞、今回も討議を経て受賞作が決定へ",
+      "description": "1963年発足のＳＦ＆ファンタジー団体",
+      "publishedAt": "2026-12-22T06:52:30.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612222d"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://sfwj.jp/wp/wp-content/uploads/2023/02/circlar-logo.png"
+    },
+    {
+      "id": "47b94f4daac3",
+      "url": "https://larkspur-interactive.com/",
+      "host": "larkspur-interactive.com",
+      "region": "global",
+      "title": "Portal",
+      "headline": "「Portal」のリードデザイナーを務めたキム・スウィフト氏がLarkspur Interactiveを設立。XBOXの元同僚らと新作開発へ",
+      "description": "An indie studio of industry veterans making multiplayer games to help you grief your friends and family. First game ann…",
+      "publishedAt": "2026-12-22T05:32:21.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999905/20261222017/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company",
+        "indie",
+        "browser"
+      ],
+      "platforms": [
+        "xbox"
+      ],
+      "points": null,
+      "image": "https://larkspur-interactive.com/wp-content/themes/larkspur/assets/images/share-card.jpg"
+    },
+    {
+      "id": "0a2fe7395d5c",
+      "url": "https://openai.com/ja-JP/index/next-generation-game-development/",
+      "host": "openai.com",
+      "region": "jp",
+      "title": "GPT-Ada",
+      "headline": "OpenAI，最新AI「GPT-Ada」で制作したPCゲーム「CRITTERZ」「Bite Size Town」を無料公開。少人数のチームが2週間で開発",
+      "description": "OpenAI は GPT-Ada を使い、2 週間で 2 本のゲームを制作しました。映画制作チームと共同で『CRITTERZ』をゲーム化し、『Bite Size Town』をゼロから開発しました。",
+      "publishedAt": "2026-12-22T04:51:10.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/068/G106899/20261222013/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "id": "fca6c6660f64",
+      "url": "https://area-zero.net/product/ndm/",
+      "host": "area-zero.net",
+      "region": "jp",
+      "title": "東方肉弾幕",
+      "headline": "ムキムキな「霊夢」「魔理沙」たちが殴り合う東方二次創作ゲーム『東方肉弾幕』無料プレイ版が公開。おなじみの『東方Project』キャラが鍛え上げた身体とスペルで激突する3D対戦アク…",
+      "description": "幻想郷で開幕する肉々しい異変を、鍛え抜かれた拳で戦い抜け！ 1～2人で遊べるストーリー、1人用のサバイバル、2～4人のオンライン対戦が楽しめる東方Project二次創作対戦アクション。",
+      "publishedAt": "2026-12-22T04:38:32.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261222w"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "c97cf7621ad7",
+      "url": "https://area-zero.net/product/ndm/download/index.html",
+      "host": "area-zero.net",
+      "region": "jp",
+      "title": "東方肉弾幕",
+      "headline": "マッチョ化した霊夢や魔理沙らが殴り合う東方二次創作ACT『東方肉弾幕』無料プレイ版公開！PCなら最大4人で大乱闘、将来的にはSteamでの配信も検討",
+      "description": "無料プレイ版 · 霊夢と魔理沙で対戦！ ストーリー第1話も遊べます。 プレイ時間・対戦回数の制限なし！ 製品版とのオンライン対戦にも対応！",
+      "publishedAt": "2026-12-22T04:30:03.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/22/176390.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://area-zero.net/product/ndm/download/preview-ja.jpg"
+    },
+    {
+      "id": "f214dcea947b",
+      "url": "https://bsp-prize.jp/campaign/banpreten2027/",
+      "host": "bsp-prize.jp",
+      "region": "jp",
+      "title": "バンプレスト展覧会 2027",
+      "headline": "クレーンゲーム景品が大集結する「バンプレスト展覧会 2027」が秋葉原で開催決定！「ちびぐるみ」や「Grandista」の展示・限定物販にステージ企画も実施",
+      "description": "クレーンゲーム景品が大集結する「バンプレスト展覧会 2027」が秋葉原で開催決定！「ちびぐるみ」や「Grandista」の展示・限定物販にステージ企画も実施",
+      "publishedAt": "2026-12-22T04:00:03.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/22/193150.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "76e60b92205f",
+      "url": "https://monsterhunteroutlanders.com/ja/index.html",
+      "host": "monsterhunteroutlanders.com",
+      "region": "jp",
+      "title": "モンスターハンターアウトランダーズ",
+      "headline": "「モンスターハンターアウトランダーズ」，初月の市場別収益は日本が6割を占めてトップ。Sensor Towerが分析レポートを公開",
+      "description": "『モンスターハンターアウトランダーズ』は、CAPCOM のライセンスを受けたTiMi Studios Groupが開発するモバイル向け新作ゲームです。本作は、おなじみの武器による狩猟体験はそのままに、新たな世界観や冒険者、オトモ、そして本…",
+      "publishedAt": "2026-12-22T03:34:41.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/667/G066758/20261222009/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://monsterhunteroutlanders.com/images/share.jpg"
+    },
+    {
+      "id": "65c4cfeac2c5",
+      "url": "https://hokuto1017.itch.io/for-the-christmas-eve-when-words-vanished",
+      "host": "hokuto1017.itch.io",
+      "region": "global",
+      "title": "小早川さんはソウルライク",
+      "headline": "「小早川さんはソウルライク」作者のノベルゲーム「文字の消えた聖夜に捧ぐ」，本日無料公開。世界が消えるまで60秒，彼女と音で会話する",
+      "description": "A free 3-5 minute romance visual novel: exchange sounds, not words, in the world's final 60 seconds.",
+      "publishedAt": "2026-12-22T03:15:24.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/068/G106892/20261222006/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://img.itch.zone/aW1nLzM0MTg0OTIzLnBuZw==/original/YBvxug.png"
+    },
+    {
+      "id": "1b3c428f2bdc",
+      "url": "https://www.8bitdo.com/retro-68he-keyboard-aluminum/",
+      "host": "8bitdo.com",
+      "region": "global",
+      "title": "ゲ",
+      "headline": "ゲームキューブのシルバーカラーにインスパイアされたキーボードが予約受付中。クールなアルミ合金製ボディに低遅延のゲーミング仕様",
+      "description": "Discover the 8BitDo Retro 68HE, a competitive gaming keyboard featuring magnetic switches, Rapid Trigger, adjustable ac…",
+      "publishedAt": "2026-12-22T02:44:39.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999902/20261222005/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "f69480779191",
       "url": "https://www.casetify.com/",
@@ -536,6 +853,33 @@
       "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZOuCLKC5KJ9A3vYwK0AqpDRDykEZTCYiAaG8DASWYSQenyV_f3sQeAR9nQvYhMv1lA904SLRObdJt2kms-EG4tenXmZp5G=s0-br30"
     },
     {
+      "id": "9c3dcee53000",
+      "url": "https://idolmaster-official.jp/live_event/shinycolors_9th/",
+      "host": "idolmaster-official.jp",
+      "region": "jp",
+      "title": "シャニマス",
+      "headline": "『シャニマス』「10-1th LIVE つまりは光、そして踊り場」が2027年4月に東京体育館で開催決定",
+      "description": "「THE IDOLM@STER SHINY COLORS 10-1th LIVE つまりは光、そして踊り場」の情報はこちらから！",
+      "publishedAt": "2026-12-21T01:10:00.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/21/game/3212122.php"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://idolmaster-official.jp/live_event/shinycolors_9th/ogp.png"
+    },
+    {
       "id": "1d8cf7fb813f",
       "url": "http://www.fantasy-earth.com/",
       "host": "fantasy-earth.com",
@@ -623,6 +967,39 @@
       ],
       "points": null,
       "image": "https://talepot.co.jp/wp-content/uploads/2025/07/%E3%82%A4%E3%83%B3%E3%83%87%E3%83%83%E3%82%AF%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%BB%E5%83%8F.png"
+    },
+    {
+      "id": "2b1419d713e4",
+      "url": "https://www.magiclabsolutions.com/",
+      "host": "magiclabsolutions.com",
+      "region": "global",
+      "title": "Light Wars AR Laser Tag Party",
+      "headline": "MagicLabSolutions / アクション・エンターテインメント · App Store 新着",
+      "description": "Apps that make room for life. Games that spark curiosity.",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6849102977"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.magiclabsolutions.com/images/share/magiclab-en-6570ae5548.jpg"
     },
     {
       "id": "d1f6d0c7e1e6",
@@ -3761,7 +4138,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/dc/ee/dedcee38-aa68-ad78-e5cd-65008e4e15b1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/74/c2/fc74c239-d6b9-0435-84bd-de60c3b6a170/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "0c264c90964b",
@@ -18600,7 +18977,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=58"
+      "image": "https://www.konami.com/games/castlevania/belmonts_curse/s/images/sns_castlevania_bc2.jpg?v=62"
     },
     {
       "id": "aa478d933a27",
@@ -21494,12 +21871,18 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/897/G089795/20261125046/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261222y"
         }
       ],
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "周年"
       ],
       "categories": [
+        "anniversary",
         "browser"
       ],
       "platforms": [
@@ -22133,7 +22516,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/db/b3/dedbb315-9e95-8c24-5ed0-43f89d16b3fd/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/4b/08/504b08a1-4318-ac47-b2c1-c96b9d52c13f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9fe0874be435",
@@ -23623,7 +24006,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/25/e3/b425e325-5b4c-cd53-a359-ffe54f56cf09/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/e1/40/7be14088-cc63-0fd3-ab5c-fe0740ac5638/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "fff42a492218",
@@ -26190,7 +26573,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?PD0E_5SRjK4DS4UvjILQT"
+      "image": "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?F4FJbw2R5zU8m64tFK9Tz"
     },
     {
       "id": "8ef4b29a5827",
@@ -26430,6 +26813,41 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/36/30/0736308a-61df-ebc7-f14b-18a6c9a731da/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "b256e5411ab4",
+      "url": "https://unicostudio.co/",
+      "host": "unicostudio.co",
+      "region": "global",
+      "title": "Tidy Room Buster: お片づけパズル",
+      "headline": "UNICO STUDIO / パズル・カジュアル · App Store 新着",
+      "description": "Unico Studio is a game development studio. Unico Studio games were downloaded millions of times globally. We are happy …",
+      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "addedAt": "2026-12-22T08:32:25.505Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6835926109"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "company",
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "e0bf6de18b65",
@@ -31755,6 +32173,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/11/13/190858.html"
+        },
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/22/game/3211745.php"
         }
       ],
       "tags": [
@@ -43790,121 +44212,6 @@
       "image": "https://www.capcom.co.jp/ir/library/img/ogp/ico_ogp_index.png"
     },
     {
-      "id": "ca9cd2b0de71",
-      "url": "https://va-scripts.com/tekkaijosai",
-      "host": "va-scripts.com",
-      "region": "jp",
-      "title": "鉄廻城砦の灰花",
-      "headline": "“死ぬための宝”を探す少女と廃墟に隠された真実とは。ビジュアルノベル「鉄廻城砦の灰花」，12月18日に発売決定",
-      "description": "VISUAL ARTS Scripts第二弾。廃墟を舞台に、青年と少女が紡ぐ、悲しみと希望のビジュアルノベル。",
-      "publishedAt": "2026-10-23T08:15:29.000Z",
-      "addedAt": "2026-10-23T08:30:18.484Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/000/G100083/20261023025/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://storage.googleapis.com/production-os-assets/assets/41fe17d5-c9b4-4b5d-b3d9-a0d44df01987"
-    },
-    {
-      "id": "723937a84e7e",
-      "url": "https://hokahoka-dining.ltr-online.com/",
-      "host": "hokahoka-dining.ltr-online.com",
-      "region": "jp",
-      "title": "ミッフィーほかほかダイニング",
-      "headline": "テーマカフェ「ミッフィーほかほかダイニング」東京・大阪に冬期限定オープン！ 席予約は10月23日18時より開始",
-      "description": "テーマカフェ「ミッフィーほかほかダイニング」東京・大阪に冬期限定オープン！ 席予約は10月23日18時より開始",
-      "publishedAt": "2026-10-23T07:50:02.000Z",
-      "addedAt": "2026-10-23T08:00:20.897Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/23/189703.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://seat-images.groobee.com/hokahoka-dining/OZtTy46yHxsbudl9do5vD8He1I2SE9fxV6R0spog.jpg"
-    },
-    {
-      "id": "c9111bc8f15a",
-      "url": "https://apps.apple.com/jp/app/id6823498008",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "午前2時の交換手",
-      "headline": "ホラーミステリー『午前2時の交換手』がiOS／Androidで10月22日配信開始！ 通話と記録の矛盾から真相に迫る",
-      "description": "Tokyo hammock Co.,Ltd.の「午前2時の交換手」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「午前2時の交換手」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-23T07:45:00.000Z",
-      "addedAt": "2026-10-23T08:00:20.897Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/23/game/3141337.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android"
-      ],
-      "categories": [
-        "release",
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/78/20/ea78204e-6d10-a786-4eab-f860692cf6cc/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "14749f4ba628",
-      "url": "https://www.takahashishoten.co.jp/zannen/?srsltid=AYCX9vKHkD1JrXHdgG-UQNsrGlVv058EgT70lTC85RAa-4779Ob_9FWQ",
-      "host": "takahashishoten.co.jp",
-      "region": "jp",
-      "title": "ドラクエ",
-      "headline": "『ドラクエ』と「ざんねんないきもの辞典」がまさかのコラボ！『ざんねんなまもの事典』をSNSなどで順次公開へ",
-      "description": "ざんねんないきもの事典は思わずだれかに言いたくなる！生き物のオモシロ情報が満載！",
-      "publishedAt": "2026-10-23T07:14:57.000Z",
-      "addedAt": "2026-10-23T07:30:21.028Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610232p"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://common/img/base/ogp_zannen.jpg"
-    },
-    {
       "id": "d9b485fa42e1",
       "url": "https://apps.apple.com/jp/app/id6757350661",
       "host": "apps.apple.com",
@@ -43935,256 +44242,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/58/1b/02581b9c-4523-4d0a-86f9-8f5cba41554a/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "eefd5065d1d5",
-      "url": "https://play.google.com/store/apps/details?id=com.colyinc.sparklinkstars",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "ディズニー スパークリンク・スターズ",
-      "headline": "『ディズニー スパークリンク・スターズ』が11月4日配信決定！ AGF2026に初出展",
-      "description": "夢を叶えるスパークライダー育成ADV",
-      "publishedAt": "2026-10-23T05:15:00.000Z",
-      "addedAt": "2026-10-23T05:30:17.098Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/23/game/3141223.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "事前登録",
-        "iOS",
-        "特設サイト"
-      ],
-      "categories": [
-        "prereg",
-        "campaign",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/LDqem1t0tn__NKd54Y44cdP_vqh-sKBdnaAvSSNPKHOjgVspk5-qhXVkatBX5KqEfnC4Krpkm15HQEl2rlcS7Q=s0-br30"
-    },
-    {
-      "id": "e1c709c5e58c",
-      "url": "https://play.google.com/store/apps/details?id=com.netmarble.sololv",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "俺アラ",
-      "headline": "『俺アラ』2.5周年の大型アップデート「BEYOND」実施！ 新SSRハンター「後藤清臣」＆継承者「ベルベット」登場",
-      "description": "新SSRハンター「偽りの生贄 最上真」が参戦します。",
-      "publishedAt": "2026-10-23T04:45:00.000Z",
-      "addedAt": "2026-10-23T05:00:16.918Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/23/game/3141204.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "周年",
-        "iOS"
-      ],
-      "categories": [
-        "anniversary",
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphagEdEi2TTHit81EUiobxYPVqA-xISIZwJu0wFCPmJBeydTe_6QpkmvquxHyuL4x2JZFSvhKWKANb25Aybe6csXZIXUxv4=s0-br30"
-    },
-    {
-      "id": "d778f05b3b62",
-      "url": "https://zenless.hoyoverse.com/ja-jp/?af_sub5=sns&pid=CM_Twitter&is_retargeting=TRUE&af_reengagement_window=lifetime",
-      "host": "zenless.hoyoverse.com",
-      "region": "jp",
-      "title": "ゼンレスゾーンゼロ",
-      "headline": "『ゼンレスゾーンゼロ』「サンブリンガー（CV:大原さやか）」のキャラクター紹介が公開！炎のような属性で、鋭御エージェントとして登場へ",
-      "description": "『ゼンレスゾーンゼロ』Ver.3.4「ついには長き、日の終わり」リリース！ログインでコラボ限定S級エージェント「ロビン」およびその育成素材を受け取れるほか、ログインイベントに参加すると、暗号化マスターテープ×10、ポリクローム×1240、…",
-      "publishedAt": "2026-10-23T04:27:03.000Z",
-      "addedAt": "2026-10-23T05:00:16.918Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610232c"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://fastcdn.hoyoverse.com/mi18n/nap_global/m20261104hy3hysf0g0/upload/2d1f6fc122916dc76c837becd1f2a375_3843709038330126009.jpg"
-    },
-    {
-      "id": "2a81ec36d4c3",
-      "url": "https://www.cloudedleopardent.com/game/13z/jp/",
-      "host": "cloudedleopardent.com",
-      "region": "jp",
-      "title": "13Z -十三座戦記-",
-      "headline": "【最大4人マルチ】「13番目の干支」を目指す3Dアクションゲーム『13Z -十三座戦記-』の東洋ファンタジー感溢れる世界が神秘的で良い。2ndトレーラーが公開",
-      "description": "挑戦を重ねて強くなる神話アクション 十三番目の選ばれし干支となれ！",
-      "publishedAt": "2026-10-23T04:00:16.523Z",
-      "addedAt": "2026-10-23T04:00:16.523Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/?p=1667043"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.cloudedleopardent.com/game/13z/jp/assets/ogp.jpg"
-    },
-    {
-      "id": "4f2810f5efd4",
-      "url": "https://apps.apple.com/jp/app/id6808610064",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "TokiMake",
-      "headline": "ノベルゲームを読んだ後はキャラとチャット！『TokiMake』iOS版とWeb版が10月21日リリース",
-      "description": "Xross Road, Inc.の「TokiMake - フルボイスで遊ぶノベルゲーム＆チャット」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「TokiMake - フルボイスで遊ぶ…",
-      "publishedAt": "2026-10-23T03:45:00.000Z",
-      "addedAt": "2026-10-23T04:00:16.523Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/23/game/3139419.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/f0/12/fff012c3-bafd-62fc-9c4b-6c0a5b453785/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "20fd28aebc7b",
-      "url": "https://miabyss.com/",
-      "host": "miabyss.com",
-      "region": "jp",
-      "title": "メイドインアビス 目覚める神秘",
-      "headline": "『メイドインアビス 目覚める神秘』劇場シリーズ【第二部】制作決定！第2弾キービジュアルが公開され、追加キャストも解禁",
-      "description": "「メイドインアビス」─目覚める神秘─ 公式サイト。つくしあきひと原作「メイドインアビス」劇場シリーズ化決定！",
-      "publishedAt": "2026-10-23T03:00:27.000Z",
-      "addedAt": "2026-10-23T03:30:17.744Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261023v"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://miabyss.com/ogp_m1.jpg"
-    },
-    {
-      "id": "4499404da17d",
-      "url": "https://gmodecorp.com/cs/portpia",
-      "host": "gmodecorp.com",
-      "region": "jp",
-      "title": "続ポートピア連続殺人事件:忘却の埋葬",
-      "headline": "「続ポートピア連続殺人事件:忘却の埋葬」，2027年3月4日に発売決定。パッケージ版にはファミコン版「ポートピア連続殺人事件」を同梱",
-      "description": "タイトル：続ポートピア連続殺人事件:忘却の埋葬",
-      "publishedAt": "2026-10-23T03:00:00.000Z",
-      "addedAt": "2026-10-23T03:30:17.744Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/041/G104110/20261022038/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261023b"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/09/174643.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://storage.googleapis.com/production-os-assets/assets/68634da7-c2b9-4b01-827b-a94db558c61b"
-    },
-    {
-      "id": "6c2abb8125af",
-      "url": "https://jp.shokz.com/",
-      "host": "jp.shokz.com",
-      "region": "jp",
-      "title": "ジョジョの奇妙な冒険",
-      "headline": "アニメ『ジョジョの奇妙な冒険』とShokzのコラボレーションモデルイヤホンが発売。ジョナサンモデルの骨伝導イヤホン「OpenRun Pro 2」に、ディオモデルのイヤーカフ型イヤ…",
-      "description": "耳をふさがない快適なオープンイヤー・骨伝導イヤホンならShokz。ランニングやスポーツに最適、毎日の生活にもフィットするワイヤレスイヤホンを体験しよう。",
-      "publishedAt": "2026-10-23T02:56:54.000Z",
-      "addedAt": "2026-10-23T03:00:17.441Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261023q"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://jp.shokz.com/cdn/shop/files/Shokz_Logo_with_Square_CMYK_1200x1200.jpg?v=1721291814"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/a8/56/b2a856fb-cfe4-84c4-81e1-52bcdc672651/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "75f4a4299d92",
