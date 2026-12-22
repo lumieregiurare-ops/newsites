@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T08:32:26.342Z",
+  "updatedAt": "2026-12-22T16:07:58.242Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/21 比）",
+      "note": "Steam の同時接続数ランキング（12/22 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -28,9 +28,9 @@
           "url": "https://store.steampowered.com/app/578080/",
           "metric": "同時接続 810,945人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -41,9 +41,9 @@
           "url": "https://store.steampowered.com/app/570/",
           "metric": "同時接続 774,961人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -93,9 +93,9 @@
           "url": "https://store.steampowered.com/app/1172470/",
           "metric": "同時接続 194,982人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -106,9 +106,9 @@
           "url": "https://store.steampowered.com/app/1422450/",
           "metric": "同時接続 189,358人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -145,13 +145,13 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/21 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/22 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
           "rank": 1,
           "title": "お部屋片付け！",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ec/4c/7cec4c98-1754-db72-4d9c-b0221e093956/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E3%81%8A%E9%83%A8%E5%B1%8B%E7%89%87%E4%BB%98%E3%81%91/id6831317859",
           "metric": "Circle Games",
           "delta": {
@@ -176,52 +176,52 @@
         },
         {
           "rank": 3,
-          "title": "Meowdoku!",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
-          "metric": "Oakever Games",
+          "title": "Light Wars AR Laser Tag Party",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/a7/23/4aa72369-7938-83f1-dac0-65a1cff58465/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/light-wars-ar-laser-tag-party/id6849102977",
+          "metric": "MagicLabSolutions",
           "delta": {
             "kind": "up",
-            "label": "+1",
-            "value": 1
+            "label": "+8",
+            "value": 8
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 4,
-          "title": "Base Demolish",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
-          "metric": "Voodoo",
+          "title": "Meowdoku!",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
+          "metric": "Oakever Games",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 5,
-          "title": "白銀の城",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278",
-          "metric": "ELEMENTA GAMES PTE. LTD.",
+          "title": "Base Demolish",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
+          "metric": "Voodoo",
           "delta": {
-            "kind": "up",
-            "label": "+2",
-            "value": 2
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 6,
-          "title": "桃源暗鬼 Crimson Inferno",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/ae/31/92ae3174-7b54-a89e-90f9-0be0ecc96d1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037",
-          "metric": "Com2uS Corp.",
+          "title": "[777Real]CR牙狼XX",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/1e/c8/c01ec89b-ea92-7adf-acce-f7f3bfda3398/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/777real-cr%E7%89%99%E7%8B%BCxx/id6819115807",
+          "metric": "Sammy Networks Co., Ltd.",
           "delta": {
-            "kind": "same",
-            "label": "–",
+            "kind": "new",
+            "label": "NEW",
             "value": 0
           },
           "deltaNote": "前日比"
@@ -233,27 +233,40 @@
           "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927",
           "metric": "Nebula Studio",
           "delta": {
-            "kind": "up",
-            "label": "+2",
-            "value": 2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 8,
-          "title": "Bus Fever Party! バス渋滞脱出",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297",
-          "metric": "Lumi Games",
+          "title": "白銀の城",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E/id6758292278",
+          "metric": "ELEMENTA GAMES PTE. LTD.",
           "delta": {
-            "kind": "up",
-            "label": "+2",
-            "value": 2
+            "kind": "down",
+            "label": "-3",
+            "value": -3
           },
           "deltaNote": "前日比"
         },
         {
           "rank": 9,
+          "title": "桃源暗鬼 Crimson Inferno",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/ae/31/92ae3174-7b54-a89e-90f9-0be0ecc96d1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E6%A1%83%E6%BA%90%E6%9A%97%E9%AC%BC-crimson-inferno/id6476490037",
+          "metric": "Com2uS Corp.",
+          "delta": {
+            "kind": "down",
+            "label": "-3",
+            "value": -3
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 10,
           "title": "麻雀ブラスト (Mahjong Blast)",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/60/21/d8602199-c1e4-77bc-0ab1-272c663eb758/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
@@ -262,19 +275,6 @@
             "kind": "down",
             "label": "-1",
             "value": -1
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 10,
-          "title": "モンスターサバイバル",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/f7/e5/53f7e5e6-31f5-025f-eec5-d9dbe64c7497/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB/id6741567125",
-          "metric": "Farlight Games",
-          "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
           },
           "deltaNote": "前日比"
         }
