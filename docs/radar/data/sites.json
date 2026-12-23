@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23T07:54:04.975Z",
+  "updatedAt": "2026-12-23T15:36:14.975Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1440,
+  "total": 1450,
   "regions": {
-    "jp": 1058,
-    "global": 382
+    "jp": 1069,
+    "global": 381
   },
   "categories": [
     {
@@ -20,17 +20,17 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 160
+      "count": 162
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 117
+      "count": 116
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 177
+      "count": 182
     },
     {
       "id": "event",
@@ -50,12 +50,12 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 38
+      "count": 40
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 159
+      "count": 161
     },
     {
       "id": "media",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 503
+      "count": 504
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 164
+      "count": 166
     }
   ],
   "platforms": [
@@ -97,22 +97,22 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 132
+      "count": 134
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 657
+      "count": 660
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 21
+      "count": 22
     },
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 12
+      "count": 13
     },
     {
       "id": "vr",
@@ -121,16 +121,403 @@
     }
   ],
   "sources": [
-    "App Store",
     "電ファミニコゲーマー",
-    "Inside",
     "4Gamer",
     "Game*Spark",
+    "Inside",
+    "App Store",
     "AppBank",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "b82a9522c080",
+      "url": "https://www.oldmayor.com/short-kings",
+      "host": "oldmayor.com",
+      "region": "jp",
+      "title": "Short Kings",
+      "headline": "「ドワーフ」を融合し、鉱石を掘るローグライトゲーム『Short Kings』発表。漁師や獣使いなど、登場するドワーフの種類は100以上",
+      "description": "Mine by day. Survive the night. Keep what you bank. A dwarf-merging, turn-based tactics roguelite, in development.",
+      "publishedAt": "2026-12-23T14:50:34.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612233a"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://oldmayor.com/sk-capsule.jpg"
+    },
+    {
+      "id": "c2c854bad659",
+      "url": "https://www.inazuma.jp/re/",
+      "host": "inazuma.jp",
+      "region": "jp",
+      "title": "イナズマイレブン RE",
+      "headline": "「イナズマイレブン RE」，発売時期を2026年内から未定に変更。初代「イナズマイレブン」のリメイクとして2024年に制作発表されたタイトル",
+      "description": "「イナズマイレブン」はじまりの物語がリメイクで蘇る！",
+      "publishedAt": "2026-12-23T11:07:12.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/840/G084034/20261223041/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.inazuma.jp/re/assets/img/shared/ogp.jpg"
+    },
+    {
+      "id": "e934a3e0dfc5",
+      "url": "https://apps.apple.com/jp/app/id1359652100",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ダンジョンメーカー",
+      "headline": "スマホで人気博したドット絵ローグライクTD『ダンジョンメーカー』Steamストアページ公開―侵入した勇士を“闇堕ち”させろ！",
+      "description": "GameCoasterの「ダンジョンメーカー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ダンジョンメーカー」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-23T11:00:03.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/23/176456.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/4c/7f/654c7f76-d2e7-aa3e-7f57-96807cf89818/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "e20f2736e923",
+      "url": "https://www.eiketsu-taisen.com/",
+      "host": "eiketsu-taisen.com",
+      "region": "jp",
+      "title": "英傑大戦",
+      "headline": "「英傑大戦」，アニメ「逃げ上手の若君」コラボ第2弾を開始",
+      "description": "三国志大戦・戦国大戦に続く、セガの対戦型カードアクションゲーム『英傑大戦』の公式サイト。君のオリジナルデッキで敵城を攻め落とせ！全国のゲームセンターで稼働中！",
+      "publishedAt": "2026-12-23T10:46:05.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/574/G057428/20261223037/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://www.eiketsu-taisen.com/ogimage.jpg"
+    },
+    {
+      "id": "aac8d16dde5d",
+      "url": "https://maimai.sega.jp/",
+      "host": "maimai.sega.jp",
+      "region": "jp",
+      "title": "maimai でらっくす",
+      "headline": "「maimai でらっくす」，第2回キャラクター人気投票の結果を発表",
+      "description": "洗濯機みたいなセガの音楽ゲーム「maimai でらっくす MAGiCAL」の公式サイト。maimai (マイマイ) シリーズの最新作！画面やボタンをタッチするだけの簡単プレイ！「まじかるパス」モードが新登場！",
+      "publishedAt": "2026-12-23T10:39:13.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/043/G104364/20261223035/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://maimai.sega.jp/ogimage.jpg?20261126"
+    },
+    {
+      "id": "9e324e7bb5e6",
+      "url": "https://maplestory.nexon.co.jp/",
+      "host": "maplestory.nexon.co.jp",
+      "region": "jp",
+      "title": "メイプルストーリー",
+      "headline": "「メイプルストーリー」，アニメ「キャッチ！ティニピン」とのコラボを開始",
+      "description": "育てて、しゃべって、協力して、冒険する！ みんなのオンラインRPG「メイプルストーリー」の公式サイト。株式会社ネクソンが運営するPCオンラインゲームです。",
+      "publishedAt": "2026-12-23T10:31:33.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/011/G001163/20261223033/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "company"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://static.nexon.co.jp/maplestory/ver2017/campaign/twitter_card/twittershare_191218_potal.png"
+    },
+    {
+      "id": "09ccde37e45b",
+      "url": "https://gget.ggame.jp/jp/newyear2027/",
+      "host": "gget.ggame.jp",
+      "region": "jp",
+      "title": "Gジェネ エターナル",
+      "headline": "『Gジェネ エターナル』ロードマップが公開！12月31日には「G-セルフ」「スティニーガンダムSpecⅡ(EX)」など追加",
+      "description": "「SDガンダム ジージェネレーション エターナル」年末年始特設サイト 26-27です。",
+      "publishedAt": "2026-12-23T10:30:03.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/23/193239.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://gget.ggame.jp/assets/newyear2027/meta/ogp_jp.png"
+    },
+    {
+      "id": "ae7be444f3dc",
+      "url": "https://hirugamionsen.jp/okami",
+      "host": "hirugamionsen.jp",
+      "region": "jp",
+      "title": "大神",
+      "headline": "『大神』“筆しらべ”モチーフのAR体験が楽しめる「昼神温泉」コラボが2027年1月23日より開催。満天の星と十三の筆神様に出会える",
+      "description": "『大神』“筆しらべ”モチーフのAR体験が楽しめる「昼神温泉」コラボが2027年1月23日より開催。満天の星と十三の筆神様に出会える",
+      "publishedAt": "2026-12-23T10:17:14.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612232l"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://hirugamionsen.jp/wp-content/uploads/2021/09/ogp.jpg"
+    },
+    {
+      "id": "cb91a394df9b",
+      "url": "https://g123.jp/game/isekaimaou",
+      "host": "g123.jp",
+      "region": "jp",
+      "title": "異世界魔王と召喚少女の奴隷魔術",
+      "headline": "「異世界魔王と召喚少女の奴隷魔術」の新作ブラウザゲーム「ディアヴロライジング」，事前登録受付を開始。魔王とヒロインを育てて戦う放置RPG",
+      "description": "G123の新作ゲーム『異世界魔王と召喚少女の奴隷魔術 ディアヴロライジング(通称：ディアヴロライジング)』は、アニメ『異世界魔王と召喚少女の奴隷魔術』を題材とした放置RPG。魔王ディアヴロとヒロインたちが戦力を高めながら進む、ダウンロード…",
+      "publishedAt": "2026-12-23T10:10:20.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/069/G106973/20261223031/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg",
+        "browser"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "points": null,
+      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/647cb882942dff6885803fe5739a5304eac5fcbc386460d00101f0d9.png"
+    },
+    {
+      "id": "17826b871ac0",
+      "url": "https://www.nhk.or.jp/kouhaku/topics77/topics_261223-2.html",
+      "host": "nhk.or.jp",
+      "region": "jp",
+      "title": "スーパーマリオ",
+      "headline": "「NHK紅白歌合戦」に『スーパーマリオ』『ポケモン』など集結！ 豪華アーティストとコラボした「世界が夢中！紅白ドリームエンタメショー」が決定",
+      "description": "＜特別企画＞ 「世界が夢中！紅白ドリームエンタメショー」 #NHK紅白",
+      "publishedAt": "2026-12-23T09:30:03.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/23/193234.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.nhk.or.jp/kouhaku/assets/ogp_%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0%E3%81%8A%E5%9B%A3%E5%AD%90%E4%BF%AE%E6%AD%A3%E6%B8%88-1_77newlogo.png"
+    },
+    {
+      "id": "37ce1f4d5ec6",
+      "url": "https://kuukiyomi-korea.com/",
+      "host": "kuukiyomi-korea.com",
+      "region": "jp",
+      "title": "みんなで空気読み。ワールド 韓国Ver.",
+      "headline": "「みんなで空気読み。ワールド 韓国Ver.」，発売日が2027年1月28日に決定。韓国の日常を題材にした問題で「空気読めてる度」を診断",
+      "description": "『みんなで空気読み。ワールド』の新作は、韓国が舞台! 韓国人の「何気ない日常の“あるある”」シチュエーションで 「空気読めてる度」を診断!!",
+      "publishedAt": "2026-12-23T09:20:18.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/031/G103121/20261223028/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "browser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://kuukiyomi-korea.com/wp-content/uploads/2026/07/Logo_KUUKIYOMI-WORLD-KoreaVer_260722_WebTOPver_1920x850.png"
+    },
+    {
+      "id": "d5dfcc16e97b",
+      "url": "https://gundam-blitzorder.ggame.jp/",
+      "host": "gundam-blitzorder.ggame.jp",
+      "region": "jp",
+      "title": "ガンダム ブリッツオーダー",
+      "headline": "スマホ向け放置型シミュレーション「ガンダム ブリッツオーダー」，事前登録受付を開始。リリース時に登場予定の機体も一部公開",
+      "description": "スマホ向けモバイルゲーム「ガンダム ブリッツオーダー」公式サイトです。最新情報をお届けします。",
+      "publishedAt": "2026-12-23T08:23:18.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/050/G105040/20261223026/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://gundam-blitzorder.ggame.jp/images/ogp.jpg"
+    },
+    {
+      "id": "04142e088ff2",
+      "url": "https://apps.apple.com/jp/app/id6819922062",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "eフィーバーブルーロック",
+      "headline": "Safari Games Co., Ltd. / シミュレーション・カジノ · App Store 新着",
+      "description": "Safari Games Co., Ltd.の「eフィーバーブルーロック」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「eフィーバーブルーロック」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6819922062"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジノ"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/13/15/dd131519-d8cf-9478-9711-cbd505fffcd9/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "13923acb1bc5",
       "url": "https://the-sauna.app/",
@@ -617,6 +1004,10 @@
         {
           "name": "Inside",
           "url": "https://www.inside-games.jp/article/2026/12/23/193206.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/23/29294.html"
         }
       ],
       "tags": [
@@ -1425,6 +1816,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/90/42/ef90420e-d572-d93a-8aec-6c8f756530e5/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d7248cb41fd3",
+      "url": "https://www.tinybuild.com/games",
+      "host": "tinybuild.com",
+      "region": "global",
+      "title": "ReStory: Chill Repair Shop™",
+      "headline": "tinyBuild LLC / パズル・シミュレーション · App Store 新着",
+      "description": "tinyBuild LLC / パズル・シミュレーション · App Store 新着",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "addedAt": "2026-12-23T15:36:14.975Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6831212598"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://static.wixstatic.com/media/2cc222_18fc1707a69d4fb58a004ddbc2c83e45~mv2.png/v1/fill/w_2500,h_1406,al_c/2cc222_18fc1707a69d4fb58a004ddbc2c83e45~mv2.png"
     },
     {
       "id": "7d883ab087d4",
@@ -4639,7 +5063,7 @@
       "region": "jp",
       "title": "黒い砂漠",
       "headline": "「黒い砂漠」の最新ロードマップが“2026カルフェオン宴会”で公開。覚醒エージェントや新装備，ドラゴン調教などが発表されたイベントをレポート",
-      "description": "戦闘から生活まで、思うままに生きる – 大迫力の戦闘と壮大な冒険が繰り広げられるオープンワールドMMORPG黒い砂漠",
+      "description": "黒い砂漠に現れたヘッセの死神「覚醒エージェント」今すぐプレイ - 大迫力の戦闘と壮大な冒険が繰り広げられるオープンワールドMMORPG、黒い砂漠",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "addedAt": "2026-12-16T02:57:17.062Z",
       "source": "4Gamer",
@@ -4657,7 +5081,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://static.pearlcdn.com/asset/brand/bdo/contents_bdo/img/meta/default.jpg"
+      "image": "https://s1.pearlcdn.com/bdo/brand/metatag/2026/12/16/cacfe396dba20261216234858247.jpg"
     },
     {
       "id": "6ff2c97709da",
@@ -4721,7 +5145,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://play-lh.googleusercontent.com/dWx_PObBSKWcMFG7e_2pesx0SRrPuSmLzg7OxhGdQ9_wSb3PzfdDONEAqHZb-9qQtkMcWApkQjhBxNpxkTqPyg=s0-br30"
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphaqbTXc6366Od420WhZUA8LYQOuv5swE-20PyWlj1o_EIOIUZEaoe2igaGPOFukcU5eZTRm-ZFaHtq3eeRQXaSNJsWMHsg=s0-br30"
     },
     {
       "id": "6ca743dfc033",
@@ -8180,33 +8604,6 @@
       ],
       "points": null,
       "image": "https://sonicrumble.sega.com/ogp.jpg"
-    },
-    {
-      "id": "c7f2d40676ba",
-      "url": "https://jb-studi0.itch.io/dont-rewind",
-      "host": "jb-studi0.itch.io",
-      "region": "global",
-      "title": "DON'T REWIND",
-      "headline": "探索に必要な行為そのものが危険を招く。亡くなった父の家を舞台に，ボディカメラ視点で描かれるホラーゲーム「DON'T REWIND」，体験版公開中",
-      "description": "A bodycam horror game. Your father's camcorder replays what happened in this house in 1998. Don't rewind too long.",
-      "publishedAt": "2026-12-10T12:08:10.000Z",
-      "addedAt": "2026-12-10T12:30:20.686Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/066/G106605/20261210044/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://img.itch.zone/aW1nLzMyNzMzNDI2LnBuZw==/original/QRQjRg.png"
     },
     {
       "id": "fabd6a1df6f3",
@@ -14944,7 +15341,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/21/06/5821064d-4701-6589-b6be-5cf2a13e7db9/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/55/27/d755272c-464a-392c-7776-01d617da1114/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "eff1c5101761",
@@ -25070,7 +25467,7 @@
       "region": "jp",
       "title": "めっちゃカメレオン",
       "headline": "書店で開催されたリアル『めっちゃカメレオン』が、超”ガチ勢向け”すぎてぜんぜん見つけられなかった。ずっと、ずっと眼の前にいたのに……！ 本屋さん、隠れる場所が多すぎる。",
-      "description": "本屋で、本気のかくれんぼ。書泉グランデ（神保町）の棚やサインに“擬態”したカメレオンを、スマホのカメラで探そう。2026年11月20日（金）〜12月31日（木）開催。1,500円（税込）。",
+      "description": "本屋で、本気のかくれんぼ。書泉グランデ（神保町）の棚やサインに“擬態”したカメレオンを、スマホのカメラで探そう。好評につき会期延長、2026年11月20日（金）〜2027年3月31日（水）開催。12月17日（木）からは平日限定のバトルモー…",
       "publishedAt": "2026-11-21T03:00:47.000Z",
       "addedAt": "2026-11-21T03:30:23.095Z",
       "source": "電ファミニコゲーマー",
@@ -25090,7 +25487,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://event.mecchachameleon.game/og.png?v=20261119"
+      "image": "https://event.mecchachameleon.game/og.png?v=20261216"
     },
     {
       "id": "5f808a42cb01",
@@ -30486,7 +30883,7 @@
       "region": "global",
       "title": "A Little Middle",
       "headline": "Raif Ozdogan / パズル・カジュアル · App Store 新着",
-      "description": "Combine tiles on a handcrafted wooden board. Place every figure right in the center of its cushion region and leave no …",
+      "description": "Find the exact center on a handcrafted wooden board! 360+ symmetry & geometry brain puzzles, 12+ atmosphere packs, dail…",
       "publishedAt": "2026-11-14T08:00:00.000Z",
       "addedAt": "2026-11-15T02:00:16.224Z",
       "source": "App Store",
@@ -37519,7 +37916,8 @@
         "シミュレーション",
         "ファミリー",
         "カジュアル",
-        "エンターテインメント"
+        "エンターテインメント",
+        "パズル"
       ],
       "categories": [
         "browser",
@@ -44342,72 +44740,6 @@
       "image": ""
     },
     {
-      "id": "0fb7bca8c4df",
-      "url": "https://apps.apple.com/us/app/id6511215584",
-      "host": "apps.apple.com",
-      "region": "global",
-      "title": "ソニックランブル パーティ",
-      "headline": "『ソニックランブル パーティ』シーズン11開幕！ 新スキン「キット」登場、1周年記念の新ビジュアルと動画も公開",
-      "description": "Download Sonic Rumble Party by SEGA CORPORATION on the App Store. See screenshots, ratings and reviews, user tips, and …",
-      "publishedAt": "2026-10-24T13:00:00.000Z",
-      "addedAt": "2026-10-24T13:30:16.852Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/24/game/3142532.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/04/a8/f504a8a5-40d2-b909-6978-7a3f1c4a90e5/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "cc089c979195",
-      "url": "https://nippon1.jp/consumer/prinny_sugoroku/",
-      "host": "nippon1.jp",
-      "region": "jp",
-      "title": "みんなでポイっと！プリニーすごろく",
-      "headline": "『みんなでポイっと！プリニーすごろく』全国きゃらばん第3回が決定！ ジョーシン日本橋店で10月31日より開催",
-      "description": "パーティーゲーム『みんなでポイっと！プリニーすごろく』 2026年11月12日(木)発売",
-      "publishedAt": "2026-10-24T12:15:00.000Z",
-      "addedAt": "2026-10-24T12:30:18.204Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/24/game/3142500.php"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/989/G098960/20261110026/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://nippon1.jp/consumer/prinny_sugoroku/img/ogp_released.jpg"
-    },
-    {
       "id": "c032731b68c5",
       "url": "https://mtddzd5vw2-gif.github.io/itadakimasu/",
       "host": "mtddzd5vw2-gif.github.io",
@@ -44609,39 +44941,6 @@
       ],
       "points": null,
       "image": "https://haikyu-allchallengers.jp/wp-content/uploads/2026/10/OGP.jpg"
-    },
-    {
-      "id": "0f410149090f",
-      "url": "https://apps.apple.com/jp/app/id6803396660",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "惑星破壊ニャンニャニャン：マージサバイバー",
-      "headline": "Veroplay / アクション・カジュアル · App Store 新着",
-      "description": "Veroplayの「惑星破壊ニャンニャニャン：マージサバイバー」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「惑星破壊ニャンニャニャン：マージサバイバー」に似たゲームを見ることなどが…",
-      "publishedAt": "2026-10-19T07:00:00.000Z",
-      "addedAt": "2026-10-24T11:00:16.703Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6803396660"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "アクション",
-        "カジュアル"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/09/97/d1099747-8363-4f0c-35f1-51c68272f449/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "70308cf1637d",
