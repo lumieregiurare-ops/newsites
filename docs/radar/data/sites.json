@@ -1,46 +1,46 @@
 {
-  "updatedAt": "2026-12-24T07:39:35.391Z",
+  "updatedAt": "2026-12-24T15:07:42.297Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1467,
+  "total": 1476,
   "regions": {
-    "jp": 1085,
-    "global": 382
+    "jp": 1092,
+    "global": 384
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 56
+      "count": 58
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 167
+      "count": 169
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 116
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 187
+      "count": 190
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 232
+      "count": 233
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 441
+      "count": 444
     },
     {
       "id": "indie",
@@ -60,12 +60,12 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 50
+      "count": 51
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 508
+      "count": 511
     },
     {
       "id": "official",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 29
+      "count": 30
     },
     {
       "id": "switch2",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 136
+      "count": 140
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 671
     },
     {
       "id": "browser",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 14
+      "count": 15
     },
     {
       "id": "vr",
@@ -121,16 +121,322 @@
     }
   ],
   "sources": [
-    "AppBank",
-    "4Gamer",
     "電ファミニコゲーマー",
     "Game*Spark",
+    "AppBank",
+    "4Gamer",
     "Inside",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "47db25e8c9f3",
+      "url": "https://raiden.mossjp.co.jp/raiden12dx/",
+      "host": "raiden.mossjp.co.jp",
+      "region": "jp",
+      "title": "雷電",
+      "headline": "1990年に生まれたアーケードゲーム『雷電』の『雷電I・II・DX COLLECTION (仮称)』制作決定！公式サイトとティザーPVも公開",
+      "description": "伝説の三部作、ここに集結。あの雷鳴が、再び轟く・・・。",
+      "publishedAt": "2026-12-24T13:00:42.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612242a"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [
+        "arcade"
+      ],
+      "points": null,
+      "image": "https://raiden.mossjp.co.jp/raiden12dx/assets/img/ogp.jpg"
+    },
+    {
+      "id": "18d5e4cb813a",
+      "url": "https://apps.apple.com/jp/app/id1636723806",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "本格カ",
+      "headline": "本格カードバトルが楽しめるデッキ構築型ローグライクが正式リリース！400種類以上のカードを組み合わせて、最強コンボを構築しよう―採れたて！本日のSteam注目ゲーム10選【202…",
+      "description": "WAGON SOFTWAREの「Subtransit Drive」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Subtransit Drive」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-24T13:00:02.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/24/176502.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/13/b1/a213b151-edbf-f8bb-e28f-a5187d52bac2/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "df05a5d48876",
+      "url": "https://idolmaster-official.jp/va-liv",
+      "host": "idolmaster-official.jp",
+      "region": "jp",
+      "title": "アイマス",
+      "headline": "『アイマス』シリーズ発の“ライバーアイドル”「vα-liv」とK-POPグループ「Kep1er」のコラボ楽曲制作が決定！ MVも共同制作へ",
+      "description": "アイドル育成プロジェクト「vα-liv」。これは、ライバー活動からトップアイドルを目指す、ライバーアイドルたちの物語＿＿＿「PROJECT IM@S」による、新アイドルプロジェクトが発足！",
+      "publishedAt": "2026-12-24T12:58:39.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261224s"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://idolmaster-official.jp/assets/img/va-liv/ogp_v4.jpg"
+    },
+    {
+      "id": "4410729ac3cf",
+      "url": "https://play.google.com/store/apps/details?id=jp.enish.yurucampcampingcook",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "ゆるキャン△ みんなでワチャワチャ！キャンピングクック！",
+      "headline": "『ゆるキャン△ みんなでワチャワチャ！キャンピングクック！』スマホ版は基本プレイ無料、Nintendo Switch版は3,480円で配信開始",
+      "description": "『ゆるキャン△』の仲間とキャンプ＆クッキング！1〜4人で遊べるドタバタ協力アクション。基本プレイ無料。",
+      "publishedAt": "2026-12-24T12:50:00.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/24/game/3214697.php"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android",
+        "iOS"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/04lNDLlfO66dtoXyWA8Hyf9gBghJJohLrMnM56GzEKG1xwRsBpRx8uSNSu0AJHrqKl8I19RRqp6_k0WW8GP_lQ=s0-br30"
+    },
+    {
+      "id": "cfb0f28e7a51",
+      "url": "https://heaven-burns-red.com/main-story-final/",
+      "host": "heaven-burns-red.com",
+      "region": "jp",
+      "title": "ヘブンバーンズレッド",
+      "headline": "『ヘブンバーンズレッド』のメインストーリー最終章が2027年3月に開幕決定。ティザーPVも公開",
+      "description": "ヘブンバーンズレッド最終章、2027年3月開幕。メインストーリー公式チートモード、期間限定ミッション、第31A部隊キャストからのコメントを公開中。",
+      "publishedAt": "2026-12-24T12:40:56.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612242i"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "ティザーサイト"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://heaven-burns-red.com/main-story-final/assets/meta/ogp.jpg"
+    },
+    {
+      "id": "8fd209060525",
+      "url": "https://www.wonderpawsgame.com/",
+      "host": "wonderpawsgame.com",
+      "region": "jp",
+      "title": "WonderPaws",
+      "headline": "人と動物が暮らす大都市で自由に過ごすゲーム『WonderPaws』初のベータテスト「ぴょんっとテスト」の参加者募集が開始。テストは2027年1月21日～27日にかけてSteamに…",
+      "description": "Welcome to Paw City, Where Wonder Begins! Pre-register now for WonderPaws, a Cozy Paw City Life Sim where every day bri…",
+      "publishedAt": "2026-12-24T12:00:39.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261224z"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://wonderpawsgame.com/img/common/favicon/favicon.png"
+    },
+    {
+      "id": "bd2e2eae1ca2",
+      "url": "https://apps.apple.com/jp/app/id6791068258",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "コードギアス 反逆のルルーシュ ゼロからの指令",
+      "headline": "『コードギアス 反逆のルルーシュ ゼロからの指令』配信開始。黒の騎士団の一員としてゼロの謎に挑む1,200円のスマホゲーム",
+      "description": "Tiamの「コードギアス 反逆のルルーシュ ゼロからの指令」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「コードギアス 反逆のルルーシュ ゼロからの指令」に似たゲームを見ることなどが…",
+      "publishedAt": "2026-12-24T10:20:00.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/24/game/3214706.php"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6791068258"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android",
+        "エンターテインメント",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/60/bd/1060bde6-ce6e-0fe0-c305-25bfc225bd7b/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "694adeb54655",
+      "url": "https://www.kiwiwalks.com/",
+      "host": "kiwiwalks.com",
+      "region": "global",
+      "title": "人形の影",
+      "headline": "感情も記憶も持たずに生まれた人形が「完成作」を目指す物語重視のアクションRPG『人形の影』ゲームプレイトレーラー第2弾が公開",
+      "description": "이야기와 캐릭터가 주는 게임의 감동. 키위웍스는 그것을 만들어 갑니다. | 대표작 : 마녀의샘",
+      "publishedAt": "2026-12-24T09:34:16.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612242g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://static.wixstatic.com/media/eca62b_c1ba8e0e54f64a989729ae8eb4d70d0e~mv2.png/v1/fill/w_2500,h_833,al_c/eca62b_c1ba8e0e54f64a989729ae8eb4d70d0e~mv2.png"
+    },
+    {
+      "id": "4144e05100cd",
+      "url": "https://hololive.hololivepro.com/",
+      "host": "hololive.hololivepro.com",
+      "region": "jp",
+      "title": "一伊那尓栖",
+      "headline": "ホロライブ「一伊那尓栖」コラボデザインのピラーレスPCケースやキーキャップ＆マウスパッドの第2次予約受付がスタート",
+      "description": "ホロライブプロダクションの女性VTuberタレントグループ「hololive（ホロライブ）」の公式サイトです。",
+      "publishedAt": "2026-12-24T08:42:48.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/999/G999902/20261224022/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "prereg",
+        "campaign",
+        "event"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://hololive.hololivepro.com/wp-content/themes/hololive/images/rnew/ogp_rnew.jpg"
+    },
+    {
+      "id": "65da0badd355",
+      "url": "https://www.sunrise-world.net/",
+      "host": "sunrise-world.net",
+      "region": "jp",
+      "title": "ボトムズ",
+      "headline": "「ボトムズ」「ダンバイン」などサンライズ作品の男性キャラを集めた「推しキャラフェア！Vol.1」開催決定！イプシロン、ルルーシュ、スパイクたち全10名が選出",
+      "description": "サンライズ作品の公式ポータルサイト。最新のサンライズアニメ情報を日々発信！映像配信、キャラクター・シーン画像が無料で楽しめる。",
+      "publishedAt": "2026-12-24T08:30:03.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/24/193291.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://sunrise-world.net/img/ogimg.png"
+    },
     {
       "id": "72c0563e9065",
       "url": "https://apps.apple.com/jp/app/id6792955907",
@@ -280,33 +586,6 @@
       ],
       "categories": [
         "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "21e30f88aae4",
-      "url": "https://four.platinumgames.co.jp/",
-      "host": "four.platinumgames.co.jp",
-      "region": "jp",
-      "title": "プロジェクト G.G.",
-      "headline": "プラチナゲームズ，神谷英樹氏が手掛けていた「プロジェクト G.G.」の開発休止を発表。稲葉敦志社長が従来の開発手法の限界を認める",
-      "description": "プラチナゲームズ，神谷英樹氏が手掛けていた「プロジェクト G.G.」の開発休止を発表。稲葉敦志社長が従来の開発手法の限界を認める",
-      "publishedAt": "2026-12-24T04:20:52.000Z",
-      "addedAt": "2026-12-24T07:39:35.391Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/497/G049798/20261224013/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
       ],
       "platforms": [],
       "points": null,
@@ -995,6 +1274,41 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/13/15/dd131519-d8cf-9478-9711-cbd505fffcd9/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "4ed14a322fe7",
+      "url": "http://paon-dp.com/",
+      "host": "paon-dp.com",
+      "region": "jp",
+      "title": "[パチスロ]押忍！番長番付",
+      "headline": "PAON DP Inc. / カジノ・シミュレーション · App Store 新着",
+      "description": "株式会社パオン・ディーピーは、モバイルコンテンツ及びPCネットワークコンテンツの企画・開発・運営を行なっております。",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6825139556"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジノ",
+        "シミュレーション"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://paon-dp.com/wp-content/themes/paondp/assets/images/common/logo.png"
     },
     {
       "id": "13923acb1bc5",
@@ -11954,7 +12268,7 @@
       "region": "jp",
       "title": "BALL x PIT",
       "headline": "App Store Awards 2026発表！ ベストiPhoneゲームは『BALL x PIT』、iPadは『アークナイツ：エンドフィールド』",
-      "description": "Not Boring Software LLCの「(Not Boring) Camera」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「(Not Boring) Camera」に似た…",
+      "description": "Not Boring Software LLCの「(Not Boring) カメラ」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「(Not Boring) カメラ」に似たゲームを見る…",
       "publishedAt": "2026-12-05T12:15:00.000Z",
       "addedAt": "2026-12-05T12:30:18.536Z",
       "source": "AppBank",
@@ -11976,7 +12290,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/49/9c/c6499ce3-1f7c-da5a-7d09-6be26d092a83/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/83/67/0f836731-f2c5-76d6-8cf7-2f07a5c3443b/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "7abd9b008517",
@@ -21536,6 +21850,40 @@
       ],
       "points": null,
       "image": "https://mtddzd5vw2-gif.github.io/shinen/img/key.jpg"
+    },
+    {
+      "id": "3ad68311cc48",
+      "url": "https://dokkiri-netabarasi.web.app/index.html",
+      "host": "dokkiri-netabarasi.web.app",
+      "region": "global",
+      "title": "フック設定攻略アプリ - クレーンゲーム",
+      "headline": "Kazunari Minami / エンターテインメント・シミュレーション · App Store 新着",
+      "description": "Kazunari Minami / エンターテインメント・シミュレーション · App Store 新着",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "addedAt": "2026-12-24T15:07:42.297Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6820799932"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "シミュレーション"
+      ],
+      "categories": [
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "3d3b246e50ef",
@@ -45208,78 +45556,6 @@
       ],
       "points": null,
       "image": "https://play-lh.googleusercontent.com/7OqWC8Q0nTlbcrwo_IJuNV9DFaj7BxX-HulX94HnCLaHW6dWJerLXtDincuadld8ujLOrmyUZ_XGPV1OYbseOA=s0-br30"
-    },
-    {
-      "id": "4b3b67ea412d",
-      "url": "https://apps.apple.com/jp/app/id6745584650",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "遙かなる時空の中で 龍宮の神子",
-      "headline": "『遙かなる時空の中で 龍宮の神子』AGF2026ステージの優先観覧エリア参加券、応募受付が10月21日開始！ 物販やノベルティの詳細も公開",
-      "description": "KOEI TECMO GAMES CO., LTD.の「遙かなる時空の中で 龍宮の神子」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「遙かなる時空の中で 龍宮の神子」に似たゲームを見…",
-      "publishedAt": "2026-10-25T13:45:00.000Z",
-      "addedAt": "2026-10-25T14:00:19.467Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/25/game/3140170.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/7b/a8/2f7ba82f-c388-bec6-da34-2d06bad243f5/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "ca935cdf4c6f",
-      "url": "https://bluearchive.jp/",
-      "host": "bluearchive.jp",
-      "region": "jp",
-      "title": "ブルアカ",
-      "headline": "「ブルアカ」の新イベント「Start Your Engines! 〜183号よ永遠に!〜」が10月28日のメンテナンス後に開幕。6周年のフェス情報も解禁",
-      "description": "「ブルアカ」の新イベント「Start Your Engines! 〜183号よ永遠に!〜」が10月28日のメンテナンス後に開幕。6周年のフェス情報も解禁",
-      "publishedAt": "2026-10-25T12:53:08.000Z",
-      "addedAt": "2026-10-25T13:00:16.006Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/519/G051983/20261025004/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2612192e"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年",
-        "iOS",
-        "スマホ"
-      ],
-      "categories": [
-        "anniversary",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
     },
     {
       "id": "e095361b7b16",

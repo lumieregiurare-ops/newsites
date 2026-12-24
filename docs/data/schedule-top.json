@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:39:56.353Z",
+  "updatedAt": "2026-12-24T15:08:08.534Z",
   "platforms": [
     {
       "id": "switch",
@@ -39,24 +39,6 @@
     }
   ],
   "releases": [
-    {
-      "id": "2c932a2305b8",
-      "title": "Aeruta（アルタ）",
-      "date": "2026-12-24",
-      "dateText": "2026年12月24日",
-      "sortKey": "2026-12-24",
-      "priority": 0,
-      "platforms": [
-        "switch",
-        "ps"
-      ],
-      "url": "https://aeruta.startgravity.jp/",
-      "image": "https://aeruta.startgravity.jp/wp-content/uploads/2026/07/images.jpeg",
-      "maker": "",
-      "headline": "「Aeruta（アルタ）」，PS5＆Switch向けパッケージ版の発売を延期。新たな発売日は12月24日",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/029/G102919/20261102014/"
-    },
     {
       "id": "fae197dd988b",
       "title": "Mancycle",
@@ -273,35 +255,33 @@
       "sourceUrl": "https://www.4gamer.net/games/051/G105170/20261020034/",
       "announcedText": "2027年初頭",
       "dateSource": "appstore"
+    },
+    {
+      "id": "89abd755d2ee",
+      "title": "Caladrius2/Dark Element",
+      "date": "2027-01-28",
+      "dateText": "2027年1月28日",
+      "sortKey": "2027-01-28",
+      "platforms": [
+        "switch",
+        "ps"
+      ],
+      "url": "https://store-jp.nintendo.com/item/software/D70010000112202",
+      "image": "https://img-eshop.cdn.nintendo.net/i/40fb35cfcb6ed1dc753e68dbf28ca5213c3ce1f813f9065a7da8dc264e766d44.jpg",
+      "maker": "モス",
+      "genre": [
+        "シューティング",
+        "アクション",
+        "アーケード"
+      ],
+      "price": 5478,
+      "status": "予約受付中",
+      "priority": 0,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     }
   ],
   "prereg": [
-    {
-      "id": "6eb1e2e946c9",
-      "title": "ゆるキャン△ みんなでワチャワチャ！キャンピングクック！",
-      "url": "https://yurucamp-campingcook.enish.com/",
-      "image": "https://storage.googleapis.com/production-os-assets/assets/f3512de9-b55a-4403-bea3-702b28f5eff7",
-      "platforms": [
-        "switch",
-        "pc",
-        "mobile"
-      ],
-      "startedAt": "2026-12-24T04:03:02.000Z",
-      "releaseText": "2026年12月24日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "「ゆるキャン△ みんなでワチャワチャ！キャンピングクック！」，Switch/スマホ版を本日リリース。最大4人で協力し，テント設営や料理をこなす",
-      "description": "【新作】TVアニメ『ゆるキャン△』のゲーム『わちゃキャン』公式サイト。SteamとNintendo Switchで配信予定！おなじみキャラクターとわちゃわちゃキャンプ生活を楽しもう。Steamストアページ公開中！ユルキャン, ゆるきゃん,…",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/945/G094526/20261224009/",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6797799811",
-        "preorder": true,
-        "releaseDate": "2026-12-24T08:00:00Z"
-      },
-      "trackId": "6797799811"
-    },
     {
       "id": "cb91a394df9b",
       "title": "異世界魔王と召喚少女の奴隷魔術",
@@ -458,22 +438,45 @@
       "sourceUrl": "https://www.4gamer.net/games/068/G106859/20261218063/",
       "appleId": "",
       "trackId": ""
+    },
+    {
+      "id": "88454c5486ac",
+      "title": "チェンソーマン デビルクラッシュ",
+      "url": "https://devilcrush.com/",
+      "image": "https://devilcrush.com/assets/common/summary.png",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-18T14:16:14.000Z",
+      "releaseText": "2027年7月13日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+      "description": "事前登録受付中！ ティザームービーや事前登録キャンペーン、ゲームシステムを紹介します。",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/018/G101880/20261218061/",
+      "appleId": "",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6819987305",
+        "preorder": true,
+        "releaseDate": "2027-07-13T07:00:00Z"
+      },
+      "trackId": "6819987305"
     }
   ],
   "changes": [
     {
-      "at": "2026-12-24T07:39:56.353Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "ゆるキャン△ みんなでワチャワチャ！キャンピングクック！",
-      "url": "https://yurucamp-campingcook.enish.com/",
-      "image": "https://storage.googleapis.com/production-os-assets/assets/f3512de9-b55a-4403-bea3-702b28f5eff7",
+      "at": "2026-12-24T15:08:08.534Z",
+      "type": "new",
+      "label": "新規",
+      "title": "シャドウギャングス ゼロ",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000147932",
+      "image": "https://img-eshop.cdn.nintendo.net/i/fe815d5c5232301e34d040cf833394c53953b436a3d93c681dd05f2eea57534e.jpg",
       "platforms": [
-        "switch",
-        "pc",
-        "mobile"
+        "switch"
       ],
-      "to": "App Store 2026年12月24日"
+      "to": "2027年1月14日"
     },
     {
       "at": "2026-12-24T07:39:56.353Z",
