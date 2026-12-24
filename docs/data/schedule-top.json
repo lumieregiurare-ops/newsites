@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:55:08.804Z",
+  "updatedAt": "2026-12-24T01:21:34.151Z",
   "platforms": [
     {
       "id": "switch",
@@ -235,21 +235,28 @@
       "dateSource": "appstore"
     },
     {
-      "id": "d986d6073e2f",
+      "id": "89abd755d2ee",
       "title": "Caladrius2/Dark Element",
       "date": "2027-01-28",
       "dateText": "2027年1月28日",
       "sortKey": "2027-01-28",
-      "priority": 0,
       "platforms": [
+        "switch",
         "ps"
       ],
-      "url": "https://caladrius.mossjp.co.jp/caladrius2/",
-      "image": "https://caladrius.mossjp.co.jp/caladrius2/assets/img/ogp_1210.jpg",
-      "maker": "",
-      "headline": "2D弾幕STG「Caladrius2/Dark Element」，発売日を2027年1月28日に延期。PS5版は「羞恥ブレイク」のグラフィックスなど一部仕様を変更",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/030/G103085/20261120017/"
+      "url": "https://store-jp.nintendo.com/item/software/D70010000112202",
+      "image": "https://img-eshop.cdn.nintendo.net/i/40fb35cfcb6ed1dc753e68dbf28ca5213c3ce1f813f9065a7da8dc264e766d44.jpg",
+      "maker": "モス",
+      "genre": [
+        "シューティング",
+        "アクション",
+        "アーケード"
+      ],
+      "price": 5478,
+      "status": "予約受付中",
+      "priority": 0,
+      "source": "Nintendo",
+      "sourceUrl": "https://www.nintendo.com/jp/software/schedule/index.html"
     },
     {
       "id": "215f09fed363",
@@ -360,26 +367,6 @@
       "trackId": ""
     },
     {
-      "id": "acf4e26e90a5",
-      "title": "パルワールドモバイル",
-      "url": "https://palworldm.com/ja",
-      "image": "https://wstatic-prod.palworldm.com/web/live/static/og/og.png",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-22T11:30:03.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "「原作の面白さを守る」「フィードバックを反映し完成度を高めていく段階」―『パルワールドモバイル』開発チームへのインタビュー動画が公開",
-      "description": "『パルワールド』の公式モバイルゲーム！パルとともに冒険するオープンワールドサバイバルアクションアドベンチャー",
-      "source": "Game*Spark",
-      "sourceUrl": "http://www.gamespark.jp/article/2026/12/22/176412.html",
-      "appleId": "",
-      "trackId": ""
-    },
-    {
       "id": "56cea7627f7b",
       "title": "甲鉄城のカバネリ 鋼の誓い",
       "url": "https://s.g123.jp/zjls0s6c",
@@ -444,32 +431,45 @@
       "sourceUrl": "https://www.4gamer.net/games/068/G106859/20261218063/",
       "appleId": "",
       "trackId": ""
+    },
+    {
+      "id": "88454c5486ac",
+      "title": "チェンソーマン デビルクラッシュ",
+      "url": "https://devilcrush.com/",
+      "image": "https://devilcrush.com/assets/common/summary.png",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-18T14:16:14.000Z",
+      "releaseText": "2027年7月13日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+      "description": "事前登録受付中！ ティザームービーや事前登録キャンペーン、ゲームシステムを紹介します。",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/018/G101880/20261218061/",
+      "appleId": "",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6819987305",
+        "preorder": true,
+        "releaseDate": "2027-07-13T07:00:00Z"
+      },
+      "trackId": "6819987305"
     }
   ],
   "changes": [
     {
-      "at": "2026-12-23T20:55:08.804Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "ソニックレーシング クロスワールド",
-      "url": "https://sonic.sega.jp/SonicRacingCrossWorlds/",
-      "image": "https://sonic.sega.jp/SonicRacingCrossWorlds/assets/images/jp/facebook260319.jpg",
+      "at": "2026-12-24T01:21:34.151Z",
+      "type": "new",
+      "label": "新規",
+      "title": "エイリアン：ファイアーチーム エリート 2",
+      "url": "https://3goo.co.jp/product/aliens2/",
+      "image": "",
       "platforms": [
-        "mobile"
+        "switch2"
       ],
-      "to": ""
-    },
-    {
-      "at": "2026-12-23T20:55:08.804Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "パルワールドモバイル",
-      "url": "https://palworldm.com/ja",
-      "image": "https://wstatic-prod.palworldm.com/web/live/static/og/og.png",
-      "platforms": [
-        "mobile"
-      ],
-      "to": ""
+      "to": "2027年3月9日"
     },
     {
       "at": "2026-12-23T20:55:08.804Z",
@@ -514,6 +514,18 @@
       "title": "エイリアン：ファイアーチーム エリート ２ Herk Mondo's Pestパック",
       "url": "https://store-jp.nintendo.com/item/software/D70050000081267",
       "image": "https://img-eshop.cdn.nintendo.net/i/5486540201e1150181d5e6156734b5e30d3219580667fa5e58067954b9d931da.jpg",
+      "platforms": [
+        "switch2"
+      ],
+      "to": "2027年3月9日"
+    },
+    {
+      "at": "2026-12-23T20:55:08.804Z",
+      "type": "new",
+      "label": "新規",
+      "title": "エイリアン：ファイアーチーム エリート ２",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000128642",
+      "image": "https://img-eshop.cdn.nintendo.net/i/5a75c30df9adba076c8f6f320a9fc5b6ebf40e38d5c2755f3491c23abc10ca78.jpg",
       "platforms": [
         "switch2"
       ],
