@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-25T14:57:42.970Z",
+  "updatedAt": "2026-12-25T20:29:38.977Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1474,
+  "total": 1476,
   "regions": {
-    "jp": 1093,
+    "jp": 1095,
     "global": 381
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 58
+      "count": 59
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 172
+      "count": 173
     },
     {
       "id": "anniversary",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 445
+      "count": 446
     },
     {
       "id": "indie",
@@ -121,16 +121,72 @@
     }
   ],
   "sources": [
-    "Game*Spark",
-    "Inside",
-    "4Gamer",
     "電ファミニコゲーマー",
+    "Inside",
+    "Game*Spark",
+    "4Gamer",
     "AppBank",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "444990aa6413",
+      "url": "https://toaru-project.com/",
+      "host": "toaru-project.com",
+      "region": "jp",
+      "title": "とある科学の超電磁砲",
+      "headline": "アニメ『とある科学の超電磁砲』第4期、御坂美琴や白井黒子らおなじみの4人が登場する特報映像が公開！タイトルが『とある科学の超電磁砲F』に決定",
+      "description": "「とある魔術の禁書目録＜インデックス＞」＆「とある科学の超電磁砲＜レールガン＞」アニメシリーズ公式ポータルサイト。2018年『とあるプロジェクト』始動！",
+      "publishedAt": "2026-12-25T16:00:07.000Z",
+      "addedAt": "2026-12-25T20:29:38.977Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612263z"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "teaser"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://toaru-project.com/core_sys/images/others/ogp.jpg"
+    },
+    {
+      "id": "5e7f6cbbe3d1",
+      "url": "https://www.takaratomy.co.jp/products/nijisanji-7colors/",
+      "host": "takaratomy.co.jp",
+      "region": "jp",
+      "title": "NIJISANJI 7 Colors Card Game",
+      "headline": "にじさんじの完全新作カードゲーム『NIJISANJI 7 Colors Card Game』発売！月ノ美兎や葛葉らスターターデッキ4種、ブースターパックも登場",
+      "description": "にじさんじ公式トレーディングカードゲーム「NIJISANJI 7 Colors Card Game」の公式サイトです。最新情報やストーリー、商品情報はこちらからご覧ください。",
+      "publishedAt": "2026-12-25T15:10:02.000Z",
+      "addedAt": "2026-12-25T20:29:38.977Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/26/193367.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.takaratomy.co.jp/products/nijisanji-7colors/common/images/og.jpg"
+    },
     {
       "id": "524c6915e56c",
       "url": "https://tokyo-stories.info/",
@@ -6826,7 +6882,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/c2/b2/d4c2b211-d1a2-9502-f39d-d9a9593a80e2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/34/63/e8346334-aba0-4aeb-c77f-f334ee281365/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "53be53533be0",
@@ -25507,7 +25563,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ab/d3/27/abd3277f-5958-ff00-a0e9-593d4ff7efe5/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/bf/b4/8cbfb421-b52e-20a7-aeae-02888e1cd10a/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "31b78773379f",
@@ -30165,7 +30221,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/41/77/11417731-a8f3-f560-12e2-f127b0ab4f31/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/c6/e6/91c6e668-ecb7-cf2a-68d5-d3aa8a3d4622/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "83132537c21a",

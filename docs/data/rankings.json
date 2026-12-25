@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-25T14:57:44.228Z",
+  "updatedAt": "2026-12-25T20:29:40.560Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/24 比）",
+      "note": "Steam の同時接続数ランキング（12/25 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -93,9 +93,9 @@
           "url": "https://store.steampowered.com/app/3419430/",
           "metric": "同時接続 198,383人",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -106,9 +106,9 @@
           "url": "https://store.steampowered.com/app/1422450/",
           "metric": "同時接続 182,586人",
           "delta": {
-            "kind": "down",
-            "label": "-1",
-            "value": -1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -145,7 +145,7 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/24 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/25 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
@@ -194,9 +194,9 @@
           "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
           "metric": "Voodoo",
           "delta": {
-            "kind": "up",
-            "label": "+1",
-            "value": 1
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -207,9 +207,9 @@
           "url": "https://apps.apple.com/jp/app/line-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%83%84%E3%83%A0%E3%83%84%E3%83%A0/id724594093",
           "metric": "LINE Corporation",
           "delta": {
-            "kind": "up",
-            "label": "+32",
-            "value": 32
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -233,9 +233,9 @@
           "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592",
           "metric": "ONIGIRI GAMES",
           "delta": {
-            "kind": "up",
-            "label": "+54",
-            "value": 54
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -246,19 +246,6 @@
           "url": "https://apps.apple.com/jp/app/%E9%BA%BB%E9%9B%80%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-mahjong-blast/id6747492600",
           "metric": "Nebula Studio",
           "delta": {
-            "kind": "up",
-            "label": "+5",
-            "value": 5
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 9,
-          "title": "モンスターサバイバル",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/f7/e5/53f7e5e6-31f5-025f-eec5-d9dbe64c7497/AppIcon-Global-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%B5%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB/id6741567125",
-          "metric": "Farlight Games",
-          "delta": {
             "kind": "same",
             "label": "–",
             "value": 0
@@ -266,7 +253,7 @@
           "deltaNote": "前日比"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Bus Fever Party! バス渋滞脱出",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/bus-fever-party-%E3%83%90%E3%82%B9%E6%B8%8B%E6%BB%9E%E8%84%B1%E5%87%BA/id6746743297",
@@ -275,6 +262,19 @@
             "kind": "up",
             "label": "+1",
             "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 10,
+          "title": "Nut Stack: Sort Puzzle",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/62/d5/8a62d5ed-7a02-46b3-f1ef-48ef7d85f85f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/nut-stack-sort-puzzle/id6791946629",
+          "metric": "Nova Games Technology Limited",
+          "delta": {
+            "kind": "up",
+            "label": "+2",
+            "value": 2
           },
           "deltaNote": "前日比"
         }
