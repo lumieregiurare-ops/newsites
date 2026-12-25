@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:50:35.341Z",
+  "updatedAt": "2026-12-25T07:16:46.132Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -20,22 +20,22 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 168
+      "count": 170
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 116
+      "count": 115
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 190
+      "count": 189
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 233
+      "count": 231
     },
     {
       "id": "release",
@@ -55,17 +55,17 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 162
+      "count": 163
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 51
+      "count": 50
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 511
+      "count": 512
     },
     {
       "id": "official",
@@ -77,7 +77,7 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 30
+      "count": 31
     },
     {
       "id": "switch2",
@@ -122,15 +122,252 @@
   ],
   "sources": [
     "電ファミニコゲーマー",
+    "4Gamer",
     "Game*Spark",
     "AppBank",
-    "4Gamer",
     "Inside",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "d9e895a24a41",
+      "url": "https://apps.apple.com/jp/app/id6464297796",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "MiSide：ミサイド",
+      "headline": "「圧倒的に好評」な美少女ホラーゲーム『MiSide：ミサイド』スマホ版が2027年1月6日に発売決定。恋愛シミュレーションの中に迷い込んでしまうホラーゲーム",
+      "description": "Yaozuo Games Ltdの「MiSide」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「MiSide」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-25T06:39:22.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612252p"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/8b/6f/588b6f69-c9ab-4527-e121-7bfc734df96a/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "dcd00dee640d",
+      "url": "https://gakuen.idolmaster-official.jp/",
+      "host": "gakuen.idolmaster-official.jp",
+      "region": "jp",
+      "title": "学園アイドルマスター",
+      "headline": "「学園アイドルマスター」の秦谷美鈴がキャストドールに。期間限定受注生産で，12月28日12：00から予約受付開始",
+      "description": "―君と出会い、夢に翔ける―歌とダンスが上手くなるアイドル育成シミュレーション！『アイドルマスター』シリーズ完全新作スマホゲーム『学マス』好評配信中！",
+      "publishedAt": "2026-12-25T04:13:21.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/778/G077853/20261225013/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "prereg",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://gakuen.idolmaster-official.jp/assets/img/ogp.png?date=0516"
+    },
+    {
+      "id": "8d01ba9429da",
+      "url": "http://key.visualarts.gr.jp/product/planetarian/",
+      "host": "key.visualarts.gr.jp",
+      "region": "jp",
+      "title": "planetarian",
+      "headline": "「planetarian」シリーズの「ほしのゆめみ」がボーカロイド化決定。2027年春に発売予定",
+      "description": "「planetarian」シリーズの「ほしのゆめみ」がボーカロイド化決定。2027年春に発売予定",
+      "publishedAt": "2026-12-25T03:15:22.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/040/G004020/20261225009/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "61b334313e7f",
+      "url": "https://s.g123.jp/95rgm6x6",
+      "host": "s.g123.jp",
+      "region": "jp",
+      "title": "神契学園",
+      "headline": "ゼウスやアテナなど50体以上の英霊を育成する学園放置RPG「神契学園」，G123で本日正式サービス開始",
+      "description": "『神契学園（しんけいがくえん）』は、神話の神々の名を持つ美女「英霊」たちを集めて育てる学園放置RPGです。ゼウス、アテナ、イシュタルなど50体以上の英霊が登場。戦闘はオートにおまかせで、遊んでいない間も育成素材が貯まります。ダウンロード不…",
+      "publishedAt": "2026-12-25T03:02:51.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/070/G107014/20261225007/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/2420cfa3a43f90d79eb91fee2b73ef07c3a7dc12ca3fc4f4be1c38ec.png?tr=dpr-1"
+    },
+    {
+      "id": "58ad735325d7",
+      "url": "https://gmodecorp.com/",
+      "host": "gmodecorp.com",
+      "region": "jp",
+      "title": "亜電",
+      "headline": "凶暴な少女たちを踊らせて学園から生還せよ！ベルトスクロールACT『亜電』続編『萌学亜電』制作決定―前作のスイッチ版も",
+      "description": "「カジュアル、ユニーク、グローバル」をスローガンにゲームやポップカルチャーを世界に発信する、株式会社ジー・モードのコーポレートサイトです。",
+      "publishedAt": "2026-12-25T03:00:03.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/25/176517.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261225r"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "company"
+      ],
+      "platforms": [
+        "switch"
+      ],
+      "points": null,
+      "image": "https://storage.googleapis.com/production-os-assets/assets/efd373b8-7273-4fc7-b8d1-0b729882e894"
+    },
+    {
+      "id": "ddf5935d3f94",
+      "url": "https://kairosoft.net/game/appli/fashion.html",
+      "host": "kairosoft.net",
+      "region": "jp",
+      "title": "ファッションモール物語",
+      "headline": "カイロソフトの経営シム「ファッションモール物語」，PC版の発売日が12月28日に決定。服を作って売り，カリスマ店員とファッションバトル",
+      "description": "夢のファッションモール経営シミュレーション テナントを増やしてトレンドの中心に、キミのファッションセンスで業界を盛り上げよう",
+      "publishedAt": "2026-12-25T02:27:52.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/070/G107009/20261225004/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://kairosoft.net/game/shared/image/gm193/top.png"
+    },
+    {
+      "id": "dacac3749d6d",
+      "url": "https://vdpro.jp/lws.nintendo59/",
+      "host": "vdpro.jp",
+      "region": "jp",
+      "title": "1000円分",
+      "headline": "【クッパ狩り】コンビニでニンテンドープリペイドカード9000円を購入すると追加で「1000円分」もらえるキャンペーンが12月28日よりスタート！",
+      "description": "キャンペーン期間中に、ローソン・ナチュラルローソン・ローソンストア100にてニンテンドープリペイドカード 9,000円券をご購入後、本ウェブサイトからご応募いただくと、ご購入商品に合わせてプレゼントコードをプレゼント！",
+      "publishedAt": "2026-12-25T01:54:20.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612252d"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://vdpro.jp/lws.nintendo59/camp/lws.nintendo45/ogp.png"
+    },
+    {
+      "id": "832ba3940e31",
+      "url": "https://www.warnerbros.co.jp/home_entertainment/119gym5lde/",
+      "host": "warnerbros.co.jp",
+      "region": "jp",
+      "title": "フルハウス",
+      "headline": "Amazonプライムビデオが2027年1月の新着作品を発表。『フルハウス』全8シーズンや映画『フルメタル・ジャケット』、『ルパン三世』のテレビスペシャル9作品がラインナップ",
+      "description": "ワーナー・ブラザースの公式サイト。最新映画、デジタル配信、ブルーレイ&DVD、キャラクター、アニメ、放送・配信などの最新情報をお届け。会社情報や各種公式SNS情報なども掲載しています。",
+      "publishedAt": "2026-12-25T01:00:50.000Z",
+      "addedAt": "2026-12-25T07:16:46.132Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/2612252g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://images.microcms-assets.io/assets/0b14285f4439472096dc5edecad7e15f/dd47aeeab072439681a5707575dcb9ac/image1.jpg?w=1200&h=630"
+    },
     {
       "id": "47db25e8c9f3",
       "url": "https://raiden.mossjp.co.jp/raiden12dx/",
@@ -243,9 +480,11 @@
         "ゲーム",
         "スマホ",
         "Android",
-        "iOS"
+        "iOS",
+        "事前登録"
       ],
       "categories": [
+        "prereg",
         "release"
       ],
       "platforms": [
@@ -23122,7 +23361,7 @@
       "region": "jp",
       "title": "はてな珈琲店",
       "headline": "“謎を解かないと帰れない”カフェ「はてな珈琲店」が12月1日に名古屋にオープンへ。予約なしでも当日ふらっと立ち寄れる",
-      "description": "名古屋栄店 はてな珈琲店１０号店の名古屋栄店。オシャレな店内でドリンク片手にゆる〜く楽しめる、気楽な謎解きカフ",
+      "description": "伏見駅から徒歩4分。ドリンク片手にゆる〜く謎解きを楽しめるカフェ「はてな珈琲店」名古屋栄店です。謎解き1,650円＋ドリンク550円（税込）、制限時間なし。予約なし・1人でも遊べます（満席時は予約優先）。",
       "publishedAt": "2026-11-25T09:52:13.000Z",
       "addedAt": "2026-11-25T10:00:16.963Z",
       "source": "電ファミニコゲーマー",
@@ -23188,7 +23427,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/14/97/52149725-42b4-7138-07cd-b5ce74c9c921/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/06/85/9506854f-cf5d-e811-fa0d-41b0dde9dfdf/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "a3a8ef627dfc",
@@ -25044,7 +25283,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/ff/76/05ff76d6-83a2-1c19-554c-a4b8acb8fffd/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/ec/10/a6ec100e-5214-42ee-ca69-998d9fed29b4/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "1d37ee1a6fe1",
@@ -29794,7 +30033,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a6/3f/fba63f15-2ba3-ad5d-82c7-27e8907e8972/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/13/65/8413651b-2232-8965-0922-1047ab8840b1/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "6efa6cdac0e5",
@@ -40136,7 +40375,7 @@
       "region": "jp",
       "title": "アベンジャーズ／ドゥームズデイ",
       "headline": "『アベンジャーズ／ドゥームズデイ』森川智之さんがドクター・ドゥームの日本版吹替に決定！ロバート・ダウニー・Jr.からの激励メッセージが公開",
-      "description": "2026年12月18日(金)日米同時公開『アベンジャーズ／ドゥームズデイ』公式サイト（Avengers: Doomsday）。待望のアベンジャーズ最新作。ロバート・ダウニー・Jr.が、悪の科学者ドクター・ドゥームとしてMCUに電撃復帰、ル…",
+      "description": "大ヒット上映中『アベンジャーズ／ドゥームズデイ』公式サイト（Avengers: Doomsday）。待望のアベンジャーズ最新作。ロバート・ダウニー・Jr.が、悪の科学者ドクター・ドゥームとしてMCUに電撃復帰、ルッソ兄弟が再び監督を務める…",
       "publishedAt": "2026-11-03T01:08:22.000Z",
       "addedAt": "2026-11-03T01:30:17.531Z",
       "source": "電ファミニコゲーマー",
@@ -40155,7 +40394,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://lumiere-a.akamaihd.net/v1/images/poster_avengers-doomsday_03_15079e66.jpeg?region=0%2C0%2C540%2C810"
+      "image": "https://lumiere-a.akamaihd.net/v1/images/poster_avengers-doomsday_04_hit_35c47540.jpeg?region=0%2C0%2C540%2C810"
     },
     {
       "id": "41f5c562150f",
@@ -42204,7 +42443,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/68/55/b56855be-4a84-1e67-cbf8-1859ba4a859a/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/94/10/cd9410d4-9a1b-ae1d-9e97-cb932bdc5208/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "20737373163d",
@@ -45245,38 +45484,6 @@
       "image": "https://www.rewards.kurashiru.com/opengraph-image.png?4def5c5756477ca9"
     },
     {
-      "id": "031164b76615",
-      "url": "https://www.choco-flakes.jp/gundam/",
-      "host": "choco-flakes.jp",
-      "region": "jp",
-      "title": "機動戦士ガンダム",
-      "headline": "『機動戦士ガンダム』「ザク」と「チョコフレーク」がまさかのコラボ。「チョコかけ3倍 シャア専用チョコフレーク」や「宇宙要塞・チョコフレーク クッション」が当たるキャンペーンを実施へ",
-      "description": "対象商品のお買い上げレシートで、シャア専用チョコフレークや宇宙要塞・チョコフレーク クッションなどコラボオリジナル賞品を当てよう！",
-      "publishedAt": "2026-10-26T06:59:19.000Z",
-      "addedAt": "2026-10-26T07:00:16.658Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261026y"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/27/189889.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "特設サイト"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.choco-flakes.jp/gundam/images/ogp.png"
-    },
-    {
       "id": "7da914cb11ef",
       "url": "https://playfulsystems.com/sloppy-forgeries/",
       "host": "playfulsystems.com",
@@ -45302,227 +45509,6 @@
       "platforms": [],
       "points": null,
       "image": "https://playfulsystems.com/sloppy-forgeries/images/site-preview.jpg"
-    },
-    {
-      "id": "bd6660ec2223",
-      "url": "https://wutheringwaves.kurogames.com/jp/",
-      "host": "wutheringwaves.kurogames.com",
-      "region": "jp",
-      "title": "鳴潮",
-      "headline": "「鳴潮」の共鳴者たちが，キー入力に合わせて机をパタパタ叩くデスクトップマスコットに。「Bongo Cat」開発元公認の「Wuwa Tappo」，本日リリース。無料で遊べる",
-      "description": "The \"New Federation Encounters\" Webpage Event is now underway. Join the event to win Astrites and more exciting rewards!",
-      "publishedAt": "2026-10-26T06:02:14.000Z",
-      "addedAt": "2026-10-26T06:30:18.493Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/634/G063420/20261026017/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "event",
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://wutheringwaves.kurogames.com/favicon.ico"
-    },
-    {
-      "id": "4145e0a17ff9",
-      "url": "http://suntory.jp/nope",
-      "host": "suntory.jp",
-      "region": "jp",
-      "title": "ドラクエ",
-      "headline": "『ドラクエ』×「ギルティ炭酸 NOPE」コラボ！ダラダラ過ごすモンスター描く全4種ラベルが11月下旬発売",
-      "description": "『ドラクエ』×「ギルティ炭酸 NOPE」コラボ！ダラダラ過ごすモンスター描く全4種ラベルが11月下旬発売",
-      "publishedAt": "2026-10-26T06:00:04.000Z",
-      "addedAt": "2026-10-26T06:00:15.972Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/26/189840.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610262d"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/26/174089.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "59b6ed6880e2",
-      "url": "https://hyakunie.com/",
-      "host": "hyakunie.com",
-      "region": "jp",
-      "title": "百目ノ花贄",
-      "headline": "異界因習村奇譚×乙女ゲーム「百目ノ花贄」，メインキャストを発表。攻略対象の女性キャラクターのキャストは斎賀みつきさん",
-      "description": "異界因習村ホラー乙女ゲーム 『百目ノ花贄（ヒャクメノハナニエ）』公式サイト",
-      "publishedAt": "2026-10-26T03:20:55.000Z",
-      "addedAt": "2026-10-26T03:30:17.470Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/974/G097458/20261026005/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://hyakunie.com/img/OGP.jpg"
-    },
-    {
-      "id": "3092d7a71e65",
-      "url": "https://shadowverse-wb.com/ja/",
-      "host": "shadowverse-wb.com",
-      "region": "jp",
-      "title": "シャドウバース ワールズビヨンド",
-      "headline": "『シャドウバース ワールズビヨンド』先行プレビューカード「地害の矯正者」を独占公開！確定除去＆トークン2体で相手をぶちのめし、超進化では癒してくれる万能お姉さん",
-      "description": "次世代スマホカードゲーム『Shadowverse: Worlds Beyond (シャドウバース ワールズビヨンド | シャドバWB ) 』の公式サイトです。App Store/Google Play/Steam/Epic Games S…",
-      "publishedAt": "2026-10-26T03:00:29.000Z",
-      "addedAt": "2026-10-26T03:30:17.470Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/kikakuthetower/261026a"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/760/G076035/20261221024/"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/12/21/193115.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://shadowverse-wb.com/assets/images/common/ja/ogp.png"
-    },
-    {
-      "id": "80c45e161ec2",
-      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/sanrio-27ss",
-      "host": "uniqlo.com",
-      "region": "jp",
-      "title": "サンリオキャラクターズ",
-      "headline": "ユニクロに「サンリオキャラクターズ」新作UTコレクションが登場！デコレーションシール風デザインのキッズ向け合計7種",
-      "description": "ユニクロに「サンリオキャラクターズ」新作UTコレクションが登場！デコレーションシール風デザインのキッズ向け合計7種",
-      "publishedAt": "2026-10-26T01:30:03.000Z",
-      "addedAt": "2026-10-26T01:30:16.029Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/26/189816.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "65f6fa017d1f",
-      "url": "https://nikke-jp.com/events/4thinformationsite/index.html",
-      "host": "nikke-jp.com",
-      "region": "jp",
-      "title": "勝利の女神：NIKKE",
-      "headline": "『勝利の女神：NIKKE』4周年記念生放送「約束の地へ、女神集結」がXにて日本・世界トレンド1位を獲得。10月29日の4周年大型アップデートに関する最新情報が一挙公開",
-      "description": "4周年の最新情報をチェックしてください",
-      "publishedAt": "2026-10-26T01:29:54.000Z",
-      "addedAt": "2026-10-26T02:00:15.746Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261026i"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "event",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://nikke-jp.com/events/4thinformationsite/ossweb-img/generalshare-jp.jpg"
-    },
-    {
-      "id": "45d592391c21",
-      "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/hello-kitty",
-      "host": "uniqlo.com",
-      "region": "jp",
-      "title": "ハローキティ",
-      "headline": "ユニクロから「ハローキティ」新作UTが12月上旬発売！「リボン」にフィーチャーした、大人向けのシンプルな4デザイン",
-      "description": "ユニクロから「ハローキティ」新作UTが12月上旬発売！「リボン」にフィーチャーした、大人向けのシンプルな4デザイン",
-      "publishedAt": "2026-10-26T01:00:03.000Z",
-      "addedAt": "2026-10-26T01:00:16.101Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/26/189815.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
     },
     {
       "id": "e095361b7b16",
