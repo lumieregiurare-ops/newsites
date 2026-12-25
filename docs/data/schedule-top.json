@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:17:04.680Z",
+  "updatedAt": "2026-12-25T14:58:04.322Z",
   "platforms": [
     {
       "id": "switch",
@@ -458,6 +458,28 @@
   ],
   "changes": [
     {
+      "at": "2026-12-25T14:58:04.322Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "麻雀ファイトガール",
+      "url": "https://p.eagate.573.jp/game/mfg/1/",
+      "image": "https://p.eagate.573.jp/game/mfg/1/images/common/ogp.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-25T14:58:04.322Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ChroNoiR",
+      "url": "https://www.nijisanji.jp/",
+      "image": "https://www.nijisanji.jp/ogp.png",
+      "platforms": [],
+      "to": "2027年1月27日"
+    },
+    {
       "at": "2026-12-25T07:17:04.680Z",
       "type": "new",
       "label": "新規",
@@ -502,28 +524,6 @@
         "switch"
       ],
       "to": "2027年1月14日"
-    },
-    {
-      "at": "2026-12-24T07:39:56.353Z",
-      "type": "new",
-      "label": "新規",
-      "title": "MiSide : ミサイド",
-      "url": "https://www.kadokawa.co.jp/product/322602000810",
-      "image": "https://cdn.kdkw.jp/cover_1000/322602/322602000810.webp",
-      "platforms": [],
-      "to": "2027年2月25日"
-    },
-    {
-      "at": "2026-12-24T07:39:56.353Z",
-      "type": "new",
-      "label": "新規",
-      "title": "紙の家",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000118972",
-      "image": "https://img-eshop.cdn.nintendo.net/i/5db70a145acb369cefc715ab6b861e07f28aff1c865f4ce23954ac723641900e.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2027年1月21日"
     }
   ]
 }
