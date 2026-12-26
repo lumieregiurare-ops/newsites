@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:29:38.977Z",
+  "updatedAt": "2026-12-26T00:30:02.497Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,8 +8,8 @@
   },
   "total": 1476,
   "regions": {
-    "jp": 1095,
-    "global": 381
+    "jp": 1097,
+    "global": 379
   },
   "categories": [
     {
@@ -35,12 +35,12 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 232
+      "count": 231
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 446
+      "count": 447
     },
     {
       "id": "indie",
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "xbox",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 671
+      "count": 670
     },
     {
       "id": "browser",
@@ -121,16 +121,100 @@
     }
   ],
   "sources": [
+    "Game*Spark",
+    "AppBank",
     "電ファミニコゲーマー",
     "Inside",
-    "Game*Spark",
     "4Gamer",
-    "AppBank",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "5a26deebe899",
+      "url": "https://runningwithscissors.com/games/postal2/",
+      "host": "runningwithscissors.com",
+      "region": "jp",
+      "title": "POSTAL 2",
+      "headline": "新機能追加する『POSTAL 2』のベータ版ブランチがまもなく登場！120円で買える90％オフセールも実施中",
+      "description": "新機能追加する『POSTAL 2』のベータ版ブランチがまもなく登場！120円で買える90％オフセールも実施中",
+      "publishedAt": "2026-12-25T23:30:02.000Z",
+      "addedAt": "2026-12-26T00:30:02.497Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/26/176557.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "44359220bd21",
+      "url": "https://www.consolearchives.com/title/csa-0045/",
+      "host": "consolearchives.com",
+      "region": "jp",
+      "title": "コンソールアーカイブス 雷電DX",
+      "headline": "『コンソールアーカイブス 雷電DX』が12月24日に配信開始、Switch 2とPS5向け",
+      "description": "「雷電DX」は、1997年にセイブ開発から32ビットの家庭用ゲーム機向けに発売されたシューティングゲームです。面構成とゲーム内容の異なる「練習」「初級」「上級」の3コースを自由に選択可能。さらに、各コースには腕前判定機能を装備！コース全体…",
+      "publishedAt": "2026-12-25T22:50:00.000Z",
+      "addedAt": "2026-12-26T00:30:02.497Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/26/game/3214828.php"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch2",
+        "ps"
+      ],
+      "points": null,
+      "image": "https://www.consolearchives.com/wp/wp-content/uploads/2026/11/csa-z4yztg7f-ogp.png"
+    },
+    {
+      "id": "f732ee87e1fa",
+      "url": "https://www.fortnite.com/?lang=ja",
+      "host": "fortnite.com",
+      "region": "jp",
+      "title": "ロード・オブ・ザ・リング",
+      "headline": "『ロード・オブ・ザ・リング』のキャラが『フォートナイト』に参戦決定。「ここから先は通さん！」と杖を掲げるガンダルフの名シーンをはじめ、アラゴルン、レゴラス、ゴラム、魔王サウロンも…",
+      "description": "『ロード・オブ・ザ・リング』のキャラが『フォートナイト』に参戦決定。「ここから先は通さん！」と杖を掲げるガンダルフの名シーンをはじめ、アラゴルン、レゴラス、ゴラム、魔王サウロンも見られる",
+      "publishedAt": "2026-12-25T21:34:47.000Z",
+      "addedAt": "2026-12-26T00:30:02.497Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261226a"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "444990aa6413",
       "url": "https://toaru-project.com/",
@@ -12814,7 +12898,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/fc/1a/bcfc1adc-ab96-1c10-6ee4-91c53e21ad1c/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/b7/84/4bb78448-4d4b-03fc-e343-0c326520edb2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "a02f5c7a88d5",
@@ -13545,7 +13629,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/46/7a/b7467a57-e6b4-e703-5df7-a83595843758/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/f5/82/40f58239-928d-590e-7c58-2570e70a5c46/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "e2e39a1fa933",
@@ -14160,7 +14244,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcdiF0PxDySbMbbMRdJ8roHRnCFsg92_bEi983QnD-XkCrdOK3jHFaakJhV9NmNjOZ8S7iUxOzGiK7Su4pmHqaptNuNRcJyuTtcDMV2qFgnYjcrYkVRVGwPzLhEnd1w0WPw6VIE74k8ssWhKU1CO8k_Bt7Rsg9_UCFTSSWW7IpMmYiA1kzf1Ja3lwAxZJQ=w16383"
+      "image": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeC4E-bQYnePiIDhDeDb1tCKte8SJdOG20mKJr5ZCsUqHY_EZQZ5MGuhMTPzqG58qn7zfOd_WMlqxWodDjSQn37pGnROo4kpwqFdsVb056Gb0MQO9iQ-fE8XQzMcgLzXDCwyseFywyFP77MasQLVTMVL-x5AKSdRIGeYodOZE6Dwh_Be55qPnbrvyC2CpE=w16383"
     },
     {
       "id": "58d79eb8c028",
@@ -18812,7 +18896,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/21/37/b5213777-21f9-f605-32be-5c6888aa1fc1/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/80/9a/2f809a7f-eee9-8852-2d9d-f420a0fd61c1/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "235805eeb0c6",
@@ -21843,7 +21927,7 @@
       "region": "jp",
       "title": "なめこ",
       "headline": "「なめこ」シリーズの最新作「冒険宿 なめこ亭」，App Storeで事前登録受付を開始。料理で冒険者をもてなす宿づくりゲーム",
-      "description": "なめこ完全新作『冒険宿 なめこ亭』公式サイト。料理を作って冒険者をもてなし、冒険へ送り出しながら、なめこたちが集う自分だけの宿をつくろう。2026年12月リリース予定。",
+      "description": "なめこ完全新作『冒険宿 なめこ亭』公式サイト。料理を作って冒険者をもてなし、冒険へ送り出しながら、なめこたちが集う自分だけの宿をつくろう。リリース延期のお知らせ。iOSで事前登録受付中。",
       "publishedAt": "2026-11-27T13:03:00.000Z",
       "addedAt": "2026-11-27T13:30:26.355Z",
       "source": "4Gamer",
@@ -24790,7 +24874,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/6c/9b/6a6c9be3-0879-66d0-c223-4403d542000f/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/c5/fa/42c5fa68-00d8-29a1-1daa-a4261c18812c/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "b4e8953d4531",
@@ -30286,7 +30370,7 @@
       "id": "fee7d97212a0",
       "url": "https://circle.gs/",
       "host": "circle.gs",
-      "region": "global",
+      "region": "jp",
       "title": "Tidy Room!",
       "headline": "Circle Games / パズル・カジュアル · App Store 新着",
       "description": "Circle Games is a mobile gaming company from Istanbul, and the team behind Tidy Room, Sort Express and Jelly Escape.",
@@ -40162,7 +40246,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/54/cc/8b54cc85-5e23-2726-c10c-260db58a20e8/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/e4/f3/d6e4f351-1dd4-dca9-1b2f-138d03d262a2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "ebd1664c1a61",
@@ -45407,100 +45491,6 @@
       "platforms": [],
       "points": null,
       "image": "https://outorbit.games/og/hype.jpg"
-    },
-    {
-      "id": "f04986495e01",
-      "url": "https://play.google.com/store/apps/details?id=jp.co.sammy.mholdem",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "ポーカーチェイス",
-      "headline": "「m HOLD’EM」×『ポーカーチェイス』が対決！ オンライン開催の「縦横戦オンライン」が11月10日から",
-      "description": "ポーカーが学べるアプリ！初心者でも簡単に！まずはレッスンモードでルールやセオリーを学ぼう！ランクマッチで勝ち上がってm1リーグ昇格を目指せ！",
-      "publishedAt": "2026-10-26T22:15:00.000Z",
-      "addedAt": "2026-10-26T22:30:18.125Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/27/game/3144567.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZDqYp4I9VbHLBND5eaEFcwKaSKIgoc1dPstbjnrZ8seUXv5-vg_xYfJOJgxa6jrQLmpg7TcpDiQTYwplp4ErGsQkLi=s0-br30"
-    },
-    {
-      "id": "35810fc66e28",
-      "url": "https://www.misterdonut.jp/m_menu/new/261104_pokemon_donut/",
-      "host": "misterdonut.jp",
-      "region": "jp",
-      "title": "ポケモン",
-      "headline": "「ミスド」×『ポケモン』2026年はアローラディグダ！ヤドンのドーナツが初登場、地域別先行予約が順次開始",
-      "description": "みんなで集合！冬のポケモンキャンペーンの紹介です。",
-      "publishedAt": "2026-10-26T21:00:03.000Z",
-      "addedAt": "2026-10-26T21:00:17.432Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/27/189885.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "39de132952da",
-      "url": "https://www.gamesradar.com/goldenjoystickawards/",
-      "host": "gamesradar.com",
-      "region": "global",
-      "title": "バイオハザード レクイエム",
-      "headline": "2026年度「Golden Joystick Awards」GOTY候補発表！ 『バイオハザード レクイエム』や『プラグマタ』『ぽこ あ ポケモン』など選出",
-      "description": "Discover the games YOU voted as your best of the last 12 months",
-      "publishedAt": "2026-10-26T21:00:02.000Z",
-      "addedAt": "2026-10-26T21:00:17.432Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/27/174110.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261027f"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/27/189899.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://cdn.mos.cms.futurecdn.net/9CL3J54XYwDTtoSMTJFfg8-1920-80.jpg"
     },
     {
       "id": "b783ca3f9a17",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:29:55.454Z",
+  "updatedAt": "2026-12-26T00:30:20.597Z",
   "platforms": [
     {
       "id": "switch",
@@ -274,26 +274,6 @@
   ],
   "prereg": [
     {
-      "id": "5e7f6cbbe3d1",
-      "title": "NIJISANJI 7 Colors Card Game",
-      "url": "https://www.takaratomy.co.jp/products/nijisanji-7colors/",
-      "image": "https://www.takaratomy.co.jp/products/nijisanji-7colors/common/images/og.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-25T15:10:02.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "にじさんじの完全新作カードゲーム『NIJISANJI 7 Colors Card Game』発売！月ノ美兎や葛葉らスターターデッキ4種、ブースターパックも登場",
-      "description": "にじさんじ公式トレーディングカードゲーム「NIJISANJI 7 Colors Card Game」の公式サイトです。最新情報やストーリー、商品情報はこちらからご覧ください。",
-      "source": "Inside",
-      "sourceUrl": "https://www.inside-games.jp/article/2026/12/26/193367.html",
-      "appleId": "",
-      "trackId": ""
-    },
-    {
       "id": "cb91a394df9b",
       "title": "異世界魔王と召喚少女の奴隷魔術",
       "url": "https://g123.jp/game/isekaimaou",
@@ -449,21 +429,34 @@
       "sourceUrl": "https://www.4gamer.net/games/068/G106859/20261218063/",
       "appleId": "",
       "trackId": ""
-    }
-  ],
-  "changes": [
+    },
     {
-      "at": "2026-12-25T20:29:55.454Z",
-      "type": "prereg_start",
-      "label": "事前登録開始",
-      "title": "NIJISANJI 7 Colors Card Game",
-      "url": "https://www.takaratomy.co.jp/products/nijisanji-7colors/",
-      "image": "https://www.takaratomy.co.jp/products/nijisanji-7colors/common/images/og.jpg",
+      "id": "88454c5486ac",
+      "title": "チェンソーマン デビルクラッシュ",
+      "url": "https://devilcrush.com/",
+      "image": "https://devilcrush.com/assets/common/summary.png",
       "platforms": [
         "mobile"
       ],
-      "to": ""
-    },
+      "startedAt": "2026-12-18T14:16:14.000Z",
+      "releaseText": "2027年7月13日",
+      "releaseSource": "appstore",
+      "count": "",
+      "reward": "",
+      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
+      "description": "事前登録受付中！ ティザームービーや事前登録キャンペーン、ゲームシステムを紹介します。",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/018/G101880/20261218061/",
+      "appleId": "",
+      "appStore": {
+        "url": "https://apps.apple.com/jp/app/id6819987305",
+        "preorder": true,
+        "releaseDate": "2027-07-13T07:00:00Z"
+      },
+      "trackId": "6819987305"
+    }
+  ],
+  "changes": [
     {
       "at": "2026-12-25T14:58:04.322Z",
       "type": "prereg_start",
@@ -519,6 +512,18 @@
         "switch"
       ],
       "to": "2027年1月12日"
+    },
+    {
+      "at": "2026-12-24T15:08:08.534Z",
+      "type": "new",
+      "label": "新規",
+      "title": "シャドウギャングス ゼロ",
+      "url": "https://store-jp.nintendo.com/item/software/D70010000147932",
+      "image": "https://img-eshop.cdn.nintendo.net/i/fe815d5c5232301e34d040cf833394c53953b436a3d93c681dd05f2eea57534e.jpg",
+      "platforms": [
+        "switch"
+      ],
+      "to": "2027年1月14日"
     }
   ]
 }
