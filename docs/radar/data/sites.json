@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:33:11.943Z",
+  "updatedAt": "2026-12-26T13:41:45.521Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
@@ -8,29 +8,29 @@
   },
   "total": 1464,
   "regions": {
-    "jp": 1088,
-    "global": 376
+    "jp": 1087,
+    "global": 377
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 59
+      "count": 58
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 173
+      "count": 171
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 114
+      "count": 116
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 187
+      "count": 188
     },
     {
       "id": "event",
@@ -40,12 +40,12 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 444
+      "count": 445
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 21
+      "count": 20
     },
     {
       "id": "browser",
@@ -60,12 +60,12 @@
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 50
+      "count": 49
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 509
+      "count": 510
     },
     {
       "id": "official",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 668
+      "count": 670
     },
     {
       "id": "browser",
@@ -121,16 +121,193 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
+    "4Gamer",
     "Game*Spark",
     "AppBank",
-    "電ファミニコゲーマー",
     "Inside",
-    "4Gamer",
     "App Store",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "3a215eec9ac9",
+      "url": "https://www.sunrise-inc.co.jp/50th/",
+      "host": "sunrise-inc.co.jp",
+      "region": "jp",
+      "title": "サンライズ",
+      "headline": "「サンライズ」の誕生秘話に迫る50周年記念特番「跳べ飛べ翔べ サンライズ！スペシャル」が2027年2月1日20時に配信決定。置鮎龍太郎さん、阪口大助さんらが出演",
+      "description": "『機動戦士ガンダム』シリーズや『装甲騎兵ボトムズ』を生み出したアニメーションブランド「サンライズ」の50周年プロジェクト公式サイトです。プロジェクトの最新情報をお伝えします！",
+      "publishedAt": "2026-12-26T13:30:09.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261226r"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.sunrise-inc.co.jp/50th/assets/og/ogp3.jpg"
+    },
+    {
+      "id": "4e9c711e8ca2",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.cygames.princessconnectredive",
+      "host": "play.google.com",
+      "region": "jp",
+      "title": "プリコネR",
+      "headline": "『プリコネR』アグライアの全身立ち絵イラストを独占公開！ 2月13日開催「プリコネフェス2027」キービジュアルの姿を、毛先からブーツの先まで",
+      "description": "ハイクオリティなアニメが全編に！新世代アニメRPG",
+      "publishedAt": "2026-12-26T12:00:47.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261226l"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "Android"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://play-lh.googleusercontent.com/l3-5vKshk-HBUqJdq18pk5_4nonuhfdKyZcBOEFdrOAr6xDcq24ITHcXC9VSyYk9Trdz7De1sQT-TuexC7pgPw=s0-br30"
+    },
+    {
+      "id": "a95905cdc3b0",
+      "url": "https://priconne-redive.jp/",
+      "host": "priconne-redive.jp",
+      "region": "jp",
+      "title": "プリコネフェス2027",
+      "headline": "「プリコネフェス2027」は2027年2月13日にオンライン開催。エウロスやラビリスタ（ニューイヤー），アネモネ（ニューイヤー）の発表も",
+      "description": "「プリンセスコネクト！Re:Dive (プリコネR)」公式サイトです。最新情報をお届けします",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/387/G038749/20261225030/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "iOS",
+        "Android",
+        "スマホ"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://priconne-redive.jp/ogp.jpg"
+    },
+    {
+      "id": "a2e39003ce8a",
+      "url": "https://www.hoyoverse.com/ja-jp/",
+      "host": "hoyoverse.com",
+      "region": "jp",
+      "title": "ゼンレスゾーンゼロ",
+      "headline": "【読者プレゼント】『ゼンレスゾーンゼロ』ボンプのぬいぐるみなどが入った福袋を抽選で10名様に！【Game*Spark20周年プレゼントキャンペーン🎉🎁】",
+      "description": "【読者プレゼント】『ゼンレスゾーンゼロ』ボンプのぬいぐるみなどが入った福袋を抽選で10名様に！【Game*Spark20周年プレゼントキャンペーン🎉🎁】",
+      "publishedAt": "2026-12-26T11:00:03.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/26/176572.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト",
+        "周年"
+      ],
+      "categories": [
+        "campaign",
+        "anniversary",
+        "goods"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "9a43b9a93e31",
+      "url": "https://www.residentevil.com/requiem/en-asia/products/",
+      "host": "residentevil.com",
+      "region": "global",
+      "title": "バイオハザード レクイエム",
+      "headline": "『バイオハザード レクイエム』BABYMETALコラボ衣装の詳細を公開、回復後のダメージ軽減や専用ポーズ付き",
+      "description": "Resident Evil Requiem is the ninth title in the mainline Resident Evil series. Prepare to escape death in a heart-stopp…",
+      "publishedAt": "2026-12-26T07:20:00.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "AppBank",
+      "sources": [
+        {
+          "name": "AppBank",
+          "url": "https://www.appbank.net/2026/12/26/game/3214895.php"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.residentevil.com/requiem/assets/images/share.jpg"
+    },
+    {
+      "id": "78745a596812",
+      "url": "https://game.granbluefantasy.jp/",
+      "host": "game.granbluefantasy.jp",
+      "region": "jp",
+      "title": "グラブル",
+      "headline": "『グラブル』十二神将に代わる新シリーズ「ニューイヤーシリーズ」が発表、第1弾は「マカラ」（声：瀬戸桃子さん）。また、リミテッド「ベルメルヴォルク」（声：加藤英美里さん）も公開",
+      "description": "『グラブル』十二神将に代わる新シリーズ「ニューイヤーシリーズ」が発表、第1弾は「マカラ」（声：瀬戸桃子さん）。また、リミテッド「ベルメルヴォルク」（声：加藤英美里さん）も公開",
+      "publishedAt": "2026-12-26T05:46:41.000Z",
+      "addedAt": "2026-12-26T13:41:45.521Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261226j"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "5a26deebe899",
       "url": "https://runningwithscissors.com/games/postal2/",
@@ -2489,6 +2666,10 @@
         {
           "name": "GameBusiness.jp",
           "url": "https://www.gamebusiness.jp/article/2026/12/23/29294.html"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261226p"
         }
       ],
       "tags": [
@@ -4770,7 +4951,7 @@
       "region": "jp",
       "title": "魍魎の匣",
       "headline": "京極夏彦氏の小説『魍魎の匣』が朗読劇と演劇の2形式で舞台化決定。京極氏「蓋を開けるのが愉しみでなりません」",
-      "description": "京極夏彦『魍魎の匣』 演劇・朗読劇 公式サイト",
+      "description": "京極夏彦の小説「魍魎の匣」を舞台化。演劇版（2027年5月22日〜30日）と朗読版（2027年5月15日〜17日）を東京・日本青年館ホールで上演。主催 アメツチ。",
       "publishedAt": "2026-12-18T09:00:24.000Z",
       "addedAt": "2026-12-18T15:35:48.737Z",
       "source": "電ファミニコゲーマー",
@@ -37336,7 +37517,7 @@
         "arcade"
       ],
       "points": null,
-      "image": "https://play-lh.googleusercontent.com/_GBskEJEBzuUHqrK_VZSPqNaETS0MNQNAuE3vBrwfdwJ4IcwWWrd5BY-0TbzshYezoez18s_G8eGmf6Vzzgy=s0-br30"
+      "image": "https://play-lh.googleusercontent.com/pcsb/AEecphbgzZrz1m-9OlvOQ8OCtW1Bn5LySUvA8qu5R_jEFfi2sq4gCpFTcgf907TvhvZaILNIkxujlWa1Qh5oP2snlMtykJmJRA=s0-br30"
     },
     {
       "id": "21e869e3e61a",
@@ -44873,176 +45054,6 @@
       "platforms": [],
       "points": null,
       "image": "https://virtueandasledgehammer.com/images/vaas-keyart.png"
-    },
-    {
-      "id": "c1da9b7c6ab0",
-      "url": "https://sapporo-game-camp.com/2026/",
-      "host": "sapporo-game-camp.com",
-      "region": "jp",
-      "title": "Sapporo Game Camp 2026",
-      "headline": "「Sapporo Game Camp 2026」の公式レポートが公開に。延べ来場者数は約2500名を記録",
-      "description": "「Sapporo Game Camp」2026年10月9日(金)・10日(土)・11日(日)、プロと一緒にゲーム開発に挑戦する「Game Jam」、各種イベントも同時開催！",
-      "publishedAt": "2026-10-27T11:45:29.000Z",
-      "addedAt": "2026-10-27T12:00:17.678Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999104/20261027055/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "indie",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://sapporo-game-camp.com/2026/ogp.png"
-    },
-    {
-      "id": "b5ec775192ea",
-      "url": "https://cedec-kyushu.jp/2026/",
-      "host": "cedec-kyushu.jp",
-      "region": "jp",
-      "title": "CEDEC+KYUSHU 2026",
-      "headline": "「CEDEC+KYUSHU 2026」，全35セッションとタイムテーブルが公開に。基調講演はレベルファイブ代表取締役社長／CEOの日野晃博氏が務める",
-      "description": "コンピュータエンターテインメント開発者向けカンファレンス『CEDEC＋KYUSHU 2026』公式WEBサイト。2026年11月14日（土）開催。",
-      "publishedAt": "2026-10-27T11:28:26.000Z",
-      "addedAt": "2026-10-27T11:30:16.031Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999104/20261027054/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://cedec-kyushu.jp/2026/images/ogp_img1112.png"
-    },
-    {
-      "id": "6486e23b0b0d",
-      "url": "https://thankyoumart.jp/blogs/news/shizuku2026",
-      "host": "thankyoumart.jp",
-      "region": "jp",
-      "title": "しずくちゃん",
-      "headline": "“平成ファンシー”テイストが懐かし可愛い！サンキューマート×「しずくちゃん」コラボ第2弾が販売へ",
-      "description": "「しずくちゃん」の限定アイテムが新登場！「しずくちゃん」をはじめ、「うるおいちゃん」や「みるみるちゃん」などの人気キャラクターたちをデザインした全24アイテムをラインナップ☆",
-      "publishedAt": "2026-10-27T11:15:02.000Z",
-      "addedAt": "2026-10-27T11:30:16.031Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/27/189939.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://thankyoumart.jp/cdn/shop/articles/2026_1600x900_0918.jpg?v=1791428256"
-    },
-    {
-      "id": "3c11b587ceab",
-      "url": "https://mechasamurai.com/",
-      "host": "mechasamurai.com",
-      "region": "jp",
-      "title": "シャーマンキング",
-      "headline": "『シャーマンキング』作者・武井宏之氏がメインキャラクター原案を務めるショートアニメ『メカザムライ』が始動。11月2日よりYouTubeなどで毎日配信",
-      "description": "テレビ東京 × Plott の新ショートアニメプロジェクト『メカザムライ』公式サイト。メインキャラクター原案は武井宏之。2026年11月2日（月）よりYouTube・X・Instagram・TikTokで縦型ショート動画を毎日配信、11月…",
-      "publishedAt": "2026-10-27T10:30:04.000Z",
-      "addedAt": "2026-10-27T10:30:16.544Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610272y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "teaser"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://mechasamurai.com/assets/og/ogp.jpg"
-    },
-    {
-      "id": "3345b49fe0d6",
-      "url": "https://www.capcom-games.com/onimusha/ws/ja-jp/",
-      "host": "capcom-games.com",
-      "region": "jp",
-      "title": "カプコン，2027年3月期第2四半期（中間期）決算を発表",
-      "headline": "カプコン，2027年3月期第2四半期（中間期）決算を発表。上半期のゲームソフト販売本数は3686万本で過去最高を記録",
-      "description": "鬼武者シリーズ最新作となる、血で血を洗う至高の剣戟アクションゲーム「鬼武者 Way of the Sword」公式サイト",
-      "publishedAt": "2026-10-27T09:14:45.000Z",
-      "addedAt": "2026-10-27T09:30:20.305Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/865/G086595/20261027039/"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261208q"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.capcom-games.com/onimusha/ws/assets/images/share.png"
-    },
-    {
-      "id": "e604c811b5b6",
-      "url": "https://rocokingdom.com/ja/",
-      "host": "rocokingdom.com",
-      "region": "jp",
-      "title": "Roco Kingdom",
-      "headline": "新作『Roco Kingdom』初のグローバルCBTが10月27日より開始！210種以上の「ジニ」収集やマルチプレイを体験可能",
-      "description": "『Roco Kingdom』次世代オープンワールド・モンスター収集RPG",
-      "publishedAt": "2026-10-27T08:50:02.000Z",
-      "addedAt": "2026-10-27T09:00:18.494Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/27/189928.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://rocokingdom.com/share/img/ja.png"
     },
     {
       "id": "2ec8272a85f0",
