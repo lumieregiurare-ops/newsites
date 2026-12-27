@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T22:21:12.625Z",
+  "updatedAt": "2026-12-27T01:45:28.131Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1463,
+  "total": 1464,
   "regions": {
-    "jp": 1086,
+    "jp": 1087,
     "global": 377
   },
   "categories": [
@@ -25,12 +25,12 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 116
+      "count": 117
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 188
+      "count": 190
     },
     {
       "id": "event",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 509
+      "count": 510
     },
     {
       "id": "official",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "電ファミニコゲーマー",
     "4Gamer",
-    "Game*Spark",
     "AppBank",
     "Inside",
     "App Store",
@@ -131,6 +131,36 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "903b3effc110",
+      "url": "https://www.fromsoftware.jp/jp/",
+      "host": "fromsoftware.jp",
+      "region": "jp",
+      "title": "ELDEN RING NIGHTREIGN",
+      "headline": "【読者プレゼント】『ELDEN RING NIGHTREIGN』Tシャツを抽選で1名様に！【Game*Spark20周年プレゼントキャンペーン🎉🎁】",
+      "description": "ゲーム情報サイト、メンバーズサイト、企業情報など、フロム・ソフトウェアに関する様々な情報をご紹介しています。",
+      "publishedAt": "2026-12-27T01:30:03.000Z",
+      "addedAt": "2026-12-27T01:45:28.131Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/27/176576.html"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "特設サイト",
+        "周年"
+      ],
+      "categories": [
+        "campaign",
+        "anniversary"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "3a215eec9ac9",
       "url": "https://www.sunrise-inc.co.jp/50th/",
@@ -7304,7 +7334,7 @@
       "region": "global",
       "title": "アイ・オブ・ザ・ビホルダー",
       "headline": "『アイ・オブ・ザ・ビホルダー』影響のダンジョン探索RPG『Dungeon Myths』発表―リアルタイムで戦闘するレトロ風新作",
-      "description": "Your father never spoke of Stonehaven. His diary will. A real-time, first-person dungeon crawler RPG for the Amiga – wi…",
+      "description": "Your father never spoke of Stonehaven. His diary will. A real-time, first-person dungeon crawler RPG for the Amiga and …",
       "publishedAt": "2026-12-14T23:00:02.000Z",
       "addedAt": "2026-12-14T23:00:24.412Z",
       "source": "Game*Spark",
@@ -21210,7 +21240,7 @@
       "region": "jp",
       "title": "めっちゃカメレオン",
       "headline": "『めっちゃカメレオン』ハイパーゲーム大会用のステージが後日一般公開へ。「すごい素敵なステージだった」と称賛の声",
-      "description": "めっちゃカメレオン 公式ポータルサイト 01 / ゲームの世界を、リアルで。 EVENTS すべて見る ↗ 開催中 · 2026.11.20 – 2027.03.31 リアル めっちゃカメレオン in 書泉グランデ（神保町） 書泉グランデ…",
+      "description": "体に色を塗って背景に溶け込むオンラインかくれんぼ『めっちゃカメレオン』の公式ポータル。遊び方、対応機種、リアルイベントの開催情報、限定グッズ、受賞歴、法人コラボレーションの情報をお届けします。",
       "publishedAt": "2026-11-28T15:36:45.000Z",
       "addedAt": "2026-11-28T16:00:14.309Z",
       "source": "電ファミニコゲーマー",
@@ -21224,11 +21254,13 @@
         "ゲーム"
       ],
       "categories": [
-        "event"
+        "event",
+        "campaign",
+        "goods"
       ],
       "platforms": [],
       "points": null,
-      "image": "https://mecchachameleon.game/media/meccha.png"
+      "image": "https://mecchachameleon.game/wp-content/themes/meccha/public/media/MECCHA-CHAMELEON-game-header.jpg"
     },
     {
       "id": "3f719d21f386",
@@ -29248,7 +29280,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/93/4b/f5934b67-bd42-1613-e03a-3cfcd3b60457/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/00/f8/1100f8b0-a809-c277-8238-16c373a68861/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "92b656b80143",
@@ -29754,7 +29786,7 @@
         "arcade"
       ],
       "points": null,
-      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261219"
+      "image": "https://taiko.namco-ch.net/taiko/en/images/ogp.jpg?20261227"
     },
     {
       "id": "fd5fc58dcc35",
@@ -39930,7 +39962,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://girls-und-panzer-finale.jp/iaY7mRf2zJ/wp-content/uploads/2023/04/%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81.png"
+      "image": "https://www.girls-und-panzer-finale.jp/images/news/202610-article-mini/%E5%85%AC%E5%BC%8F%E3%82%B5%E3%82%A4%E3%83%88%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81.png"
     },
     {
       "id": "430077f038f7",
