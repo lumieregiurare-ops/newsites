@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-27T15:15:36.491Z",
+  "updatedAt": "2026-12-27T19:54:20.835Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1491,
+  "total": 1514,
   "regions": {
-    "jp": 1091,
-    "global": 400
+    "jp": 1099,
+    "global": 415
   },
   "categories": [
     {
@@ -40,32 +40,32 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 442
+      "count": 437
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 19
+      "count": 18
     },
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 37
+      "count": 38
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 160
+      "count": 164
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 49
+      "count": 50
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 546
+      "count": 575
     },
     {
       "id": "official",
@@ -77,17 +77,17 @@
     {
       "id": "switch",
       "label": "Switch",
-      "count": 31
+      "count": 30
     },
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 30
+      "count": 25
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 33
+      "count": 32
     },
     {
       "id": "xbox",
@@ -102,12 +102,12 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 703
+      "count": 732
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 20
+      "count": 21
     },
     {
       "id": "arcade",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "App Store",
     "Inside",
     "電ファミニコゲーマー",
-    "App Store",
     "AppBank",
     "Game*Spark",
     "4Gamer",
@@ -131,6 +131,107 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "6f06d0800e01",
+      "url": "https://apexformulamanager.vercel.app/",
+      "host": "apexformulamanager.vercel.app",
+      "region": "global",
+      "title": "Apex Formula Manager",
+      "headline": "Bilgehan Tekin / ストラテジー・スポーツ · App Store 新着",
+      "description": "Win it before the lights go out. A motorsport team manager for iOS & Android.",
+      "publishedAt": "2026-12-27T19:54:30.001Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840047820"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "スポーツ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://apexformulamanager.vercel.app/og.jpg?v=5"
+    },
+    {
+      "id": "5014fcf6eab6",
+      "url": "https://www.cosmo-japan.net/services/app",
+      "host": "cosmo-japan.net",
+      "region": "jp",
+      "title": "Holy Sushi！ 〜堀寿司〜",
+      "headline": "Cosmo Japan Co., Ltd. / アクション・カジュアル · App Store 新着",
+      "description": "当社では、スマートフォンアプリ・ゲームアプリ・Webコンテンツなど、ユーザー体験を重視したデジタルプロダクトの企画・開発を行っています。 アイデア段階の企画整理から、画面設計・デザイン・実装・リリース後の改善まで対応し、使いやすさと継続し…",
+      "publishedAt": "2026-12-27T19:54:30.001Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6834720487"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "カジュアル"
+      ],
+      "categories": [
+        "release",
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.cosmo-japan.net/images/og/og-image.jpg"
+    },
+    {
+      "id": "7b1247c3bd7f",
+      "url": "https://apps.apple.com/jp/app/id6840729374",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Moontails",
+      "headline": "Boyang Huang / カジュアル・シミュレーション · App Store 新着",
+      "description": "Boyang Huangの「Moontails」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Moontails」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-27T19:54:30.001Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840729374"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/b0/8c/0db08c7b-f73f-4ec8-2182-4fdf05e26974/Placeholder.mill/1200x630wa.jpg"
+    },
     {
       "id": "3c5b149c0e7f",
       "url": "https://www.gu-global.com/jp/ja/feature/contents/collaboration/peanuts",
@@ -216,6 +317,832 @@
       "platforms": [],
       "points": null,
       "image": ""
+    },
+    {
+      "id": "0041bfce8e22",
+      "url": "https://cvgratis.com.br/",
+      "host": "cvgratis.com.br",
+      "region": "global",
+      "title": "Aceqi: Paciência Clássica",
+      "headline": "DISCA9 / カジュアル・カード · App Store 新着",
+      "description": "Crie seu currículo grátis em português ou inglês, veja a prévia em A4 enquanto preenche e baixe o PDF sem marca d",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6847306082"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "カード",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://cvgratis.com.br/social-preview.jpg"
+    },
+    {
+      "id": "0909c6738cf8",
+      "url": "https://alias.baydyk.com/",
+      "host": "alias.baydyk.com",
+      "region": "global",
+      "title": "Alias Party: Explain the Word",
+      "headline": "Dmytro Serdun / 単語・ファミリー · App Store 新着",
+      "description": "Play Alias free: explain words, your team guesses. One phone offline or online rooms with voice chat. 140+ themes in ma…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840303344"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "単語",
+        "ファミリー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://alias.baydyk.com/images/og.png"
+    },
+    {
+      "id": "53696f572b3f",
+      "url": "https://anarsik.pages.dev/",
+      "host": "anarsik.pages.dev",
+      "region": "global",
+      "title": "Anarchic: Climb to Space",
+      "headline": "Ugur YILDIRIM / カジュアル・アクション · App Store 新着",
+      "description": "Bir insan. Bir merdiven. Hedef: uzay. Beni geçebilir misin?",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6837526386"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://anarsik.pages.dev/img/kapak.jpg"
+    },
+    {
+      "id": "45792925f19d",
+      "url": "https://radhamukundan.com/",
+      "host": "radhamukundan.com",
+      "region": "global",
+      "title": "Arrow Chakravyuh: Arrow Puzzle",
+      "headline": "Praveen Kumar Pandey / カジュアル・パズル · App Store 新着",
+      "description": "RadhaMukundan designs mobile apps and games and publishes books across education, health, astrology and productivity.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850890220"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://radhamukundan.com/assets/og-image.jpg"
+    },
+    {
+      "id": "5b015cc2a265",
+      "url": "https://apps.apple.com/jp/app/id6851047778",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Ascendant Arena: オートバトルRPG",
+      "headline": "Torjus Borg / ストラテジー・ロールプレイング · App Store 新着",
+      "description": "Torjus Borgの「Ascendant Arena: オートバトルRPG」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Ascendant Arena: オートバトルRPG」に…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851047778"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/4b/21/6e4b21eb-5643-e5f6-b50c-c23bafa769a6/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "afcf49c2895f",
+      "url": "https://apps.apple.com/jp/app/id6850629691",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Baku Eater: Cozy Virtual Pet",
+      "headline": "Alexander Milovidov / ライフスタイル · App Store 新着",
+      "description": "Alexander Milovidovの「Baku Eater: Cozy Virtual Pet」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Baku Eater: Cozy V…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850629691"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ライフスタイル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/0e/ce/df0ece94-657e-9026-cfe2-74ae95578364/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "1a5b2064f0e8",
+      "url": "https://battle-blockduel.pages.dev/",
+      "host": "battle-blockduel.pages.dev",
+      "region": "global",
+      "title": "BATTLE! ブロック対決",
+      "headline": "CHUN-HUI HUANG / カジュアル・パズル · App Store 新着",
+      "description": "霓虹電競風的直式方塊對戰！和真人即時 PK，3 分鐘內先 KO 對手 5 次就贏。還有牌位賽衝段、好友切磋和單人挑戰，手機打開網址就能玩。",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850141818"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "247d3db5623b",
+      "url": "https://brainy-day.replit.app/",
+      "host": "brainy-day.replit.app",
+      "region": "global",
+      "title": "Brainy Day",
+      "headline": "sunil na / 単語・パズル · App Store 新着",
+      "description": "sunil na / 単語・パズル · App Store 新着",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6849439667"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "単語",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "feb50958e2e4",
+      "url": "https://apps.apple.com/jp/app/id6851371166",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Bruiser: Squeeze & Smash",
+      "headline": "Abolfazl Shirkavand / アクション・カジュアル · App Store 新着",
+      "description": "Abolfazl Shirkavandの「Bruiser: Squeeze & Smash」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Bruiser: Squeeze & Sma…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851371166"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/2a/a2/a52aa2fd-5fea-8869-cd9a-3b0951bb81de/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "1ac1eddfd6eb",
+      "url": "https://two-headedogre.hher-new.workers.dev/",
+      "host": "two-headedogre.hher-new.workers.dev",
+      "region": "global",
+      "title": "Bullet Time Duel",
+      "headline": "Nikita Butenko / アクション・ストラテジー · App Store 新着",
+      "description": "Two-headed ogre — game development studio. A new adventure awaits.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850718824"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "ストラテジー"
+      ],
+      "categories": [
+        "company",
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "2ff8b19fb46c",
+      "url": "https://dynamicfuture.net/bwgame",
+      "host": "dynamicfuture.net",
+      "region": "global",
+      "title": "BW – A Bible Words Game",
+      "headline": "DynamicFuture / トリビア・単語 · App Store 新着",
+      "description": "BW – A Bible Words Game: a Bible game for family and friends.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850553666"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "トリビア",
+        "単語"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "05b76e36eb7c",
+      "url": "https://canastago.com/en/",
+      "host": "canastago.com",
+      "region": "global",
+      "title": "CanastaGo",
+      "headline": "Dmitriy Romanov / エンターテインメント・カード · App Store 新着",
+      "description": "Team Canasta in your browser. Play with friends, people around the world, and bots.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6844550244"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント",
+        "カード"
+      ],
+      "categories": [
+        "browser",
+        "goods"
+      ],
+      "platforms": [
+        "mobile",
+        "browser"
+      ],
+      "points": null,
+      "image": "https://canastago.com/landing-media/en-table.webp"
+    },
+    {
+      "id": "82e699134a2f",
+      "url": "https://krumo.games/",
+      "host": "krumo.games",
+      "region": "global",
+      "title": "Cat Islands：猫のロジックパズル",
+      "headline": "Dmytro Krupenko / パズル・カジュアル · App Store 新着",
+      "description": "Krumo Games is an independent game studio creating playful worlds, made with care. Discover our latest games.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851278384"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://krumo.games/krumo/images/og.jpg"
+    },
+    {
+      "id": "3f109a240485",
+      "url": "https://apps.apple.com/jp/app/id6851116440",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "ChakiRotd2-Flux Loom",
+      "headline": "Cibele Assuncao / ゲーム · App Store 新着",
+      "description": "Cibele Assuncaoの「ChakiRotd2-Flux Loom」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ChakiRotd2-Flux Loom」に似たゲームを見る…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851116440"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/2d/53/fa2d534b-4ada-7493-1840-0186a6a29527/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "9b3a9fe38089",
+      "url": "https://apps.apple.com/jp/app/id6831327076",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Cheat Codes for VI: Unofficial",
+      "headline": "Sirwan Mohammad / ユーティリティ · App Store 新着",
+      "description": "Sirwan Mohammadの「Cheat Codes for VI: Unofficial」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Cheat Codes for VI: …",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6831327076"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ユーティリティ"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/b5/69/91b56927-1651-f30b-bfd3-5105793ad2ce/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "5c14087d7e07",
+      "url": "https://apps.apple.com/jp/app/id6850866801",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Chimney Pop: Offline Games",
+      "headline": "Emin Grbo / アクション・エンターテインメント · App Store 新着",
+      "description": "Emin Grboの「Chimney Pop: Offline Games」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Chimney Pop: Offline Games」に似た…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850866801"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/e5/ce/c3e5ce46-8f45-edf8-ea2f-d97dd9e36266/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "5dbd7ba79f2b",
+      "url": "https://www.skylinesgames.com/games/choostop",
+      "host": "skylinesgames.com",
+      "region": "global",
+      "title": "Choostop：電車の運転ゲーム",
+      "headline": "MUHAMMED TAHA AKTAS / シミュレーション・カジュアル · App Store 新着",
+      "description": "Choostop: Train Driving Game is a cute 3D train-driving game for phones from Skylines Games: keep the speed limits, set…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6842301989"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.skylinesgames.com/cards/choostop/en-20261203105047754-974bdb9a.jpg"
+    },
+    {
+      "id": "367cb0eb590c",
+      "url": "https://games.machware.com.tr/en/games/chopzy",
+      "host": "games.machware.com.tr",
+      "region": "global",
+      "title": "Chopzy",
+      "headline": "MACHWARE TEKNOLOJİ ANONİM ŞİRKETİ / ゲーム · App Store 新着",
+      "description": "Tap left or right, chop the tree and dodge the branches. Beat your high score!",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6826735310"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://games.machware.com.tr/og/en/game/chopzy"
+    },
+    {
+      "id": "a8674af999b5",
+      "url": "https://apps.apple.com/jp/app/id6851761670",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "CitCit",
+      "headline": "ugur acil / カード・パズル · App Store 新着",
+      "description": "ugur acilの「CitCit」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「CitCit」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851761670"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カード",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/6c/89/ca6c8931-75af-6cda-55c7-58e0ac64b042/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "77f5ce799352",
+      "url": "https://danellsaucy.github.io/coredelve-site/",
+      "host": "danellsaucy.github.io",
+      "region": "global",
+      "title": "Core Delve",
+      "headline": "Danell Forbes / カジュアル・シミュレーション · App Store 新着",
+      "description": "Core Delve is an 8-bit idle mining game for iPhone and iPad. Dig through 12 pixel worlds, smash Guardian bosses and pla…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850400370"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "7d0455d8c420",
+      "url": "https://www.crownfray.com/",
+      "host": "crownfray.com",
+      "region": "global",
+      "title": "CROWNFRAY",
+      "headline": "MAIKOL SPERANZA / ストラテジー・ボード · App Store 新着",
+      "description": "Il Re ha perso la memoria. La Regina ha un segreto. Esplora i cinque regni e affronta cinque sfide di scacchi nel brows…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851756330"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "ボード"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.crownfray.com/assets/minuto-condividi.jpg"
+    },
+    {
+      "id": "9c7d3b429cad",
+      "url": "https://games.kjlabs.studio/",
+      "host": "games.kjlabs.studio",
+      "region": "global",
+      "title": "Daily Brain Club: Gry Logiczne",
+      "headline": "KACPER MAJCHER / ボード・パズル · App Store 新着",
+      "description": "Official pages for KJ Labs Studio mobile games — privacy, terms, and support.",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6848254411"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード",
+        "パズル"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "c028fb378a27",
+      "url": "https://apps.apple.com/jp/app/id6852090630",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Don't Turn Around: Puf's Night",
+      "headline": "Osman Mahmut Dogan / アドベンチャー・パズル · App Store 新着",
+      "description": "Osman Mahmut Doganの「Don",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852090630"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アドベンチャー",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/94/42/56944238-b8d0-1476-0626-6f7fb4149026/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "ba69d19c2b82",
+      "url": "https://apps.apple.com/jp/app/id6851721837",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Duelandia: Country Duels",
+      "headline": "Marvin Titz / ファミリー・カジュアル · App Store 新着",
+      "description": "Marvin Titzの「Duelandia: Country Duels」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Duelandia: Country Duels」に似たゲー…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851721837"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/58/41/ac58419d-09bf-fb2c-0507-02f217b798e4/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "938e149c627e",
+      "url": "https://apps.apple.com/jp/app/id6851907336",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Flavalanche: Eat the City",
+      "headline": "Stainz ltd / ファミリー・カジュアル · App Store 新着",
+      "description": "Stainz ltdの「Flavalanche: Eat the City」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Flavalanche: Eat the City」に似たゲ…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851907336"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b6/53/ecb653aa-4bc7-31da-fb83-b0dddce7107f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "b4d7372979e5",
@@ -19033,7 +19960,7 @@
       "region": "jp",
       "title": "ユニゾン - 色合わせパズル",
       "headline": "Go Yoshida / カジュアル・パズル · App Store 新着",
-      "description": "キューブを十字に回転させて色をそろえる、単純だけど難しいパズルゲーム。",
+      "description": "A simple yet challenging puzzle game: rotate cubes in a cross pattern to match all colors.",
       "publishedAt": "2026-12-01T08:18:01.000Z",
       "addedAt": "2026-12-01T20:30:25.529Z",
       "source": "App Store",
@@ -19304,7 +20231,7 @@
       "region": "global",
       "title": "Arrow Circuit",
       "headline": "Ercan Taskiran / カジュアル・パズル · App Store 新着",
-      "description": "Okun ucundan tahta kenarına kadar bir çizgi düşün. Aradaki tek bir dolu kare bile yolu kapatır. Bu rehberde süre yok. K…",
+      "description": "Aynı çizgide birbirine bağlı oklar birlikte çıkar. Önce en öndeki okun ucundan kenara kadar bak. Arada başka bir ok var…",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "addedAt": "2026-12-01T20:30:25.529Z",
       "source": "App Store",
@@ -19370,7 +20297,7 @@
       "region": "global",
       "title": "Arrows Escape by JL Prime",
       "headline": "LIEW CHUN HAN / カジュアル・パズル · App Store 新着",
-      "description": "Arrows Escape is a free logic puzzle for Android. Untangle the arrows, clear 200 levels, collect 39 pictures and play a…",
+      "description": "Arrows Escape is a free logic puzzle for Android and iPhone. Untangle the arrows, clear 200 levels, collect 39 pictures…",
       "publishedAt": "2026-12-01T08:00:00.000Z",
       "addedAt": "2026-12-01T20:30:25.529Z",
       "source": "App Store",
@@ -22636,6 +23563,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/c4/76/55c4762e-7bb6-a41a-da50-0c41ea4c14c6/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d026d6c90324",
+      "url": "https://sangokushi-senkiban.qookkagames.jp/",
+      "host": "sangokushi-senkiban.qookkagames.jp",
+      "region": "jp",
+      "title": "三國志 戦棋版",
+      "headline": "Qookka Entertainment Limited / ストラテジー・ロールプレイング · App Store 新着",
+      "description": "『三國志 戦棋版』は、コーエーテクモゲームスの『三國志14』公式ライセンスを受け、Qookka Gamesが開発したSRPG×SLGの革新作です。 『三國志 戦棋版』は、SRPGならではの奥深い戦術性と、SLGならではの大規模な同盟戦を融…",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "addedAt": "2026-12-27T19:54:20.835Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6757841977"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "72280dfca8cd",
@@ -45785,181 +46745,6 @@
       "platforms": [],
       "points": null,
       "image": "https://brokewizards.com/assets/og-image.png"
-    },
-    {
-      "id": "ec49a7e5410e",
-      "url": "https://brimstone.games/",
-      "host": "brimstone.games",
-      "region": "global",
-      "title": "Indie World 2026.10.28",
-      "headline": "「Indie World 2026.10.28」発表情報まとめ。話題作「Order of the Sinking Star」やSwitch2版「都市伝説解体センター」がいきなり発…",
-      "description": "Crafting games with charm",
-      "publishedAt": "2026-10-28T16:08:54.000Z",
-      "addedAt": "2026-10-28T16:30:21.282Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/053/G105389/20261029004/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "indie"
-      ],
-      "platforms": [
-        "switch2"
-      ],
-      "points": null,
-      "image": "https://static1.squarespace.com/static/58906dc2f7e0ab3023e28e15/t/5cd58e06f9619a9c79d3b7b1/1734974141975/2019+05+-+Social+Media+Logo.png?format=1500w"
-    },
-    {
-      "id": "6fef47c0f111",
-      "url": "https://www.foxandfrog.net/",
-      "host": "foxandfrog.net",
-      "region": "jp",
-      "title": "狐ト蛙ノ旅 アダシノ島のコトロ鬼",
-      "headline": "狐の少女と蛙が不気味な島を彷徨う。「狐ト蛙ノ旅 アダシノ島のコトロ鬼」がSwitch2 / Switch向けに2027年春に配信決定",
-      "description": "狐ト蛙ノ旅 Kitsune: The Journey of Adashino is a 3d adventure game. Fox, a girl who finds herself on Adashino Island and sta…",
-      "publishedAt": "2026-10-28T15:23:45.000Z",
-      "addedAt": "2026-10-28T15:30:17.513Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/053/G105389/20261029002/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch",
-        "switch2"
-      ],
-      "points": null,
-      "image": "https://static.wixstatic.com/media/b2c484_3ffd19322c5d4dfab5b9d6cc87b41ca1%7Emv2.png/v1/fit/w_2500,h_1330,al_c/b2c484_3ffd19322c5d4dfab5b9d6cc87b41ca1%7Emv2.png"
-    },
-    {
-      "id": "71ef767f720f",
-      "url": "https://threadsoftimegame.com/ja",
-      "host": "threadsoftimegame.com",
-      "region": "jp",
-      "title": "クロノ・トリガー",
-      "headline": "『クロノ・トリガー』『FF』の影響を受けたRPG『スレッド・オブ・タイム』が2027年夏に配信決定。恐竜が闊歩する原始時代から遠い未来まで、各時代の英雄たちと時空を超えて冒険",
-      "description": "Threads of Time is an upcoming 2.5D time traveling JRPG inspired by Chrono Trigger and Final Fantasy developed by Riyo …",
-      "publishedAt": "2026-10-28T14:52:47.000Z",
-      "addedAt": "2026-10-28T16:30:21.282Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610283s"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "9e5eb4a51b18",
-      "url": "https://umdc.shueisha-games.com/",
-      "host": "umdc.shueisha-games.com",
-      "region": "jp",
-      "title": "都市伝説解体センター",
-      "headline": "『都市伝説解体センター』Nintendo Switch 2 Editionが配信開始。廻屋やあざみたちの未公開シーンを鑑賞できるギャラリー機能を追加",
-      "description": "「都市伝説解体センター」は、インターネット上に飛び交ういくつかの都市伝説をテーマに、推理ミステリーのようなシナリオと、サイケデリックなピクセルアートで紡ぐ、連続ドラマ形式のアドベンチャーゲーム。",
-      "publishedAt": "2026-10-28T14:16:26.000Z",
-      "addedAt": "2026-10-28T15:30:17.513Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610283q"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2"
-      ],
-      "points": null,
-      "image": "https://umdc.shueisha-games.com/images/ogp.jpg"
-    },
-    {
-      "id": "571cb1dfea50",
-      "url": "https://www.rhythmdr.com/",
-      "host": "rhythmdr.com",
-      "region": "jp",
-      "title": "Rhythm Doctor",
-      "headline": "「7拍目」にボタンを押して患者を治療するリズムゲーム『Rhythm Doctor』のSwitch 2版が12月に配信決定",
-      "description": "「7拍目」にボタンを押して患者を治療するリズムゲーム『Rhythm Doctor』のSwitch 2版が12月に配信決定",
-      "publishedAt": "2026-10-28T14:13:06.000Z",
-      "addedAt": "2026-10-28T16:00:17.203Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610282w"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "fd22b0e8507f",
-      "url": "https://playism.com/game/ootss/",
-      "host": "playism.com",
-      "region": "jp",
-      "title": "The Witness",
-      "headline": "『The Witness』開発者による新作パズルゲーム『Order of the Sinking Star』がSwitch 2、PS5向けに配信開始。10年の歳月をかけて作られた…",
-      "description": "『Order of the Sinking Star』（オーダー オブ ザ シンキングスター）は、『Braid』『The Witness』で知られる伝説的なゲームディレクター、ジョナサン・ブロウが手掛ける大規模パズルアドベンチャーです。1…",
-      "publishedAt": "2026-10-28T14:09:00.000Z",
-      "addedAt": "2026-10-28T16:00:17.203Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610283h"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2",
-        "ps"
-      ],
-      "points": null,
-      "image": "https://playism.com/wp-content/uploads/2026/09/JPKeyArt_1920x1080_withlogo.png"
     },
     {
       "id": "7b32d809ef99",
