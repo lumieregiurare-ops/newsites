@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-27T07:57:04.455Z",
+  "updatedAt": "2026-12-27T15:15:36.491Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1484,
+  "total": 1491,
   "regions": {
-    "jp": 1092,
-    "global": 392
+    "jp": 1091,
+    "global": 400
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 58
+      "count": 59
     },
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 168
+      "count": 165
     },
     {
       "id": "anniversary",
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 190
+      "count": 191
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 230
+      "count": 229
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 443
+      "count": 442
     },
     {
       "id": "indie",
@@ -50,12 +50,12 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 38
+      "count": 37
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 159
+      "count": 160
     },
     {
       "id": "media",
@@ -65,12 +65,12 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 534
+      "count": 546
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 162
+      "count": 161
     }
   ],
   "platforms": [
@@ -82,12 +82,12 @@
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 32
+      "count": 33
     },
     {
       "id": "xbox",
@@ -97,17 +97,17 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 135
+      "count": 136
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 692
+      "count": 703
     },
     {
       "id": "browser",
       "label": "ブラウザ",
-      "count": 21
+      "count": 20
     },
     {
       "id": "arcade",
@@ -121,16 +121,102 @@
     }
   ],
   "sources": [
+    "Inside",
+    "電ファミニコゲーマー",
     "App Store",
     "AppBank",
-    "Inside",
     "Game*Spark",
-    "電ファミニコゲーマー",
     "4Gamer",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "3c5b149c0e7f",
+      "url": "https://www.gu-global.com/jp/ja/feature/contents/collaboration/peanuts",
+      "host": "gu-global.com",
+      "region": "jp",
+      "title": "スヌーピー",
+      "headline": "GUの「スヌーピー」コラボ、いよいよ発売！“仲間たちとのパーティ”テーマのルームウェア全8種",
+      "description": "GUの「スヌーピー」コラボ、いよいよ発売！“仲間たちとのパーティ”テーマのルームウェア全8種",
+      "publishedAt": "2026-12-27T13:00:03.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/27/193427.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "6f2912871e98",
+      "url": "https://www.falcom.co.jp/sora2/",
+      "host": "falcom.co.jp",
+      "region": "jp",
+      "title": "DQモンスターズ4",
+      "headline": "2026年はRPG豊作の年！最新作『DQモンスターズ4』からHD-2D『FF レゾナンス』まで没頭したい大作RPG5選【特集】",
+      "description": "ふたりはいつかまた逢える――『空の軌跡 the 2nd』好評発売中【Switch2・Switch・PS5・Steam】",
+      "publishedAt": "2026-12-27T12:00:02.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "Inside",
+      "sources": [
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/27/193426.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [
+        "switch2",
+        "ps",
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.falcom.co.jp/sora2/assets/og.jpg"
+    },
+    {
+      "id": "224fac104212",
+      "url": "https://lp.tokusatsu-fc.jp/share/",
+      "host": "lp.tokusatsu-fc.jp",
+      "region": "jp",
+      "title": "仮面ライダーシノビ",
+      "headline": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
+      "description": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
+      "publishedAt": "2026-12-27T08:32:42.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261227g"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "b4d7372979e5",
       "url": "https://www.gingerbeardman.com/apps/stuntopia/",
@@ -237,7 +323,7 @@
       "region": "jp",
       "title": "イース",
       "headline": "『イース』次回作がすでに始動",
-      "description": "『イース』次回作がすでに始動",
+      "description": "ぽち袋プレゼントキャンペーン！★本商品は、ファルコムショップ感謝祭の対象商品です★ファルコム感謝祭を同時開催！対象商品を含む 税込5,000円以上ご購入いただいたお客様に、発送1件につき『ファルコムオリジナルぽち袋（3種入）』を1セットプ…",
       "publishedAt": "2026-12-27T06:40:00.000Z",
       "addedAt": "2026-12-27T07:57:04.455Z",
       "source": "AppBank",
@@ -251,11 +337,13 @@
         "ゲーム"
       ],
       "categories": [
-        "teaser"
+        "campaign",
+        "teaser",
+        "event"
       ],
       "platforms": [],
       "points": null,
-      "image": ""
+      "image": "https://www.falcom.co.jphttps//www.falcom.co.jp/page/wp-content/uploads/2026/10/falcomcalendar2027-r.webp"
     },
     {
       "id": "576bf16a9f40",
@@ -339,6 +427,235 @@
         "anniversary"
       ],
       "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "4db54f592193",
+      "url": "https://apps.apple.com/jp/app/id6840480198",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "One Detective",
+      "headline": "demelos LLC / ファミリー・エンターテインメント · App Store 新着",
+      "description": "demelos LLCの「One Detective」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「One Detective」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-27T01:22:15.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6840480198"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/c5/2a/69c52a88-c514-56ba-3ea1-226537573a28/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "aa7ac50e6a78",
+      "url": "https://4ory.com/",
+      "host": "4ory.com",
+      "region": "global",
+      "title": "Orbel - Tower Defense Offline",
+      "headline": "ali safer / ストラテジー・アクション · App Store 新着",
+      "description": "تطبيقات وألعاب بالعربية والإنجليزية لأجهزة iPhone و Android.",
+      "publishedAt": "2026-12-27T00:59:30.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852203651"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "アクション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "1420e7c24e33",
+      "url": "https://apps.apple.com/jp/app/id6851282831",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Last Move: Block Puzzle by YBC",
+      "headline": "Yusuf Burak Cakmak / パズル · App Store 新着",
+      "description": "Yusuf Burak Cakmakの「Last Move: Block Puzzle by YBC」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Last Move: Block …",
+      "publishedAt": "2026-12-27T00:36:27.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851282831"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/eb/44/33eb447e-46a0-9fe1-f566-2683b03f4cb4/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d12026add261",
+      "url": "https://apps.apple.com/jp/app/id6851863564",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "Idle Pet Hunter",
+      "headline": "FATIH MERCAN / カジュアル・ロールプレイング · App Store 新着",
+      "description": "FATIH MERCANの「Idle Pet Hunter」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Idle Pet Hunter」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-26T23:43:27.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851863564"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "ロールプレイング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/9e/73/049e73a2-5440-c17b-77b8-fb41399e320d/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "1db9c6c4bc6c",
+      "url": "https://www.victoriumsoft.site/",
+      "host": "victoriumsoft.site",
+      "region": "global",
+      "title": "OrbCascade: Ocean Puzzles",
+      "headline": "meral odemis / パズル・カジュアル · App Store 新着",
+      "description": "VictoriumSoft Android ve iOS oyunları, mobil uygulamalar, web yazılımları ve Ar-Ge çözümleri geliştirir. Google Play ve…",
+      "publishedAt": "2026-12-26T23:43:07.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852175149"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.victoriumsoft.site/assets/victoriumsoft-brand-poster.png"
+    },
+    {
+      "id": "f21321677c6b",
+      "url": "https://www.russellcode.com/games/jetlag-jam",
+      "host": "russellcode.com",
+      "region": "global",
+      "title": "Jetlag Jam",
+      "headline": "GUNAY OZER / パズル・カジュアル · App Store 新着",
+      "description": "Clear the airport jam and take everyone home.",
+      "publishedAt": "2026-12-26T23:09:42.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851314626"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.russellcode.com/games/jetlag-jam/feature.png"
+    },
+    {
+      "id": "3ea80f735adf",
+      "url": "https://fremxhk.github.io/quointile-support.html",
+      "host": "fremxhk.github.io",
+      "region": "global",
+      "title": "QuoinTile：真鍮活字",
+      "headline": "Ho Kit Cheung / エンターテインメント · App Store 新着",
+      "description": "Ho Kit Cheung / エンターテインメント · App Store 新着",
+      "publishedAt": "2026-12-26T22:37:52.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852059306"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
       "points": null,
       "image": ""
     },
@@ -1297,6 +1614,171 @@
       "image": "https://grummelpott.com/wp-content/app/bilder/gp_banner.webp"
     },
     {
+      "id": "9111334ff054",
+      "url": "https://sachnoikhoinghiep-cell.github.io/underblast-site/",
+      "host": "sachnoikhoinghiep-cell.github.io",
+      "region": "global",
+      "title": "Underblast: Chain Mining",
+      "headline": "HUYNH VAN KHOE / カジュアル・シミュレーション · App Store 新着",
+      "description": "HUYNH VAN KHOE / カジュアル・シミュレーション · App Store 新着",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6851930331"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジュアル",
+        "シミュレーション"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "290025ba2e1f",
+      "url": "https://fremxhk.github.io/abacusweft-support.html",
+      "host": "fremxhk.github.io",
+      "region": "global",
+      "title": "AbacusWeft：数字の織物",
+      "headline": "Ho Kit Cheung / エンターテインメント · App Store 新着",
+      "description": "Ho Kit Cheung / エンターテインメント · App Store 新着",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852070522"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "75ede95201be",
+      "url": "https://www.allezupphotographe.com/",
+      "host": "allezupphotographe.com",
+      "region": "global",
+      "title": "AbracaBOUM",
+      "headline": "Allez-Up Photographe Inc / アクション・パズル · App Store 新着",
+      "description": "Jeux vidéo, informatique et montage photo. AbracaBOUM · Galerie365 · AllezUp Photographe",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6850872557"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "アクション",
+        "パズル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "ed1b1f70e8b3",
+      "url": "https://singcang.github.io/cabin/acornaces/",
+      "host": "singcang.github.io",
+      "region": "global",
+      "title": "Acorn Aces：ちびっこ飛行機レース",
+      "headline": "Binh Le thanh / ファミリー・レーシング · App Store 新着",
+      "description": "Help for Acorn Aces: Tiny Plane Racing, a racing game for iPhone and iPad.",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852004840"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ファミリー",
+        "レーシング"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "267baec2557e",
+      "url": "https://www.elaystudios.com.tr/",
+      "host": "elaystudios.com.tr",
+      "region": "global",
+      "title": "Adam Asmaca: İpuçlu Kelime",
+      "headline": "SEMIH KAYA / 単語・パズル · App Store 新着",
+      "description": "Elay Studios: Elay yapay zekâ asistanı (Windows, Linux, Android), mobil uygulamalar ve oyunlar.",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6849642652"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "単語",
+        "パズル"
+      ],
+      "categories": [
+        "company",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
       "id": "9a43b9a93e31",
       "url": "https://www.residentevil.com/requiem/en-asia/products/",
       "host": "residentevil.com",
@@ -1811,6 +2293,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/778/G077853/20261225013/"
+        },
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261227l"
         }
       ],
       "tags": [
@@ -18353,7 +18839,7 @@
       "region": "global",
       "title": "DungeonBox",
       "headline": "Foxtail Games LLC / ロールプレイング・カジュアル · App Store 新着",
-      "description": "A fantasy party game for up to 8 players. Everyone plays from their phone: type your idea, vote for the best one, roll …",
+      "description": "A fantasy party game for up to 8 players, played from your phones: type your idea, vote for the best one, roll the dice…",
       "publishedAt": "2026-12-01T20:30:34.166Z",
       "addedAt": "2026-12-01T20:30:25.529Z",
       "source": "App Store",
@@ -18390,7 +18876,7 @@
       "region": "global",
       "title": "Alien Roll: 宇宙人の玉転がしレース",
       "headline": "Michael Dube / レーシング・アドベンチャー · App Store 新着",
-      "description": "A 3D rolling-ball race home, from San Diego to Alaska. Coming to the App Store on December 2, 2026. No ads, no tracking…",
+      "description": "A 3D rolling-ball race home, from San Diego to Alaska. Free on the App Store. No ads, no tracking, plays offline.",
       "publishedAt": "2026-12-01T20:30:34.166Z",
       "addedAt": "2026-12-01T20:30:25.529Z",
       "source": "App Store",
@@ -21367,7 +21853,7 @@
       "region": "jp",
       "title": "Bayview Nights",
       "headline": "MIGMIG DIJITAL PLATFORM ANONIM SIRKETI / ロールプレイング・アドベンチャー · App Store 新着",
-      "description": "MIGMIG DIJITAL PLATFORM ANONIM SIRKETIの「Bayview Nights」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「Bayview Night…",
+      "description": "MIGMIG DIJITAL PLATFORM ANONIM SIRKETIの「Night Crew: Emergency Story」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「…",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "addedAt": "2026-11-29T19:00:21.824Z",
       "source": "App Store",
@@ -21391,7 +21877,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/7a/63/7c7a636e-b295-5423-7a58-f150a21ebdc6/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/43/2a/a3432a50-cee3-3f95-eee5-a7f036eb08a5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "3e1325559ed3",
@@ -21729,7 +22215,7 @@
       "region": "global",
       "title": "Circuit Sundown",
       "headline": "OBX Software Corporation / レーシング・エンターテインメント · App Store 新着",
-      "description": "Explore ten mobile apps by OBX Software, including Dead Meridian, BooBuster: Neon Ghost Runner, Emoji Fusion, LucidAR, …",
+      "description": "Explore eleven mobile apps by OBX Software, including Duskline 9, Dead Meridian, BooBuster: Neon Ghost Runner, Emoji Fu…",
       "publishedAt": "2026-11-29T08:00:00.000Z",
       "addedAt": "2026-11-29T19:00:21.824Z",
       "source": "App Store",
@@ -22324,12 +22810,17 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/318/G031841/20261127026/"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/27/193428.html"
         }
       ],
       "tags": [
         "ゲーム",
         "Android",
-        "スマホ"
+        "スマホ",
+        "特設サイト"
       ],
       "categories": [
         "campaign"
@@ -35110,6 +35601,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/261226d"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/27/176584.html"
         }
       ],
       "tags": [
@@ -45379,33 +45874,6 @@
       "image": ""
     },
     {
-      "id": "994759be44bb",
-      "url": "https://www.witchbrook.com/",
-      "host": "witchbrook.com",
-      "region": "global",
-      "title": "Witchbrook",
-      "headline": "海辺の魔法学校で，新生活を満喫するシミュレータ「Witchbrook」，2027年1月28日に発売決定",
-      "description": "Study magic at Witchbrook College, build a life in the seaside town of Mossport, and take to the skies on your broom. A…",
-      "publishedAt": "2026-10-28T14:51:50.000Z",
-      "addedAt": "2026-10-28T15:00:21.089Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/895/G089563/20261028055/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.witchbrook.com/assets/img/social-card.png"
-    },
-    {
       "id": "9e5eb4a51b18",
       "url": "https://umdc.shueisha-games.com/",
       "host": "umdc.shueisha-games.com",
@@ -45492,284 +45960,6 @@
       ],
       "points": null,
       "image": "https://playism.com/wp-content/uploads/2026/09/JPKeyArt_1920x1080_withlogo.png"
-    },
-    {
-      "id": "eb1f37bd493e",
-      "url": "https://ggame.jp/",
-      "host": "ggame.jp",
-      "region": "jp",
-      "title": "バトオペ2",
-      "headline": "『バトオペ2』に☆4機体「クロスボーン・ガンダムX-0」「ファントム」などが登場決定。『機動戦士クロスボーン・ガンダム ゴースト』より",
-      "description": "ガンダムゲームの公式ポータルサイト（GPG）です。ガンダムゲームの最新情報はここでチェック！",
-      "publishedAt": "2026-10-28T12:24:59.000Z",
-      "addedAt": "2026-10-28T12:30:19.051Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610283c"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://ggame.jp/images/pc/common/img_gpg.jpg"
-    },
-    {
-      "id": "2cf97e0f8b95",
-      "url": "https://bobobo-sp.ggame.jp/jp/",
-      "host": "bobobo-sp.ggame.jp",
-      "region": "jp",
-      "title": "機動戦士ガンダム バトルオペレーション3",
-      "headline": "シリーズ最新作『機動戦士ガンダム バトルオペレーション3』発表！宇宙世紀に加え、オルタナティブ作品が本作参戦―量産機も多数",
-      "description": "「バトルオペレーション」シリーズ最新作！『機動戦士ガンダムシリーズ』より様々なモビルスーツが登場する、基本プレイ無料の多人数オンラインチームバトル。重厚感の溢れる戦場がよりパワーアップし、戦況を変える「SPスキル」が新要素として追加！モビ…",
-      "publishedAt": "2026-10-28T11:59:37.000Z",
-      "addedAt": "2026-10-28T13:00:18.448Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/28/174194.html"
-        },
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/28/190001.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610282v"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105405/20261029022/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://bobobo-sp.ggame.jp/ogp.png"
-    },
-    {
-      "id": "47800d39b4ae",
-      "url": "https://www.arknights.jp/",
-      "host": "arknights.jp",
-      "region": "jp",
-      "title": "アークナイツ",
-      "headline": "『アークナイツ』常設イベント「生息演算『新たな礎』」10月28日より開催！マウンテン専用コーデ「ハードコアライダー」などが報酬に",
-      "description": "Yostarより好評配信中のスマホRPG『アークナイツ』公式サイト。美麗なイラストと豪華声優陣によるキャラクターで彩られる本格戦略タワーディフェンス。",
-      "publishedAt": "2026-10-28T11:30:03.000Z",
-      "addedAt": "2026-10-28T11:30:16.631Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/28/190002.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611102p"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/442/G044288/20261110043/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "prereg",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://webusstatic.oss-us-east-1.aliyuncs.com/ark_jp_web/pc/arknights_thumbnail.png"
-    },
-    {
-      "id": "f2044818fa0c",
-      "url": "https://www.pocoapokemon.jp/ja/",
-      "host": "pocoapokemon.jp",
-      "region": "jp",
-      "title": "ぽこ あ ポケモン",
-      "headline": "『ぽこ あ ポケモン』の「リラックスBGMメドレー」がYouTubeで公開。“約1時間”にわたって流れるチルい音楽で作業も捗りそう",
-      "description": "『ぽこ あ ポケモン』公式サイト。ポケモン初のスローライフ・サンドボックスゲーム！ 2026年3月5日（木）世界同時発売！",
-      "publishedAt": "2026-10-28T11:10:48.000Z",
-      "addedAt": "2026-10-28T11:30:16.631Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610282u"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.pocoapokemon.jp/assets/og/ja/og.jpg"
-    },
-    {
-      "id": "73fba112aaf4",
-      "url": "https://coldcall.mingo.games/",
-      "host": "coldcall.mingo.games",
-      "region": "jp",
-      "title": "ColdCall: Telesales Sim",
-      "headline": "資産運用商品を売り込むため，電話営業に挑むシミュレーション「ColdCall: Telesales Sim」，体験版配信開始。弾幕となった相手の発言を見極めながら，契約を成立させろ",
-      "description": "Cold-call strangers and sell them investments in this dark comedy. Their words fly at you. Dodge insults, catch a yes a…",
-      "publishedAt": "2026-10-28T09:09:54.000Z",
-      "addedAt": "2026-10-28T09:30:17.878Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/053/G105383/20261028029/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://coldcall.mingo.games/img/og.png"
-    },
-    {
-      "id": "d026d6c90324",
-      "url": "https://sangokushi-senkiban.qookkagames.jp/",
-      "host": "sangokushi-senkiban.qookkagames.jp",
-      "region": "jp",
-      "title": "三國志 戦棋版",
-      "headline": "『三國志 戦棋版』がなんと『FFタクティクス』とコラボを発表。ラムザやディリータが関羽や趙雲とまさかの共演。SRPG×SLGの融合を目指し、気合の入りまくった新作三国志について、…",
-      "description": "『三國志 戦棋版』は、コーエーテクモゲームスの『三國志14』公式ライセンスを受け、Qookka Gamesが開発したSRPG×SLGの革新作です。 『三國志 戦棋版』は、SRPGならではの奥深い戦術性と、SLGならではの大規模な同盟戦を融…",
-      "publishedAt": "2026-10-28T09:00:28.000Z",
-      "addedAt": "2026-10-28T09:30:17.878Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/kikakuthetower/2610282m"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/045/G104580/20261116023/"
-        },
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6757841977"
-        },
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/12/02/game/3186016.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録",
-        "iOS",
-        "Android",
-        "スマホ",
-        "ストラテジー",
-        "ロールプレイング"
-      ],
-      "categories": [
-        "prereg",
-        "campaign"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "24201970599f",
-      "url": "https://site.nizima-action.com/ja/",
-      "host": "site.nizima-action.com",
-      "region": "jp",
-      "title": "nizima ACTION!!",
-      "headline": "Live2D公式オンライン動画エディター「nizima ACTION!!」に共同編集機能が新登場。VTuberグループのメンバーをまとめて紹介できる「メンバー紹介テンプレート」も…",
-      "description": "nizima ACTION!! は、ブラウザで動くオンライン動画エディターです。ブラウザで気軽にリッチな動画編集をしてみませんか？",
-      "publishedAt": "2026-10-28T08:00:36.000Z",
-      "addedAt": "2026-10-28T08:30:17.695Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261028x"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "browser"
-      ],
-      "platforms": [
-        "browser"
-      ],
-      "points": null,
-      "image": "https://site.nizima-action.com/wp-content/uploads/2025/07/ogp_facebook.png"
-    },
-    {
-      "id": "aaa5411df493",
-      "url": "https://www.vantan.co.jp/special/bunkasai/",
-      "host": "vantan.co.jp",
-      "region": "jp",
-      "title": "モンハン",
-      "headline": "文化祭で『モンハン』を体験!? ジンオウガ討伐謎解き、モンハン飯などが楽しめる「バンタン文化祭2026」が開催決定",
-      "description": "バンタン文化祭2026は2026年11月14日(土)、東京・大阪・名古屋・福岡・札幌の全国5校で同時開催!人気ゲーム「モンスターハンター」との特別コラボレーションが実現し、在校生自らが企画・制作した体験型コンテンツが満載。事前予約はこちら…",
-      "publishedAt": "2026-10-28T07:40:03.000Z",
-      "addedAt": "2026-10-28T08:00:17.783Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/10/28/189978.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/28/174191.html"
-        },
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611042k"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "campaign",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.vantan.co.jp/special/bunkasai/img/og-image.jpg"
     },
     {
       "id": "7b32d809ef99",
@@ -45905,6 +46095,46 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/62/15/0b62152f-6071-3de8-c8cc-ee93d178bb01/Placeholder.mill/1200x630wa.jpg"
     },
     {
+      "id": "6fce58f3969f",
+      "url": "https://www.digimon-alysion.com/",
+      "host": "digimon-alysion.com",
+      "region": "jp",
+      "title": "デジモンカードゲーム",
+      "headline": "「デジモンカードゲーム」をスマホで遊べる「デジモンアリシオン」，事前登録受付を開始。ルールはほぼそのままで，本作限定の新規カードも登場",
+      "description": "デジモンカードゲームNEW PROJECT スマートフォン向けアプリ『デジモンアリシオン』始動！",
+      "publishedAt": "2026-10-28T00:00:00.000Z",
+      "addedAt": "2026-12-27T15:15:36.491Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/893/G089331/20261028008/"
+        },
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6740988190"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録",
+        "iOS",
+        "Android",
+        "スマホ",
+        "カード",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "prereg",
+        "teaser"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://www.digimon-alysion.com/ogp.jpg"
+    },
+    {
       "id": "791edb3d66e0",
       "url": "https://lab.global-gear.jp/",
       "host": "lab.global-gear.jp",
@@ -45979,7 +46209,7 @@
       "region": "jp",
       "title": "いただきますダンジョン",
       "headline": "MASAKI MIENO / ロールプレイング・カジュアル · App Store 新着",
-      "description": "倒して、料理して、食べて、強くなる。iPhone向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。",
+      "description": "倒して、料理して、食べて、強くなる。iPhone・iPad向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。",
       "publishedAt": "2026-10-24T07:00:00.000Z",
       "addedAt": "2026-11-06T07:30:17.359Z",
       "source": "App Store",
