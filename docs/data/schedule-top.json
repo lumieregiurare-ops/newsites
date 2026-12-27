@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:45:44.617Z",
+  "updatedAt": "2026-12-27T07:57:21.369Z",
   "platforms": [
     {
       "id": "switch",
@@ -274,6 +274,26 @@
   ],
   "prereg": [
     {
+      "id": "576bf16a9f40",
+      "title": "破碎之地",
+      "url": "https://www.biligame.com/detail/?id=122852",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-27T06:00:03.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "4人協力ホラー『破碎之地』が発表。ライバーと収益を分配する『Virtual Circle』も最新テストを実施中―日本未上陸の注目ゲーム3選【2026年12月27日】",
+      "description": "bilibili游戏丨你的幻想世界",
+      "source": "Inside",
+      "sourceUrl": "http://www.inside-games.jp/article/2026/12/27/193417.html",
+      "appleId": "",
+      "trackId": ""
+    },
+    {
       "id": "cb91a394df9b",
       "title": "異世界魔王と召喚少女の奴隷魔術",
       "url": "https://g123.jp/game/isekaimaou",
@@ -429,34 +449,21 @@
       "sourceUrl": "https://www.4gamer.net/games/068/G106859/20261218063/",
       "appleId": "",
       "trackId": ""
-    },
-    {
-      "id": "88454c5486ac",
-      "title": "チェンソーマン デビルクラッシュ",
-      "url": "https://devilcrush.com/",
-      "image": "https://devilcrush.com/assets/common/summary.png",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-18T14:16:14.000Z",
-      "releaseText": "2027年7月13日",
-      "releaseSource": "appstore",
-      "count": "",
-      "reward": "",
-      "headline": "「チェンソーマン デビルクラッシュ」，事前登録受付を開始。登録者数に応じて特典が増えるキャンペーンも実施",
-      "description": "事前登録受付中！ ティザームービーや事前登録キャンペーン、ゲームシステムを紹介します。",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/018/G101880/20261218061/",
-      "appleId": "",
-      "appStore": {
-        "url": "https://apps.apple.com/jp/app/id6819987305",
-        "preorder": true,
-        "releaseDate": "2027-07-13T07:00:00Z"
-      },
-      "trackId": "6819987305"
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-27T07:57:21.369Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "破碎之地",
+      "url": "https://www.biligame.com/detail/?id=122852",
+      "image": "",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
     {
       "at": "2026-12-25T14:58:04.322Z",
       "type": "prereg_start",
@@ -512,18 +519,6 @@
         "switch"
       ],
       "to": "2027年1月12日"
-    },
-    {
-      "at": "2026-12-24T15:08:08.534Z",
-      "type": "new",
-      "label": "新規",
-      "title": "シャドウギャングス ゼロ",
-      "url": "https://store-jp.nintendo.com/item/software/D70010000147932",
-      "image": "https://img-eshop.cdn.nintendo.net/i/fe815d5c5232301e34d040cf833394c53953b436a3d93c681dd05f2eea57534e.jpg",
-      "platforms": [
-        "switch"
-      ],
-      "to": "2027年1月14日"
     }
   ]
 }
