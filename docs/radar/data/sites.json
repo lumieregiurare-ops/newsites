@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-28T03:24:39.689Z",
+  "updatedAt": "2026-12-28T12:19:25.050Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1522,
+  "total": 1510,
   "regions": {
-    "jp": 1099,
-    "global": 423
+    "jp": 1090,
+    "global": 420
   },
   "categories": [
     {
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 164
+      "count": 165
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 118
+      "count": 116
     },
     {
       "id": "campaign",
@@ -35,17 +35,17 @@
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 229
+      "count": 228
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 431
+      "count": 423
     },
     {
       "id": "indie",
       "label": "インディー・個人開発",
-      "count": 18
+      "count": 17
     },
     {
       "id": "browser",
@@ -55,39 +55,39 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 162
+      "count": 161
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 51
+      "count": 49
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 588
+      "count": 585
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 161
+      "count": 159
     }
   ],
   "platforms": [
     {
       "id": "switch",
       "label": "Switch",
-      "count": 29
+      "count": 27
     },
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 23
+      "count": 21
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 31
+      "count": 30
     },
     {
       "id": "xbox",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 133
+      "count": 132
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 745
+      "count": 740
     },
     {
       "id": "browser",
@@ -112,7 +112,7 @@
     {
       "id": "arcade",
       "label": "アーケード",
-      "count": 15
+      "count": 14
     },
     {
       "id": "vr",
@@ -121,16 +121,154 @@
     }
   ],
   "sources": [
-    "App Store",
     "電ファミニコゲーマー",
+    "4Gamer",
+    "App Store",
     "Inside",
     "AppBank",
     "Game*Spark",
-    "4Gamer",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "3ac6f513c7f7",
+      "url": "https://www.sanyofoods.co.jp/kirby2027/",
+      "host": "sanyofoods.co.jp",
+      "region": "jp",
+      "title": "星のカービィ",
+      "headline": "『星のカービィ』コラボパッケージの「サッポロ一番 カップスター」が2027年1月中旬に発売。具材を持ったり麺をほおばったりするカービィやワドルディがかわいい",
+      "description": "期間限定の「星のカービィ」パッケージや、対象のカップスターを3個ご購入につき限定デザインのミニポーチが１つもらえる店頭キャンペーンを実施します！",
+      "publishedAt": "2026-12-28T12:18:05.000Z",
+      "addedAt": "2026-12-28T12:19:25.050Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261228u"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.sanyofoods.co.jp/kirby2027/images/ogp_image.jpg"
+    },
+    {
+      "id": "76d1818f3fbe",
+      "url": "https://www.otomate.jp/event/dessert/",
+      "host": "otomate.jp",
+      "region": "jp",
+      "title": "Dessert de Otomate 2027",
+      "headline": "オトメイトのファンイベント「Dessert de Otomate 2027」，配信チケットを販売開始。各種配信チケットの特典も公開",
+      "description": "オトメイトファンイベント「Dessert de Otomate 2027」公式サイトです。",
+      "publishedAt": "2026-12-28T11:41:40.000Z",
+      "addedAt": "2026-12-28T12:19:25.050Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/828/G082877/20261228036/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://www.otomate.jp/event/dessert/img/ogp.jpg?%3E"
+    },
+    {
+      "id": "69280c6d077f",
+      "url": "https://g123.jp/game/themonster",
+      "host": "g123.jp",
+      "region": "jp",
+      "title": "The Monster: Tiny Hatch",
+      "headline": "「The Monster: Tiny Hatch」など，G123の新作3タイトルの事前登録を開始",
+      "description": "『The Monster: Tiny Hatch』は、不思議なタマゴから生まれるちび恐竜を集めて育てる、かわいい恐竜育成ゲーム。タマゴをタップして孵化させ、いろいろな恐竜をコレクション。育てた恐竜でチームを組み、アリーナや遠征、ボスのレッ…",
+      "publishedAt": "2026-12-28T11:23:07.000Z",
+      "addedAt": "2026-12-28T12:19:25.050Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/070/G107080/20261228035/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "事前登録"
+      ],
+      "categories": [
+        "prereg"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/d96ab0eac7b603282048b8d27c5979e14e38c0de1d133b427e865ed8.png"
+    },
+    {
+      "id": "076f3c9b0f1a",
+      "url": "https://end-of-history.worldmap-game.com/",
+      "host": "end-of-history.worldmap-game.com",
+      "region": "jp",
+      "title": "歴史の終わり",
+      "headline": "妻から反乱の計画を打ち明けられることも。中世風シミュレーション「歴史の終わり」，正式版の発売日が2027年1月11日に決定",
+      "description": "『歴史の終わり』は、中世風の世界を舞台にしたサンドボックス型ストラテジーRPGです。主人公であるあなたは、ある日育ての親の元を離れ、無名の浪人として世界を旅することとなります。多数のNPCの思惑が絡み合い、協力や裏切りが交錯する世界で、あ…",
+      "publishedAt": "2026-12-28T10:58:18.000Z",
+      "addedAt": "2026-12-28T12:19:25.050Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/935/G093580/20261228031/"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://end-of-history.worldmap-game.com/images/ogp_ja.jpg"
+    },
+    {
+      "id": "73859b6a709b",
+      "url": "https://www.hj-nocturnetrpg.com/",
+      "host": "hj-nocturnetrpg.com",
+      "region": "jp",
+      "title": "真・女神転生III-NOCTURNE TRPG",
+      "headline": "『真・女神転生III-NOCTURNE TRPG』Kindle版が約2000円引きになる30％オフセールが開催中。『メガテン3』の世界観の中で自由に冒険できるTRPG",
+      "description": "『真・女神転生III-NOCTURNE TRPG』Kindle版が約2000円引きになる30％オフセールが開催中。『メガテン3』の世界観の中で自由に冒険できるTRPG",
+      "publishedAt": "2026-12-28T09:09:04.000Z",
+      "addedAt": "2026-12-28T12:19:25.050Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261228p"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
     {
       "id": "474bef86d3d4",
       "url": "https://pivotsim.com/",
@@ -7210,6 +7348,10 @@
         {
           "name": "4Gamer",
           "url": "https://www.4gamer.net/games/041/G104118/20261221004/"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/28/193459.html"
         }
       ],
       "tags": [
@@ -37061,6 +37203,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/27/176584.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/28/29379.html"
         }
       ],
       "tags": [
@@ -46291,102 +46437,6 @@
       "image": "https://www.theduskbloods.jp/resources/images/common/ogp/ogp_image.png"
     },
     {
-      "id": "c41f26df2c2d",
-      "url": "https://www.dontnod-bourse.com/en/financial-information/regulated-informations/?ID=ACTUS-0-100053",
-      "host": "dontnod-bourse.com",
-      "region": "global",
-      "title": "ライフ イズ ストレンジ",
-      "headline": "初代『ライフ イズ ストレンジ』など手掛けたDON’T NOD、資金難解消に向けた最大85名のレイオフ案に労組が懸念―新作「P14」制作は外注への大幅移行を計画か",
-      "description": "DON",
-      "publishedAt": "2026-10-29T12:00:03.000Z",
-      "addedAt": "2026-10-29T12:00:16.021Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/29/174253.html"
-        },
-        {
-          "name": "GameBusiness.jp",
-          "url": "https://www.gamebusiness.jp/article/2026/10/30/28507.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "824e5cb0d7d9",
-      "url": "https://apps.apple.com/jp/app/id6751485239",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "仮面ライダー DEFENSE WARRIORS",
-      "headline": "『仮面ライダー DEFENSE WARRIORS』1周年記念キャンペーンが10月28日より順次開催！ 「仮面ライダーギーツⅨ」が参戦",
-      "description": "AiiA Corporationの「仮面ライダー DEFENSE WARRIORS」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「仮面ライダー DEFENSE WARRIORS」に似…",
-      "publishedAt": "2026-10-29T11:40:00.000Z",
-      "addedAt": "2026-10-29T12:00:16.021Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/29/game/3147351.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "特設サイト",
-        "周年",
-        "Android"
-      ],
-      "categories": [
-        "campaign",
-        "anniversary",
-        "event"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/6b/a8/8b6ba894-8f8e-bb50-ebe0-d6338c47e2b6/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "6d0b16eb2a2a",
-      "url": "https://cgworld.jp/special/gamegraphicsjam/vol01/start.html",
-      "host": "cgworld.jp",
-      "region": "jp",
-      "title": "GAME GRAPHICS JAM",
-      "headline": "インディーゲームのグラフィックス制作を学ぶ「GAME GRAPHICS JAM」，11月7日にオンライン開催。「ghostpia」「アンリアルライフ」を題材にした講演も",
-      "description": "インディゲームのグラフィック最前線へ――。いま注目のインディゲーム開発者が「グラフィック」を語る！グラフィックに特化したインディゲーム制作ノウハウを学べるオンラインイベントです。",
-      "publishedAt": "2026-10-29T11:24:32.000Z",
-      "addedAt": "2026-10-29T11:30:15.030Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/991/G999101/20261029055/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "indie",
-        "media"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://cgworld.jp/special/gamegraphicsjam/vol01/img/ogp.webp"
-    },
-    {
       "id": "d587c357f33a",
       "url": "https://p.eagate.573.jp/game/jubeat/beyond/",
       "host": "p.eagate.573.jp",
@@ -46412,199 +46462,6 @@
       "platforms": [],
       "points": null,
       "image": "https://p.eagate.573.jp/game/jubeat/beyond/top_banner/jubeat_sns.jpg"
-    },
-    {
-      "id": "a780d94d24e4",
-      "url": "https://alliance-arts.co.jp/villainess/",
-      "host": "alliance-arts.co.jp",
-      "region": "jp",
-      "title": "大悪逆令嬢 ストラテジーオブリリィ",
-      "headline": "悪役令嬢がテーマのターン制ストラテジー「大悪逆令嬢 ストラテジーオブリリィ」，Switch2版とPS5版が12月3日に発売決定",
-      "description": "「大悪逆令嬢 ストラテジーオブリリィ」は〈悪逆令嬢〉スカーレット率いる革命軍を操作し新鋭空中戦艦に備わる配信機能を駆使して敵軍を翻弄するターンベースのシミュレーションゲームです。",
-      "publishedAt": "2026-10-29T10:01:51.000Z",
-      "addedAt": "2026-10-29T10:30:19.973Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105421/20261029041/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2",
-        "ps"
-      ],
-      "points": null,
-      "image": "https://alliance-arts.co.jp/villainess/image/ogp_jp.jpg"
-    },
-    {
-      "id": "c57e2fe38c01",
-      "url": "https://www.entergram.co.jp/azurememoria/",
-      "host": "entergram.co.jp",
-      "region": "jp",
-      "title": "あじゅ〜るメモリア",
-      "headline": "VTuber・本阿弥あずささんが主演・監修のゲーム『あじゅ〜るメモリア』が2027年2月25日に発売決定。“あじゅ姉”と過ごす、ひと夏の初恋物語",
-      "description": "少年になったアナタとあじゅ姉が描く、ひと夏の初恋ストーリー。本阿弥あずさ 主演・監修 キミとつながるハートフル初恋ADV『あじゅ～るメモリア』公式サイト",
-      "publishedAt": "2026-10-29T10:00:47.000Z",
-      "addedAt": "2026-10-29T10:30:19.973Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261029r"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105427/20261029047/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.entergram.co.jp/azurememoria/assets/img/common/ogp.jpg"
-    },
-    {
-      "id": "264e472d5b04",
-      "url": "https://playspiritcrossing.com/",
-      "host": "playspiritcrossing.com",
-      "region": "global",
-      "title": "クロスランド",
-      "headline": "仲間と釣りや家づくりを楽しむコージーMMO「クロスランド」，Switch2 / Switch / PC向けに11月17日発売決定",
-      "description": "Spirit Crossing is a beautiful cooperative life-sim about building friendships and community. Come experience the beaut…",
-      "publishedAt": "2026-10-29T09:49:15.000Z",
-      "addedAt": "2026-10-29T10:00:19.293Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105423/20261029040/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "media"
-      ],
-      "platforms": [
-        "switch2",
-        "pc"
-      ],
-      "points": null,
-      "image": "https://i0.wp.com/playspiritcrossing.com/wp-content/uploads/2025/03/spirit-crossing_unfurl.png?fit=1200%2C630&ssl=1"
-    },
-    {
-      "id": "bb1beee46236",
-      "url": "https://play.google.com/store/apps/details?id=com.devsisters.gb",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "クッキーラン：オーブンブレイク",
-      "headline": "『クッキーラン：オーブンブレイク』サービス10周年！ 記念アップデートで「スイートアーカイブ」やマイクッキーが登場",
-      "description": "No.1キュートなランニングアクション!",
-      "publishedAt": "2026-10-29T09:10:00.000Z",
-      "addedAt": "2026-10-29T09:30:19.947Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/29/game/3146770.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "周年",
-        "iOS"
-      ],
-      "categories": [
-        "anniversary",
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/NfelwGUZT0yWICcL-w3p_3NuV_BoOXSo6E4296iz1CqK2K8Bpmx8IjS-X9gp3Q7tVdIxA7BtzAdKygiIP0h-MA=s0-br30"
-    },
-    {
-      "id": "21ca9ae52b97",
-      "url": "https://neptunecompany.kr/",
-      "host": "neptunecompany.kr",
-      "region": "global",
-      "title": "剣神ゼロ",
-      "headline": "Neptune Company / ストラテジー・ロールプレイング · App Store 新着",
-      "description": "넵튠(Neptune Corp.)은 대한민국의 모바일 게임 개발·퍼블리싱 및 애드테크 기업입니다.",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "addedAt": "2026-10-29T10:30:19.973Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6762593520"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "ストラテジー",
-        "ロールプレイング",
-        "シミュレーション"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://neptunecompany.kr/images/og-image.png"
-    },
-    {
-      "id": "624bc55ac00b",
-      "url": "https://apps.apple.com/jp/app/id6747732855",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "ねこ宿日和",
-      "headline": "HONGKONG HEILI LIMITED / シミュレーション・カジュアル · App Store 新着",
-      "description": "HONGKONG HEILI LIMITEDの「ねこ宿日和」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「ねこ宿日和」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "addedAt": "2026-10-29T10:30:19.973Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6747732855"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "シミュレーション",
-        "カジュアル"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/f8/96/08f89668-ac42-e4e9-469d-180e70005187/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "d1ae8cb217d9",
@@ -46768,251 +46625,6 @@
       ],
       "points": null,
       "image": "https://chaos.gs/og-image.png"
-    },
-    {
-      "id": "83f8470360e9",
-      "url": "https://www.spike-chunsoft.co.jp/",
-      "host": "spike-chunsoft.co.jp",
-      "region": "jp",
-      "title": "ダンガンロンパ",
-      "headline": "『ダンガンロンパ』狛枝凪斗役・緒方恵美さんがMCの「ダンガンラジオ」が10年ぶりに復活！10月30日19時よりYouTubeなどで配信開始",
-      "description": "株式会社スパイク・チュンソフトの公式サイトです",
-      "publishedAt": "2026-10-29T06:01:08.000Z",
-      "addedAt": "2026-10-29T06:30:21.129Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610292h"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://media.spike-chunsoft.co.jp/spchunwp/wp-content/uploads/2024/07/12171325/ogp.jpg"
-    },
-    {
-      "id": "670e5d3a8129",
-      "url": "https://p.eagate.573.jp/game/event/amusementexpo/2026/contents/index.html?title_id=jubeat",
-      "host": "p.eagate.573.jp",
-      "region": "jp",
-      "title": "jubeat",
-      "headline": "コナミの人気リズムゲーム『jubeat』シリーズ最新作『jubeat U’nit』（ユニット）稼働に向け鋭意制作中、新筐体も公開",
-      "description": "コナミアーケードゲームス「AMUSEMENT EXPO 2026」特設サイトです。出展タイトル、ブース紹介、ステージスケジュールなどの最新情報をお届けします。",
-      "publishedAt": "2026-10-29T04:38:22.000Z",
-      "addedAt": "2026-10-29T05:00:17.552Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610292f"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105425/20261029042/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "campaign"
-      ],
-      "platforms": [
-        "arcade"
-      ],
-      "points": null,
-      "image": "https://p.eagate.573.jp/game/event/amusementexpo/2026/img/share.jpg?v2"
-    },
-    {
-      "id": "4a916d12b056",
-      "url": "https://apps.apple.com/jp/app/id6826495318",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "UFO：米国政府公開文書",
-      "headline": "米政府のUFO公開資料を自分で調査！『UFO：米国政府公開文書』がiPhoneとApple TVでリリース",
-      "description": "HOBEECの「UFO：米国政府公開文書」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「UFO：米国政府公開文書」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-10-29T04:35:00.000Z",
-      "addedAt": "2026-10-29T05:00:17.552Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/29/game/3147725.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/3a/05/b93a05ff-4731-9cbe-aad6-96b38797fa50/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "5c441ea35a9b",
-      "url": "https://kirbycafe.jp/petit/",
-      "host": "kirbycafe.jp",
-      "region": "jp",
-      "title": "カービィカフェ PETIT",
-      "headline": "「カービィカフェ PETIT」初のホールケーキが11月11日より発売決定。クリームの上にちょこんと乗った“カービィ”がかわいすぎる",
-      "description": "カービィカフェでがんばるワドルディたちがとびきりのスイーツをつくりました。タルトやケーキ、さまざまなスイーツをテイクアウトでお楽しみいただけます。",
-      "publishedAt": "2026-10-29T04:34:46.000Z",
-      "addedAt": "2026-10-29T05:00:17.552Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261029x"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://kirbycafe.jp/imgs/ogp.jpg"
-    },
-    {
-      "id": "b387ccced8cb",
-      "url": "https://tokusatsu-fc.jp/",
-      "host": "tokusatsu-fc.jp",
-      "region": "jp",
-      "title": "スーパー戦隊は終わらない",
-      "headline": "「スーパー戦隊」について東映の白倉Pが振り返る『スーパー戦隊は終わらない』予約スタート、目次など含めた詳細が公開。50年の歴史を誇る人気シリーズの休止、その“裏側”が明かされる",
-      "description": "ヒーローと過ごす、24時間×365日。『東映特撮ファンクラブ』仮面ライダーシリーズやスーパー戦隊シリーズ、さらにはメタルヒーローシリーズや不思議コメディーシリーズなど、東映がこれまで制作してきた膨大な特撮ヒーロー作品350タイトル以上が見…",
-      "publishedAt": "2026-10-29T04:26:04.000Z",
-      "addedAt": "2026-10-29T04:30:17.220Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261029q"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://tokusatsu-fc.jp/files/img/OG.jpg"
-    },
-    {
-      "id": "22464f03deef",
-      "url": "https://gyuwanjiko.success-corp.co.jp/drump-wakarase/",
-      "host": "gyuwanjiko.success-corp.co.jp",
-      "region": "jp",
-      "title": "ぎゅわんぶらあ自己中心派",
-      "headline": "片山まさゆき氏のマンガ『ぎゅわんぶらあ自己中心派』原作の麻雀ゲーム『ドランプ帝国をわからせろ！』11月19日に発売決定。クセ者雀士たちと卓を囲み、ドランプ帝国に立ち向かう",
-      "description": "Nintendo Switch用ソフト「ぎゅわんぶらあ自己中心派 ドランプ帝国をわからせろ！」の公式サイトです。",
-      "publishedAt": "2026-10-29T04:15:51.000Z",
-      "addedAt": "2026-10-29T04:30:17.220Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261029w"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/022/G102226/20261029021/"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/18/175042.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch"
-      ],
-      "points": null,
-      "image": "https://gyuwanjiko.success-corp.co.jp/wp-content/uploads/sites/16/2026/11/ogp.webp"
-    },
-    {
-      "id": "b0ffee3fa4d4",
-      "url": "https://www.compileheart.com/dokaponkingdom2/",
-      "host": "compileheart.com",
-      "region": "jp",
-      "title": "ドカポン",
-      "headline": "大人気“友情破壊”ゲーム『ドカポン』シリーズ最新作『ドカポンキングダム コネクト2』発売決定！オンラインで世界中の仲間を裏切れる",
-      "description": "ドカポンキングダム コネクト2",
-      "publishedAt": "2026-10-29T04:07:59.000Z",
-      "addedAt": "2026-10-29T04:30:17.220Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2610292a"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.compileheart.com/dokaponkingdom2/img/ogp.jpg"
-    },
-    {
-      "id": "eea5f422ba42",
-      "url": "https://www.taito.co.jp/taitomilestones/vol_05",
-      "host": "taito.co.jp",
-      "region": "jp",
-      "title": "ダライアスII",
-      "headline": "海外版『ダライアスII』や『スペースインベーダー』を収録した、タイトーのコレクションタイトル『タイトーマイルストーン5』発売決定",
-      "description": "1978～1990年の個性派タイトルを収録したNintendo Switch™用ソフト『タイトーマイルストーン5』2027年1⽉28⽇発売決定！",
-      "publishedAt": "2026-10-29T03:06:40.000Z",
-      "addedAt": "2026-10-29T03:30:16.644Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261029t"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/054/G105408/20261029028/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch"
-      ],
-      "points": null,
-      "image": "https://www.taito.co.jp/Content/images/apps/img_260928_tms5_1200.jpg"
     },
     {
       "id": "7b32d809ef99",

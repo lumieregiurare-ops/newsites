@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:24:57.359Z",
+  "updatedAt": "2026-12-28T12:19:49.125Z",
   "platforms": [
     {
       "id": "switch",
@@ -140,6 +140,21 @@
       "sourceUrl": "https://news.denfaminicogamer.jp/news/261220w"
     },
     {
+      "id": "706952e3894d",
+      "title": "歴史の終わり",
+      "date": "2027-01-11",
+      "dateText": "2027年1月11日",
+      "sortKey": "2027-01-11",
+      "priority": 0,
+      "platforms": [],
+      "url": "https://end-of-history.worldmap-game.com/",
+      "image": "https://end-of-history.worldmap-game.com/images/ogp_ja.jpg",
+      "maker": "",
+      "headline": "妻から反乱の計画を打ち明けられることも。中世風シミュレーション「歴史の終わり」，正式版の発売日が2027年1月11日に決定",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/935/G093580/20261228031/"
+    },
+    {
       "id": "17c1c2528645",
       "title": "ハイローラーペニー",
       "date": "2027-01-12",
@@ -255,24 +270,29 @@
       "headline": "「ODIN Q: VALKYRIE’S CALL」，2027年1月26日に日本，韓国，台湾でサービス開始。「オーディン：ヴァルハラ・ライジング」の世界観を継承する新作MMORPG",
       "source": "4Gamer",
       "sourceUrl": "https://www.4gamer.net/games/701/G070144/20261124006/"
-    },
-    {
-      "id": "e8768fbd0ef7",
-      "title": "ChroNoiR",
-      "date": "2027-01-27",
-      "dateText": "2027年1月27日",
-      "sortKey": "2027-01-27",
-      "priority": 0,
-      "platforms": [],
-      "url": "https://www.nijisanji.jp/",
-      "image": "https://www.nijisanji.jp/ogp.png",
-      "maker": "",
-      "headline": "にじさんじ「ChroNoiR」のニューシングル「白夜城」が2027年1月27日発売決定。店舗別特典も発表",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/004/G100451/20261225053/"
     }
   ],
   "prereg": [
+    {
+      "id": "69280c6d077f",
+      "title": "The Monster: Tiny Hatch",
+      "url": "https://g123.jp/game/themonster",
+      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/d96ab0eac7b603282048b8d27c5979e14e38c0de1d133b427e865ed8.png",
+      "platforms": [
+        "mobile"
+      ],
+      "startedAt": "2026-12-28T11:23:07.000Z",
+      "releaseText": "",
+      "releaseSource": "",
+      "count": "",
+      "reward": "",
+      "headline": "「The Monster: Tiny Hatch」など，G123の新作3タイトルの事前登録を開始",
+      "description": "『The Monster: Tiny Hatch』は、不思議なタマゴから生まれるちび恐竜を集めて育てる、かわいい恐竜育成ゲーム。タマゴをタップして孵化させ、いろいろな恐竜をコレクション。育てた恐竜でチームを組み、アリーナや遠征、ボスのレッ…",
+      "source": "4Gamer",
+      "sourceUrl": "https://www.4gamer.net/games/070/G107080/20261228035/",
+      "appleId": "",
+      "trackId": ""
+    },
     {
       "id": "576bf16a9f40",
       "title": "破碎之地",
@@ -429,29 +449,32 @@
         "releaseDate": "2027-02-18T08:00:00Z"
       },
       "announcedText": "2027年2月18日リリース"
-    },
-    {
-      "id": "37f02582719b",
-      "title": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-",
-      "url": "https://yuhaku-bs.jp/",
-      "image": "https://yuhaku-bs.jp/_astro/pjrk_ogp.DhFw9PvH_2bXW0e.jpeg",
-      "platforms": [
-        "mobile"
-      ],
-      "startedAt": "2026-12-18T15:14:46.000Z",
-      "releaseText": "",
-      "releaseSource": "",
-      "count": "",
-      "reward": "",
-      "headline": "スマホ向け新作「幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-」の事前登録受付がスタート。TVアニメをベースとした5対5のバトルRPG",
-      "description": "幽☆遊☆白書 頂上武術会 -BURNING SPIRIT- 公式サイト。事前登録受付中。",
-      "source": "4Gamer",
-      "sourceUrl": "https://www.4gamer.net/games/068/G106859/20261218063/",
-      "appleId": "",
-      "trackId": ""
     }
   ],
   "changes": [
+    {
+      "at": "2026-12-28T12:19:49.125Z",
+      "type": "prereg_start",
+      "label": "事前登録開始",
+      "title": "The Monster: Tiny Hatch",
+      "url": "https://g123.jp/game/themonster",
+      "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/d96ab0eac7b603282048b8d27c5979e14e38c0de1d133b427e865ed8.png",
+      "platforms": [
+        "mobile"
+      ],
+      "to": ""
+    },
+    {
+      "at": "2026-12-28T12:19:49.125Z",
+      "type": "date_fixed",
+      "label": "発売日決定",
+      "title": "歴史の終わり",
+      "url": "https://end-of-history.worldmap-game.com/",
+      "image": "https://end-of-history.worldmap-game.com/images/ogp_ja.jpg",
+      "platforms": [],
+      "from": "2027年第1四半期",
+      "to": "2027年1月11日"
+    },
     {
       "at": "2026-12-27T15:15:54.706Z",
       "type": "new",
@@ -497,28 +520,6 @@
         "mobile"
       ],
       "to": ""
-    },
-    {
-      "at": "2026-12-25T14:58:04.322Z",
-      "type": "new",
-      "label": "新規",
-      "title": "ChroNoiR",
-      "url": "https://www.nijisanji.jp/",
-      "image": "https://www.nijisanji.jp/ogp.png",
-      "platforms": [],
-      "to": "2027年1月27日"
-    },
-    {
-      "at": "2026-12-25T07:17:04.680Z",
-      "type": "new",
-      "label": "新規",
-      "title": "MiSide：ミサイド",
-      "url": "https://apps.apple.com/jp/app/id6464297796",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/8b/6f/588b6f69-c9ab-4527-e121-7bfc734df96a/Placeholder.mill/1200x630wa.jpg",
-      "platforms": [
-        "mobile"
-      ],
-      "to": "2027年1月6日"
     }
   ]
 }
