@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-29T12:59:36.226Z",
+  "updatedAt": "2026-12-29T20:43:55.344Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1561,
+  "total": 1560,
   "regions": {
-    "jp": 1108,
-    "global": 453
+    "jp": 1106,
+    "global": 454
   },
   "categories": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 411
+      "count": 410
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 161
+      "count": 160
     },
     {
       "id": "media",
@@ -296,6 +296,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/29/176609.html"
+        },
+        {
+          "name": "Inside",
+          "url": "https://www.inside-games.jp/article/2026/12/29/193493.html"
         }
       ],
       "tags": [
@@ -9297,10 +9301,10 @@
       "id": "c5f86620d8b2",
       "url": "https://talesofthetradegame.com/",
       "host": "talesofthetradegame.com",
-      "region": "jp",
+      "region": "global",
       "title": "Tales of the Trade",
       "headline": "祖父が残した“約1000億ゴールド”の借金を返済する中世ショップ経営ゲーム『Tales of the Trade』の体験版が配信中。定価でモノを買おうとしないクセの強い客たちと値…",
-      "description": "A fantasy shopkeeping adventure! Build your business empire, stock the shelves, negotiate with adventurers and explore …",
+      "description": "Run a fantasy shop with up to 3 friends. Raid Rifts in first person, craft your loot, haggle with customers and pay off…",
       "publishedAt": "2026-12-21T03:21:02.000Z",
       "addedAt": "2026-12-21T09:46:04.240Z",
       "source": "電ファミニコゲーマー",
@@ -9314,12 +9318,12 @@
         "ゲーム"
       ],
       "categories": [
-        "release",
-        "goods"
+        "goods",
+        "release"
       ],
       "platforms": [],
       "points": null,
-      "image": "https://talesofthetradegame.com/screenshots/ScreenShot01.webp"
+      "image": "https://talesofthetradegame.com/og-image.jpg"
     },
     {
       "id": "ad60cc6b002f",
@@ -17943,7 +17947,7 @@
       "region": "jp",
       "title": "カキカキして！カピバラ",
       "headline": "無表情カピバラの毛をとかす癒しパズル『カキカキして！カピバラ』配信開始！ 温泉村づくりも",
-      "description": "癒しの矢印パズルゲーム！かわいいカピバラの毛をとかして、のんびり温泉村づくり。",
+      "description": "矢印ゲームでカピバラの毛をとかそう！かわいい癒しの矢印パズルと温泉村づくり。",
       "publishedAt": "2026-12-08T04:20:00.000Z",
       "addedAt": "2026-12-08T04:30:18.572Z",
       "source": "AppBank",
@@ -38309,6 +38313,39 @@
       "image": ""
     },
     {
+      "id": "bebc54798be4",
+      "url": "https://dm-games.org/",
+      "host": "dm-games.org",
+      "region": "global",
+      "title": "Winterstead",
+      "headline": "David Steinbrede / ストラテジー・エンターテインメント · App Store 新着",
+      "description": "Small, cozy games for iPhone, iPad and Android.",
+      "publishedAt": "2026-11-15T08:00:00.000Z",
+      "addedAt": "2026-12-29T20:43:55.344Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6834430150"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー",
+        "エンターテインメント"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://dm-games.org/brand/logo-1024.png"
+    },
+    {
       "id": "d8de0cb6f5a3",
       "url": "https://space.bilibili.com/696791303",
       "host": "space.bilibili.com",
@@ -48148,33 +48185,6 @@
       "image": "https://raidenworks.jp/og/stellar-wing.jpg"
     },
     {
-      "id": "046dced89fb8",
-      "url": "https://www.charmgames.com/",
-      "host": "charmgames.com",
-      "region": "global",
-      "title": "The Orphaned House",
-      "headline": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
-      "description": "新作謎解きADV「The Orphaned House」が，ゲーム分野としては初となる“人間制作”の認証を取得。DLCやアプデでも基準順守を求められる",
-      "publishedAt": "2026-10-30T15:15:43.000Z",
-      "addedAt": "2026-10-30T15:30:17.899Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/032/G103218/20261031001/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
       "id": "b7884c8204b7",
       "url": "https://techcronoss.com/",
       "host": "techcronoss.com",
@@ -48539,40 +48549,6 @@
       ],
       "points": null,
       "image": "https://www.digimon-alysion.com/ogp.jpg"
-    },
-    {
-      "id": "791edb3d66e0",
-      "url": "https://lab.global-gear.jp/",
-      "host": "lab.global-gear.jp",
-      "region": "jp",
-      "title": "もぐもぐ くしもり",
-      "headline": "GlobalGearLab Co. Ltd. / カジュアル・ファミリー · App Store 新着",
-      "description": "株式会社グローバルギアラボの会社概要とお問い合わせ窓口です。スマートフォンアプリ開発、国内外のアプリパブリッシング、ゲーム関連受託開発を手がけています。",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "addedAt": "2026-10-30T14:30:18.396Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6822588273"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "カジュアル",
-        "ファミリー"
-      ],
-      "categories": [
-        "company",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://lab.global-gear.jp/assets/img/icon-512.png"
     },
     {
       "id": "b6f8b2b689cd",

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T12:59:38.140Z",
+  "updatedAt": "2026-12-29T20:43:56.517Z",
   "boards": [
     {
       "id": "steam",
       "label": "Steam",
       "title": "いま遊ばれている",
-      "note": "Steam の同時接続数ランキング（12/28 比）",
+      "note": "Steam の同時接続数ランキング（12/29 比）",
       "sourceUrl": "https://store.steampowered.com/charts/mostplayed",
       "items": [
         {
@@ -80,9 +80,9 @@
           "url": "https://store.steampowered.com/app/5734740/",
           "metric": "同時接続 303,682人",
           "delta": {
-            "kind": "up",
-            "label": "+2",
-            "value": 2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -106,9 +106,9 @@
           "url": "https://store.steampowered.com/app/1172470/",
           "metric": "同時接続 199,918人",
           "delta": {
-            "kind": "down",
-            "label": "-2",
-            "value": -2
+            "kind": "same",
+            "label": "–",
+            "value": 0
           },
           "deltaNote": "前日比"
         },
@@ -145,7 +145,7 @@
       "square": true,
       "label": "App Store",
       "title": "無料ゲーム",
-      "note": "App Store（日本）の無料ゲームランキング（12/28 比）",
+      "note": "App Store（日本）の無料ゲームランキング（12/29 比）",
       "sourceUrl": "https://apps.apple.com/jp/charts/iphone/%E3%82%B2%E3%83%BC%E3%83%A0-%E7%84%A1%E6%96%99%E3%82%A2%E3%83%97%E3%83%AA/6014?chart=top-free",
       "items": [
         {
@@ -163,49 +163,10 @@
         },
         {
           "rank": 2,
-          "title": "ひらめき事件簿",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592",
-          "metric": "ONIGIRI GAMES",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 3,
           "title": "Meowdoku!",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/1a/2f/cc1a2f64-b4d7-bfe8-3f32-eba771163c15/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/meowdoku/id6761760135",
           "metric": "Oakever Games",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 4,
-          "title": "Tidy House - そうじかたづけ収納アイテムルームズ",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/tidy-house-%E3%81%9D%E3%81%86%E3%81%98%E3%81%8B%E3%81%9F%E3%81%A5%E3%81%91%E5%8F%8E%E7%B4%8D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%BA/id6829605223",
-          "metric": "Shycheese",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 5,
-          "title": "リング回転 (Rotate Rings)",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/96/9b/45969b3a-1baa-8668-1a6e-2c7dda5a4d71/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927",
-          "metric": "Nebula Studio",
           "delta": {
             "kind": "up",
             "label": "+1",
@@ -214,11 +175,50 @@
           "deltaNote": "前日比"
         },
         {
+          "rank": 3,
+          "title": "Tidy House - そうじかたづけ収納アイテムルームズ",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/tidy-house-%E3%81%9D%E3%81%86%E3%81%98%E3%81%8B%E3%81%9F%E3%81%A5%E3%81%91%E5%8F%8E%E7%B4%8D%E3%82%A2%E3%82%A4%E3%83%86%E3%83%A0%E3%83%AB%E3%83%BC%E3%83%A0%E3%82%BA/id6829605223",
+          "metric": "Shycheese",
+          "delta": {
+            "kind": "up",
+            "label": "+1",
+            "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 4,
+          "title": "ひらめき事件簿",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/7d/f4/c17df4da-c6d1-b213-4e03-3045fc85ece6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E3%81%B2%E3%82%89%E3%82%81%E3%81%8D%E4%BA%8B%E4%BB%B6%E7%B0%BF/id6808048592",
+          "metric": "ONIGIRI GAMES",
+          "delta": {
+            "kind": "down",
+            "label": "-2",
+            "value": -2
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 5,
+          "title": "斬撃豆腐",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/be/fa/63befaa2-21a9-21cf-b309-1e28403ce442/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348",
+          "metric": "Mitsuaki Goto",
+          "delta": {
+            "kind": "up",
+            "label": "+2",
+            "value": 2
+          },
+          "deltaNote": "前日比"
+        },
+        {
           "rank": 6,
-          "title": "Base Demolish",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
-          "metric": "Voodoo",
+          "title": "リング回転 (Rotate Rings)",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/96/9b/45969b3a-1baa-8668-1a6e-2c7dda5a4d71/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E3%83%AA%E3%83%B3%E3%82%B0%E5%9B%9E%E8%BB%A2-rotate-rings/id6793924927",
+          "metric": "Nebula Studio",
           "delta": {
             "kind": "down",
             "label": "-1",
@@ -228,14 +228,14 @@
         },
         {
           "rank": 7,
-          "title": "斬撃豆腐",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/be/fa/63befaa2-21a9-21cf-b309-1e28403ce442/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348",
-          "metric": "Mitsuaki Goto",
+          "title": "Base Demolish",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/base-demolish/id6797715356",
+          "metric": "Voodoo",
           "delta": {
-            "kind": "new",
-            "label": "NEW",
-            "value": 0
+            "kind": "down",
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         },
@@ -254,27 +254,27 @@
         },
         {
           "rank": 9,
-          "title": "ブロックブラスト (Block Blast)",
-          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/246x246bb.png",
-          "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-block-blast/id1617391485",
-          "metric": "Hungry Studio",
-          "delta": {
-            "kind": "same",
-            "label": "–",
-            "value": 0
-          },
-          "deltaNote": "前日比"
-        },
-        {
-          "rank": 10,
           "title": "LINE：ディズニー ツムツム",
           "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/21/34/83213424-a0cd-ff6c-cb1a-d05270705136/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/246x246bb.png",
           "url": "https://apps.apple.com/jp/app/line-%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC-%E3%83%84%E3%83%A0%E3%83%84%E3%83%A0/id724594093",
           "metric": "LINE Corporation",
           "delta": {
+            "kind": "up",
+            "label": "+1",
+            "value": 1
+          },
+          "deltaNote": "前日比"
+        },
+        {
+          "rank": 10,
+          "title": "ブロックブラスト (Block Blast)",
+          "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/01/a3/be01a347-4637-76da-4b8b-c2672f753380/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/246x246bb.png",
+          "url": "https://apps.apple.com/jp/app/%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF%E3%83%96%E3%83%A9%E3%82%B9%E3%83%88-block-blast/id1617391485",
+          "metric": "Hungry Studio",
+          "delta": {
             "kind": "down",
-            "label": "-3",
-            "value": -3
+            "label": "-1",
+            "value": -1
           },
           "deltaNote": "前日比"
         }
