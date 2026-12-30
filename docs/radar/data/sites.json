@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T20:43:55.344Z",
+  "updatedAt": "2026-12-30T01:41:14.590Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1560,
+  "total": 1559,
   "regions": {
-    "jp": 1106,
+    "jp": 1105,
     "global": 454
   },
   "categories": [
@@ -30,7 +30,7 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 194
+      "count": 193
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 410
+      "count": 409
     },
     {
       "id": "indie",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 802
+      "count": 803
     },
     {
       "id": "browser",
@@ -265,6 +265,10 @@
         {
           "name": "Game*Spark",
           "url": "http://www.gamespark.jp/article/2026/12/29/176614.html"
+        },
+        {
+          "name": "GameBusiness.jp",
+          "url": "https://www.gamebusiness.jp/article/2026/12/30/29402.html"
         }
       ],
       "tags": [
@@ -9067,7 +9071,7 @@
       "region": "jp",
       "title": "甲鉄城のカバネリ 鋼の誓い",
       "headline": "甲鉄城を守りながら各地を巡るタワーディフェンス「甲鉄城のカバネリ 鋼の誓い」が発表に。アニメ放送10周年の節目に事前登録開始",
-      "description": "G123の新作ゲーム『甲鉄城のカバネリ 鋼の誓い』は、アニメ『甲鉄城のカバネリ』を題材としたタワーディフェンスゲームです。生駒・無名とともに、迫りくるカバネを迎え撃て。",
+      "description": "『甲鉄城のカバネリ 鋼の誓い』は、アニメ『甲鉄城のカバネリ』を題材としたタワーディフェンスゲームです。生駒・無名とともに、迫りくるカバネを迎え撃て。会員登録・ダウンロードなしでスマホ・PCから無料で遊べる。",
       "publishedAt": "2026-12-21T09:49:15.000Z",
       "addedAt": "2026-12-21T19:36:35.726Z",
       "source": "4Gamer",
@@ -9086,7 +9090,10 @@
         "anniversary",
         "prereg"
       ],
-      "platforms": [],
+      "platforms": [
+        "pc",
+        "mobile"
+      ],
       "points": null,
       "image": "https://platform-ik.g123.jp/g123/production-ctw-box/game-box/preview/e9d029fcd4ee3b07366d6ea018e193219b0ebcec16d5743c6db5e4d7.png"
     },
@@ -48153,36 +48160,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a7/b4/77a7b4dc-7b65-6e28-4bd1-12e9ed2b5b67/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1200x630wa.jpg"
-    },
-    {
-      "id": "0cd95f3b94a3",
-      "url": "https://raidenworks.jp/games/stellar-wing/",
-      "host": "raidenworks.jp",
-      "region": "jp",
-      "title": "STELLAR WING",
-      "headline": "200のパーツで機体を組み替え！宇宙戦闘機アクション『STELLAR WING』Steamにてリリース。敵母艦・宇宙生物を討伐",
-      "description": "4機編隊で敵母艦の砲塔・シールド発電機・コアを順に破壊する宇宙戦闘機シューター。200のパーツ、12のキャンペーン任務、10種の巨大機械生命体を狙う30の討伐、最大8人のオンライン協力討伐。Steam で発売中。",
-      "publishedAt": "2026-10-30T22:30:03.000Z",
-      "addedAt": "2026-10-30T22:30:18.603Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/10/31/174332.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release",
-        "campaign"
-      ],
-      "platforms": [
-        "pc"
-      ],
-      "points": null,
-      "image": "https://raidenworks.jp/og/stellar-wing.jpg"
     },
     {
       "id": "b7884c8204b7",
