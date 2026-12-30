@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:42:40.883Z",
+  "updatedAt": "2026-12-30T16:37:59.843Z",
   "platforms": [
     {
       "id": "switch",
@@ -450,6 +450,29 @@
   ],
   "changes": [
     {
+      "at": "2026-12-30T16:37:59.843Z",
+      "type": "new",
+      "label": "新規",
+      "title": "ロード オブ ザ フォールン II",
+      "url": "https://www.lordsofthefallen.com/",
+      "image": "https://lotf2-space.lon1.cdn.digitaloceanspaces.com/51f51a9af9e11fe0ef1e35734945d215.png",
+      "platforms": [],
+      "to": "2027年4月30日"
+    },
+    {
+      "at": "2026-12-30T16:37:59.843Z",
+      "type": "new",
+      "label": "新規",
+      "title": "DLC 2",
+      "url": "https://store-jp.nintendo.com/item/software/D70050000076603",
+      "image": "https://img-eshop.cdn.nintendo.net/i/943ac82193671174ecae54dabc8c85897b561153d830d86ac288476d3a9d02e4.jpg",
+      "platforms": [
+        "switch2",
+        "switch"
+      ],
+      "to": "2027年4月30日"
+    },
+    {
       "at": "2026-12-30T01:41:37.625Z",
       "type": "prereg_start",
       "label": "事前登録開始",
@@ -497,30 +520,6 @@
         "ps"
       ],
       "to": ""
-    },
-    {
-      "at": "2026-12-29T12:59:58.501Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "ODIN Q: VALKYRIE’S CALL",
-      "url": "https://odinq.kakaogames.com/",
-      "image": "https://odinq.kakaogames.com/og-image-teaser.jpg",
-      "platforms": [],
-      "from": "2027年1月26日",
-      "to": "2027年3月1日"
-    },
-    {
-      "at": "2026-12-28T22:49:19.687Z",
-      "type": "delayed",
-      "label": "発売延期",
-      "title": "Star Trek: Voyager - Across the Unknown - Year of Hell DLC",
-      "url": "https://store-jp.nintendo.com/item/software/D70050000076098",
-      "image": "https://img-eshop.cdn.nintendo.net/i/b7a963d302c86315190780cbdb45d734c92f28d362f80c27c4bdec861bfdcf81.jpg",
-      "platforms": [
-        "switch2"
-      ],
-      "from": "2026年12月9日",
-      "to": "2026年12月31日"
     }
   ]
 }

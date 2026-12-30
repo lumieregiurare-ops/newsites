@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-30T08:42:26.802Z",
+  "updatedAt": "2026-12-30T16:37:39.177Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1557,
+  "total": 1558,
   "regions": {
-    "jp": 1104,
-    "global": 453
+    "jp": 1106,
+    "global": 452
   },
   "categories": [
     {
@@ -25,22 +25,22 @@
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 115
+      "count": 114
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 193
+      "count": 195
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 225
+      "count": 226
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 409
+      "count": 408
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 160
+      "count": 159
     },
     {
       "id": "media",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 155
+      "count": 156
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 130
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 800
+      "count": 799
     },
     {
       "id": "browser",
@@ -121,16 +121,99 @@
     }
   ],
   "sources": [
-    "Inside",
-    "Game*Spark",
     "電ファミニコゲーマー",
-    "4Gamer",
+    "Game*Spark",
+    "Inside",
     "App Store",
+    "4Gamer",
     "AppBank",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "606c2efece71",
+      "url": "https://www.re-beast.com/",
+      "host": "re-beast.com",
+      "region": "jp",
+      "title": "ReBEAST",
+      "headline": "“ウメハラ”初の単独長編ドキュメンタリー映画『ReBEAST』が公開延期。2027年1月29日から「2027年公開予定」に変更",
+      "description": "日本人初のプロ格闘ゲーマー・梅原大吾。20年以上、勝負の最前線に立ち続ける彼の“現在”を追ったドキュメンタリー映画。",
+      "publishedAt": "2026-12-30T14:49:43.000Z",
+      "addedAt": "2026-12-30T16:37:39.177Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261230q"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "official"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://rebeast-preview.shimizu-mra.chatgpt.site/ogp.jpg"
+    },
+    {
+      "id": "b3b1fb66864c",
+      "url": "https://zenless.hoyoverse.com/ja-jp/",
+      "host": "zenless.hoyoverse.com",
+      "region": "jp",
+      "title": "ゼンゼロ",
+      "headline": "『ゼンゼロ』新S級キャラ「セシリア」「ユージー」のプレイ映像が解禁、世界観紹介PV「旧都再建計画」では新キャラ7人のビジュアルが一挙公開。Ver.3.5「われらの時代に」は202…",
+      "description": "『ゼンレスゾーンゼロ』Ver.3.4「ついには長き、日の終わり」リリース！ログインでコラボ限定S級エージェント「ロビン」およびその育成素材を受け取れるほか、ログインイベントに参加すると、暗号化マスターテープ×10、ポリクローム×1240、…",
+      "publishedAt": "2026-12-30T11:49:05.000Z",
+      "addedAt": "2026-12-30T16:37:39.177Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261230p"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event",
+        "release"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://fastcdn.hoyoverse.com/mi18n/nap_global/m20261104hy3hysf0g0/upload/2d1f6fc122916dc76c837becd1f2a375_3843709038330126009.jpg"
+    },
+    {
+      "id": "ddc36492a1bb",
+      "url": "https://crimsondesert.pearlabyss.com/",
+      "host": "crimsondesert.pearlabyss.com",
+      "region": "jp",
+      "title": "GTA VI",
+      "headline": "『GTA VI』『紅の砂漠』『パルワールド』正式版…豊作だった2026年のオープンワールドゲーム【年末年始特集】",
+      "description": "力を取り戻し、限界を超えろ。今、あなたの旅が始まる。",
+      "publishedAt": "2026-12-30T10:30:03.000Z",
+      "addedAt": "2026-12-30T16:37:39.177Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2026/12/30/176637.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://s1.pearlcdn.com/cd/brand/metatag/2025/09/25/9bfc4760bba20250925065841384.jpg"
+    },
     {
       "id": "9b4d29f2dad3",
       "url": "https://www.uniqlo.com/jp/ja/spl/ut-graphic-tees/peanuts-quiet-humor",
@@ -365,6 +448,39 @@
       "platforms": [],
       "points": null,
       "image": "https://www.mtwo.co.jp/imgs/2020/01/m2ogp.png"
+    },
+    {
+      "id": "053e2ac173e3",
+      "url": "https://bunrin.work/games/brickrium/",
+      "host": "bunrin.work",
+      "region": "jp",
+      "title": "レンガリウム Lite",
+      "headline": "Masayuki Miki / シミュレーション・カジュアル · App Store 新着",
+      "description": "窓辺の棚に置いたレンガ 1 個に、じょうろで水をやり続けます。苔と小さな黄色い花、シダ、キノコがゆっくり育ちます。",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "addedAt": "2026-12-30T16:37:39.177Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6841980042"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://bunrin.work/assets/img/brickrium.jpg"
     },
     {
       "id": "a534fd037213",
@@ -8712,7 +8828,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/9e/f3/839ef30a-6723-810b-d299-c3646dbecb89/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/29/a7/9f29a745-0b6f-6afb-68cc-bd6ed34c8e0f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "16a3feba74f2",
@@ -8835,7 +8951,7 @@
       "region": "jp",
       "title": "東方肉弾幕",
       "headline": "マッチョ化した霊夢や魔理沙らが殴り合う東方二次創作ACT『東方肉弾幕』無料プレイ版公開！PCなら最大4人で大乱闘、将来的にはSteamでの配信も検討",
-      "description": "無料プレイ版 · 霊夢と魔理沙で対戦！ ストーリー第1話も遊べます。 プレイ時間・対戦回数の制限なし！ 製品版とのオンライン対戦にも対応！",
+      "description": "無料プレイ版 · 霊夢と魔理沙で対戦！ ストーリー第1話も遊べます。 プレイ時間・対戦回数の制限なし！ 製品版とのオンライン対戦にも対応！ 製品版 · 全8キャラクターが使用可能！ ストーリー全7話とサバイバルモードを収録。",
       "publishedAt": "2026-12-22T04:30:03.000Z",
       "addedAt": "2026-12-22T08:32:25.505Z",
       "source": "Game*Spark",
@@ -9629,7 +9745,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://www.magiclabsolutions.com/images/share/magiclab-en-6570ae5548.jpg"
+      "image": "https://www.magiclabsolutions.com/images/share/magiclab-en-01a54336f7.jpg"
     },
     {
       "id": "d1f6d0c7e1e6",
@@ -12854,7 +12970,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/74/c2/fc74c239-d6b9-0435-84bd-de60c3b6a170/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/af/65/a0af6594-7076-d40c-a254-82b47e34eaf2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "0c264c90964b",
@@ -24432,7 +24548,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/77/b3/1f77b3ed-d971-ecf7-35da-eb25eda020d2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/0b/41/150b41f2-633b-e05c-b715-592a70fe85d6/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "ada3d8d1aa42",
@@ -26576,7 +26692,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/d8/f5/add8f543-5ba3-aac3-f163-3d2b84697953/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/e4/30/31e43091-9dcb-8506-bc62-cc0fe3edd057/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "bbc14e2b4b6d",
@@ -48024,100 +48140,6 @@
       ],
       "points": null,
       "image": "https://rikegames.com/images/og-image.jpg"
-    },
-    {
-      "id": "eaaa257f512f",
-      "url": "https://apps.apple.com/us/app/id6822588273",
-      "host": "apps.apple.com",
-      "region": "global",
-      "title": "もぐもぐ くしもり",
-      "headline": "串をくっつけて幻のレシピを目指せ！ マージパズル×お店経営『もぐもぐ くしもり』配信開始",
-      "description": "Download Nom nom Kushimori by GlobalGearLab Co. Ltd. on the App Store. See screenshots, ratings and reviews, user tips,…",
-      "publishedAt": "2026-10-31T14:30:00.000Z",
-      "addedAt": "2026-10-31T15:00:15.701Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/31/game/3150364.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/3d/32/5c3d324e-8f35-a471-0173-da431c05f307/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "efdcd09ba482",
-      "url": "https://latent-one.co.jp/",
-      "host": "latent-one.co.jp",
-      "region": "jp",
-      "title": "プロセカ",
-      "headline": "『プロセカ』開発・運営に携わるColorful Paletteがアニメの企画・制作・プロデュースを行う子会社「株式会社LATENT ONE」を設立。同社が手がけた初の作品として『…",
-      "description": "LATENT ONEは「人生最高の1本となるアニメーションを新しい力で届け続ける」アニメ制作スタジオです。MVやオリジナル作品を手がけます。",
-      "publishedAt": "2026-10-31T11:58:10.000Z",
-      "addedAt": "2026-10-31T12:00:18.807Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261031q"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年"
-      ],
-      "categories": [
-        "anniversary",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://latent-one.co.jp/assets/img/common/ogp.png"
-    },
-    {
-      "id": "c1497ec7755a",
-      "url": "https://play.google.com/store/apps/details?id=com.stove.epic7.google",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "エピックセブン",
-      "headline": "『エピックセブン』がSteamで正式サービス開始！ 新サーバー「ファウンドリ」もオープン",
-      "description": "PLAY THE ANIMATION 己の手で紡がれる至高のアニメRPG エピックセブン",
-      "publishedAt": "2026-10-31T09:30:00.000Z",
-      "addedAt": "2026-10-31T09:30:17.454Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/10/31/game/3150147.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "pc",
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/wL6DsSkRWI0TxT2ikzBXGvpp1w1L1IXqV5LlUUhhuVS3angPMPksWTzlDmwrcuX3Pd7Ei63kvv55Q5JyvM9_GME=s0-br30"
     },
     {
       "id": "b7884c8204b7",
