@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T13:14:18.509Z",
+  "updatedAt": "2027-01-01T20:56:43.539Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1616,
+  "total": 1611,
   "regions": {
-    "jp": 1133,
-    "global": 483
+    "jp": 1129,
+    "global": 482
   },
   "categories": [
     {
@@ -20,12 +20,12 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 161
+      "count": 159
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 111
+      "count": 112
     },
     {
       "id": "campaign",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 402
+      "count": 398
     },
     {
       "id": "indie",
@@ -70,7 +70,7 @@
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 156
+      "count": 155
     }
   ],
   "platforms": [
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 130
+      "count": 131
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 866
+      "count": 863
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "電ファミニコゲーマー",
     "4Gamer",
+    "電ファミニコゲーマー",
     "AppBank",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,36 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "efd731473e84",
+      "url": "http://www.playonline.com/ff11/index.shtml",
+      "host": "playonline.com",
+      "region": "jp",
+      "title": "FFXI",
+      "headline": "「FFXI」，25周年を迎える2027年の運営方針を公開。ソロプレイの幅を広げる新たなバトルコンテンツや新規クエストを制作中",
+      "description": "FFシリーズ初のMMORPG「ファイナルファンタジーXI（FF11）」冒険者専用サイト。ヴァナ・ディールの最新情報更新中！(Windows PC対応オンラインゲーム)",
+      "publishedAt": "2027-01-01T13:34:05.000Z",
+      "addedAt": "2027-01-01T20:56:43.539Z",
+      "source": "4Gamer",
+      "sources": [
+        {
+          "name": "4Gamer",
+          "url": "https://www.4gamer.net/games/005/G000546/20270101006/"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "周年"
+      ],
+      "categories": [
+        "anniversary"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://www.playonline.com/ff11/static/img/OGP-ja.png"
+    },
     {
       "id": "5e88c4b667be",
       "url": "https://www.kadokawa.co.jp/product/322212000509/",
@@ -14879,7 +14909,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/b7/88/47b788f6-ea18-ca00-55f3-bb4ebfa37d4b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/07/55/c307551c-c0e7-90c2-4704-79dfe361df95/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "c1a841b821a4",
@@ -49915,195 +49945,6 @@
       "platforms": [],
       "points": null,
       "image": ""
-    },
-    {
-      "id": "79996c1e6a70",
-      "url": "https://11bitstudios.com/games/frostpunk-2/",
-      "host": "11bitstudios.com",
-      "region": "jp",
-      "title": "フロストパンク2",
-      "headline": "『フロストパンク2』第3弾DLCが12月14日配信へ！猛吹雪を資源に変える新技術と謎の渓谷を描く最終拡張。シリーズは今後、未発表の新ジャンル作品などに注力",
-      "description": "『フロストパンク2』第3弾DLCが12月14日配信へ！猛吹雪を資源に変える新技術と謎の渓谷を描く最終拡張。シリーズは今後、未発表の新ジャンル作品などに注力",
-      "publishedAt": "2026-11-02T18:00:03.000Z",
-      "addedAt": "2026-11-02T18:00:16.673Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/03/174417.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "c142a000f2fc",
-      "url": "https://a24jp.com/films/unicorn/",
-      "host": "a24jp.com",
-      "region": "jp",
-      "title": "ユニコーンを轢いた",
-      "headline": "アリ・アスターが製作総指揮を務める新作映画『ユニコーンを轢いた』予告編＆ポスター2種が解禁。ユニコーンによる“地獄の復讐劇”が描かれる",
-      "description": "ニューヨークを拠点とする気鋭の独立系映画スタジオA24の日本版公式サイト。ハピネットファントム・スタジオが運営し、A24×HPS作品の最新情報をお伝えします。",
-      "publishedAt": "2026-11-02T15:12:12.000Z",
-      "addedAt": "2026-11-02T15:30:16.773Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611022p"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://a24jp.com/wp-content/uploads/2026/08/DETH-OF-A-UNICORN%EF%BC%88%E6%98%8E%E3%82%8B%E3%81%95%E8%AA%BF%E6%95%B4%E6%B8%88%E3%81%BF%EF%BC%89-1920x1080.jpg"
-    },
-    {
-      "id": "db31f858bb10",
-      "url": "https://play.google.com/store/apps/details?id=com.TheFarmerWasReplaced.TheFarmerWasReplaced",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "農家は Replace() されました",
-      "headline": "農場を“プログラミング”で自動化するゲーム『農家は Replace() されました』初の大型DLCが本日11月3日より配信。DLC収録のモバイル版も同日リリース",
-      "description": "Python風のコードで農場を自動化し、ドローンを地下へ送り込もう。",
-      "publishedAt": "2026-11-02T15:00:29.000Z",
-      "addedAt": "2026-11-02T15:30:16.773Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611032s"
-        },
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/03/game/3152637.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/_ydAx6PydQi16nFkHOvkGDTK1MO3fMki2AcFLF7NNy5ge3MnjeV4PT0erLOGYqjZ6o5W2jeIb6tWjRda4Hi41Q=s0-br30"
-    },
-    {
-      "id": "08879620f289",
-      "url": "https://www.metaroot.ch/press-kit/the-farmer-was-replaced",
-      "host": "metaroot.ch",
-      "region": "global",
-      "title": "農家は Replace() されました",
-      "headline": "「農家は Replace() されました」の大型DLC「鉱夫はReplaceされました()_」が配信開始。スマホ版も同時に登場",
-      "description": "In The Farmer Was Replaced, program and optimize a drone to automate your farm. Collect resources, unlock better techno…",
-      "publishedAt": "2026-11-02T15:00:00.000Z",
-      "addedAt": "2026-11-02T15:30:16.773Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/952/G095288/20261102049/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "6ba43917f2cf",
-      "url": "https://fuyouku.com/",
-      "host": "fuyouku.com",
-      "region": "jp",
-      "title": "フユウク",
-      "headline": "かしわぎつきこ氏原案の完全新作「フユウク」が2027年に発売へ。2097年のホッカイドーを少女とアンドロイドが旅する“ロードムービーADV”",
-      "description": "2097年 ー 雪に覆われ、かつての面影を失ったホッカイドー。少女とアンドロイドは、雪の下に眠る記憶と約束を辿り、あなたに会うため旅に出る。 何度目かの、そしてはじめての ホッカイドー旅が始まる。",
-      "publishedAt": "2026-11-02T13:05:56.000Z",
-      "addedAt": "2026-11-02T13:30:18.170Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/055/G105512/20261102058/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://fuyouku.com/files/97/fkgame/ogp.png"
-    },
-    {
-      "id": "5d2c54dad3f1",
-      "url": "https://whispers.archosaur.com/?lang=jp",
-      "host": "whispers.archosaur.com",
-      "region": "jp",
-      "title": "コードネーム：神不言",
-      "headline": "『コードネーム：神不言』開発チームが明かす美麗キャラクター表現の秘密―眼球シェーダーや表情描写、モバイル向け最適化技術に迫るインタビュー公開",
-      "description": "Silent Whispers is a Multi-Platform Cinematic Love Adventure Game set in a fantasy metropolis, developed by Archosaur G…",
-      "publishedAt": "2026-11-02T12:50:02.000Z",
-      "addedAt": "2026-11-02T13:30:18.170Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/11/02/190282.html"
-        },
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/02/174410.html"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/003/G100323/20261105048/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://whispers.archosaur.com/assets/img/share-tu.jpg"
     },
     {
       "id": "93cb7cd86659",
