@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T04:34:31.409Z",
+  "updatedAt": "2027-01-01T13:14:18.509Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1628,
+  "total": 1616,
   "regions": {
-    "jp": 1142,
-    "global": 486
+    "jp": 1133,
+    "global": 483
   },
   "categories": [
     {
@@ -20,17 +20,17 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 167
+      "count": 161
     },
     {
       "id": "anniversary",
       "label": "周年・記念",
-      "count": 113
+      "count": 111
     },
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 194
+      "count": 193
     },
     {
       "id": "event",
@@ -40,7 +40,7 @@
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 408
+      "count": 402
     },
     {
       "id": "indie",
@@ -55,7 +55,7 @@
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 167
+      "count": 165
     },
     {
       "id": "media",
@@ -65,29 +65,29 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 715
+      "count": 714
     },
     {
       "id": "official",
       "label": "公式サイト",
-      "count": 157
+      "count": 156
     }
   ],
   "platforms": [
     {
       "id": "switch",
       "label": "Switch",
-      "count": 27
+      "count": 26
     },
     {
       "id": "switch2",
       "label": "Switch 2",
-      "count": 19
+      "count": 18
     },
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 30
+      "count": 29
     },
     {
       "id": "xbox",
@@ -102,7 +102,7 @@
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 871
+      "count": 866
     },
     {
       "id": "browser",
@@ -121,8 +121,8 @@
     }
   ],
   "sources": [
-    "4Gamer",
     "電ファミニコゲーマー",
+    "4Gamer",
     "AppBank",
     "Game*Spark",
     "App Store",
@@ -131,6 +131,62 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "5e88c4b667be",
+      "url": "https://www.kadokawa.co.jp/product/322212000509/",
+      "host": "kadokawa.co.jp",
+      "region": "jp",
+      "title": "世界一わかりやすい　筋肉のつながり図鑑",
+      "headline": "【499円】100点以上のイラストで筋肉のつながり・仕組みを解説する『世界一わかりやすい 筋肉のつながり図鑑』電子版を499円で購入できる日替わりセールが開催。『セルフケア編』も…",
+      "description": "生活・実用書「世界一わかりやすい 筋肉のつながり図鑑」のあらすじ、最新情報をKADOKAWA公式サイトより。ながめるだけで「筋肉どうしのつながり」がわかる！筋肉解剖の決定版！",
+      "publishedAt": "2027-01-01T09:35:35.000Z",
+      "addedAt": "2027-01-01T13:14:18.509Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/270101q"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.kdkw.jp/cover_1000/322212/322212000509.webp"
+    },
+    {
+      "id": "1eb5e2c7424c",
+      "url": "https://www.kadokawa.co.jp/product/322301001048/",
+      "host": "kadokawa.co.jp",
+      "region": "jp",
+      "title": "現代ファッション大図鑑",
+      "headline": "【2750円→499円】『現代ファッション大図鑑』『レトロファッション大図鑑』電子版が499円で買える日替わりセールが開催中。現代のファッション、明治～昭和時代のファッションをイ…",
+      "description": "生活・実用書「イラストレーターのための 現代ファッション大図鑑」のあらすじ、最新情報をKADOKAWA公式サイトより。きれい、かわいい、かっこいい！ これ1冊でファッションセンスが手に入る",
+      "publishedAt": "2027-01-01T07:59:10.000Z",
+      "addedAt": "2027-01-01T13:14:18.509Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/270101j"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign",
+        "event"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://cdn.kdkw.jp/cover_1000/322301/322301001048.webp"
+    },
     {
       "id": "b0f882c5f468",
       "url": "https://vspo.jp/",
@@ -16985,7 +17041,7 @@
       "region": "jp",
       "title": "夫シリーズ：浮気した夫はどこまで逃げられるか",
       "headline": "YOSHITAKE HIROTA / アクション・カジュアル · App Store 新着",
-      "description": "YOSHITAKE HIROTAの「夫シリーズ：浮気した夫はどこまで逃げられるか」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「夫シリーズ：浮気した夫はどこまで逃げられるか」に似たゲ…",
+      "description": "YOSHITAKE HIROTAの「夫シリーズ：浮気した夫」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「夫シリーズ：浮気した夫」に似たゲームを見ることなどができます。",
       "publishedAt": "2026-12-11T08:00:00.000Z",
       "addedAt": "2026-12-23T20:54:52.857Z",
       "source": "App Store",
@@ -17009,7 +17065,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/58/c4/6258c4b4-34f9-2008-82b6-652e30a7c880/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/8c/fb/cf8cfbc2-596e-8eca-4602-e3b970d86ba8/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "f5a5efe52991",
@@ -19117,6 +19173,10 @@
         {
           "name": "電ファミニコゲーマー",
           "url": "https://news.denfaminicogamer.jp/news/2612102z"
+        },
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2027/01/01/176672.html"
         }
       ],
       "tags": [
@@ -32055,7 +32115,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/bf/d9/5fbfd90a-82df-c159-6065-354264e5d423/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/ea/e1/05eae199-2599-d9f3-43b3-3cd5cae6ff4f/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "71971dd4d118",
@@ -32064,7 +32124,7 @@
       "region": "jp",
       "title": "見習い錬金術師の雑貨店",
       "headline": "借金30万から雑貨店を育てる！ 『見習い錬金術師の雑貨店』がiPhone向けに配信開始",
-      "description": "Walker Co., Ltd.の「見習い錬金術師の雑貨店」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「見習い錬金術師の雑貨店」に似たゲームを見ることなどができます。",
+      "description": "Walker Co., Ltd.の「見習い錬金術師の雑貨店 - お店経営シミュレーション」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「見習い錬金術師の雑貨店 - お店経営シミュレー…",
       "publishedAt": "2026-11-26T07:10:00.000Z",
       "addedAt": "2026-11-26T07:30:18.318Z",
       "source": "AppBank",
@@ -32088,7 +32148,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/18/34/4d183405-1b74-a552-1acd-5065a8cb6a84/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/17/48/9a1748a6-4be9-bce0-9a60-2715340ba5c6/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "12affe9e5405",
@@ -32968,7 +33028,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/17/d6/5a17d685-d664-0529-a5c1-53274fbfc1a2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/f7/0b/4bf70bcb-3ec6-5087-17b0-b882b192d174/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "0dfa556e2648",
@@ -34816,7 +34876,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/d8/cc/46d8cc1a-37c3-4caf-83f0-6e78793339c2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/5a/de/565aded2-01f5-87e8-fe77-435329af14b2/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "d0cb9bac913a",
@@ -50046,181 +50106,6 @@
       "image": "https://whispers.archosaur.com/assets/img/share-tu.jpg"
     },
     {
-      "id": "f974ebb0f1e6",
-      "url": "https://trickcal.com/patima/teaser",
-      "host": "trickcal.com",
-      "region": "global",
-      "title": "Trickcal Patima",
-      "headline": "トリッカル新作「Trickcal Patima」，第1回CBTの参加者を2027年第1四半期に募集予定。「グローバルサービスを任せられるパブリッシャ」を探し中",
-      "description": "트릭컬 파티마 — 곧 공개됩니다",
-      "publishedAt": "2026-11-02T11:04:41.000Z",
-      "addedAt": "2026-11-02T11:30:46.081Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/021/G102141/20261102046/"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "周年",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "anniversary",
-        "prereg"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://trickcal.com/og/patima_teaser.png"
-    },
-    {
-      "id": "b88b6d55a442",
-      "url": "https://dorokusa.co.jp/",
-      "host": "dorokusa.co.jp",
-      "region": "jp",
-      "title": "DOROKUSA",
-      "headline": "加藤純一さんが発起人のストリーマー事務所「DOROKUSA」の切り抜きガイドラインが公開。切り抜き動画の投稿と、YouTubeでの収益化が可能に",
-      "description": "泥臭く、自由に、本当に楽しんでもらえる空間を作るためのストリーマーマネジメント会社です",
-      "publishedAt": "2026-11-02T11:00:45.000Z",
-      "addedAt": "2026-11-02T11:30:46.081Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/2611022j"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "6d52e46dbdbc",
-      "url": "https://pikminbloom.com/pikmin4-campaign-info",
-      "host": "pikminbloom.com",
-      "region": "jp",
-      "title": "ピクミン4 Nintendo Switch 2 Edition",
-      "headline": "『ピクミン4 Nintendo Switch 2 Edition』体験版が配信開始！ Pikmin Bloomに新モード「ひみつの洞窟」も",
-      "description": "Play Pikmin 4 to earn the Pikmin 4 Oatchi-Rider Costume (Red) in the Pikmin Bloom smartphone app!",
-      "publishedAt": "2026-11-02T11:00:00.000Z",
-      "addedAt": "2026-11-02T11:30:46.081Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/02/game/3152269.php"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch2"
-      ],
-      "points": null,
-      "image": "https://lh3.googleusercontent.com/upi1U3YtuOReyxoLcgee9zB6ZDuGfr_SkMbxvTbLbYk8Zt5hc7vbwckcECMLiNWbpqArD98RIgzq-VbAT13foTCoDjpZ0HdBKPns1GbMTfdE"
-    },
-    {
-      "id": "1c15d165833c",
-      "url": "https://www.monstercrate.co/ichorous",
-      "host": "monstercrate.co",
-      "region": "global",
-      "title": "Ichorous",
-      "headline": "血飛沫舞う緻密ドット絵ローグライクアクション『Ichorous』クラファン開始！ デモ版も公開",
-      "description": "Ichorous is a blood-splattering roguelike about slaying grotesque enemies and using their blood to grow stronger.",
-      "publishedAt": "2026-11-02T10:45:02.000Z",
-      "addedAt": "2026-11-02T11:00:27.545Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/02/174399.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "official"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": ""
-    },
-    {
-      "id": "9124f18f4c7b",
-      "url": "https://www.dragonquest.jp/walk/",
-      "host": "dragonquest.jp",
-      "region": "jp",
-      "title": "ドラゴンクエストウォーク",
-      "headline": "『ドラゴンクエストウォーク』にFFXIVコラボ登場！ メインストーリー第19章も追加",
-      "description": "スマホをもって、ぼうけんにでかけよう。",
-      "publishedAt": "2026-11-02T09:50:00.000Z",
-      "addedAt": "2026-11-02T10:30:53.846Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/02/game/3152383.php"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "campaign"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://cache-www.dragonquest.jp/walk/20260909/common/images/share/image_ogp.jpg"
-    },
-    {
-      "id": "20e8d2248afa",
-      "url": "https://heart-ltd.jp/category/product/character/%e3%83%91%e3%83%9a%e3%83%83%e3%83%88%e3%82%b9%e3%83%b3%e3%82%b9%e3%83%b3/",
-      "host": "heart-ltd.jp",
-      "region": "jp",
-      "title": "パペットスンスン",
-      "headline": "「パペットスンスン」“チーズ”モチーフのチョコレートギフトが先行予約受付中！ポーチや缶など5商品、チョコデザインも可愛い",
-      "description": "株式会社ハートでは、子供たちが毎日の暮しの中で夢と遊びを身近に感じ、豊かな感性を育むように、楽しいお菓子を企画・開発・販売しております。",
-      "publishedAt": "2026-11-02T08:10:03.000Z",
-      "addedAt": "2026-11-02T08:30:33.520Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/11/02/190257.html"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "prereg",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://heart-ltd.jp/wp-content/uploads/2021/11/ogp.jpg"
-    },
-    {
       "id": "93cb7cd86659",
       "url": "http://iorama.studio/afoolserrand",
       "host": "iorama.studio",
@@ -50251,220 +50136,6 @@
       ],
       "points": null,
       "image": "https://cdn.prod.website-files.com/6036be4d49d4d03cd028a976/6ae3157ba3f58c3df8fd501e_AFE_hero_002__.jpg"
-    },
-    {
-      "id": "9c56e550985d",
-      "url": "https://pbz.s-game.com/m/ja-JP/",
-      "host": "pbz.s-game.com",
-      "region": "jp",
-      "title": "Phantom Blade Zero",
-      "headline": "【大盛況】注目の新作アクションゲーム『Phantom Blade Zero』売上本数「400万本」を突破。10月29日の発売から“わずか72時間”で達成",
-      "description": "S-Gameが自社開発・パブリッシングで提供する、Unreal Engine 5を採用した暗黒武侠アクションアドベンチャー。 プレイヤーは心臓に深刻な傷を負った剣客に扮する。残りわずか66日の命で、刃飛び交う血みどろの戦場を駆け抜け、武林…",
-      "publishedAt": "2026-11-02T07:31:18.000Z",
-      "addedAt": "2026-11-02T08:00:16.518Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261102y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "release",
-        "company"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://pbz.s-game.com/image/main.jpg"
-    },
-    {
-      "id": "907b7b6012e9",
-      "url": "https://www.karaokemanekineko.jp/",
-      "host": "karaokemanekineko.jp",
-      "region": "jp",
-      "title": "桃鉄",
-      "headline": "「カラオケまねきねこ」で『桃鉄』『スイカゲーム』のプレイ料金無料キャンペーンが開催。11月2日から11月30日までの期間限定",
-      "description": "飲食物の持ち込みがOKで、全国チェーン 店舗数日本最大級の、カラオケまねきねこ。行動目標に「新しいサービスの創造」「おもてなしの心の研磨」を掲げています。心配りの接客と驚きの新サービスを追求し、より多くの皆様に愛されるカラオケチェーンを目…",
-      "publishedAt": "2026-11-02T07:13:33.000Z",
-      "addedAt": "2026-11-02T07:30:21.845Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261102z"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "特設サイト",
-        "事前登録"
-      ],
-      "categories": [
-        "campaign",
-        "prereg",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://d1k5d0nneloh3k.cloudfront.net/wp-content/uploads/2025/11/19144910/ogimage.png"
-    },
-    {
-      "id": "d317e4e4ee80",
-      "url": "https://5th-anniv.rof-mao.com/",
-      "host": "5th-anniv.rof-mao.com",
-      "region": "jp",
-      "title": "ROF-MAO",
-      "headline": "休止中のにじさんじ「ROF-MAO」、11月15日より活動再開へー渋谷で応援メッセージを貼る「背中を押そう！」キャンペーンも開催",
-      "description": "ROF-MAO結成5周年を記念して、3名のメンバーへのデジタル応援メッセージを大募集。これまでの感謝やこれからへの期待など、あなたの一言が5周年記念特別企画の一部としてメンバーに届けられます。",
-      "publishedAt": "2026-11-02T06:40:02.000Z",
-      "addedAt": "2026-11-02T07:00:18.008Z",
-      "source": "Inside",
-      "sources": [
-        {
-          "name": "Inside",
-          "url": "https://www.inside-games.jp/article/2026/11/02/190246.html"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "特設サイト"
-      ],
-      "categories": [
-        "campaign",
-        "anniversary",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://5th-anniv.rof-mao.com/ogp.jpg"
-    },
-    {
-      "id": "eabf8ac90510",
-      "url": "https://aeruta.startgravity.jp/",
-      "host": "aeruta.startgravity.jp",
-      "region": "jp",
-      "title": "Aeruta（アルタ）",
-      "headline": "「Aeruta（アルタ）」，PS5＆Switch向けパッケージ版の発売を延期。新たな発売日は12月24日",
-      "description": "世界を巻き込むパン革命、今、始まる！ 『Aeruta（アルタ）』は、ダンジョン探索と経営シミュレーションを組み合わせたハイブリッドアクションRPGゲームです。 キツネ耳の少女チャヤと一緒に勇者を目指す冒険に出よう！",
-      "publishedAt": "2026-11-02T05:32:08.000Z",
-      "addedAt": "2026-11-02T06:00:18.288Z",
-      "source": "4Gamer",
-      "sources": [
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/029/G102919/20261102014/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "switch",
-        "ps"
-      ],
-      "points": null,
-      "image": "https://aeruta.startgravity.jp/wp-content/uploads/2026/07/images.jpeg"
-    },
-    {
-      "id": "004a1e2d8839",
-      "url": "https://www.disneyplus.com/ja-jp/explore/twisted-wonderland-the-animation",
-      "host": "disneyplus.com",
-      "region": "global",
-      "title": "ツイステ",
-      "headline": "『ツイステ』新作アニメ『エピソード オブ サバナクロー』12月23日よりディズニープラスにて独占配信決定。怪訝な表情で身を構えるハーツラビュル寮生が描かれた最新ビジュアルも解禁",
-      "description": "Discover the latest news, updates, and exclusive content on Explore Disney+. Dive into behind-the-scenes features, upco…",
-      "publishedAt": "2026-11-02T05:06:11.000Z",
-      "addedAt": "2026-11-02T05:30:15.127Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261102s"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "release"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://static-assets.bamgrid.com/product/disneyplus/images/share-default.8bf3102623e935e7bc126df36b956b98.jpg"
-    },
-    {
-      "id": "d764c6142b84",
-      "url": "https://play.google.com/store/apps/details?id=com.eve.galast",
-      "host": "play.google.com",
-      "region": "jp",
-      "title": "GALAST",
-      "headline": "『GALAST』が11月2日15:00に正式サービス開始！ 将棋・麻雀・チェスなどを1本に集めたオンライン対戦ボードゲーム",
-      "description": "麻雀・将棋・囲碁・チェス・ビリヤードをひとつのアプリで。オンライン対戦、友達とのルーム対戦、AI対戦から遊び方を選べます。",
-      "publishedAt": "2026-11-02T04:55:00.000Z",
-      "addedAt": "2026-11-02T05:30:15.127Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/02/game/3151853.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "Android",
-        "iOS"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://play-lh.googleusercontent.com/Z5ypmxR5wtHv82zp0IQRboZHz6SuN5yBeHLjmTqN1VI1u_VfpmxABYdk5tCXRMv5nd5m69iukYMEzAziAtpdqA=s0-br30"
-    },
-    {
-      "id": "b11f028234a7",
-      "url": "https://asokuro.com/miskatonic/",
-      "host": "asokuro.com",
-      "region": "jp",
-      "title": "ミスカトニック大学美術部",
-      "headline": "最大8人プレイの“クトゥルフ神話”お絵描きゲーム『ミスカトニック大学美術部』のiOS版が配信開始。ネクロノミコンに記載された“神話生物”の描写から挿絵を描いて当て合う",
-      "description": "「冒涜の泡をこぼしつづける、形のない混沌」……それ、どんな見た目！？ ミスカトニック大学美術部で、ネクロノミコンの挿絵を描いて当て合う、2〜8人のオンラインお絵描きゲーム。",
-      "publishedAt": "2026-11-02T04:30:38.000Z",
-      "addedAt": "2026-11-02T05:00:18.735Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261102n"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "iOS",
-        "Android",
-        "スマホ"
-      ],
-      "categories": [
-        "release"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://asokuro.com/miskatonic/assets/ogp_ja.jpg"
     },
     {
       "id": "b4090537c7d3",
@@ -50936,39 +50607,6 @@
       ],
       "points": null,
       "image": "https://op-restaurant.bn-ent.net/ogp.png"
-    },
-    {
-      "id": "d3d37ced47f1",
-      "url": "https://artcode.jp/soo/",
-      "host": "artcode.jp",
-      "region": "jp",
-      "title": "Sword of Ordin",
-      "headline": "Ryuya Yanagisawa / ロールプレイング・アクション · App Store 新着",
-      "description": "毎回姿を変える大迷宮を、剣と魔法で駆け抜けるアクションRPG。広告なし・追加課金なしの買い切り。",
-      "publishedAt": "2026-10-21T07:00:00.000Z",
-      "addedAt": "2026-11-02T08:00:16.518Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6819203874"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "ロールプレイング",
-        "アクション"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://artcode.jp/soo/assets/prologue.jpg"
     },
     {
       "id": "0ef2ec544957",
