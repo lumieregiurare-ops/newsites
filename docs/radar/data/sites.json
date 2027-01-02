@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2027-01-02T01:55:43.086Z",
+  "updatedAt": "2027-01-02T08:59:42.920Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1608,
+  "total": 1611,
   "regions": {
     "jp": 1127,
-    "global": 481
+    "global": 484
   },
   "categories": [
     {
       "id": "teaser",
       "label": "ティザー・カウントダウン",
-      "count": 59
+      "count": 60
     },
     {
       "id": "prereg",
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 192
+      "count": 191
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 226
+      "count": 225
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 397
+      "count": 398
     },
     {
       "id": "indie",
@@ -50,22 +50,22 @@
     {
       "id": "browser",
       "label": "ブラウザ・Web ゲーム",
-      "count": 39
+      "count": 38
     },
     {
       "id": "company",
       "label": "ゲーム会社・採用",
-      "count": 165
+      "count": 167
     },
     {
       "id": "media",
       "label": "メディア・コミュニティ・ツール",
-      "count": 54
+      "count": 57
     },
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 713
+      "count": 715
     },
     {
       "id": "official",
@@ -87,7 +87,7 @@
     {
       "id": "ps",
       "label": "PlayStation",
-      "count": 29
+      "count": 30
     },
     {
       "id": "xbox",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 131
+      "count": 132
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 862
+      "count": 864
     },
     {
       "id": "browser",
@@ -121,16 +121,74 @@
     }
   ],
   "sources": [
+    "Game*Spark",
     "4Gamer",
     "電ファミニコゲーマー",
     "AppBank",
-    "Game*Spark",
     "App Store",
     "Inside",
     "Appliv Games",
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "e02833fd48ac",
+      "url": "https://www.konami.com/games/bomberman/collection/jp/ja/",
+      "host": "konami.com",
+      "region": "jp",
+      "title": "2028年1月ディスク生産終了",
+      "headline": "ソニーの「2028年1月ディスク生産終了」に対応するため―パッケージ版パブリッシャーRed Art Games、2027年はPS5/PS4向けリリースを優先へ",
+      "description": "『ボンバーマン』シリーズ８作品を収録したコレクション作品が爆誕！",
+      "publishedAt": "2027-01-02T07:12:50.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2027/01/02/176681.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "company"
+      ],
+      "platforms": [
+        "ps"
+      ],
+      "points": null,
+      "image": "https://www.konami.com/games/bomberman/collection/s/img/share_img.jpg"
+    },
+    {
+      "id": "bc3f70e31c8a",
+      "url": "https://bitcraftonline.com/",
+      "host": "bitcraftonline.com",
+      "region": "global",
+      "title": "BitCraft Online",
+      "headline": "正式リリースから約1か月半…サンドボックスMMORPG『BitCraft Online』開発終了へ。サーバーは存続、アセットも公開し“自前サーバーで収益化”もOK",
+      "description": "Forget the static worlds of traditional MMORPGs, you get to build your own towns in BitCraft! Build up your settlement …",
+      "publishedAt": "2027-01-02T06:46:04.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2027/01/02/176679.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "media"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": "https://bitcraftonline.sfo3.cdn.digitaloceanspaces.com/bitcraft_large_town.jpg"
+    },
     {
       "id": "efd731473e84",
       "url": "http://www.playonline.com/ff11/index.shtml",
@@ -3006,6 +3064,107 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/f8/3d/bef83dd0-be8e-044c-eac5-59c958b5ecf9/Placeholder.mill/1200x630wa.jpg"
     },
     {
+      "id": "1dc68bb31432",
+      "url": "https://games.aurascale.io/the-block-that-never-sleeps/",
+      "host": "games.aurascale.io",
+      "region": "global",
+      "title": "The Block That Never Sleeps",
+      "headline": "AURASCALE SOFTWARE LIMITED COMPANY / ストラテジー · App Store 新着",
+      "description": "AURASCALE SOFTWARE LIMITED COMPANY / ストラテジー · App Store 新着",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6853263193"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ストラテジー"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "ce88feb4152f",
+      "url": "https://racinglife.mcalltopgamingstudio.com/",
+      "host": "racinglife.mcalltopgamingstudio.com",
+      "region": "jp",
+      "title": "Racing Life Simulator",
+      "headline": "MCAlltop Gaming Studio LLC / シミュレーション・レーシング · App Store 新着",
+      "description": "Build a career across dirt and asphalt Enter your first race at age 16 and work your way up from grassroots competition…",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6842229970"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション",
+        "レーシング"
+      ],
+      "categories": [
+        "company",
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://sites.google.com/sitesv-images-rt/APXyLQdwk2FJa4ya77t2d7IQZ2X8ekcy8T2X0iN6EVtYoCGsvajlJsch0eVmDhrXSru45CozAxno7uhHOGqt62rm_DqO7wHijjJKeg8wNMCbw3U6eOTZDPfCYtPuG_iqfyolNIaMiMM0s4UqkY-xVIbHdpy7ehWSfTfYcBI3kauYH-xjletgVd-HTshW-ucX=w16383"
+    },
+    {
+      "id": "ffce04d00d66",
+      "url": "https://glowbytestudios.com/neon-neuron/",
+      "host": "glowbytestudios.com",
+      "region": "global",
+      "title": "Neon Neuron: Brain Teasers",
+      "headline": "Glowbyte Games / ボード・パズル · App Store 新着",
+      "description": "Neon Neuron is a free brain teaser and logic puzzle game for Android and iPhone: 18 kinds of puzzle and five new ones e…",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852461622"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "ボード",
+        "パズル"
+      ],
+      "categories": [
+        "teaser",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://glowbytestudios.com/img/neon-neuron-cover.jpg"
+    },
+    {
       "id": "ec60bef61201",
       "url": "https://startou.elementagames.com/ja-jp",
       "host": "startou.elementagames.com",
@@ -5063,6 +5222,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/05/68/63056800-a218-9880-735d-84e300e73253/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "02e196f4d41d",
+      "url": "https://apps.apple.com/jp/app/id6852312647",
+      "host": "apps.apple.com",
+      "region": "jp",
+      "title": "D52 Simulator",
+      "headline": "Masato Furushima / シミュレーション · App Store 新着",
+      "description": "Masato Furushimaの「D52 Simulator」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「D52 Simulator」に似たゲームを見ることなどができます。",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6852312647"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "シミュレーション"
+      ],
+      "categories": [
+        "media",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/80/52/f680528b-3eed-960d-600d-4bce202068a0/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "474bef86d3d4",
@@ -7326,6 +7518,39 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/73/ac/c673acfe-c021-7873-d9de-d9187892ba1c/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "6288c4750f66",
+      "url": "https://bravehk.com/",
+      "host": "bravehk.com",
+      "region": "global",
+      "title": "Sand Tap!",
+      "headline": "Brave HK Limited / パズル・カジュアル · App Store 新着",
+      "description": "a leader in the field of technological innovation. At BraveHK, we are dedicated to developing advanced technology solut…",
+      "publishedAt": "2026-12-27T08:00:00.000Z",
+      "addedAt": "2027-01-02T08:59:42.920Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6847518839"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "パズル",
+        "カジュアル"
+      ],
+      "categories": [
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": ""
     },
     {
       "id": "b4d7372979e5",
@@ -9691,7 +9916,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/13/b1/a213b151-edbf-f8bb-e28f-a5187d52bac2/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/f0/57/d6f05795-c5c0-e6ef-f169-647e1a4ae8b5/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "df05a5d48876",
@@ -9849,7 +10074,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/60/bd/1060bde6-ce6e-0fe0-c305-25bfc225bd7b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/f2/e2/eef2e246-485b-2f04-605f-3d8cd0a72b49/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "694adeb54655",
@@ -9858,7 +10083,7 @@
       "region": "global",
       "title": "人形の影",
       "headline": "感情も記憶も持たずに生まれた人形が「完成作」を目指す物語重視のアクションRPG『人形の影』ゲームプレイトレーラー第2弾が公開",
-      "description": "이야기와 캐릭터가 주는 게임의 감동. 키위웍스는 그것을 만들어 갑니다. | 대표작 : 마녀의샘",
+      "description": "모바일/PC/콘솔 게임《마녀의샘》시리즈,《인형의 그림자》개발사",
       "publishedAt": "2026-12-24T09:34:16.000Z",
       "addedAt": "2026-12-24T15:07:42.297Z",
       "source": "電ファミニコゲーマー",
@@ -9874,9 +10099,11 @@
       "categories": [
         "official"
       ],
-      "platforms": [],
+      "platforms": [
+        "pc"
+      ],
       "points": null,
-      "image": "https://static.wixstatic.com/media/eca62b_c1ba8e0e54f64a989729ae8eb4d70d0e~mv2.png/v1/fill/w_2500,h_833,al_c/eca62b_c1ba8e0e54f64a989729ae8eb4d70d0e~mv2.png"
+      "image": "https://kiwiwalks.com/favicon-512.png"
     },
     {
       "id": "4144e05100cd",
@@ -32918,7 +33145,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_4fx5b8kf7985dak7kvgfhhwnfx/64707bd738ba949c38c758eb0625c105_1795036147286.png"
+      "image": "https://galliumstudios.com/__l5e/og-image/A2EzGCnbuvJMlx4PDQUh_5lvHhHk5j8J-tQDBOlEoJw/lovp_4fx5b8kf7985dak7kvgfhhwnfx/cae431907248ddb1f96044bada727303_1798537131452.png"
     },
     {
       "id": "aa4cc59942ef",
@@ -49659,7 +49886,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/d1/d8/a3d1d82b-4227-1fbb-5338-49fb79607fe6/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/e0/61/95e061aa-6b23-26e0-409f-fecf78df43b7/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "9de44778d939",
@@ -49790,103 +50017,6 @@
       ],
       "points": null,
       "image": "https://topdeck.games/sobo/assets/app-icon.png"
-    },
-    {
-      "id": "c4cc6f657b0e",
-      "url": "https://fragmentaryorder.com/",
-      "host": "fragmentaryorder.com",
-      "region": "jp",
-      "title": "タルコフ",
-      "headline": "『タルコフ』生みの親・ニキータ氏の新作SFシューター『Fragmentary Order』重大発表を予告！ゲームプレイトレイラーや先行アクセスプログラム詳細など含む生放送を11月…",
-      "description": "Fragmentary Order is realistic hardcore sci-fi multiplayer FPS exploring tactical combat simulation, survival, and risk…",
-      "publishedAt": "2026-11-03T07:35:54.000Z",
-      "addedAt": "2026-11-03T08:00:27.998Z",
-      "source": "Game*Spark",
-      "sources": [
-        {
-          "name": "Game*Spark",
-          "url": "http://www.gamespark.jp/article/2026/11/03/174436.html"
-        },
-        {
-          "name": "4Gamer",
-          "url": "https://www.4gamer.net/games/998/G099842/20261104031/"
-        }
-      ],
-      "tags": [
-        "ゲーム"
-      ],
-      "categories": [
-        "event",
-        "browser"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://fragmentaryorder.com/images/og.png"
-    },
-    {
-      "id": "5fd37ab4bdaf",
-      "url": "https://apps.apple.com/jp/app/id6761884801",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "覇王道 -英雄Re:CODE-",
-      "headline": "歴史英雄共闘RPG『覇王道 -英雄Re:CODE-』が11月2日リリース！ 最大10対10の連合抗争に挑戦",
-      "description": "sns-entertainmentの「覇王道-英雄Re:CODE-」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「覇王道-英雄Re:CODE-」に似たゲームを見ることなどができます。",
-      "publishedAt": "2026-11-03T05:00:00.000Z",
-      "addedAt": "2026-11-03T05:30:18.497Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/03/game/3152486.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android"
-      ],
-      "categories": [
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/0b/86/730b8696-befe-93b2-660a-f6a14d84ef5f/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "93cb7cd86659",
-      "url": "http://iorama.studio/afoolserrand",
-      "host": "iorama.studio",
-      "region": "global",
-      "title": "A Fool's Errand",
-      "headline": "IORAMA AB / アクション · App Store 新着",
-      "description": "IORAMA AB / アクション · App Store 新着",
-      "publishedAt": "2026-11-02T08:00:00.000Z",
-      "addedAt": "2026-11-03T04:30:17.820Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6812658213"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "アクション"
-      ],
-      "categories": [
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://cdn.prod.website-files.com/6036be4d49d4d03cd028a976/6ae3157ba3f58c3df8fd501e_AFE_hero_002__.jpg"
     },
     {
       "id": "b4090537c7d3",
@@ -50116,41 +50246,6 @@
       ],
       "points": null,
       "image": "https://chaos.gs/og-image.png"
-    },
-    {
-      "id": "d97c8f1c2cbb",
-      "url": "https://app.commseed.net/",
-      "host": "app.commseed.net",
-      "region": "jp",
-      "title": "パチスロ L 東京喰種",
-      "headline": "CommSeed Corporation / カジノ・エンターテインメント · App Store 新着",
-      "description": "コムシードが配信するパチンコ・パチスロ実機シミュレーションアプリの最新情報、キャンペーン、配信タイトルをご案内します。",
-      "publishedAt": "2026-10-28T07:00:00.000Z",
-      "addedAt": "2026-11-03T07:30:20.536Z",
-      "source": "App Store",
-      "sources": [
-        {
-          "name": "App Store",
-          "url": "https://apps.apple.com/jp/app/id6785720250"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "カジノ",
-        "エンターテインメント",
-        "シミュレーション"
-      ],
-      "categories": [
-        "campaign",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://app.commseed.net/asset/img/ogp.jpg"
     },
     {
       "id": "bdc16d55fc4c",
