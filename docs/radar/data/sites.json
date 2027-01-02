@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-02T08:59:42.920Z",
+  "updatedAt": "2027-01-02T16:10:19.135Z",
   "site": {
     "title": "GameLab Radar",
     "tagline": "新しく公開されたゲーム関連の Web サイトを、毎日自動で集めています。",
     "contactUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesWyhmZ6sRS_ve-c3X2KqF_wC5PK2TgwgQbTKmnQltSlg5Jw/viewform",
     "contactLabel": "掲載に関するお問い合わせ"
   },
-  "total": 1611,
+  "total": 1613,
   "regions": {
-    "jp": 1127,
-    "global": 484
+    "jp": 1128,
+    "global": 485
   },
   "categories": [
     {
@@ -20,7 +20,7 @@
     {
       "id": "prereg",
       "label": "事前登録・予約",
-      "count": 158
+      "count": 156
     },
     {
       "id": "anniversary",
@@ -30,17 +30,17 @@
     {
       "id": "campaign",
       "label": "特設・キャンペーン",
-      "count": 191
+      "count": 193
     },
     {
       "id": "event",
       "label": "イベント・大会・eスポーツ",
-      "count": 225
+      "count": 224
     },
     {
       "id": "release",
       "label": "配信・発売",
-      "count": 398
+      "count": 399
     },
     {
       "id": "indie",
@@ -65,7 +65,7 @@
     {
       "id": "goods",
       "label": "グッズ・ストア",
-      "count": 715
+      "count": 717
     },
     {
       "id": "official",
@@ -97,12 +97,12 @@
     {
       "id": "pc",
       "label": "PC / Steam",
-      "count": 132
+      "count": 133
     },
     {
       "id": "mobile",
       "label": "スマホ",
-      "count": 864
+      "count": 865
     },
     {
       "id": "browser",
@@ -121,9 +121,9 @@
     }
   ],
   "sources": [
+    "電ファミニコゲーマー",
     "Game*Spark",
     "4Gamer",
-    "電ファミニコゲーマー",
     "AppBank",
     "App Store",
     "Inside",
@@ -131,6 +131,96 @@
     "GameBusiness.jp"
   ],
   "items": [
+    {
+      "id": "bda0eacd3dff",
+      "url": "https://apps.apple.com/us/app/id6842928998",
+      "host": "apps.apple.com",
+      "region": "global",
+      "title": "石を蹴れ",
+      "headline": "ひたすら「石を蹴る」ゲーム『石を蹴れ』2月3日にリリース。磨いた石は売って、より良い靴と交換し、さらに硬い石を蹴って磨いていく",
+      "description": "Download Kick Rocks by George Timms on the App Store. See screenshots, ratings and reviews, user tips, and more apps li…",
+      "publishedAt": "2027-01-02T11:31:04.000Z",
+      "addedAt": "2027-01-02T16:10:19.135Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/270102j"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "Android"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/50/84/bb508466-9d36-b0b1-831d-9db337aafdf8/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "9131b4607e46",
+      "url": "https://www.irasutoya.com/2027/01/metaphor.html",
+      "host": "irasutoya.com",
+      "region": "jp",
+      "title": "メタファー：リファンタジオ",
+      "headline": "『メタファー：リファンタジオ』「いらすとや」コラボイラストで描かれたキャラクター相関図が公開。主人公やガリカ、ヒュルケンベルグにルイ、ユトロダイウス5世まで、全21種が登場",
+      "description": "『メタファー：リファンタジオ』「いらすとや」コラボイラストで描かれたキャラクター相関図が公開。主人公やガリカ、ヒュルケンベルグにルイ、ユトロダイウス5世まで、全21種が登場",
+      "publishedAt": "2027-01-02T10:26:40.000Z",
+      "addedAt": "2027-01-02T16:10:19.135Z",
+      "source": "電ファミニコゲーマー",
+      "sources": [
+        {
+          "name": "電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/270102i"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "campaign"
+      ],
+      "platforms": [],
+      "points": null,
+      "image": ""
+    },
+    {
+      "id": "5eaee8fb6260",
+      "url": "https://8shiki.moo.jp/RecycleShopEco/index.html",
+      "host": "8shiki.moo.jp",
+      "region": "jp",
+      "title": "リサイクルショップ回向",
+      "headline": "【無料公開】趣味は人間観察、相手は“普通じゃない客”。パズルで稼いで秘密をのぞき見るホラーノベル『リサイクルショップ回向』Steamでリリース",
+      "description": "3マッチパズル×人間観察×ホラー。ここには、捨てられなかったものが集まる。",
+      "publishedAt": "2027-01-02T09:30:03.000Z",
+      "addedAt": "2027-01-02T16:10:19.135Z",
+      "source": "Game*Spark",
+      "sources": [
+        {
+          "name": "Game*Spark",
+          "url": "http://www.gamespark.jp/article/2027/01/02/176684.html"
+        }
+      ],
+      "tags": [
+        "ゲーム"
+      ],
+      "categories": [
+        "release",
+        "goods"
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "points": null,
+      "image": "https://8shiki.moo.jp/RecycleShopEco/Title.png"
+    },
     {
       "id": "e02833fd48ac",
       "url": "https://www.konami.com/games/bomberman/collection/jp/ja/",
@@ -19265,7 +19355,7 @@
       ],
       "platforms": [],
       "points": null,
-      "image": "https://s1.playblackdesert.com/dokev/contents/img/meta/og_en.jpg?v=639330261283497133"
+      "image": "https://s1.playblackdesert.com/dokev/contents/img/meta/og_en.jpg?v=639341060981962180"
     },
     {
       "id": "7f9ed60c38be",
@@ -22159,7 +22249,7 @@
         "mobile"
       ],
       "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/83/67/0f836731-f2c5-76d6-8cf7-2f07a5c3443b/Placeholder.mill/1200x630wa.jpg"
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/a4/92/05a492c1-9bc9-b9c7-f603-4db4558bf106/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "7abd9b008517",
@@ -25695,6 +25785,40 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/36/84/34368424-2fd5-d9b2-8871-5622dcb5e210/Placeholder.mill/1200x630wa.jpg"
+    },
+    {
+      "id": "d97c8f1c2cbb",
+      "url": "https://app.commseed.net/",
+      "host": "app.commseed.net",
+      "region": "jp",
+      "title": "e新世紀エヴァンゲリオン ～はじまりの記憶～",
+      "headline": "CommSeed Corporation / カジノ・シミュレーション · App Store 新着",
+      "description": "コムシードが配信するパチンコ・パチスロ実機シミュレーションアプリの最新情報、キャンペーン、配信タイトルをご案内します。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "addedAt": "2027-01-02T16:10:19.135Z",
+      "source": "App Store",
+      "sources": [
+        {
+          "name": "App Store",
+          "url": "https://apps.apple.com/jp/app/id6796565085"
+        }
+      ],
+      "tags": [
+        "ゲーム",
+        "スマホ",
+        "iOS",
+        "カジノ",
+        "シミュレーション"
+      ],
+      "categories": [
+        "campaign",
+        "goods"
+      ],
+      "platforms": [
+        "mobile"
+      ],
+      "points": null,
+      "image": "https://app.commseed.net/asset/img/ogp.jpg"
     },
     {
       "id": "e683e89f7efe",
@@ -49887,69 +50011,6 @@
       ],
       "points": null,
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/e0/61/95e061aa-6b23-26e0-409f-fecf78df43b7/Placeholder.mill/1200x630wa.jpg"
-    },
-    {
-      "id": "9de44778d939",
-      "url": "https://www.cho-kaguyahime.com/tsukuyomi-kansha-sai/",
-      "host": "cho-kaguyahime.com",
-      "region": "jp",
-      "title": "超かぐや姫！",
-      "headline": "『超かぐや姫！』無料オンラインライブのPV&ビジュアル解禁。かぐや&彩葉&ヤチヨの3人でイベントの最新情報を届ける「ツクヨミ感謝祭INFO」で発表、あの「ray」MVのアマテラス…",
-      "description": "『超かぐや姫！』オンラインライブイベント『ツクヨミ感謝祭』12月開催！YouTube＆VRChatにて無料配信。",
-      "publishedAt": "2026-11-03T12:30:19.000Z",
-      "addedAt": "2026-11-03T13:00:20.355Z",
-      "source": "電ファミニコゲーマー",
-      "sources": [
-        {
-          "name": "電ファミニコゲーマー",
-          "url": "https://news.denfaminicogamer.jp/news/261103y"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "事前登録"
-      ],
-      "categories": [
-        "prereg",
-        "event"
-      ],
-      "platforms": [],
-      "points": null,
-      "image": "https://www.cho-kaguyahime.com/tsukuyomi-kansha-sai/assets/og/ogp.jpg"
-    },
-    {
-      "id": "1be4a6a5f455",
-      "url": "https://apps.apple.com/jp/app/id6821326318",
-      "host": "apps.apple.com",
-      "region": "jp",
-      "title": "JockeyBox",
-      "headline": "3D競馬ジョッキーゲーム『JockeyBox』が11月7日発売！ iPhone・iPad・Macで980円、予約受付中",
-      "description": "BOX LLC (Japan)の「JockeyBox - ジョッキー競馬ゲーム」をApp Storeでダウンロードしてください。スクリーンショット、評価とレビュー、ユーザのヒント、「JockeyBox - ジョッキー競馬ゲーム」に似たゲー…",
-      "publishedAt": "2026-11-03T12:00:00.000Z",
-      "addedAt": "2026-11-03T12:30:16.546Z",
-      "source": "AppBank",
-      "sources": [
-        {
-          "name": "AppBank",
-          "url": "https://www.appbank.net/2026/11/03/game/3152668.php"
-        }
-      ],
-      "tags": [
-        "ゲーム",
-        "スマホ",
-        "iOS",
-        "Android"
-      ],
-      "categories": [
-        "prereg",
-        "release",
-        "goods"
-      ],
-      "platforms": [
-        "mobile"
-      ],
-      "points": null,
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/d1/92/a2d1924f-1378-9cf7-4e60-416aecdafafb/Placeholder.mill/1200x630wa.jpg"
     },
     {
       "id": "cb6051fd3c9b",
